@@ -1,0 +1,370 @@
+{
+  "generated_at": "2026-11-10T21:30:02.978049",
+  "series": {
+    "id": "20261110T122318Z_0b7ae337",
+    "path": "D:\\vscode\\Stock\\data\\external\\snapshot_series\\20261110T122318Z_0b7ae337",
+    "sessions": 22,
+    "symbols": 10,
+    "first_session": "2024-01-02",
+    "last_session": "2024-01-31",
+    "self_check": {
+      "bundles_reconstructed": 22,
+      "payload_hashes_verified": 22,
+      "engine_compatible": true
+    }
+  },
+  "gates": "relaxed_for_mechanics_check",
+  "industry_neutralization": {
+    "status": "not_performed",
+    "decision": "D5",
+    "industry_cap_enabled": false,
+    "reason": "no verified historical industry classification source"
+  },
+  "relaxation_scope": [
+    "listing dates from official exchange lists and the provider security-basic snapshot",
+    "factor values from the sampled-verified provider snapshot",
+    "industry exposure as a single declared unclassified bucket for statistics only"
+  ],
+  "caveats": [
+    "Not evidence of strategy effectiveness: no industry neutralisation was performed (D5, industry cap explicitly disabled), ETF tracking indices are name-derived, the universe is a fetched subset, and factor versions are sampled-verified only.",
+    "The benchmark shares the universe and budgets but not the strategy logic.",
+    "Volatility and Sharpe declare a zero risk-free rate; the risk-matched static portfolio assumes costless cash/leverage and no margin interest (§10.3)."
+  ],
+  "ablations": {
+    "hybrid_full": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.4,
+        "etf_rotation": 0.35,
+        "defensive": 0.25
+      }
+    },
+    "stock_only": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 1.0,
+        "etf_rotation": 0.0,
+        "defensive": 0.0
+      }
+    },
+    "etf_only": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.0,
+        "etf_rotation": 1.0,
+        "defensive": 0.0
+      }
+    },
+    "defensive_only": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.0,
+        "etf_rotation": 0.0,
+        "defensive": 1.0
+      }
+    },
+    "no_stock": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.0,
+        "etf_rotation": 0.5,
+        "defensive": 0.5
+      }
+    }
+  },
+  "strategy_gate_diagnostics": {
+    "orders": 0,
+    "per_sleeve": {
+      "stock": {
+        "excluded_count": 10,
+        "distinct_exclusion_reasons": [
+          "history contains an untradable session"
+        ],
+        "other_reasons": [
+          "No eligible stocks; the strategy budget stays in cash"
+        ]
+      },
+      "defensive": {
+        "excluded_count": 0,
+        "distinct_exclusion_reasons": [],
+        "other_reasons": [
+          "No eligible bond ETF; the defensive budget stays in cash"
+        ]
+      },
+      "etf_rotation": {
+        "excluded_count": 0,
+        "distinct_exclusion_reasons": [],
+        "other_reasons": [
+          "No eligible ETFs; the strategy budget stays in cash"
+        ]
+      }
+    }
+  },
+  "slippage_sensitivity": {
+    "0bps": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true
+    },
+    "5bps": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true
+    },
+    "10bps": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true
+    },
+    "20bps": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true
+    }
+  },
+  "time_split": {
+    "full": {
+      "sessions": 22,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.4,
+        "etf_rotation": 0.35,
+        "defensive": 0.25
+      }
+    },
+    "train_60": {
+      "sessions": 13,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.4,
+        "etf_rotation": 0.35,
+        "defensive": 0.25
+      }
+    },
+    "sealed_oos_20": {
+      "sessions": 5,
+      "orders": 0,
+      "fills": 0,
+      "final_nav": 1000000.0,
+      "total_return": 0.0,
+      "max_drawdown": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_zero_rf": 0.0,
+      "fees_paid": 0,
+      "fee_ratio": 0.0,
+      "distinct_symbols_bought": 0,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "negative_cash_sessions": 0,
+      "execution_statuses": {},
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.4,
+        "etf_rotation": 0.35,
+        "defensive": 0.25
+      }
+    }
+  },
+  "benchmark": {
+    "sessions": 22,
+    "final_nav": 1003945.04,
+    "total_return": 0.004266,
+    "max_drawdown": 0.014777,
+    "annualized_volatility": 0.069608,
+    "sharpe_zero_rf": 0.767077,
+    "symbols_held": 10,
+    "note": "equal-weight buy-and-hold of the same candidate universe per sleeve; entry costs once"
+  },
+  "risk_matched_static": {
+    "method": "one exposure scale applied to the same-candidate buy-and-hold path",
+    "risk_measure": "annualised standard deviation of daily NAV returns, 252 sessions",
+    "risk_free_rate": "zero (explicitly declared, §10.3)",
+    "financing_assumption": "cash residual and leverage are costless; no margin interest modelled",
+    "symbols_held": 10,
+    "hybrid_annualized_volatility": 0.0,
+    "static_annualized_volatility": 0.069608,
+    "hybrid_total_return": 0.0,
+    "status": "not_comparable",
+    "exposure_scale": null,
+    "reason": "one leg has no realised volatility (all-cash run or degenerate path)"
+  }
+}

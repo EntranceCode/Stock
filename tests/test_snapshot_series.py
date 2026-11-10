@@ -416,6 +416,19 @@ class SnapshotSeriesTests(unittest.TestCase):
         self.assertEqual(index["sessions"], [])
         self.assertIn("asset_type_unmapped", index["symbols"]["excluded_reasons"])
 
+    def test_etf_archive_without_asset_type_column_is_explicitly_excluded(self):
+        # Older etf_daily archives were normalised with the stock schema and
+        # carry no asset_type column. That is missing type evidence, not a
+        # pyarrow projection error, and the symbol must be excluded by name.
+        self.write_daily_dataset("etf_legacy", [("511030", daily_rows("511030", 130))])
+        registry_path = self.root / "config/datasets.json"
+        registry = json.loads(registry_path.read_text(encoding="utf-8"))
+        registry["datasets"]["etf_daily"] = {"manifest": "data/etf_legacy/manifest.json"}
+        registry_path.write_text(json.dumps(registry), encoding="utf-8")
+        index = self.build(symbols=("511030",))
+        self.assertIn("etf_asset_type_column_missing", index["symbols"]["excluded_reasons"])
+        self.assertNotIn("511030", index["symbols"]["included"])
+
     def test_series_output_must_stay_inside_the_project(self):
         outside = Path(self.root.anchor) / "outside-series"
         with self.assertRaises(SeriesError):

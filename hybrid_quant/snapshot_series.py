@@ -390,6 +390,13 @@ def _load_symbol_sources(registry: DatasetRegistry, request: SeriesRequest
             if not isinstance(digest, str) or _sha256(path) != digest:
                 skipped.append({"symbol": symbol, "reason": "registered_hash_mismatch_or_missing"})
                 continue
+        available_columns = set(_parquet_module().read_schema(path).names)
+        if dataset == "etf_daily" and "asset_type" not in available_columns:
+            # Older etf_daily archives were normalised with the stock schema and
+            # carry no asset_type column. Missing type evidence must exclude the
+            # symbol with a stated reason, never raise from column projection.
+            skipped.append({"symbol": symbol, "reason": "etf_asset_type_column_missing"})
+            continue
         columns = ["trade_date", "open", "high", "low", "close"]
         if dataset == "etf_daily":
             columns.append("asset_type")
@@ -398,7 +405,7 @@ def _load_symbol_sources(registry: DatasetRegistry, request: SeriesRequest
             # share-volume source. Older archived products may lack the column;
             # a missing one must surface as an explicit exclusion rather than
             # an exception from pyarrow's column projection.
-            if "volume_shares_reported" in set(_parquet_module().read_schema(path).names):
+            if "volume_shares_reported" in available_columns:
                 columns.append("volume_shares_reported")
         rows = []
         for row in _read_rows(path, columns):

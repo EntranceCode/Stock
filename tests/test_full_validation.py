@@ -53,7 +53,7 @@ def write_series(root: Path) -> Path:
                              "open": price, "high": price, "low": price, "close": price,
                              "turnover": 1e8,
                              "available_at": datetime.combine(bar_day, time(16, 30), TZ).isoformat(),
-                             "adjusted_close": price, "volume": None,
+                             "adjusted_close": price, "volume": 100_000,
                              "tradable": True, "buyable": True, "sellable": True})
         factors = []
         for symbol in SYMBOLS:
@@ -157,6 +157,61 @@ class FullValidationTests(unittest.TestCase):
         benchmark = self.relaxed["benchmark"]
         self.assertEqual(benchmark["symbols_held"], len(SYMBOLS))
         self.assertGreater(benchmark["sessions"], 1)
+
+    def test_risk_matched_static_is_honest_for_all_cash_runs(self):
+        # The synthetic fixture has only 130 sessions of history, so no strategy
+        # signal fires and even a relaxed run stays in cash. A risk comparison
+        # must be declined rather than manufactured.
+        for report in (self.gated, self.relaxed):
+            static = report["risk_matched_static"]
+            self.assertEqual(static["status"], "not_comparable")
+            self.assertIsNone(static["exposure_scale"])
+            self.assertIn("volatility", static["reason"])
+            self.assertIn("zero", static["risk_free_rate"])
+            self.assertIn("costless", static["financing_assumption"])
+
+    def test_risk_matched_path_equalises_realised_volatility(self):
+        static = [1_000_000.0 * (1 + 0.001 * i + (0.02 if i % 2 else -0.02))
+                  for i in range(60)]
+        hybrid = [1_000_000.0 * (1 + 0.0005 * i + (0.005 if i % 3 else -0.005))
+                  for i in range(60)]
+        static_vol = full_validation.annualized_volatility(static)
+        hybrid_vol = full_validation.annualized_volatility(hybrid)
+        self.assertNotAlmostEqual(static_vol, hybrid_vol, places=3)
+        matched, scale = full_validation.risk_matched_path(static, hybrid)
+        self.assertGreater(scale, 0)
+        self.assertAlmostEqual(full_validation.annualized_volatility(matched),
+                               hybrid_vol, places=10)
+        self.assertEqual(len(matched), len(static))
+        with self.assertRaises(ValueError):
+            full_validation.risk_matched_path(static, [1_000_000.0] * 60)
+
+    def test_section_10_3_metrics_are_reported_and_declare_zero_risk_free_rate(self):
+        for name, run in self.relaxed["ablations"].items():
+            for key in ("annualized_volatility", "sharpe_zero_rf", "fee_ratio"):
+                self.assertIn(key, run, name)
+            self.assertGreaterEqual(run["fee_ratio"], 0)
+        self.assertIn("zero risk-free rate", " ".join(self.relaxed["caveats"]))
+        for name, run in self.gated["ablations"].items():
+            self.assertEqual(run["annualized_volatility"], 0.0, name)
+            self.assertEqual(run["fee_ratio"], 0.0, name)
+
+    def test_strategy_gate_diagnostics_explain_all_cash_runs(self):
+        for report in (self.gated, self.relaxed):
+            diagnostics = report["strategy_gate_diagnostics"]
+            self.assertEqual(diagnostics["orders"], 0)
+            self.assertEqual(set(diagnostics["per_sleeve"]),
+                             {"stock", "etf_rotation", "defensive"})
+            for sleeve, detail in diagnostics["per_sleeve"].items():
+                self.assertIn("excluded_count", detail, sleeve)
+                self.assertIsInstance(detail["distinct_exclusion_reasons"], list)
+                self.assertIsInstance(detail["other_reasons"], list)
+
+    def test_d3_reported_volume_reaches_the_engine_snapshot(self):
+        snapshots = full_validation.load_series(self.series, True, SESSIONS[0], SESSIONS[0])
+        bars = snapshots[0].known_history(SYMBOLS[0])
+        self.assertTrue(bars)
+        self.assertTrue(all(bar.volume == 100_000 for bar in bars))
 
 
 if __name__ == "__main__":
