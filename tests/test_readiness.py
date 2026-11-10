@@ -381,6 +381,29 @@ class ReadinessCriteriaTests(unittest.TestCase):
         manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
         self.assertTrue(self.tree.criterion("stock_daily", "missing_days_zero_or_recorded").passed)
 
+    def test_missing_days_fallback_bounds_each_series_once(self):
+        # 11-05 gate hang: min(series)/max(series) inside the per-calendar-day
+        # comprehension made the fallback O(sessions x bars) per security. The
+        # fixture registers no session_gaps product, and we force it anyway, so
+        # this verdict can only come from the slow re-enumeration.
+        import builtins
+        from unittest import mock
+        from hybrid_quant import readiness
+
+        with mock.patch.object(readiness.session_gaps, "summarise", return_value=None), \
+             mock.patch.object(readiness, "min", wraps=builtins.min, create=True) as spy_min, \
+             mock.patch.object(readiness, "max", wraps=builtins.max, create=True) as spy_max:
+            result = self.tree.criterion("stock_daily", "missing_days_zero_or_recorded")
+
+        self.assertTrue(result.passed)
+        self.assertIn("enumerated fallback", result.detail)
+        # Both daily datasets re-enumerate, one bound scan per registered series.
+        # The regressed form scans once per calendar day, i.e. series x 5 here.
+        series_count = len(STOCKS) + len(ETFS)
+        self.assertGreater(spy_min.call_count, 0)
+        self.assertLessEqual(spy_min.call_count, series_count)
+        self.assertLessEqual(spy_max.call_count, series_count)
+
     def test_turnover_coverage_counts_covered_symbols_not_files(self):
         # The criterion asks how much of the declared universe carries a real
         # turnover value, not whether every file happens to hold the column.

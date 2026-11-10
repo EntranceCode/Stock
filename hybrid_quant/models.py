@@ -127,12 +127,16 @@ class DailyBar:
 
     ``adjusted_close`` is required: both registered price paths (the adjusted
     derivative and the ETF evidence product) supply it, so a bar without one is
-    excluded at build time instead of defaulted. ``volume`` is the exception
-    the supply matrix dictates: its share/lot caliber is still decision
-    **D3** and no ETF-side provider exists, so it stays optional with an
-    explicit ``None`` for "not supplied, never inferred" rather than a required
-    field no source could fill (§3.1 rule 1). The tradability flags stay
-    degraded booleans until decision **D4** turns them into derivation rules.
+    excluded at build time instead of defaulted. Decision **D3** (2026-11-10)
+    fixed ``volume`` as **shares**: the full-universe audit in
+    ``scripts/audit_volume_caliber.py`` falsifies the lot interpretation
+    (8,238,106 / 8,238,166 implied prices inside the day's low/high band,
+    versus 0 for lots).     It stays optional only because the ETF side has no
+    verified provider; ``None`` means "not supplied, never inferred", never a
+    zero-filled guess (§3.1 rule 1). The three tradability flags come from
+    **D4** v1 (``hybrid_quant.tradability.derive_tradability``): provider halt,
+    listing window and price-limit touches are decided independently, while the
+    T+1 sell lock stays in the engine's account layer.
     """
 
     symbol: str
@@ -219,9 +223,12 @@ class CorporateAction:
 
     The three cash calibers of a dividend (common account, ex-reference price,
     special shareholders) never merge into one number (design §4.2): a record
-    carries exactly one ``cash_basis`` when it carries cash at all. ``pay_date``
-    stays optional until decision **D6** settles the arrival rule, and a missing
-    pay date is ``None``, not the ex date.
+    carries exactly one ``cash_basis`` when it carries cash at all. Decision
+    **D6** (2026-11-10) refuses to invent an arrival date: ``pay_date`` stays
+    optional and a missing one is ``None``, never the ex date and never
+    ``ex_date + N``. Only a provider-disclosed payment date may fill it;
+    otherwise the dividend stays out of the engine's available cash and the
+    limitation is written into the conclusion.
     """
 
     symbol: str
@@ -371,6 +378,11 @@ class RiskConfig:
     etf_cap: float = 0.20
     bond_etf_cap: float = 0.15
     industry_cap: float = 0.25
+    # D5 (2026-11-10): there is no verified historical industry source. The cap
+    # must be switched off explicitly and recorded in the run, instead of being
+    # bypassed by a synthetic "unclassified" bucket that shrinks the whole
+    # equity sleeve to one industry. The default keeps the checked behaviour.
+    industry_cap_enabled: bool = True
     equity_cap: float = 0.80
     min_cash: float = 0.05
     target_annual_vol: float = 0.12
@@ -384,6 +396,7 @@ class RiskConfig:
             finite(value, name)
             if not 0 <= value <= 1:
                 raise ValueError(f"Invalid risk limit: {name}")
+        boolean(self.industry_cap_enabled, "industry_cap_enabled")
         integer(self.annualization, "annualization", 1)
         integer(self.vol_window, "vol_window", 2)
         integer(self.recovery_sessions, "recovery_sessions", 1)

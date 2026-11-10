@@ -84,23 +84,32 @@ def build(project_root: Path) -> tuple[dict, Path]:
     # must be recorded, not assumed away.
     staged_last: dict[str, str] = {}
     staged_run: dict[str, str] = {}
-    staging_root = project_root / "data/external/baostock_history"
-    for run in sorted(staging_root.iterdir()) if staging_root.is_dir() else []:
-        prices = run / "prices"
-        if not prices.is_dir():
-            continue
-        for path in sorted(prices.iterdir()):
-            symbol = path.name.split("_")[0]
-            if symbol.startswith(("sh.", "sz.")):
-                symbol = symbol[3:]
-            if symbol in staged_run and run.name <= staged_run[symbol]:
+    # Two providers feed this observation. BaoStock covers the A-share universe but
+    # carries no B-shares at all (its security master holds no sh.9*/sz.2* codes and
+    # a history query for them answers with zero rows), so the terminated B-shares
+    # are acquired from a secondary provider into their own staging root. Both roots
+    # are scanned because the question here is only "on which session did the market
+    # last trade this security", and every run manifest records the provider that
+    # produced its files.
+    staging_roots = [project_root / "data/external/baostock_history",
+                     project_root / "data/external/supplementary_history"]
+    for staging_root in staging_roots:
+        for run in sorted(staging_root.iterdir()) if staging_root.is_dir() else []:
+            prices = run / "prices"
+            if not prices.is_dir():
                 continue
-            rows = pq.read_table(path, columns=["trade_date"]).to_pylist()
-            days = sorted(as_day(row.get("trade_date")) for row in rows if as_day(row.get("trade_date")))
-            if not days:
-                continue
-            staged_last[symbol] = days[-1]
-            staged_run[symbol] = run.name
+            for path in sorted(prices.iterdir()):
+                symbol = path.name.split("_")[0]
+                if symbol.startswith(("sh.", "sz.")):
+                    symbol = symbol[3:]
+                if symbol in staged_run and run.name <= staged_run[symbol]:
+                    continue
+                rows = pq.read_table(path, columns=["trade_date"]).to_pylist()
+                days = sorted(as_day(row.get("trade_date")) for row in rows if as_day(row.get("trade_date")))
+                if not days:
+                    continue
+                staged_last[symbol] = days[-1]
+                staged_run[symbol] = run.name
 
     meta_path, meta = manifest_of("security_metadata")
     terminated = []

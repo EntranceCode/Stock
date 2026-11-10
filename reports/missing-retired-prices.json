@@ -5456,6 +5456,2097 @@
         }
       ],
       "acquisition_status": "not_attempted_by_this_report"
+    },
+    {
+      "symbol": "000003",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1991-01-14",
+          "source_termination_date": "2002-06-14",
+          "acquisition_window_candidate": [
+            "1991-01-14",
+            "2002-06-14"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000013",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1992-05-06",
+          "source_termination_date": "2004-09-20",
+          "acquisition_window_candidate": [
+            "1992-05-06",
+            "2004-09-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000015",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1992-06-25",
+          "source_termination_date": "2001-10-25",
+          "acquisition_window_candidate": [
+            "1992-06-25",
+            "2001-10-25"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000024",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-06-07",
+          "source_termination_date": "2015-12-30",
+          "acquisition_window_candidate": [
+            "1993-06-07",
+            "2015-12-30"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000033",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1994-01-03",
+          "source_termination_date": "2017-07-07",
+          "acquisition_window_candidate": [
+            "1994-01-03",
+            "2017-07-07"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000047",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1994-10-21",
+          "source_termination_date": "2003-05-30",
+          "acquisition_window_candidate": [
+            "1994-10-21",
+            "2003-05-30"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000405",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-06-20",
+          "source_termination_date": "2004-03-19",
+          "acquisition_window_candidate": [
+            "1996-06-20",
+            "2004-03-19"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000406",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-06-28",
+          "source_termination_date": "2006-04-21",
+          "acquisition_window_candidate": [
+            "1996-06-28",
+            "2006-04-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000412",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-07-15",
+          "source_termination_date": "2003-09-19",
+          "acquisition_window_candidate": [
+            "1996-07-15",
+            "2003-09-19"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000508",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-04-30",
+          "source_termination_date": "1999-07-12",
+          "acquisition_window_candidate": [
+            "1993-04-30",
+            "1999-07-12"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000515",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-07-12",
+          "source_termination_date": "2009-05-06",
+          "acquisition_window_candidate": [
+            "1993-07-12",
+            "2009-05-06"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000522",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-11-08",
+          "source_termination_date": "2013-04-26",
+          "acquisition_window_candidate": [
+            "1993-11-08",
+            "2013-04-26"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000527",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-11-12",
+          "source_termination_date": "2013-09-18",
+          "acquisition_window_candidate": [
+            "1993-11-12",
+            "2013-09-18"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000535",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-11-30",
+          "source_termination_date": "2005-09-21",
+          "acquisition_window_candidate": [
+            "1993-11-30",
+            "2005-09-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000542",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-12-01",
+          "source_termination_date": "2004-01-13",
+          "acquisition_window_candidate": [
+            "1993-12-01",
+            "2004-01-13"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000549",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-12-20",
+          "source_termination_date": "2007-04-27",
+          "acquisition_window_candidate": [
+            "1993-12-20",
+            "2007-04-27"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000556",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1994-05-25",
+          "source_termination_date": "2002-06-03",
+          "acquisition_window_candidate": [
+            "1994-05-25",
+            "2002-06-03"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000562",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1994-02-02",
+          "source_termination_date": "2015-01-26",
+          "acquisition_window_candidate": [
+            "1994-02-02",
+            "2015-01-26"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000569",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1994-04-25",
+          "source_termination_date": "2009-05-06",
+          "acquisition_window_candidate": [
+            "1994-04-25",
+            "2009-05-06"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000578",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1995-03-03",
+          "source_termination_date": "2011-03-22",
+          "acquisition_window_candidate": [
+            "1995-03-03",
+            "2011-03-22"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000583",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1995-11-01",
+          "source_termination_date": "2007-05-21",
+          "acquisition_window_candidate": [
+            "1995-11-01",
+            "2007-05-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000588",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-01-23",
+          "source_termination_date": "2001-06-16",
+          "acquisition_window_candidate": [
+            "1996-01-23",
+            "2001-06-16"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000594",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-03-20",
+          "source_termination_date": "2015-07-13",
+          "acquisition_window_candidate": [
+            "1996-03-20",
+            "2015-07-13"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000602",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-08-19",
+          "source_termination_date": "2013-08-14",
+          "acquisition_window_candidate": [
+            "1996-08-19",
+            "2013-08-14"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000618",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-10-15",
+          "source_termination_date": "2006-02-20",
+          "acquisition_window_candidate": [
+            "1996-10-15",
+            "2006-02-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000621",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-11-05",
+          "source_termination_date": "2004-09-27",
+          "acquisition_window_candidate": [
+            "1996-11-05",
+            "2004-09-27"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000653",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-11-26",
+          "source_termination_date": "2002-09-13",
+          "acquisition_window_candidate": [
+            "1996-11-26",
+            "2002-09-13"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000658",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-12-18",
+          "source_termination_date": "2002-09-20",
+          "acquisition_window_candidate": [
+            "1996-12-18",
+            "2002-09-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000660",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-12-09",
+          "source_termination_date": "2004-09-13",
+          "acquisition_window_candidate": [
+            "1996-12-09",
+            "2004-09-13"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000675",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-12-26",
+          "source_termination_date": "2002-08-20",
+          "acquisition_window_candidate": [
+            "1996-12-26",
+            "2002-08-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000689",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-12-31",
+          "source_termination_date": "2002-09-05",
+          "acquisition_window_candidate": [
+            "1996-12-31",
+            "2002-09-05"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000699",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1997-03-10",
+          "source_termination_date": "2007-04-04",
+          "acquisition_window_candidate": [
+            "1997-03-10",
+            "2007-04-04"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000730",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1997-05-22",
+          "source_termination_date": "2004-09-24",
+          "acquisition_window_candidate": [
+            "1997-05-22",
+            "2004-09-24"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000748",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1997-07-04",
+          "source_termination_date": "2017-01-18",
+          "acquisition_window_candidate": [
+            "1997-07-04",
+            "2017-01-18"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000763",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1997-09-15",
+          "source_termination_date": "2006-01-04",
+          "acquisition_window_candidate": [
+            "1997-09-15",
+            "2006-01-04"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000765",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1997-11-03",
+          "source_termination_date": "2005-07-04",
+          "acquisition_window_candidate": [
+            "1997-11-03",
+            "2005-07-04"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000769",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1997-05-30",
+          "source_termination_date": "2005-09-21",
+          "acquisition_window_candidate": [
+            "1997-05-30",
+            "2005-09-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000787",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1997-06-26",
+          "source_termination_date": "2013-02-08",
+          "acquisition_window_candidate": [
+            "1997-06-26",
+            "2013-02-08"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000805",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1998-05-29",
+          "source_termination_date": "2013-03-27",
+          "acquisition_window_candidate": [
+            "1998-05-29",
+            "2013-03-27"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000817",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1998-05-28",
+          "source_termination_date": "2006-01-04",
+          "acquisition_window_candidate": [
+            "1998-05-28",
+            "2006-01-04"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000827",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1998-10-16",
+          "source_termination_date": "2005-09-21",
+          "acquisition_window_candidate": [
+            "1998-10-16",
+            "2005-09-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000832",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1998-08-25",
+          "source_termination_date": "2006-06-29",
+          "acquisition_window_candidate": [
+            "1998-08-25",
+            "2006-06-29"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000866",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1998-05-12",
+          "source_termination_date": "2006-04-21",
+          "acquisition_window_candidate": [
+            "1998-05-12",
+            "2006-04-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000916",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1999-09-27",
+          "source_termination_date": "2017-12-25",
+          "acquisition_window_candidate": [
+            "1999-09-27",
+            "2017-12-25"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "000956",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1999-11-10",
+          "source_termination_date": "2006-04-21",
+          "acquisition_window_candidate": [
+            "1999-11-10",
+            "2006-04-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200002",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-05-28",
+          "source_termination_date": "2014-06-19",
+          "acquisition_window_candidate": [
+            "1993-05-28",
+            "2014-06-19"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200003",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-06-29",
+          "source_termination_date": "2002-06-14",
+          "acquisition_window_candidate": [
+            "1993-06-29",
+            "2002-06-14"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200013",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1992-05-06",
+          "source_termination_date": "2004-09-20",
+          "acquisition_window_candidate": [
+            "1992-05-06",
+            "2004-09-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200015",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1992-06-25",
+          "source_termination_date": "2001-10-25",
+          "acquisition_window_candidate": [
+            "1992-06-25",
+            "2001-10-25"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200018",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1992-06-16",
+          "source_termination_date": "2020-01-07",
+          "acquisition_window_candidate": [
+            "1992-06-16",
+            "2020-01-07"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200024",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-06-07",
+          "source_termination_date": "2015-12-11",
+          "acquisition_window_candidate": [
+            "1993-06-07",
+            "2015-12-11"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200039",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1994-03-23",
+          "source_termination_date": "2012-12-14",
+          "acquisition_window_candidate": [
+            "1994-03-23",
+            "2012-12-14"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200041",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1994-05-30",
+          "source_termination_date": "2009-12-04",
+          "acquisition_window_candidate": [
+            "1994-05-30",
+            "2009-12-04"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200053",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1995-07-28",
+          "source_termination_date": "2018-06-15",
+          "acquisition_window_candidate": [
+            "1995-07-28",
+            "2018-06-15"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200054",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1995-07-25",
+          "source_termination_date": "2024-08-22",
+          "acquisition_window_candidate": [
+            "1995-07-25",
+            "2024-08-22"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200057",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1995-12-21",
+          "source_termination_date": "2005-09-21",
+          "acquisition_window_candidate": [
+            "1995-12-21",
+            "2005-09-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200152",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "2000-09-12",
+          "source_termination_date": "2023-07-10",
+          "acquisition_window_candidate": [
+            "2000-09-12",
+            "2023-07-10"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200160",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "2000-09-29",
+          "source_termination_date": "2020-07-21",
+          "acquisition_window_candidate": [
+            "2000-09-29",
+            "2020-07-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200168",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "2000-10-27",
+          "source_termination_date": "2021-05-26",
+          "acquisition_window_candidate": [
+            "2000-10-27",
+            "2021-05-26"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200413",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-07-08",
+          "source_termination_date": "2024-10-11",
+          "acquisition_window_candidate": [
+            "1996-07-08",
+            "2024-10-11"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200418",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-07-18",
+          "source_termination_date": "2019-05-27",
+          "acquisition_window_candidate": [
+            "1996-07-18",
+            "2019-05-27"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200513",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1993-07-20",
+          "source_termination_date": "2014-01-10",
+          "acquisition_window_candidate": [
+            "1993-07-20",
+            "2014-01-10"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200613",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1996-10-08",
+          "source_termination_date": "2022-06-29",
+          "acquisition_window_candidate": [
+            "1996-10-08",
+            "2022-06-29"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200770",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1998-04-15",
+          "source_termination_date": "2015-07-13",
+          "acquisition_window_candidate": [
+            "1998-04-15",
+            "2015-07-13"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200771",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "1998-04-28",
+          "source_termination_date": "2025-12-22",
+          "acquisition_window_candidate": [
+            "1998-04-28",
+            "2025-12-22"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "200986",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "2000-07-06",
+          "source_termination_date": "2021-07-21",
+          "acquisition_window_candidate": [
+            "2000-07-06",
+            "2021-07-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "300186",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "2011-03-08",
+          "source_termination_date": "2015-11-02",
+          "acquisition_window_candidate": [
+            "2011-03-08",
+            "2015-11-02"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "300372",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SZSE",
+          "source_listing_date": "2014-01-27",
+          "source_termination_date": "2017-08-28",
+          "acquisition_window_candidate": [
+            "2014-01-27",
+            "2017-08-28"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\szse_delisted.xlsx"
+        }
+      ]
+    },
+    {
+      "symbol": "600001",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1998-01-22",
+          "source_termination_date": "2009-12-29",
+          "acquisition_window_candidate": [
+            "1998-01-22",
+            "2009-12-29"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600002",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1998-04-08",
+          "source_termination_date": "2006-04-24",
+          "acquisition_window_candidate": [
+            "1998-04-08",
+            "2006-04-24"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600003",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1999-08-10",
+          "source_termination_date": "2010-02-26",
+          "acquisition_window_candidate": [
+            "1999-08-10",
+            "2010-02-26"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600005",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1999-08-03",
+          "source_termination_date": "2017-02-14",
+          "acquisition_window_candidate": [
+            "1999-08-03",
+            "2017-02-14"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600065",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1997-05-23",
+          "source_termination_date": "2007-12-13",
+          "acquisition_window_candidate": [
+            "1997-05-23",
+            "2007-12-13"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600087",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1997-06-12",
+          "source_termination_date": "2014-06-05",
+          "acquisition_window_candidate": [
+            "1997-06-12",
+            "2014-06-05"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600092",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1997-06-26",
+          "source_termination_date": "2006-11-30",
+          "acquisition_window_candidate": [
+            "1997-06-26",
+            "2006-11-30"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600102",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1997-08-28",
+          "source_termination_date": "2012-02-28",
+          "acquisition_window_candidate": [
+            "1997-08-28",
+            "2012-02-28"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600181",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1998-09-28",
+          "source_termination_date": "2007-06-01",
+          "acquisition_window_candidate": [
+            "1998-09-28",
+            "2007-06-01"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600205",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1999-06-30",
+          "source_termination_date": "2007-04-30",
+          "acquisition_window_candidate": [
+            "1999-06-30",
+            "2007-04-30"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600253",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2000-12-27",
+          "source_termination_date": "2013-07-15",
+          "acquisition_window_candidate": [
+            "2000-12-27",
+            "2013-07-15"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600263",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2000-07-25",
+          "source_termination_date": "2012-03-01",
+          "acquisition_window_candidate": [
+            "2000-07-25",
+            "2012-03-01"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600286",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1999-12-09",
+          "source_termination_date": "2007-05-31",
+          "acquisition_window_candidate": [
+            "1999-12-09",
+            "2007-05-31"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600296",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2000-07-19",
+          "source_termination_date": "2007-04-30",
+          "acquisition_window_candidate": [
+            "2000-07-19",
+            "2007-04-30"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600357",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2002-09-06",
+          "source_termination_date": "2009-12-29",
+          "acquisition_window_candidate": [
+            "2002-09-06",
+            "2009-12-29"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600472",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2005-05-09",
+          "source_termination_date": "2007-12-26",
+          "acquisition_window_candidate": [
+            "2005-05-09",
+            "2007-12-26"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600553",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2002-08-22",
+          "source_termination_date": "2011-02-18",
+          "acquisition_window_candidate": [
+            "2002-08-22",
+            "2011-02-18"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600591",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2002-10-11",
+          "source_termination_date": "2010-01-25",
+          "acquisition_window_candidate": [
+            "2002-10-11",
+            "2010-01-25"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600607",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1992-03-27",
+          "source_termination_date": "2010-02-12",
+          "acquisition_window_candidate": [
+            "1992-03-27",
+            "2010-02-12"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600625",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-01-06",
+          "source_termination_date": "2001-04-25",
+          "acquisition_window_candidate": [
+            "1993-01-06",
+            "2001-04-25"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600625",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1994-11-10",
+          "source_termination_date": "2001-04-25",
+          "acquisition_window_candidate": [
+            "1994-11-10",
+            "2001-04-25"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600627",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-01-18",
+          "source_termination_date": "2008-11-26",
+          "acquisition_window_candidate": [
+            "1993-01-18",
+            "2008-11-26"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600631",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-02-19",
+          "source_termination_date": "2011-08-23",
+          "acquisition_window_candidate": [
+            "1993-02-19",
+            "2011-08-23"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600632",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-02-19",
+          "source_termination_date": "2004-11-18",
+          "acquisition_window_candidate": [
+            "1993-02-19",
+            "2004-11-18"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600646",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-05-04",
+          "source_termination_date": "2003-09-23",
+          "acquisition_window_candidate": [
+            "1993-05-04",
+            "2003-09-23"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600656",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1990-12-19",
+          "source_termination_date": "2016-05-13",
+          "acquisition_window_candidate": [
+            "1990-12-19",
+            "2016-05-13"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600659",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-05-28",
+          "source_termination_date": "2006-03-23",
+          "acquisition_window_candidate": [
+            "1993-05-28",
+            "2006-03-23"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600669",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-08-06",
+          "source_termination_date": "2004-09-15",
+          "acquisition_window_candidate": [
+            "1993-08-06",
+            "2004-09-15"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600670",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-08-09",
+          "source_termination_date": "2004-09-24",
+          "acquisition_window_candidate": [
+            "1993-08-09",
+            "2004-09-24"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600672",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-09-17",
+          "source_termination_date": "2005-08-05",
+          "acquisition_window_candidate": [
+            "1993-09-17",
+            "2005-08-05"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600700",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1996-04-30",
+          "source_termination_date": "2005-09-20",
+          "acquisition_window_candidate": [
+            "1996-04-30",
+            "2005-09-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600709",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1996-06-18",
+          "source_termination_date": "2003-05-26",
+          "acquisition_window_candidate": [
+            "1996-06-18",
+            "2003-05-26"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600752",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1996-09-25",
+          "source_termination_date": "2005-09-22",
+          "acquisition_window_candidate": [
+            "1996-09-25",
+            "2005-09-22"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600762",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1996-10-25",
+          "source_termination_date": "2007-11-20",
+          "acquisition_window_candidate": [
+            "1996-10-25",
+            "2007-11-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600772",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1996-11-04",
+          "source_termination_date": "2006-11-30",
+          "acquisition_window_candidate": [
+            "1996-11-04",
+            "2006-11-30"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600786",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1996-12-27",
+          "source_termination_date": "2008-03-24",
+          "acquisition_window_candidate": [
+            "1996-12-27",
+            "2008-03-24"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600788",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1996-12-30",
+          "source_termination_date": "2005-03-25",
+          "acquisition_window_candidate": [
+            "1996-12-30",
+            "2005-03-25"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600799",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1997-04-16",
+          "source_termination_date": "2006-01-04",
+          "acquisition_window_candidate": [
+            "1997-04-16",
+            "2006-01-04"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600813",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1994-01-14",
+          "source_termination_date": "2002-09-16",
+          "acquisition_window_candidate": [
+            "1994-01-14",
+            "2002-09-16"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600832",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1994-02-24",
+          "source_termination_date": "2015-05-20",
+          "acquisition_window_candidate": [
+            "1994-02-24",
+            "2015-05-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600840",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1994-03-11",
+          "source_termination_date": "2009-08-27",
+          "acquisition_window_candidate": [
+            "1994-03-11",
+            "2009-08-27"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600842",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1994-03-11",
+          "source_termination_date": "2010-02-12",
+          "acquisition_window_candidate": [
+            "1994-03-11",
+            "2010-02-12"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600852",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1994-04-04",
+          "source_termination_date": "2005-09-16",
+          "acquisition_window_candidate": [
+            "1994-04-04",
+            "2005-09-16"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600878",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1995-10-13",
+          "source_termination_date": "2004-09-15",
+          "acquisition_window_candidate": [
+            "1995-10-13",
+            "2004-09-15"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600899",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1996-04-26",
+          "source_termination_date": "2005-09-21",
+          "acquisition_window_candidate": [
+            "1996-04-26",
+            "2005-09-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "600991",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2004-06-14",
+          "source_termination_date": "2012-03-20",
+          "acquisition_window_candidate": [
+            "2004-06-14",
+            "2012-03-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "601268",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2010-02-02",
+          "source_termination_date": "2015-05-21",
+          "acquisition_window_candidate": [
+            "2010-02-02",
+            "2015-05-21"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "601299",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2009-12-29",
+          "source_termination_date": "2015-05-20",
+          "acquisition_window_candidate": [
+            "2009-12-29",
+            "2015-05-20"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "900935",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1995-07-27",
+          "source_termination_date": "2016-12-16",
+          "acquisition_window_candidate": [
+            "1995-07-27",
+            "2016-12-16"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "900949",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1997-09-23",
+          "source_termination_date": "2013-11-07",
+          "acquisition_window_candidate": [
+            "1997-09-23",
+            "2013-11-07"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "900950",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1997-10-16",
+          "source_termination_date": "2015-11-23",
+          "acquisition_window_candidate": [
+            "1997-10-16",
+            "2015-11-23"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "900951",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1997-10-21",
+          "source_termination_date": "2020-08-28",
+          "acquisition_window_candidate": [
+            "1997-10-21",
+            "2020-08-28"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "900953",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1998-06-24",
+          "source_termination_date": "2024-07-05",
+          "acquisition_window_candidate": [
+            "1998-06-24",
+            "2024-07-05"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "900956",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1999-07-15",
+          "source_termination_date": "2020-11-23",
+          "acquisition_window_candidate": [
+            "1999-07-15",
+            "2020-11-23"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
+    },
+    {
+      "symbol": "900957",
+      "local_price_file_present": false,
+      "candidate_records": [
+        {
+          "exchange": "SSE",
+          "source_listing_date": "2000-07-28",
+          "source_termination_date": "2025-07-04",
+          "acquisition_window_candidate": [
+            "2000-07-28",
+            "2025-07-04"
+          ],
+          "termination_boundary_verified": false,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261014T115617Z_8b556322\\sse_delisted_main.xls"
+        }
+      ]
     }
   ],
   "acceptance_requirements": [

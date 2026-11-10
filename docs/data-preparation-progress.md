@@ -416,6 +416,10 @@ EPS及现金流等季度字段需区分累计口径与单季口径，TTM计算�
 
 **2026-10-23 etf_daily 整体就绪与退市边界判定**：(1) 6 只注册 ETF 补齐 staging 后构建 etf_daily_enriched（注册序列为价格记录 + staging 成交额/成交量/前收盘/状态），两源 OHLC 交叉核验零差异，12,737 行 100% 带成交额，成交额判据通过；(2) sz159915 唯一缺日（2021-02-08）经 staging observations 判定为停牌，写入 session_gap 记录，etf 缺日判据通过；(3) 修正复验构建器的创业板 ETF 20% 限价规则缺口（5 个 159915 假突破消失），并修复判据符号格式不匹配（sh510050 vs 510050），全量复验 1,672 符号 0 突破；(4) 退市边界：232 个已采退市证券的最后活跃 bar 早于终止日 1–52 天，据此判定最后交易日=最后活跃 bar（终止日为行政日期），241/364 可判定；(5) 用 Windows 计划任务做采集看门狗，解决 detached 进程随会话消亡问题。详见开发状态 v0.3.0 续七。
 
+**2026-10-28 采集自愈修复与 stock_daily 归一化脚本**：修复采集进程随会话消亡的根因——计划任务 Interactive only 注销不触发；ensure_supervisor 的 running() 用 wmic（不在 PATH）恒返回 False 导致 10 个 supervisor 并发串扰；supervisor 抛异常即退出。改为 supervisor 异常保护+心跳、ensure_supervisor 用 Get-CimInstance、重建 5 分钟任务，清掉重复进程后单一 supervisor 自循环。采集现 2,261/4,504，约 200 符号/小时。另建成 normalize_baostock_daily.py（从 staging 生成带成交额的 stock_daily，注册前与现序列交叉核验，34,758 会话仅 1 处舍入边界差异，容差定为分位 0.01）。详见开发状态 v0.3.0 续八。
+
+**2026-10-28 采集健康核验 + ETF 宇宙扩展**：check-data 仍为 13/17。定位 4 条失败均依赖采集完成：missing_days/复验/delisting 边界随 --mode all 采集补全（~200 符号/小时，剩余≈11 小时登录在线）；etf 成交额 floor=30 需注册≥30 只 ETF，当前仅 6 只，需另起 --mode etf（与在跑采集不能并发）。新增 build_etf_universe.py 从缓存快照离线筛出 40 只长线活跃 ETF 并注册，使后续 ETF 采集约 7 分钟即过该判据。详见开发状态 v0.3.0 续九。
+
 
 
 

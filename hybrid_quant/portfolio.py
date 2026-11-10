@@ -185,13 +185,14 @@ def apply_risk(
             reasons.append(f"new_position_unavailable:{symbol}")
             continue
         if security.equity_exposure:
-            exposures = security.industry_exposure
-            if (not security.lookthrough_verified or not exposures
-                    or any(not isinstance(key, str) or not key.strip() for key in exposures)
-                    or any(not math.isfinite(value) or value < 0 for value in exposures.values())
-                    or not math.isclose(math.fsum(exposures.values()), 1.0, rel_tol=0.0, abs_tol=1e-6)):
-                reasons.append(f"industry_lookthrough_unverified:{symbol}")
-                continue
+            if config.industry_cap_enabled:
+                exposures = security.industry_exposure
+                if (not security.lookthrough_verified or not exposures
+                        or any(not isinstance(key, str) or not key.strip() for key in exposures)
+                        or any(not math.isfinite(value) or value < 0 for value in exposures.values())
+                        or not math.isclose(math.fsum(exposures.values()), 1.0, rel_tol=0.0, abs_tol=1e-6)):
+                    reasons.append(f"industry_lookthrough_unverified:{symbol}")
+                    continue
             equities[symbol] = weight
         approved[symbol] = weight
 
@@ -236,24 +237,25 @@ def apply_risk(
         for symbol in equities:
             approved[symbol] *= scale
         reasons.append("equity_cap")
-    industries = sorted({
-        industry for symbol in equities
-        for industry in snapshot.securities[symbol].industry_exposure
-    })
-    for industry in industries:
-        participants = tuple(
-            symbol for symbol in equities
-            if snapshot.securities[symbol].industry_exposure.get(industry, 0) > 0
-        )
-        exposure = math.fsum(
-            approved[symbol] * snapshot.securities[symbol].industry_exposure[industry]
-            for symbol in participants
-        )
-        if exposure > config.industry_cap:
-            scale = config.industry_cap / exposure
-            for symbol in participants:
-                approved[symbol] *= scale
-            reasons.append(f"industry_cap:{industry}")
+    if config.industry_cap_enabled:
+        industries = sorted({
+            industry for symbol in equities
+            for industry in snapshot.securities[symbol].industry_exposure
+        })
+        for industry in industries:
+            participants = tuple(
+                symbol for symbol in equities
+                if snapshot.securities[symbol].industry_exposure.get(industry, 0) > 0
+            )
+            exposure = math.fsum(
+                approved[symbol] * snapshot.securities[symbol].industry_exposure[industry]
+                for symbol in participants
+            )
+            if exposure > config.industry_cap:
+                scale = config.industry_cap / exposure
+                for symbol in participants:
+                    approved[symbol] *= scale
+                reasons.append(f"industry_cap:{industry}")
     invested = math.fsum(approved.values())
     if invested > 1 - config.min_cash:
         scale = (1 - config.min_cash) / invested

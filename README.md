@@ -20,7 +20,7 @@ python -B -m hybrid_quant check-data
 python -B scripts/run_tests.py
 ```
 
-启动`serve`后打开 [本地研究工作台](http://127.0.0.1:8765)。服务仅监听本机地址；在运行服务的终端按`Ctrl+C`停止。当前已安装的解释器也可使用`D:\miniconda3\python.exe`。核心和合成演示使用Python标准库；真实行情预览另需`pyarrow`，本项目已在`.deps/parquet`保存本地依赖。
+全量测试套件较长，可用 `python -B scripts/run_tests.py --pattern "test_[a-c]*.py"` 按文件名分批运行（默认 `test*.py` 跑全部；测试临时文件仍保存在项目内 `.test-tmp`）。启动`serve`后打开 [本地研究工作台](http://127.0.0.1:8765)。服务仅监听本机地址；在运行服务的终端按`Ctrl+C`停止。当前已安装的解释器也可使用`D:\miniconda3\python.exe`。核心和合成演示使用Python标准库；真实行情预览另需`pyarrow`，本项目已在`.deps/parquet`保存本地依赖。
 
 ## 从仓库克隆后
 

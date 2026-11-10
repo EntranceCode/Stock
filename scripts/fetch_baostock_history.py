@@ -278,10 +278,31 @@ def main(argv=None):
 
     sockets.send_msg = capture_send
     consecutive_failures = 0
+    # Pre-compute symbols already captured so a resumed or overlapping batch does
+    # not re-fetch data it already holds. A price file exists only after it was
+    # fully written, so its presence is a reliable "already covered" signal, and a
+    # resumed batch (or the supervisor's overlapping windows) skips straight to
+    # the symbols that still lack data instead of burning queries on duplicates.
+    history_root = PROJECT / "data/external/baostock_history"
+    covered = set()
+    if history_root.is_dir():
+        for run_dir in history_root.iterdir():
+            pdir = run_dir / "prices"
+            if pdir.is_dir():
+                for p in pdir.iterdir():
+                    if p.suffix == ".parquet" and p.stat().st_size > 256:
+                        covered.add(p.name.split("_")[0])
     try:
         for index, item in enumerate(selected, 1):
             active.update(request=item, page=0, failed=False, failure=None)
             try:
+                code3 = item["code"][3:]
+                if code3 in covered:
+                    manifest["outcomes"].append({**item, "status": "skipped_covered"})
+                    consecutive_failures = 0
+                    print(f"{index}/{len(selected)} {item['code']} skipped (already covered)", flush=True)
+                    time.sleep(args.pause)
+                    continue
                 result = bs.query_history_k_data_plus(item["code"], FIELDS, start_date=item["start"], end_date=item["end"], frequency="d", adjustflag="3")
                 rows = []
                 while result.error_code == "0" and result.next():

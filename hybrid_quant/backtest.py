@@ -42,16 +42,18 @@ def _actual_violations(account: Account, snapshot: DataSnapshot, prices: Mapping
             violations.append({"constraint": "security_cap", "symbol": symbol, "actual": weight, "limit": cap})
         if security.equity_exposure:
             equity += weight
-            if (not security.lookthrough_verified or not security.industry_exposure
-                    or not math.isclose(sum(security.industry_exposure.values()), 1.0, abs_tol=1e-6)):
-                violations.append({"constraint": "industry_lookthrough_unverified", "symbol": symbol, "actual": weight})
-            for industry, fraction in security.industry_exposure.items():
-                industries[industry] = industries.get(industry, 0.0) + weight * fraction
+            if config.industry_cap_enabled:
+                if (not security.lookthrough_verified or not security.industry_exposure
+                        or not math.isclose(sum(security.industry_exposure.values()), 1.0, abs_tol=1e-6)):
+                    violations.append({"constraint": "industry_lookthrough_unverified", "symbol": symbol, "actual": weight})
+                for industry, fraction in security.industry_exposure.items():
+                    industries[industry] = industries.get(industry, 0.0) + weight * fraction
     if equity > config.equity_cap + 1e-9:
         violations.append({"constraint": "equity_cap", "actual": equity, "limit": config.equity_cap})
-    for industry, weight in sorted(industries.items()):
-        if weight > config.industry_cap + 1e-9:
-            violations.append({"constraint": "industry_cap", "industry": industry, "actual": weight, "limit": config.industry_cap})
+    if config.industry_cap_enabled:
+        for industry, weight in sorted(industries.items()):
+            if weight > config.industry_cap + 1e-9:
+                violations.append({"constraint": "industry_cap", "industry": industry, "actual": weight, "limit": config.industry_cap})
     cash_weight = account.cash / nav
     if cash_weight + 1e-9 < config.min_cash:
         violations.append({"constraint": "minimum_available_cash", "actual": cash_weight, "limit": config.min_cash})

@@ -21,10 +21,14 @@ Honesty rules, in order of importance:
   bundle admissible.
 * Unverified security metadata stays explicitly unverified, so the engine
   excludes those securities instead of trading on a guess.
-* ``DailyBar.volume`` stays an explicit null everywhere: its share/lot caliber
-  is decision **D3** and no ETF-side provider exists, so the field is recorded
-  as a standing gap (``daily_bar_volume_pending_decision_D3``) instead of being
-  filled from a raw value whose unit nobody has fixed.
+* ``DailyBar.volume`` is filled from the registered ``stock_daily`` product's
+  ``volume_shares_reported`` (decision **D3**, caliber fixed as shares). The ETF
+  side has no verified provider and keeps an explicit null; that asymmetry is
+  recorded as a gap (``daily_bar_volume_pending_decision_D3``).
+* ``tradable`` / ``buyable`` / ``sellable`` are derived by **D4** v1 from the
+  registered halt flag, listing window and price-limit columns. Missing or
+  inapplicable evidence fails closed, and every bundle declares
+  ``tradability_scope_partial_v1`` for the dimensions T2 leaves unmodelled.
 * No admission bypass exists here. The series records the registry admission
   state at build time and stops; loading a series still requires the registry
   gate to pass on its own evidence.
@@ -55,6 +59,7 @@ from .data_registry import DataNotReady, DatasetRegistry
 from .market_data import _use_vendored_parquet
 from .models import (ENGINE_TRAILING_WINDOW_SESSIONS, AssetType, DailyBar,
                      DataSnapshot, Security, StockFactorObservation)
+from .tradability import BarEvidence, derive_tradability
 
 CHINA_TIME = timezone(timedelta(hours=8))
 SCHEMA_VERSION = "1.0"
@@ -73,12 +78,20 @@ _ASSET_TYPES = {
 # Declared derivations. Each key is accepted on the command line; the tuple
 # explains the derivation and names the readiness gap it adds to every bundle.
 ASSUMPTIONS = {
+    # D1-a decided 2026-11-10: a recorded project convention, not an
+    # unverified assumption. The CLI key and gap token are retained verbatim so
+    # already-archived manifests keep a comparable gap vocabulary; every new
+    # bundle names the decision explicitly (see ``availability_decision``).
     "session_close_availability": (
-        "bar available_at assumed to equal the session decision time",
+        "D1-a: bar available_at is the session decision time (16:30+08:00), "
+        "a recorded project convention",
         "bar_available_at_assumed_session_close",
     ),
+    # D4 v1 derives the three flags independently. This CLI key and its gap
+    # token are kept only so archived --assume invocations and their manifests
+    # still parse; the derivation no longer consults it.
     "buy_sell_equal_to_tradable": (
-        "buyable/sellable assumed equal to the provider tradable flag",
+        "retained for archived manifests; D4 v1 derives buyable/sellable independently",
         "buy_sell_eligibility_assumed_equal_to_tradable",
     ),
     "turnover_provider_reported": (
@@ -98,9 +111,17 @@ FACTOR_GAP = "factor_observations_not_yet_constructed"
 FACTOR_VERSION_GAP = "factor_original_versions_unverified"
 LISTING_GAP = "listing_date_from_candidate_unverified"
 ADMISSION_GAP = "registry_admission_not_granted"
-# DailyBar.volume is contract-optional pending decision D3 (share/lot caliber)
-# and an ETF-side provider; every bundle records the pending field as a gap.
+# D3 (2026-11-10) fixed the caliber as shares. The gap token is kept verbatim
+# so archived manifests and their gap vocabularies stay comparable; it now
+# means "no verified volume source for this symbol" (the ETF side), not an
+# undecided unit.
 VOLUME_GAP = "daily_bar_volume_pending_decision_D3"
+# D4 v1 decides only the dimensions with registered evidence: provider halt,
+# the listing window, and price-limit touches (T+1 stays in the engine). IPO /
+# relisting first-day exemptions, historical ST status and historical trading
+# permissions are explicitly not modelled, so every bundle declares the T2
+# scope limitation instead of implying a complete tradability model.
+TRADABILITY_SCOPE_GAP = "tradability_scope_partial_v1"
 
 
 class SeriesError(ValueError):
@@ -210,7 +231,8 @@ class _DerivativeIndex:
         self._etf: dict[str, dict[str, dict]] = {}
         self.etf_manifest: dict = {}
 
-    def _load(self, directory: Path, target: dict, columns: Sequence[str]) -> None:
+    def _load(self, directory: Path, target: dict, columns: Sequence[str],
+              optional: Sequence[str] = ()) -> None:
         manifest_path = directory / "manifest.json"
         if not manifest_path.is_file():
             raise SeriesError(f"Derivative product manifest not found: {manifest_path}")
@@ -225,8 +247,16 @@ class _DerivativeIndex:
             path = _entry_path(manifest_path, entry)
             if not path.is_file():
                 raise SeriesError(f"Derivative file not found: {path}")
+            # An older product may not carry a newly required column. Projecting
+            # a missing column would raise from pyarrow; instead take the schema
+            # intersection and fill the optional fields with None so the caller
+            # can fail closed with a precise reason.
+            available = set(_parquet_module().read_schema(path).names)
+            selected = [name for name in columns if name in available]
             table: dict[str, dict] = {}
-            for row in _read_rows(path, columns):
+            for row in _read_rows(path, selected):
+                for name in optional:
+                    row.setdefault(name, None)
                 day = row.get("trade_date")
                 day = day.date() if isinstance(day, datetime) else day
                 if not isinstance(day, date):
@@ -236,8 +266,12 @@ class _DerivativeIndex:
 
     def load(self) -> None:
         self._load(self.adjusted_dir, self._adjusted, ("trade_date", "close_adjusted"))
+        # D4 v1 needs the registered price-limit columns; older enriched
+        # products may lack them, in which case every bar fails closed.
         self._load(self.enriched_dir, self._enriched,
-                   ("trade_date", "turnover_cny_reported", "provider_trade_status"))
+                   ("trade_date", "turnover_cny_reported", "provider_trade_status",
+                    "limit_up", "limit_down", "limit_model_applicable"),
+                   optional=("limit_up", "limit_down", "limit_model_applicable"))
         if self.etf_dir is not None:
             manifest_path = self.etf_dir / "manifest.json"
             if not manifest_path.is_file():
@@ -359,6 +393,13 @@ def _load_symbol_sources(registry: DatasetRegistry, request: SeriesRequest
         columns = ["trade_date", "open", "high", "low", "close"]
         if dataset == "etf_daily":
             columns.append("asset_type")
+        elif dataset == "stock_daily":
+            # D3 (2026-11-10): the registered stock daily is the verified
+            # share-volume source. Older archived products may lack the column;
+            # a missing one must surface as an explicit exclusion rather than
+            # an exception from pyarrow's column projection.
+            if "volume_shares_reported" in set(_parquet_module().read_schema(path).names):
+                columns.append("volume_shares_reported")
         rows = []
         for row in _read_rows(path, columns):
             day = row.get("trade_date")
@@ -366,9 +407,13 @@ def _load_symbol_sources(registry: DatasetRegistry, request: SeriesRequest
             if not isinstance(day, date):
                 skipped.append({"symbol": symbol, "reason": "row_without_trade_date"})
                 continue
+            volume = row.get("volume_shares_reported")
+            if volume is not None and not isinstance(volume, int):
+                raise SeriesError(f"provider share volume is not integral for {symbol}")
             rows.append({"trade_date": day, "open": float(row["open"]), "high": float(row["high"]),
                          "low": float(row["low"]), "close": float(row["close"]),
-                         "asset_type": row.get("asset_type")})
+                         "asset_type": row.get("asset_type"),
+                         "volume_shares_reported": volume})
         rows.sort(key=lambda item: item["trade_date"])
         asset_value = rows[0]["asset_type"] if dataset == "etf_daily" and rows else "stock"
         sources.append(SymbolSource(symbol, dataset, _ASSET_TYPES.get(str(asset_value)),
@@ -465,6 +510,11 @@ def _validate_symbol(source: SymbolSource, derivatives: _DerivativeIndex, assume
             return "tradability_unavailable"
         if derivatives.adjusted_close(source.symbol, key) is None:
             return "adjusted_close_unavailable"
+        # D3: an archived stock product without a verified share-volume column
+        # must fail closed. Never back-fill from turnover, tick volume or a lot
+        # estimate; the symbol is excluded with a precise reason instead.
+        if source.dataset == "stock_daily" and row.get("volume_shares_reported") is None:
+            return "volume_unavailable"
     return None
 
 
@@ -476,7 +526,7 @@ def _window_floor(source: SymbolSource, earliest: date, trailing_window: int) ->
 
 
 def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeIndex,
-                  assume: frozenset[str], decision_time: time) -> list[DailyBar]:
+                  decision_time: time, security: Security | None = None) -> list[DailyBar]:
     """Trailing window of contract-valid bars for one symbol at one session.
 
     The window is taken from the bars observable at this session, not from the
@@ -491,7 +541,9 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
         key = row["trade_date"].isoformat()
         if source.dataset == "etf_evidence":
             # The ETF evidence product carries prices, turnover, trade status and
-            # the adjusted close in one file.
+            # the adjusted close in one file, but no registered price-limit
+            # columns. D4 v1 cannot decide its buy/sell sides, so this side stays
+            # degraded; the bundle declares TRADABILITY_SCOPE_GAP (T2).
             bar = derivatives.etf_bar(source.symbol, key)
             tradable = bool(int(bar["trade_status"]) == 1)
             bars.append(DailyBar(
@@ -502,22 +554,35 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
                 adjusted_close=float(bar["adjusted_close"]),
                 volume=None,
                 tradable=tradable,
-                buyable=tradable if "buy_sell_equal_to_tradable" in assume else tradable,
-                sellable=tradable if "buy_sell_equal_to_tradable" in assume else tradable,
+                buyable=tradable,
+                sellable=tradable,
             ))
             continue
         enriched = derivatives.enriched(source.symbol, key)
-        tradable = bool(int(enriched["provider_trade_status"]) == 1)
+        verdict = derive_tradability(BarEvidence(
+            trade_date=row["trade_date"], high=row["high"], low=row["low"],
+            provider_trade_status=enriched.get("provider_trade_status"),
+            limit_up=enriched.get("limit_up"),
+            limit_down=enriched.get("limit_down"),
+            limit_model_applicable=enriched.get("limit_model_applicable"),
+            listed_on=security.listed_on if security is not None else None,
+            delist_date=security.delist_date if security is not None else None,
+            listing_verified=(bool(security.historical_metadata_verified)
+                              if security is not None else False),
+        ))
+        # D3 fixed the caliber as shares. Only the registered stock_daily product
+        # is a verified source; every ETF bar keeps volume=None (never inferred).
+        volume = row.get("volume_shares_reported") if source.dataset == "stock_daily" else None
         bars.append(DailyBar(
             symbol=source.symbol, trade_date=row["trade_date"],
             open=row["open"], high=row["high"], low=row["low"], close=row["close"],
             turnover=float(enriched["turnover_cny_reported"]),
             available_at=decision_at,
             adjusted_close=derivatives.adjusted_close(source.symbol, key),
-            volume=None,
-            tradable=tradable,
-            buyable=tradable if "buy_sell_equal_to_tradable" in assume else tradable,
-            sellable=tradable if "buy_sell_equal_to_tradable" in assume else tradable,
+            volume=volume,
+            tradable=verdict.tradable,
+            buyable=verdict.buyable,
+            sellable=verdict.sellable,
         ))
     return bars
 
@@ -623,7 +688,12 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
     sources = unique
 
     assume = frozenset(request.assume)
-    gaps = {LISTING_GAP, VOLUME_GAP}
+    gaps = {LISTING_GAP, TRADABILITY_SCOPE_GAP}
+    # D3 fixed the volume caliber as shares. A supply gap remains only when the
+    # series actually contains symbols without a verified share-volume source
+    # (ETF products); a pure stock series no longer carries a pending-decision gap.
+    if any(source.dataset != "stock_daily" for source in sources):
+        gaps.add(VOLUME_GAP)
     factor_index: dict[str, dict[str, dict]] = {}
     if request.factors_dir is not None:
         from .factors import load_factor_index
@@ -698,7 +768,8 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
         decision_at = datetime.combine(session, request.decision_time, CHINA_TIME)
         bars: list[DailyBar] = []
         for source in sorted(included, key=lambda item: item.symbol):
-            bars.extend(_session_bars(source, session, derivatives, assume, request.decision_time))
+            bars.extend(_session_bars(source, session, derivatives,
+                                      request.decision_time, securities.get(source.symbol)))
         if not bars:
             continue
         factors = []
@@ -753,6 +824,7 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             "trade_date": _iso(session),
             "decision_at": _iso(decision_at),
             "availability_basis": "session_close" if "session_close_availability" in assume else "none",
+            "availability_decision": "D1-a" if "session_close_availability" in assume else None,
             "securities": len(payload["securities"]),
             "bars": len(payload["bars"]),
             "generated_at": datetime.now(timezone.utc).isoformat(),

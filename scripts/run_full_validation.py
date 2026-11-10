@@ -91,8 +91,11 @@ def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
 
 
 def engine_run(snapshots, budgets, slippage_bps):
+    # D5 (2026-11-10): no verified historical industry source. Disable the
+    # industry cap explicitly and record it, rather than letting a synthetic
+    # single bucket silently bind the whole equity sleeve.
     return run_backtest(snapshots, initial_cash=1_000_000, fee_config=FeeConfig(slippage_bps=slippage_bps),
-                        risk_config=RiskConfig(), budgets=budgets)
+                        risk_config=RiskConfig(industry_cap_enabled=False), budgets=budgets)
 
 
 def summarize(result) -> dict:
@@ -248,13 +251,20 @@ def main(argv=None):
                    "first_session": days[0].isoformat(), "last_session": days[-1].isoformat(),
                    "self_check": index["self_check"]},
         "gates": "relaxed_for_mechanics_check" if relaxed else "as_evidence_leaves_them",
+        "industry_neutralization": {
+            "status": "not_performed",
+            "decision": "D5",
+            "industry_cap_enabled": False,
+            "reason": "no verified historical industry classification source",
+        },
         "relaxation_scope": (["listing dates from official exchange lists and the provider security-basic snapshot",
                               "factor values from the sampled-verified provider snapshot",
-                              "industry exposure as a single declared unclassified bucket"]
+                              "industry exposure as a single declared unclassified bucket for statistics only"]
                              if relaxed else []),
         "caveats": [
-            "Not evidence of strategy effectiveness: industry simplification binds the industry cap, "
-            "ETF tracking indices are name-derived, the universe is a fetched subset, and factor versions are sampled-verified only.",
+            "Not evidence of strategy effectiveness: no industry neutralisation was performed "
+            "(D5, industry cap explicitly disabled), ETF tracking indices are name-derived, "
+            "the universe is a fetched subset, and factor versions are sampled-verified only.",
             "The benchmark shares the universe and budgets but not the strategy logic.",
         ],
         "ablations": runs,

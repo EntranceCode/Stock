@@ -15,9 +15,36 @@ import numpy as np
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-SYMBOLS = {"sh510050": "上证50ETF", "sh510300": "沪深300ETF", "sh510500": "中证500ETF",
-           "sh510880": "红利ETF", "sz159915": "创业板ETF", "sh511010": "国债ETF"}
+# Six explicit engineering samples; the fallback if no registered ETF universe
+# exists. When the baostock ETF universe is registered (40 established, active
+# funds), the builder expands to that universe so the enriched ETF dataset can
+# clear the readiness turnover floor of 30 covered products.
+FALLBACK_SYMBOLS = {"sh510050": "上证50ETF", "sh510300": "沪深300ETF", "sh510500": "中证500ETF",
+                    "sh510880": "红利ETF", "sz159915": "创业板ETF", "sh511010": "国债ETF"}
 URL = "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get"
+
+
+def load_symbols():
+    """ETF sample symbols: the registered universe if present, else the fallback.
+
+    The baostock universe registers provider codes with a dot (``sh.510050``);
+    Tencent's endpoint expects the dotless form (``sh510050``), so the dot is
+    stripped on load.
+    """
+    try:
+        cfg = json.loads((PROJECT / "config/datasets.json").read_text(encoding="utf-8"))
+        uni = cfg["datasets"].get("etf_universe", {}).get("manifest")
+        if uni:
+            table = pq.read_table(PROJECT / uni)
+            symbols = {}
+            for row in table.to_pylist():
+                code = str(row["code"]).replace(".", "")
+                symbols[code] = row.get("code_name") or code
+            if symbols:
+                return symbols
+    except Exception:  # noqa: BLE001 - fall back to the explicit sample set
+        pass
+    return dict(FALLBACK_SYMBOLS)
 
 
 def request_year(symbol, year, as_of, raw_path):
@@ -54,6 +81,7 @@ def main(argv=None):
                                    "historical_rules_and_status", "verified_turnover_and_units"],
                 "raw_response_format": "complete response_text with request and retrieval evidence",
                 "raw_responses": [], "files": [], "errors": []}
+    SYMBOLS = load_symbols()
     records = {symbol: [] for symbol in SYMBOLS}
     with ThreadPoolExecutor(max_workers=3) as pool:
         tasks = {pool.submit(request_year, symbol, year, args.as_of, output / "raw" / f"{symbol}_{year}.json"): (symbol, year)
@@ -99,7 +127,7 @@ def main(argv=None):
         table = table.replace_schema_metadata({**(table.schema.metadata or {}), b"stock.provenance": json.dumps(metadata).encode()})
         path = output / f"{symbol}_daily.parquet"
         pq.write_table(table, path, compression="zstd")
-        manifest["files"].append({"symbol": symbol, "name": SYMBOLS[symbol], "rows": len(frame), "start": str(frame.trade_date.min()),
+        manifest["files"].append({"symbol": symbol, "name": SYMBOLS.get(symbol, symbol), "rows": len(frame), "start": str(frame.trade_date.min()),
                                   "end": str(frame.trade_date.max()), "path": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
     manifest["complete"] = not manifest["errors"] and len(manifest["files"]) == len(SYMBOLS)
     save_json_once(output / "manifest.json", manifest)

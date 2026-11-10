@@ -476,14 +476,21 @@ def _daily_missing_days(registry, dataset: str) -> CriterionResult:
         # Expected sessions are counted inside the window this series actually
         # covers: comparing a calendar-window expectation with a lifetime row
         # count silently zeroes out every series that predates the calendar.
-        covered = [day for day in open_days if min(series) <= day <= max(series)]
+        # Compute the bounds once: evaluating min(series)/max(series) inside the
+        # comprehension re-scans the whole set for every calendar day, turning a
+        # linear pass into O(days x bars) per security and hanging the gate for
+        # hours whenever the enumerated fast product is stale and this fallback
+        # runs across the full universe (build_session_gap_evidence.py already
+        # hoists these bounds for exactly that reason).
+        first, last = min(series), max(series)
+        covered = [day for day in open_days if first <= day <= last]
         missing = [day for day in covered if day not in series]
         if missing:
             missing_total += len(missing)
             affected.append(symbol)
             if symbol not in recorded_symbols:
                 unrecorded.append(symbol)
-        if open_days and max(series) > open_days[-1]:
+        if open_days and last > open_days[-1]:
             unbounded += 1
     passed = not unrecorded and not incomplete
     detail = (f"{missing_total} missing session(s) across {len(affected)} securities; "
@@ -492,6 +499,13 @@ def _daily_missing_days(registry, dataset: str) -> CriterionResult:
               f"({', '.join(sorted(set(unrecorded))) or 'none'}); "
               f"{len(incomplete)} record(s) lack symbol/dates/cause; "
               f"{unbounded} securities extend past calendar coverage")
+    if dataset == STOCK_DATASET:
+        # A stale or absent session_gaps product is not itself an error, but
+        # reporting this slow re-enumeration as if the fast product had answered
+        # is what hid the 11-05 gate hang. Name the source in the verdict so an
+        # operator can see the product needs rebuilding.
+        detail += ("; source: enumerated fallback (registered session_gaps product "
+                   "absent or stale; rebuild with scripts/build_session_gap_evidence.py)")
     return CriterionResult(dataset, "missing_days_zero_or_recorded", passed, detail, str(path))
 
 

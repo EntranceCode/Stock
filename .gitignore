@@ -5,6 +5,7 @@
 .acquisition/*.out
 __pycache__/
 *.pyc
+*.bak
 data/normalized/
 data/external/
 build/

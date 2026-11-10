@@ -1,14 +1,14 @@
 {
   "as_of": "2026-10-07",
-  "updated_on": "2026-10-23",
+  "updated_on": "2026-11-01",
   "datasets": {
     "stock_daily": {
-      "manifest": "data/normalized/20261007T082337Z_34eda55f/manifest.json",
-      "purpose": "normalized raw prices with recovered dates and retained provenance"
+      "manifest": "data\\external\\stock_daily_baostock\\20261101T092421Z_a83b16dd\\manifest.json",
+      "purpose": "stock daily bars normalized from the BaoStock acquisition; carries reported turnover, share volume, previous close and trade status"
     },
     "etf_daily": {
-      "manifest": "data\\external\\etf_daily_enriched\\20261023T110643Z_aa9cc6b0\\manifest.json",
-      "purpose": "registered ETF daily bars enriched with provider turnover, volume, previous close and trade status"
+      "manifest": "data\\external\\etf_daily_baostock\\20261029T111220Z_d2047b00\\manifest.json",
+      "purpose": "ETF daily bars normalized from the BaoStock acquisition; carries reported turnover, share volume, previous close and trade status"
     },
     "financials": {
       "manifest": "data/external/financials/20261008T235336Z_a4fbe81c/manifest.json",
@@ -35,8 +35,8 @@
       "purpose": "SZSE scheduled sessions from official annual notices and amendments; complements the registered SSE calendar"
     },
     "daily_bar_enriched": {
-      "manifest": "data\\external\\daily_bar_enriched\\20261023T123208Z_ea5d3475\\manifest.json",
-      "purpose": "price-limit recheck over the acquired universe (ChiNext ETF 20% rule applied); zero breaches under derived limits"
+      "manifest": "data/external/daily_bar_enriched/20261101T092642Z_2f146143/manifest.json",
+      "purpose": "per-symbol enriched daily bars with derived price-limit bands; the recheck record for the readiness price-limit recheck"
     },
     "stock_status_reference": {
       "manifest": "data\\external\\stock_status_reference\\20261011T040548Z_a714b1e6\\manifest.json",
@@ -47,23 +47,23 @@
       "purpose": "backward-adjusted price series; same-ex-date plan components combined before applying the exchange ex-reference formula"
     },
     "etf_universe": {
-      "manifest": "data\\external\\etf_universe\\20261015T113223Z_4b260249\\manifest.json",
-      "purpose": "baostock provider listing/termination dates for the ETF universe; provider dates not independently verified"
+      "manifest": "data/external/etf_universe/20261029T100916Z_94e68cdf/manifest.json",
+      "purpose": "ETF universe: actively traded funds for the rotation sleeve"
     },
     "adjustment_residuals": {
       "manifest": "data\\external\\adjustment_residuals\\20261020T125856Z_7b7616e9\\manifest.json",
       "purpose": "item-by-item enumeration of residual adjustment jumps beyond price limits"
     },
     "listing_supplement": {
-      "manifest": "data\\external\\listing_supplement\\20261020T115201Z_fe503e01\\manifest.json",
+      "manifest": "data/external/listing_supplement/20261101T100834Z_7f9991f6/manifest.json",
       "purpose": "provider listing references for codes the official snapshots do not cover"
     },
     "delisting_boundaries": {
-      "manifest": "data\\external\\delisting_boundaries\\20261023T133459Z_634d4710\\manifest.json",
+      "manifest": "data\\external\\delisting_boundaries\\20261101T140748Z_5e10c8fb\\manifest.json",
       "purpose": "per-security delisting-boundary decision state from registered evidence"
     },
     "session_gaps": {
-      "manifest": "data\\external\\session_gaps\\20261026T123946Z_fb4edb9d\\manifest.json",
+      "manifest": "data\\external\\session_gaps\\20261105T125540Z_6a141425\\manifest.json",
       "purpose": "enumerated bar-missing sessions per security, so the gate verifies registered evidence instead of re-reading every series on each run"
     },
     "financial_availability_rows": {

@@ -133,6 +133,16 @@ class FullValidationTests(unittest.TestCase):
             self.assertTrue(run["holdings_match"], step)
             self.assertEqual(run["negative_cash_sessions"], 0, step)
 
+    def test_d5_records_the_disabled_industry_cap_and_its_limitation(self):
+        for report in (self.gated, self.relaxed):
+            self.assertEqual(report["industry_neutralization"]["status"], "not_performed")
+            self.assertEqual(report["industry_neutralization"]["decision"], "D5")
+            self.assertFalse(report["industry_neutralization"]["industry_cap_enabled"])
+            self.assertIn("no industry neutralisation", " ".join(report["caveats"]).lower())
+        # The synthetic bucket survives only as a declared statistic; it must
+        # no longer be a way of silently binding the cap to the whole sleeve.
+        self.assertIn("statistics only", self.relaxed["relaxation_scope"][2])
+
     def test_slippage_monotonically_reduces_final_nav(self):
         report = self.relaxed
         navs = [report["slippage_sensitivity"][step]["final_nav"]

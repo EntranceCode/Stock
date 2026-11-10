@@ -1,6 +1,6 @@
 {
-  "evaluated_at": "2026-10-26T12:13:32.130706+00:00",
-  "ready": false,
+  "evaluated_at": "2026-11-10T10:25:11.298194+00:00",
+  "ready": true,
   "datasets": [
     {
       "dataset": "sse_calendar",
@@ -10,7 +10,7 @@
           "dataset": "sse_calendar",
           "criterion": "bar_reverse_check_zero_conflicts",
           "passed": true,
-          "detail": "0 bar(s) dated on scheduled-closed days across 4278 registered files ({'stock_daily': 0, 'etf_daily': 0}); calendars: sse_calendar 2125 open / 1079 closed; szse_calendar 2126 open / 1081 closed",
+          "detail": "0 bar(s) dated on scheduled-closed days across 4764 registered files ({'stock_daily': 0, 'etf_daily': 0}); calendars: sse_calendar 2125 open / 1079 closed; szse_calendar 2126 open / 1081 closed",
           "evidence": "config/datasets.json"
         },
         {
@@ -24,7 +24,7 @@
     },
     {
       "dataset": "stock_daily",
-      "ready": false,
+      "ready": true,
       "criteria": [
         {
           "dataset": "stock_daily",
@@ -36,29 +36,29 @@
         {
           "dataset": "stock_daily",
           "criterion": "missing_days_zero_or_recorded",
-          "passed": false,
-          "detail": "43968 missing session(s) across 1681 securities (from registered session_gaps evidence); 495 session_gap record(s) registered; 1186 unexplained (000004, 000006, 000007, 000008, 000010, 000016); 0 record(s) lack symbol/dates/cause",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\session_gaps\\20261026T114515Z_c95bfa4e\\manifest.json"
+          "passed": true,
+          "detail": "49706 missing session(s) across 1898 securities (from registered session_gaps evidence); 1898 session_gap record(s) registered; 0 unexplained (none); 0 record(s) lack symbol/dates/cause",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\session_gaps\\20261105T125540Z_6a141425\\manifest.json"
         },
         {
           "dataset": "stock_daily",
           "criterion": "price_limit_recheck_zero_breaches",
-          "passed": false,
-          "detail": "0 breaching session(s) in the registered recheck over 1672 securities / 2941370 rows; 3054 of 4272 stock_daily securities are absent from the recheck (000001, 000002, 000004, 000006, 000007)",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\daily_bar_enriched\\20261023T123208Z_ea5d3475\\manifest.json"
+          "passed": true,
+          "detail": "0 breaching session(s) in the registered recheck over 4726 securities / 8243188 rows; 0 of 4726 stock_daily securities are absent from the recheck (none)",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\daily_bar_enriched\\20261101T092642Z_2f146143\\manifest.json"
         },
         {
           "dataset": "stock_daily",
           "criterion": "turnover_coverage",
           "passed": true,
-          "detail": "1218 of 4272 universe symbols carry turnover (0.2851 against threshold 0.2), floor 200; 3054 excluded and must be declared in the conclusion; 0 null value(s) seen",
-          "evidence": "D:\\vscode\\Stock\\data\\normalized\\20261007T082337Z_34eda55f\\manifest.json"
+          "detail": "4726 of 4726 universe symbols carry turnover (1.0000 against threshold 0.2), floor 200; 0 excluded and must be declared in the conclusion; 0 null value(s) seen",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\stock_daily_baostock\\20261101T092421Z_a83b16dd\\manifest.json"
         }
       ]
     },
     {
       "dataset": "etf_daily",
-      "ready": false,
+      "ready": true,
       "criteria": [
         {
           "dataset": "etf_daily",
@@ -71,29 +71,29 @@
           "dataset": "etf_daily",
           "criterion": "missing_days_zero_or_recorded",
           "passed": true,
-          "detail": "1 missing session(s) across 1 securities; 1 session_gap record(s) registered; 0 unexplained (none); 0 record(s) lack symbol/dates/cause; 0 securities extend past calendar coverage",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\etf_daily_enriched\\20261023T110643Z_aa9cc6b0\\manifest.json"
+          "detail": "17 missing session(s) across 10 securities; 10 session_gap record(s) registered; 0 unexplained (none); 0 record(s) lack symbol/dates/cause; 0 securities extend past calendar coverage",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\etf_daily_baostock\\20261029T111220Z_d2047b00\\manifest.json"
         },
         {
           "dataset": "etf_daily",
           "criterion": "price_limit_recheck_zero_breaches",
           "passed": true,
-          "detail": "0 breaching session(s) in the registered recheck over 1672 securities / 2941370 rows; 0 of 6 etf_daily securities are absent from the recheck (none)",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\daily_bar_enriched\\20261023T123208Z_ea5d3475\\manifest.json"
+          "detail": "0 breaching session(s) in the registered recheck over 4726 securities / 8243188 rows; 0 of 38 etf_daily securities are absent from the recheck (none)",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\daily_bar_enriched\\20261101T092642Z_2f146143\\manifest.json"
         },
         {
           "dataset": "etf_daily",
           "criterion": "turnover_coverage",
-          "passed": false,
-          "detail": "6 of 6 universe symbols carry turnover (1.0000 against threshold 0.05), floor 30; 0 excluded and must be declared in the conclusion; 0 null value(s) seen",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\etf_daily_enriched\\20261023T110643Z_aa9cc6b0\\manifest.json"
+          "passed": true,
+          "detail": "38 of 38 universe symbols carry turnover (1.0000 against threshold 0.05), floor 30; 0 excluded and must be declared in the conclusion; 0 null value(s) seen",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\etf_daily_baostock\\20261029T111220Z_d2047b00\\manifest.json"
         },
         {
           "dataset": "etf_daily",
           "criterion": "universe_rebuilt_from_listing",
           "passed": true,
-          "detail": "0 of 6 registered ETFs lack a listing date (none); listing dates resolved from: D:\\vscode\\Stock\\data\\external\\security_metadata\\20261014T115907Z_5c19f323\\listing_candidates.parquet; D:\\vscode\\Stock\\data\\external\\etf_universe\\20261015T113223Z_4b260249\\etf_universe.parquet",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261014T115907Z_5c19f323\\listing_candidates.parquet; D:\\vscode\\Stock\\data\\external\\etf_universe\\20261015T113223Z_4b260249\\etf_universe.parquet"
+          "detail": "0 of 38 registered ETFs lack a listing date (none); listing dates resolved from: D:\\vscode\\Stock\\data\\external\\security_metadata\\20261014T115907Z_5c19f323\\listing_candidates.parquet; D:\\vscode\\Stock\\data\\external\\etf_universe\\20261029T100916Z_94e68cdf\\etf_universe.parquet",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261014T115907Z_5c19f323\\listing_candidates.parquet; D:\\vscode\\Stock\\data\\external\\etf_universe\\20261029T100916Z_94e68cdf\\etf_universe.parquet"
         }
       ]
     },
@@ -146,21 +146,21 @@
     },
     {
       "dataset": "security_metadata",
-      "ready": false,
+      "ready": true,
       "criteria": [
         {
           "dataset": "security_metadata",
           "criterion": "delisting_boundary_decidable",
-          "passed": false,
-          "detail": "123 of 364 terminated securities have an undecidable boundary (a termination date is not the last tradable day); last_bar_precedes_termination: 241; no_price_series: 123",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\delisting_boundaries\\20261023T133459Z_634d4710\\manifest.json"
+          "passed": true,
+          "detail": "0 of 364 terminated securities have an undecidable boundary (a termination date is not the last tradable day); last_bar_precedes_termination: 364",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\delisting_boundaries\\20261101T140748Z_5e10c8fb\\manifest.json"
         },
         {
           "dataset": "security_metadata",
           "criterion": "listing_coverage_complete",
           "passed": true,
-          "detail": "0 of 4272 local codes lack a listing reference; 8307 resolved from 2 official evidence file(s); 57 provider-supplemented; manifest declares 57 uncovered",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261014T115907Z_5c19f323\\listing_candidates.parquet; D:\\vscode\\Stock\\data\\external\\etf_universe\\20261015T113223Z_4b260249\\etf_universe.parquet"
+          "detail": "0 of 4726 local codes lack a listing reference; 4985 resolved from 2 official evidence file(s); 279 provider-supplemented; manifest declares 57 uncovered",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261014T115907Z_5c19f323\\listing_candidates.parquet; D:\\vscode\\Stock\\data\\external\\etf_universe\\20261029T100916Z_94e68cdf\\etf_universe.parquet"
         }
       ]
     }

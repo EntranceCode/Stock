@@ -67,11 +67,22 @@ def adjusted_rows(symbol: str, rows: list[dict]) -> list[dict]:
             for row in rows]
 
 
-def enriched_rows(symbol: str, rows: list[dict], *, halt_on: date | None = None) -> list[dict]:
-    return [{"trade_date": row["trade_date"], "symbol": symbol,
-             "turnover_cny_reported": 1_000_000.0,
-             "provider_trade_status": 0 if halt_on is not None and row["trade_date"] == halt_on else 1}
-            for row in rows]
+def enriched_rows(symbol: str, rows: list[dict], *, halt_on: date | None = None,
+                  limit_up_on: date | None = None,
+                  limit_down_on: date | None = None) -> list[dict]:
+    """Mirror build_daily_bar_enriched.py's limit columns for the D4 v1 path."""
+    result = []
+    for row in rows:
+        day = row["trade_date"]
+        high, low = row["high"], row["low"]
+        result.append({"trade_date": day, "symbol": symbol,
+                       "turnover_cny_reported": 1_000_000.0,
+                       "provider_trade_status": 0 if halt_on is not None and day == halt_on else 1,
+                       # An exact touch: high == limit_up / low == limit_down.
+                       "limit_up": high if limit_up_on is not None and day == limit_up_on else high * 1.2,
+                       "limit_down": low if limit_down_on is not None and day == limit_down_on else low * 0.8,
+                       "limit_model_applicable": True})
+    return result
 
 
 def write_table(path: Path, rows: list[dict]) -> None:
@@ -120,7 +131,8 @@ class SnapshotSeriesTests(unittest.TestCase):
 
     def write_daily_dataset(self, name: str, entries: list[tuple[str, list[dict]]],
                             *, asset_type: str | None = None,
-                            hash_overrides: dict[str, str] | None = None) -> None:
+                            hash_overrides: dict[str, str] | None = None,
+                            with_volume: bool = True) -> None:
         directory = self.root / f"data/{name}"
         files = []
         for symbol, rows in entries:
@@ -128,6 +140,11 @@ class SnapshotSeriesTests(unittest.TestCase):
             table_rows = [{"trade_date": row["trade_date"], "symbol": symbol,
                            "open": row["open"], "high": row["high"], "low": row["low"],
                            "close": row["close"]} for row in rows]
+            if with_volume:
+                # D3: provider-reported share volume, one deterministic value
+                # per row so a test can prove the bar carries the source value.
+                for offset, item in enumerate(table_rows):
+                    item["volume_shares_reported"] = 100_000 + offset
             if asset_type is not None:
                 for item in table_rows:
                     item["asset_type"] = asset_type
@@ -195,7 +212,11 @@ class SnapshotSeriesTests(unittest.TestCase):
         for symbol in ("600000", "000001", "600005", "600006", "600007", "600008", "600009", "511010"):
             rows = self.stock_rows.get(symbol, daily_rows(symbol, 130))
             path = self.root / "enriched" / f"{symbol}_enriched.parquet"
-            write_table(path, enriched_rows(symbol, rows, halt_on=HALT_SESSION if symbol == "600000" else None))
+            write_table(path, enriched_rows(
+                symbol, rows,
+                halt_on=HALT_SESSION if symbol == "600000" else None,
+                limit_up_on=SESSIONS[25] if symbol == "000001" else None,
+                limit_down_on=SESSIONS[26] if symbol == "000001" else None))
             enriched_files.append({"symbol": symbol, "path": str(path), "rows": len(rows)})
         self.write_manifest("enriched/manifest.json", {"files": enriched_files})
 
@@ -258,6 +279,8 @@ class SnapshotSeriesTests(unittest.TestCase):
         gaps = set(manifest["readiness_gaps"])
         self.assertIn("bar_available_at_assumed_session_close", gaps)
         self.assertIn("buy_sell_eligibility_assumed_equal_to_tradable", gaps)
+        # D4 v1 decides only the evidenced dimensions and declares its T2 scope.
+        self.assertIn("tradability_scope_partial_v1", gaps)
         self.assertIn("turnover_provider_reported_unverified", gaps)
         self.assertIn("buy_lot_size_assumed_100", gaps)
         self.assertIn("settlement_assumed_t_plus_1", gaps)
@@ -265,23 +288,77 @@ class SnapshotSeriesTests(unittest.TestCase):
         self.assertIn("listing_date_from_candidate_unverified", gaps)
         self.assertIn("registry_admission_not_granted", gaps)
         self.assertIn("calendar_exchange_unverified:SZSE", gaps)
-        # DailyBar.volume stays pending on decision D3 in every bundle.
+        # D3 fixed the caliber as shares: the gap now means "no verified volume
+        # source for some symbol", not an undecided unit. This series includes
+        # the registered ETF 511010, so the gap is still declared.
         self.assertIn("daily_bar_volume_pending_decision_D3", gaps)
         # A hand-written ready flag is no longer written or consulted: the
         # bundle carries its declared gaps and the registry gate decides.
         self.assertNotIn("backtest_ready", manifest)
         self.assertEqual(manifest["payload"], "payload.json")
 
-    def test_bundles_carry_the_security_master_and_explicit_volume_null(self):
+    def test_pure_stock_series_has_no_pending_volume_gap(self):
+        index = self.build(symbols=("600000", "000001"))
+        first_date = index["sessions"][0]["trade_date"]
+        gaps = set(self.manifest_of(index, first_date)["readiness_gaps"])
+        self.assertNotIn("daily_bar_volume_pending_decision_D3", gaps)
+
+    def test_stock_bars_carry_the_provider_share_volume(self):
         index = self.build()
         payload = self.payloads(index)[index["sessions"][-1]["trade_date"]]
         by_symbol = {item["symbol"]: item for item in payload["securities"]}
         self.assertEqual(by_symbol["000001"]["exchange"], "SZSE")
         self.assertEqual(by_symbol["600000"]["exchange"], "SSE")
         self.assertIsNone(by_symbol["600000"]["delist_date"])
-        for bar in payload["bars"]:
+        stock_bars = [bar for bar in payload["bars"] if bar["symbol"] in ("600000", "000001")]
+        self.assertTrue(stock_bars)
+        for bar in stock_bars:
             self.assertIn("volume", bar)
-            self.assertIsNone(bar["volume"])
+            # The fixture writes 100_000 + row offset; a bar must carry that
+            # provider value verbatim, not an estimate or a zero-filled default.
+            self.assertIsInstance(bar["volume"], int)
+            self.assertGreaterEqual(bar["volume"], 100_000)
+            self.assertLess(bar["volume"], 100_000 + 500)
+        etf_bars = [bar for bar in payload["bars"] if bar["symbol"] == "511010"]
+        self.assertTrue(etf_bars)
+        self.assertTrue(all(bar["volume"] is None for bar in etf_bars))
+
+    def test_d4_derives_the_three_flags_independently(self):
+        index = self.build()
+        last_date = index["sessions"][-1]["trade_date"]
+        payload = self.payloads(index)[last_date]
+        by_day = {bar["trade_date"]: bar for bar in payload["bars"]
+                  if bar["symbol"] == "000001"}
+        up = by_day[SESSIONS[25].isoformat()]
+        down = by_day[SESSIONS[26].isoformat()]
+        clean = by_day[SESSIONS[24].isoformat()]
+        # A limit-up touch blocks only buying, a limit-down touch blocks only
+        # selling. Neither is copied from the provider tradable flag.
+        self.assertEqual((up["tradable"], up["buyable"], up["sellable"]), (True, False, True))
+        self.assertEqual((down["tradable"], down["buyable"], down["sellable"]), (True, True, False))
+        self.assertEqual((clean["tradable"], clean["buyable"], clean["sellable"]), (True, True, True))
+
+    def test_etf_bars_keep_volume_null_and_declare_the_supply_gap(self):
+        etf_dir = self.write_etf_evidence()
+        index = self.build(end=SESSIONS[29], etf_dir=etf_dir)
+        last_date = index["sessions"][-1]["trade_date"]
+        manifest = self.manifest_of(index, last_date)
+        self.assertIn("daily_bar_volume_pending_decision_D3", set(manifest["readiness_gaps"]))
+        bars = self.payloads(index)[last_date]["bars"]
+        etf_bars = [bar for bar in bars if bar["symbol"] in ("510300", "511010")]
+        stock_bars = [bar for bar in bars if bar["symbol"] in ("600000", "000001")]
+        self.assertTrue(etf_bars)
+        self.assertTrue(stock_bars)
+        self.assertTrue(all(bar["volume"] is None for bar in etf_bars))
+        self.assertTrue(all(isinstance(bar["volume"], int) for bar in stock_bars))
+
+    def test_missing_share_volume_excludes_the_symbol_with_a_precise_reason(self):
+        # A legacy archive without the D3 column must fail closed rather than
+        # have a volume inferred from turnover or a lot-size estimate.
+        self.write_daily_dataset("normalized", list(self.stock_rows.items()),
+                                 with_volume=False)
+        index = self.build()
+        self.assertIn("volume_unavailable", index["symbols"]["excluded_reasons"])
 
     def test_point_in_time_window_excludes_future_bars(self):
         index = self.build(end=SESSIONS[29])

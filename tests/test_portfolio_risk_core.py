@@ -158,6 +158,33 @@ class PortfolioRiskTests(unittest.TestCase):
         self.assertAlmostEqual(decision.cash_weight, 0.60)
         self.assertIn("industry_cap:technology", decision.reasons)
 
+    def test_disabled_industry_cap_keeps_an_unclassified_equity(self):
+        # D5: with no verified historical industry source, an unverified
+        # lookthrough must not exclude the security. The default stays checked
+        # by the test above.
+        s = replace(security("s", AssetType.STOCK),
+                    industry_exposure={}, lookthrough_verified=False)
+        config = RiskConfig(stock_cap=1, equity_cap=1, target_annual_vol=1,
+                            industry_cap_enabled=False)
+        enabled = replace(config, industry_cap_enabled=True)
+        blocked = apply_risk({"s": 0.15}, snapshot(s), RiskState(), enabled)
+        self.assertNotIn("s", blocked.approved_weights)
+        self.assertIn("industry_lookthrough_unverified:s", blocked.reasons)
+        opened = apply_risk({"s": 0.15}, snapshot(s), RiskState(), config)
+        self.assertAlmostEqual(opened.approved_weights["s"], 0.15)
+        self.assertFalse(any(reason.startswith("industry_") for reason in opened.reasons))
+
+    def test_disabled_industry_cap_does_not_scale_a_concentrated_sleeve(self):
+        s1 = security("s1", AssetType.STOCK, "technology")
+        s2 = security("s2", AssetType.STOCK, "technology")
+        config = RiskConfig(stock_cap=1, equity_cap=1, target_annual_vol=1,
+                            min_cash=0, industry_cap_enabled=False)
+        decision = apply_risk({"s1": 0.30, "s2": 0.30}, snapshot(s1, s2),
+                              RiskState(), config)
+        self.assertAlmostEqual(decision.approved_weights["s1"], 0.30)
+        self.assertAlmostEqual(decision.approved_weights["s2"], 0.30)
+        self.assertFalse(any(reason.startswith("industry_cap") for reason in decision.reasons))
+
     def test_caps_cash_and_equity_constraints_only_reduce_weights(self):
         secs = (
             security("s", AssetType.STOCK, "other"), security("e1", industry="one"),

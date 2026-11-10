@@ -1,0 +1,477 @@
+{
+  "generated_at": "2026-11-10T11:14:20.457536+00:00",
+  "decision": "D3",
+  "question": "is volume_shares_reported denominated in shares or in lots of 100 shares?",
+  "dataset": "stock_daily",
+  "manifest": "D:\\vscode\\Stock\\data\\external\\stock_daily_baostock\\20261101T092421Z_a83b16dd\\manifest.json",
+  "files_in_manifest": 4726,
+  "files_audited": 4726,
+  "rows": 8243188,
+  "valid_rows": 8238166,
+  "skipped_rows": 5022,
+  "tolerance": 0.02,
+  "shares_matched": 8238106,
+  "shares_match_rate": 0.99999272,
+  "lots_matched": 0,
+  "lots_match_rate": 0.0,
+  "mismatch_count": 60,
+  "mismatch_examples": [
+    {
+      "trade_date": "2020-07-21",
+      "symbol": "300846",
+      "implied_price": 13.4194,
+      "low": 18.46,
+      "high": 18.46,
+      "volume": 152966,
+      "turnover": 2052714.18
+    },
+    {
+      "trade_date": "2020-07-21",
+      "symbol": "300847",
+      "implied_price": 0.7533,
+      "low": 21.42,
+      "high": 21.42,
+      "volume": 2275128,
+      "turnover": 1713846.75
+    },
+    {
+      "trade_date": "2020-07-21",
+      "symbol": "300849",
+      "implied_price": 0.7808,
+      "low": 32.14,
+      "high": 35.7,
+      "volume": 5580409,
+      "turnover": 4356977.1
+    },
+    {
+      "trade_date": "2020-07-21",
+      "symbol": "300850",
+      "implied_price": 47.8432,
+      "low": 50.16,
+      "high": 50.16,
+      "volume": 91292,
+      "turnover": 4367704.8
+    },
+    {
+      "trade_date": "2020-07-21",
+      "symbol": "300851",
+      "implied_price": 38.8962,
+      "low": 49.98,
+      "high": 49.98,
+      "volume": 14763,
+      "turnover": 574225.28
+    },
+    {
+      "trade_date": "2020-07-21",
+      "symbol": "300852",
+      "implied_price": 59.4614,
+      "low": 84.35,
+      "high": 84.35,
+      "volume": 31200,
+      "turnover": 1855195.92
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300887",
+      "implied_price": 76.6578,
+      "low": 90.51,
+      "high": 94.8,
+      "volume": 1392784,
+      "turnover": 106767771.41
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300888",
+      "implied_price": 117.3861,
+      "low": 143.8,
+      "high": 151.45,
+      "volume": 3528206,
+      "turnover": 414162272.54
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300889",
+      "implied_price": 12.4165,
+      "low": 36.07,
+      "high": 39.98,
+      "volume": 6164580,
+      "turnover": 76542374.51
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300890",
+      "implied_price": 65.8153,
+      "low": 57.28,
+      "high": 62.49,
+      "volume": 3966334,
+      "turnover": 261045455.22
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300895",
+      "implied_price": 78.5329,
+      "low": 57.13,
+      "high": 59.66,
+      "volume": 3125012,
+      "turnover": 245416374.45
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300896",
+      "implied_price": 551.8471,
+      "low": 568.62,
+      "high": 597.0,
+      "volume": 1125604,
+      "turnover": 621161325.52
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300897",
+      "implied_price": 32.6636,
+      "low": 48.79,
+      "high": 50.77,
+      "volume": 1612726,
+      "turnover": 52677484.99
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300898",
+      "implied_price": 71.9083,
+      "low": 55.8,
+      "high": 59.48,
+      "volume": 7666292,
+      "turnover": 551269983.13
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300899",
+      "implied_price": 33.2487,
+      "low": 55.73,
+      "high": 58.61,
+      "volume": 1802025,
+      "turnover": 59914983.3
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300900",
+      "implied_price": 34.7362,
+      "low": 52.62,
+      "high": 55.59,
+      "volume": 7544123,
+      "turnover": 262054425.34
+    },
+    {
+      "trade_date": "2020-11-09",
+      "symbol": "300901",
+      "implied_price": 36.132,
+      "low": 33.31,
+      "high": 35.0,
+      "volume": 16097741,
+      "turnover": 581643115.53
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300901",
+      "implied_price": 23.7533,
+      "low": 28.5,
+      "high": 29.8,
+      "volume": 8706196,
+      "turnover": 206800675.8
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300902",
+      "implied_price": 46.5851,
+      "low": 42.74,
+      "high": 44.49,
+      "volume": 3006963,
+      "turnover": 140079607.49
+    },
+    {
+      "trade_date": "2020-11-09",
+      "symbol": "300905",
+      "implied_price": 116.2954,
+      "low": 94.24,
+      "high": 99.69,
+      "volume": 5631626,
+      "turnover": 654932362.15
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300905",
+      "implied_price": 61.6811,
+      "low": 72.2,
+      "high": 76.8,
+      "volume": 2442890,
+      "turnover": 150680034.34
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300906",
+      "implied_price": 39.6717,
+      "low": 48.0,
+      "high": 50.4,
+      "volume": 2385032,
+      "turnover": 94618199.62
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300907",
+      "implied_price": 28.2515,
+      "low": 45.64,
+      "high": 48.5,
+      "volume": 5181854,
+      "turnover": 146395342.75
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300908",
+      "implied_price": 90.4527,
+      "low": 97.7,
+      "high": 103.1,
+      "volume": 4400007,
+      "turnover": 397992716.18
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300909",
+      "implied_price": 34.5552,
+      "low": 66.0,
+      "high": 71.09,
+      "volume": 5426991,
+      "turnover": 187530505.37
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300910",
+      "implied_price": 125.9328,
+      "low": 84.51,
+      "high": 91.21,
+      "volume": 6338052,
+      "turnover": 798168740.87
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300911",
+      "implied_price": 34.9534,
+      "low": 51.8,
+      "high": 58.08,
+      "volume": 11398066,
+      "turnover": 398401728.01
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300913",
+      "implied_price": 38.5053,
+      "low": 43.0,
+      "high": 53.34,
+      "volume": 19413557,
+      "turnover": 747525730.94
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300915",
+      "implied_price": 136.7729,
+      "low": 106.61,
+      "high": 111.98,
+      "volume": 2978565,
+      "turnover": 407387066.42
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300916",
+      "implied_price": 90.211,
+      "low": 124.16,
+      "high": 134.95,
+      "volume": 2681180,
+      "turnover": 241871956.67
+    },
+    {
+      "trade_date": "2020-11-09",
+      "symbol": "300999",
+      "implied_price": 56.5669,
+      "low": 58.58,
+      "high": 64.64,
+      "volume": 110605581,
+      "turnover": 6256618071.1
+    },
+    {
+      "trade_date": "2020-12-09",
+      "symbol": "300999",
+      "implied_price": 48.1373,
+      "low": 67.95,
+      "high": 72.2,
+      "volume": 47385684,
+      "turnover": 2281017614.12
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301221",
+      "implied_price": 71.6733,
+      "low": 59.23,
+      "high": 61.5,
+      "volume": 2348054,
+      "turnover": 168292684.92
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301222",
+      "implied_price": 34.9542,
+      "low": 31.0,
+      "high": 31.98,
+      "volume": 2116290,
+      "turnover": 73973318.03
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301226",
+      "implied_price": 52.3498,
+      "low": 36.46,
+      "high": 37.49,
+      "volume": 2032343,
+      "turnover": 106392748.91
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301228",
+      "implied_price": 37.7708,
+      "low": 22.01,
+      "high": 22.86,
+      "volume": 3240536,
+      "turnover": 122397663.12
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301229",
+      "implied_price": 64.1128,
+      "low": 37.4,
+      "high": 38.8,
+      "volume": 5196230,
+      "turnover": 333145010.33
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301233",
+      "implied_price": 34.9986,
+      "low": 45.69,
+      "high": 47.48,
+      "volume": 3073796,
+      "turnover": 107578557.64
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301234",
+      "implied_price": 35.2391,
+      "low": 36.51,
+      "high": 37.5,
+      "volume": 3338098,
+      "turnover": 117631450.5
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301235",
+      "implied_price": 20.0882,
+      "low": 43.46,
+      "high": 46.88,
+      "volume": 1930035,
+      "turnover": 38770892.96
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301236",
+      "implied_price": 55.3804,
+      "low": 40.38,
+      "high": 42.76,
+      "volume": 12642533,
+      "turnover": 700148044.77
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301237",
+      "implied_price": 35.5868,
+      "low": 42.66,
+      "high": 45.0,
+      "volume": 1828665,
+      "turnover": 65076403.71
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301238",
+      "implied_price": 30.6483,
+      "low": 36.5,
+      "high": 38.11,
+      "volume": 18824843,
+      "turnover": 576949491.45
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301239",
+      "implied_price": 58.7373,
+      "low": 72.6,
+      "high": 78.99,
+      "volume": 5957022,
+      "turnover": 349899219.61
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301248",
+      "implied_price": 20.9106,
+      "low": 31.8,
+      "high": 32.7,
+      "volume": 3701489,
+      "turnover": 77400351.5
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301256",
+      "implied_price": 7.1126,
+      "low": 9.84,
+      "high": 10.09,
+      "volume": 7770176,
+      "turnover": 55266042.75
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301257",
+      "implied_price": 80.2797,
+      "low": 58.6,
+      "high": 60.68,
+      "volume": 1523957,
+      "turnover": 122342807.6
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301258",
+      "implied_price": 9.5207,
+      "low": 41.68,
+      "high": 46.42,
+      "volume": 6507952,
+      "turnover": 61960202.8
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301259",
+      "implied_price": 49.9796,
+      "low": 29.4,
+      "high": 30.3,
+      "volume": 3396958,
+      "turnover": 169778434.97
+    },
+    {
+      "trade_date": "2022-07-20",
+      "symbol": "301263",
+      "implied_price": 15.9184,
+      "low": 29.21,
+      "high": 30.88,
+      "volume": 5343131,
+      "turnover": 85054358.4
+    }
+  ],
+  "conclusion": "volume_shares_reported is in SHARES; the lot interpretation is falsified by the implied average price",
+  "caveats": [
+    "Only the registered stock_daily product (primary provider) is audited.",
+    "The local-source volume_shares_estimate (tick_volume * 100) and the ETF side are out of scope and must never be promoted to a verified volume.",
+    "The tolerance exists for quote rounding and floating point noise, not for hiding disagreements.",
+    "Mismatches are enumerated, not removed; each needs its own evidence review."
+  ]
+}
