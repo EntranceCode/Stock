@@ -143,7 +143,9 @@ def engine_run(snapshots, budgets, slippage_bps):
 def summarize(result) -> dict:
     equity = result["equity"]
     navs = [item["nav"] for item in equity]
-    attempted = sum(len(item["unexecutable_reductions"]) for item in result["decisions"])
+    # The denominator is every desired reduction, not just the ones that could
+    # not be executed; counting only the latter makes the ratio trivially 1.0.
+    attempted = sum(item.get("desired_reductions", 0) for item in result["decisions"])
     reductions = sum(1 for item in result["decisions"]
                      for order in item.get("unexecutable_reductions", []))
     fees = sum(fill["commission"] + fill["tax"] for fill in result["fills"])
@@ -159,6 +161,7 @@ def summarize(result) -> dict:
         "fees_paid": round(fees, 2),
         "fee_ratio": round(fees / INITIAL_CASH, 6),
         "distinct_symbols_bought": len({fill["symbol"] for fill in result["fills"] if fill["side"] == "buy"}),
+        "desired_reductions": attempted,
         "unexecutable_reductions": reductions,
         "unexecutable_ratio": round(reductions / attempted, 6) if attempted else 0.0,
         "actual_limit_violations": sum(len(item["actual_limit_violations"]) for item in result["decisions"]),
@@ -396,6 +399,12 @@ def main(argv=None):
         ],
         "ablations": runs,
         "strategy_gate_diagnostics": gate_diagnostics(hybrid_result) if hybrid_result else {},
+        "tradability_evidence": {
+            "reasons": index.get("tradability_reasons", {}),
+            "reason_classes": index.get("tradability_reason_classes", {}),
+            "post_holiday_limits_completed_in_product": index.get("post_holiday_limits_completed_in_product", 0),
+            "post_holiday_limits_applied_in_series": index.get("post_holiday_limits_applied_in_series", 0),
+        },
         "slippage_sensitivity": sensitivity,
         "time_split": split,
         "benchmark": benchmark(snapshots, BUDGETS),

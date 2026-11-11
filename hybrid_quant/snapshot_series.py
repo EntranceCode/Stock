@@ -59,7 +59,8 @@ from .data_registry import DataNotReady, DatasetRegistry
 from .market_data import _use_vendored_parquet
 from .models import (ENGINE_TRAILING_WINDOW_SESSIONS, AssetType, DailyBar,
                      DataSnapshot, Security, StockFactorObservation)
-from .tradability import BarEvidence, derive_tradability
+from .tradability import (BarEvidence, complete_long_holiday_limit,
+                          derive_tradability, reason_class)
 
 CHINA_TIME = timezone(timedelta(hours=8))
 SCHEMA_VERSION = "1.0"
@@ -122,6 +123,10 @@ VOLUME_GAP = "daily_bar_volume_pending_decision_D3"
 # permissions are explicitly not modelled, so every bundle declares the T2
 # scope limitation instead of implying a complete tradability model.
 TRADABILITY_SCOPE_GAP = "tradability_scope_partial_v1"
+# Post-holiday limits are derived in the series layer from a cross-checked
+# provider preclose. The enriched evidence product itself is left untouched;
+# every bundle declares this derivation instead of implying the product changed.
+LIMIT_COMPLETION_GAP = "post_holiday_limits_derived_v1"
 
 
 class SeriesError(ValueError):
@@ -230,6 +235,7 @@ class _DerivativeIndex:
         self._enriched: dict[str, dict[str, dict]] = {}
         self._etf: dict[str, dict[str, dict]] = {}
         self.etf_manifest: dict = {}
+        self.limit_completions = 0
 
     def _load(self, directory: Path, target: dict, columns: Sequence[str],
               optional: Sequence[str] = ()) -> None:
@@ -267,11 +273,17 @@ class _DerivativeIndex:
     def load(self) -> None:
         self._load(self.adjusted_dir, self._adjusted, ("trade_date", "close_adjusted"))
         # D4 v1 needs the registered price-limit columns; older enriched
-        # products may lack them, in which case every bar fails closed.
+        # products may lack them, in which case every bar fails closed. The
+        # preclose/ratio/tick columns are the evidence for the post-holiday
+        # completion below and stay optional for archived products.
         self._load(self.enriched_dir, self._enriched,
-                   ("trade_date", "turnover_cny_reported", "provider_trade_status",
+                   ("trade_date", "close", "high", "low", "preclose", "limit_ratio",
+                    "price_tick", "turnover_cny_reported", "provider_trade_status",
                     "limit_up", "limit_down", "limit_model_applicable"),
-                   optional=("limit_up", "limit_down", "limit_model_applicable"))
+                   optional=("close", "high", "low", "preclose", "limit_ratio",
+                             "price_tick", "limit_up", "limit_down",
+                             "limit_model_applicable"))
+        self._complete_holiday_limits()
         if self.etf_dir is not None:
             manifest_path = self.etf_dir / "manifest.json"
             if not manifest_path.is_file():
@@ -280,6 +292,35 @@ class _DerivativeIndex:
             self._load(self.etf_dir, self._etf,
                        ("trade_date", "open", "high", "low", "close", "turnover",
                         "trade_status", "adjusted_close"))
+
+    def _complete_holiday_limits(self) -> int:
+        """Derive ordinary limits for post-holiday bars left undecidable.
+
+        The enriched product treats any gap longer than seven days as a
+        resumption and emits no limits. For an exchange holiday the ordinary
+        band does apply, and the provider preclose can be cross-checked against
+        the previous observed close. Rows without that evidence (IPO first bar,
+        ex-rights or relisting disagreements) stay undecidable and still fail
+        closed. The evidence product on disk is never modified.
+        """
+        completed = 0
+        for table in self._enriched.values():
+            previous_close = None
+            for _, row in sorted(table.items()):
+                if row.get("limit_model_applicable") is not True and previous_close is not None:
+                    completion = complete_long_holiday_limit(
+                        row.get("preclose"), previous_close,
+                        row.get("limit_ratio"), row.get("price_tick"),
+                        row.get("high"), row.get("low"))
+                    if completion is not None:
+                        row["limit_up"] = completion.limit_up
+                        row["limit_down"] = completion.limit_down
+                        row["limit_model_applicable"] = True
+                        row["limit_completion_basis"] = completion.basis
+                        completed += 1
+                previous_close = row.get("close")
+        self.limit_completions = completed
+        return completed
 
     def etf_asset_types(self) -> dict[str, AssetType]:
         types: dict[str, AssetType] = {}
@@ -532,8 +573,16 @@ def _window_floor(source: SymbolSource, earliest: date, trailing_window: int) ->
     return window[0]["trade_date"] if window else earliest
 
 
+def _log_reasons(log: dict[str, int] | None, reasons) -> None:
+    if log is not None:
+        for reason in reasons:
+            log[reason] = log.get(reason, 0) + 1
+
+
 def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeIndex,
-                  decision_time: time, security: Security | None = None) -> list[DailyBar]:
+                  decision_time: time, security: Security | None = None,
+                  reason_log: dict[str, int] | None = None,
+                  completion_log: dict[str, int] | None = None) -> list[DailyBar]:
     """Trailing window of contract-valid bars for one symbol at one session.
 
     The window is taken from the bars observable at this session, not from the
@@ -553,6 +602,7 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
             # degraded; the bundle declares TRADABILITY_SCOPE_GAP (T2).
             bar = derivatives.etf_bar(source.symbol, key)
             tradable = bool(int(bar["trade_status"]) == 1)
+            _log_reasons(reason_log, () if tradable else ("provider_trade_status_halt",))
             bars.append(DailyBar(
                 symbol=source.symbol, trade_date=row["trade_date"],
                 open=row["open"], high=row["high"], low=row["low"], close=row["close"],
@@ -566,6 +616,8 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
             ))
             continue
         enriched = derivatives.enriched(source.symbol, key)
+        if completion_log is not None and enriched.get("limit_completion_basis"):
+            completion_log["applied"] = completion_log.get("applied", 0) + 1
         verdict = derive_tradability(BarEvidence(
             trade_date=row["trade_date"], high=row["high"], low=row["low"],
             provider_trade_status=enriched.get("provider_trade_status"),
@@ -577,6 +629,7 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
             listing_verified=(bool(security.historical_metadata_verified)
                               if security is not None else False),
         ))
+        _log_reasons(reason_log, verdict.reasons)
         # D3 fixed the caliber as shares. Only the registered stock_daily product
         # is a verified source; every ETF bar keeps volume=None (never inferred).
         volume = row.get("volume_shares_reported") if source.dataset == "stock_daily" else None
@@ -696,6 +749,8 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
 
     assume = frozenset(request.assume)
     gaps = {LISTING_GAP, TRADABILITY_SCOPE_GAP}
+    if derivatives.limit_completions:
+        gaps.add(LIMIT_COMPLETION_GAP)
     # D3 fixed the volume caliber as shares. A supply gap remains only when the
     # series actually contains symbols without a verified share-volume source
     # (ETF products); a pure stock series no longer carries a pending-decision gap.
@@ -771,12 +826,22 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
     (series_dir / "sessions").mkdir(parents=True)
 
     sessions_index = []
+    reason_totals: dict[str, int] = {}
+    applied_total = 0
     for session in session_dates:
         decision_at = datetime.combine(session, request.decision_time, CHINA_TIME)
         bars: list[DailyBar] = []
+        session_reasons: dict[str, int] = {}
+        completion_log: dict[str, int] = {}
         for source in sorted(included, key=lambda item: item.symbol):
             bars.extend(_session_bars(source, session, derivatives,
-                                      request.decision_time, securities.get(source.symbol)))
+                                      request.decision_time, securities.get(source.symbol),
+                                      reason_log=session_reasons,
+                                      completion_log=completion_log))
+        session_applied = completion_log.get("applied", 0)
+        applied_total += session_applied
+        for reason, count in session_reasons.items():
+            reason_totals[reason] = reason_totals.get(reason, 0) + count
         if not bars:
             continue
         factors = []
@@ -814,6 +879,8 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
                 "adjusted_close": bar.adjusted_close, "volume": bar.volume,
                 "tradable": bar.tradable, "buyable": bar.buyable, "sellable": bar.sellable,
             } for bar in bars],
+            "tradability_reasons": dict(sorted(session_reasons.items())),
+            "post_holiday_limits_applied": session_applied,
             "factors": factors,
             "listing_age_sessions": {
                 symbol: max(0, bisect_right(open_dates, session) - bisect_left(open_dates, security.listed_on))
@@ -834,6 +901,8 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             "availability_decision": "D1-a" if "session_close_availability" in assume else None,
             "securities": len(payload["securities"]),
             "bars": len(payload["bars"]),
+            "tradability_reasons": dict(sorted(session_reasons.items())),
+            "post_holiday_limits_applied": session_applied,
             "generated_at": datetime.now(timezone.utc).isoformat(),
         }
         session_dir = series_dir / "sessions" / session.strftime("%Y%m%d")
@@ -853,6 +922,10 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
     off_calendar = sorted({_iso(row["trade_date"]) for source in included for row in source.rows
                            if request.start <= row["trade_date"] <= request.end
                            and row["trade_date"] not in open_date_set})
+    reason_classes: dict[str, int] = {}
+    for reason, count in reason_totals.items():
+        name = reason_class(reason)
+        reason_classes[name] = reason_classes.get(name, 0) + count
     index = {
         "series_id": series_id,
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -868,6 +941,13 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
         "assumptions": [{"name": name, "derivation": ASSUMPTIONS[name][0],
                          "readiness_gap": ASSUMPTIONS[name][1]} for name in sorted(request.assume)],
         "readiness_gaps": sorted(gaps),
+        "tradability_reasons": dict(sorted(reason_totals.items())),
+        "tradability_reason_classes": dict(sorted(reason_classes.items())),
+        # The loaded product may cover thousands of symbols even when the
+        # series uses a handful; keep the two scopes separate so a report never
+        # implies all derived bars were actually consumed.
+        "post_holiday_limits_completed_in_product": derivatives.limit_completions,
+        "post_holiday_limits_applied_in_series": applied_total,
         "sources": {
             "registry": str(registry.registry_path),
             "calendar": str(calendar_path),

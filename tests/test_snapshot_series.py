@@ -69,19 +69,31 @@ def adjusted_rows(symbol: str, rows: list[dict]) -> list[dict]:
 
 def enriched_rows(symbol: str, rows: list[dict], *, halt_on: date | None = None,
                   limit_up_on: date | None = None,
-                  limit_down_on: date | None = None) -> list[dict]:
-    """Mirror build_daily_bar_enriched.py's limit columns for the D4 v1 path."""
+                  limit_down_on: date | None = None,
+                  holiday_on: date | None = None) -> list[dict]:
+    """Mirror build_daily_bar_enriched.py's limit columns for the D4 v1 path.
+
+    ``holiday_on`` reproduces the archived product's undecidable post-holiday
+    row: no limits and ``limit_model_applicable=False``, but a preclose that
+    still cross-checks against the previous observed close.
+    """
     result = []
-    for row in rows:
+    for index, row in enumerate(rows):
         day = row["trade_date"]
-        high, low = row["high"], row["low"]
+        high, low, close = row["high"], row["low"], row["close"]
+        holiday = holiday_on is not None and day == holiday_on
         result.append({"trade_date": day, "symbol": symbol,
+                       "close": close, "high": high, "low": low,
+                       "preclose": rows[index - 1]["close"] if index else None,
+                       "limit_ratio": 0.10, "price_tick": 0.01,
                        "turnover_cny_reported": 1_000_000.0,
                        "provider_trade_status": 0 if halt_on is not None and day == halt_on else 1,
                        # An exact touch: high == limit_up / low == limit_down.
-                       "limit_up": high if limit_up_on is not None and day == limit_up_on else high * 1.2,
-                       "limit_down": low if limit_down_on is not None and day == limit_down_on else low * 0.8,
-                       "limit_model_applicable": True})
+                       "limit_up": (None if holiday else
+                                    high if limit_up_on is not None and day == limit_up_on else high * 1.2),
+                       "limit_down": (None if holiday else
+                                      low if limit_down_on is not None and day == limit_down_on else low * 0.8),
+                       "limit_model_applicable": not holiday})
     return result
 
 
@@ -415,6 +427,27 @@ class SnapshotSeriesTests(unittest.TestCase):
         index = self.build(symbols=("511020",))
         self.assertEqual(index["sessions"], [])
         self.assertIn("asset_type_unmapped", index["symbols"]["excluded_reasons"])
+
+    def test_post_holiday_limits_are_derived_and_declared(self):
+        rows = self.stock_rows["600000"]
+        path = self.root / "enriched" / "600000_enriched.parquet"
+        write_table(path, enriched_rows("600000", rows, halt_on=HALT_SESSION,
+                                        holiday_on=SESSIONS[25]))
+        index = self.build(end=SESSIONS[29])
+        self.assertEqual(index["post_holiday_limits_completed_in_product"], 1)
+        self.assertGreaterEqual(index["post_holiday_limits_applied_in_series"], 1)
+        self.assertIn("post_holiday_limits_derived_v1", index["readiness_gaps"])
+        self.assertIn("tradability_reasons", index)
+        self.assertIn("tradability_reason_classes", index)
+        payload = self.payloads(index)[SESSIONS[29].isoformat()]
+        self.assertGreaterEqual(payload["post_holiday_limits_applied"], 1)
+        bar = next(item for item in payload["bars"]
+                   if item["symbol"] == "600000"
+                   and item["trade_date"] == SESSIONS[25].isoformat())
+        self.assertTrue(bar["tradable"])
+        self.assertTrue(bar["buyable"])
+        self.assertTrue(bar["sellable"])
+        self.assertIn("tradability_reasons", payload)
 
     def test_etf_archive_without_asset_type_column_is_explicitly_excluded(self):
         # Older etf_daily archives were normalised with the stock schema and

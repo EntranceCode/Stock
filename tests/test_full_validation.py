@@ -207,6 +207,27 @@ class FullValidationTests(unittest.TestCase):
                 self.assertIsInstance(detail["distinct_exclusion_reasons"], list)
                 self.assertIsInstance(detail["other_reasons"], list)
 
+    def test_unexecutable_ratio_uses_every_desired_reduction_as_denominator(self):
+        for report in (self.gated, self.relaxed):
+            for name, run in report["ablations"].items():
+                self.assertIn("desired_reductions", run, name)
+                self.assertGreaterEqual(run["desired_reductions"],
+                                        run["unexecutable_reductions"], name)
+                self.assertGreaterEqual(run["unexecutable_ratio"], 0.0, name)
+                self.assertLessEqual(run["unexecutable_ratio"], 1.0, name)
+
+    def test_tradability_evidence_is_reported_even_for_an_archived_series(self):
+        evidence = self.relaxed["tradability_evidence"]
+        self.assertEqual(set(evidence),
+                         {"reasons", "reason_classes",
+                          "post_holiday_limits_completed_in_product",
+                          "post_holiday_limits_applied_in_series"})
+        # A series written before the reason-code contract has no counts; the
+        # harness must report that absence rather than inventing numbers.
+        self.assertEqual(evidence["reasons"], {})
+        self.assertEqual(evidence["post_holiday_limits_completed_in_product"], 0)
+        self.assertEqual(evidence["post_holiday_limits_applied_in_series"], 0)
+
     def test_d3_reported_volume_reaches_the_engine_snapshot(self):
         snapshots = full_validation.load_series(self.series, True, SESSIONS[0], SESSIONS[0])
         bars = snapshots[0].known_history(SYMBOLS[0])

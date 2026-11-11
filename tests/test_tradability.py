@@ -2,7 +2,8 @@
 from datetime import date
 import unittest
 
-from hybrid_quant.tradability import BarEvidence, derive_tradability
+from hybrid_quant.tradability import (BarEvidence, complete_long_holiday_limit,
+                                      derive_tradability, reason_class)
 
 DAY = date(2024, 3, 4)
 
@@ -76,6 +77,35 @@ class TradabilityTests(unittest.TestCase):
         verdict = derive_tradability(evidence(listed_on=None))
         self.assertTrue(verdict.tradable)
         self.assertIn("listing_window_not_supplied", verdict.reasons)
+
+
+class HolidayLimitCompletionTests(unittest.TestCase):
+    def test_cross_checked_preclose_produces_ordinary_limits(self):
+        completion = complete_long_holiday_limit(10.0, 10.0, 0.10, 0.01,
+                                                 high=10.5, low=9.5)
+        self.assertIsNotNone(completion)
+        self.assertEqual((completion.limit_up, completion.limit_down), (11.0, 9.0))
+        self.assertEqual(completion.basis, "post_holiday_preclose_cross_checked")
+
+    def test_disagreeing_preclose_stays_undecidable(self):
+        # An ex-rights or relisting base is not the previous observed close.
+        self.assertIsNone(complete_long_holiday_limit(2.95, 3.15, 0.10, 0.01))
+
+    def test_missing_or_invalid_evidence_stays_undecidable(self):
+        for values in ((None, 10.0, 0.10, 0.01), (10.0, None, 0.10, 0.01),
+                       (10.0, 10.0, None, 0.01), (10.0, 10.0, 0.10, None),
+                       (10.0, 10.0, 0.0, 0.01), (10.0, 10.0, 0.10, 0.0),
+                       (float("nan"), 10.0, 0.10, 0.01), ("x", 10.0, 0.10, 0.01)):
+            self.assertIsNone(complete_long_holiday_limit(*values))
+
+    def test_observed_prices_outside_the_derived_band_are_rejected(self):
+        self.assertIsNone(complete_long_holiday_limit(10.0, 10.0, 0.10, 0.01,
+                                                      high=11.5, low=9.5))
+
+    def test_reason_classes_separate_confirmed_halts_from_unknown_evidence(self):
+        self.assertEqual(reason_class("provider_trade_status_halt"), "confirmed_untradable")
+        self.assertEqual(reason_class("limit_model_not_applicable"), "evidence_undecidable")
+        self.assertEqual(reason_class("listing_window_unverified"), "recorded_limitation")
 
 
 if __name__ == "__main__":
