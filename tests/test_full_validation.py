@@ -216,6 +216,13 @@ class FullValidationTests(unittest.TestCase):
                 self.assertGreaterEqual(run["unexecutable_ratio"], 0.0, name)
                 self.assertLessEqual(run["unexecutable_ratio"], 1.0, name)
 
+    def test_actual_limit_violations_are_reported_by_constraint(self):
+        for report in (self.gated, self.relaxed):
+            for name, run in report["ablations"].items():
+                self.assertIn("actual_limit_violations_by_constraint", run, name)
+                self.assertEqual(sum(run["actual_limit_violations_by_constraint"].values()),
+                                 run["actual_limit_violations"], name)
+
     def test_tradability_evidence_is_reported_even_for_an_archived_series(self):
         evidence = self.relaxed["tradability_evidence"]
         self.assertEqual(set(evidence),

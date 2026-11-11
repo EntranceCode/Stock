@@ -413,9 +413,13 @@ class SnapshotSeriesTests(unittest.TestCase):
         self.assertIn("registered_hash_mismatch_or_missing", reasons)  # 600008
         self.assertIn("listing_date_candidate_missing", reasons)       # 600009
         self.assertEqual(sum(reasons.values()), 6)
-        # The registered 511010 wins over its ETF-evidence duplicate.
-        duplicated = self.build(etf_dir=self.write_etf_evidence())
-        self.assertIn("duplicate_symbol_source", duplicated["symbols"]["excluded_reasons"])
+        # The ETF evidence product supersedes the registered 511010 entry:
+        # only evidence carries the adjusted close and the ETF asset type.
+        with_evidence = self.build(etf_dir=self.write_etf_evidence())
+        reasons = with_evidence["symbols"]["excluded_reasons"]
+        self.assertIn("registered_source_superseded_by_etf_evidence", reasons)
+        self.assertNotIn("duplicate_symbol_source", reasons)
+        self.assertIn("511010", with_evidence["symbols"]["included"])
 
     def test_unknown_asset_type_excludes_the_symbol(self):
         self.write_daily_dataset("etf_unknown", [("511020", daily_rows("511020", 130))],
@@ -546,6 +550,30 @@ class SnapshotSeriesTests(unittest.TestCase):
         (directory / "manifest.json").write_text(json.dumps(
             {"files": entries, "symbols": len(entries)}), encoding="utf-8")
         return directory
+
+    def test_etf_evidence_supersedes_a_registered_stock_daily_entry(self):
+        # The real registry lists several ETF codes under stock_daily. Without
+        # the precedence rule the fund would be labelled STOCK, then excluded
+        # because the stock-only adjusted product has no price for it.
+        etf_dir = self.write_etf_evidence()
+        manifest_path = self.root / "data/normalized/manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        rows = daily_rows("510300", 130)
+        path = self.root / "data/normalized/510300_daily.parquet"
+        write_table(path, [{"trade_date": row["trade_date"], "symbol": "510300",
+                            "open": row["open"], "high": row["high"], "low": row["low"],
+                            "close": row["close"], "volume_shares_reported": 100_000}
+                           for row in rows])
+        manifest["files"].append({"symbol": "510300", "path": str(path),
+                                  "sha256": sha256(path), "rows": len(rows)})
+        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf-8")
+        index = self.build(end=SESSIONS[29], etf_dir=etf_dir)
+        self.assertIn("510300", index["symbols"]["included"])
+        self.assertIn("registered_source_superseded_by_etf_evidence",
+                      index["symbols"]["excluded_reasons"])
+        payload = self.payloads(index)[SESSIONS[29].isoformat()]
+        security = next(item for item in payload["securities"] if item["symbol"] == "510300")
+        self.assertEqual(security["asset_type"], "equity_etf")
 
     def test_etf_evidence_adds_typed_securities_with_tracking_index(self):
         etf_dir = self.write_etf_evidence()

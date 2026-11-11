@@ -400,13 +400,21 @@ def _load_calendar(registry: DatasetRegistry, calendar_path: Path | None) -> tup
     return open_dates, path, exchanges
 
 
-def _load_symbol_sources(registry: DatasetRegistry, request: SeriesRequest
+def _load_symbol_sources(registry: DatasetRegistry, request: SeriesRequest,
+                         *, etf_evidence_symbols: frozenset[str] = frozenset()
                          ) -> tuple[list[SymbolSource], list[dict]]:
     """Read registered daily files for the requested symbols.
 
     Selection is deterministic: entries from both datasets are merged and
     sorted by symbol before the optional cap applies, so a capped run never
     depends on dataset order.
+
+    An ETF evidence product is authoritative for the symbols it covers: it
+    carries the adjusted close and the asset type, while the registry also
+    lists several ETF codes under ``stock_daily``. Keeping that registered
+    entry would mislabel the fund as a stock and then exclude it for lacking
+    an adjusted price in the stock-only adjusted product. Such entries are
+    dropped here with a recorded reason instead of being silently merged.
     """
     collected: list[tuple[str, str, Path, Mapping]] = []
     for dataset in ("stock_daily", "etf_daily"):
@@ -424,6 +432,16 @@ def _load_symbol_sources(registry: DatasetRegistry, request: SeriesRequest
 
     sources: list[SymbolSource] = []
     skipped: list[dict] = []
+    if etf_evidence_symbols:
+        retained = []
+        for item in collected:
+            if item[0] in etf_evidence_symbols:
+                skipped.append({"symbol": item[0],
+                                "reason": "registered_source_superseded_by_etf_evidence",
+                                "dataset": item[1]})
+            else:
+                retained.append(item)
+        collected = retained
     for symbol, dataset, manifest_path, entry in collected:
         path = registry._inside(_entry_path(manifest_path, entry))
         digest = entry.get("sha256") or entry.get("output_sha256")
@@ -728,14 +746,21 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
     open_date_set = set(open_dates)
     derivatives = _DerivativeIndex(request.adjusted_dir, request.enriched_dir, request.etf_dir)
     derivatives.load()
-    sources, skipped = _load_symbol_sources(registry, request)
+    etf_sources: list[SymbolSource] = []
+    etf_skipped: list[dict] = []
     if request.etf_dir is not None:
         etf_sources, etf_skipped = _etf_sources(derivatives, request)
-        sources.extend(etf_sources)
-        skipped.extend(etf_skipped)
-    # A symbol may appear in both a registered dataset and the ETF evidence
-    # product. Registered evidence wins and the duplicate is recorded, never
-    # silently merged: two bar sources for one symbol would duplicate rows.
+    # ETF evidence is the only backtest-ready source for these codes: it has
+    # the adjusted close and asset type. Resolve it first so registered daily
+    # entries for the same symbols are dropped with a stated reason, then put
+    # evidence ahead of any remaining sources before the duplicate check.
+    evidence_symbols = frozenset(source.symbol for source in etf_sources)
+    sources, skipped = _load_symbol_sources(registry, request,
+                                            etf_evidence_symbols=evidence_symbols)
+    sources = etf_sources + sources
+    skipped.extend(etf_skipped)
+    # Two bar sources for one symbol would duplicate rows, so any surviving
+    # duplicate is recorded and dropped rather than silently merged.
     unique: list[SymbolSource] = []
     seen: set[str] = set()
     for source in sources:

@@ -27,6 +27,7 @@ import argparse
 import json
 import math
 import sys
+from collections import Counter
 from datetime import date, datetime
 from pathlib import Path
 
@@ -149,6 +150,9 @@ def summarize(result) -> dict:
     reductions = sum(1 for item in result["decisions"]
                      for order in item.get("unexecutable_reductions", []))
     fees = sum(fill["commission"] + fill["tax"] for fill in result["fills"])
+    violation_counts = Counter(
+        violation["constraint"] for decision in result["decisions"]
+        for violation in decision["actual_limit_violations"])
     return {
         "sessions": len(equity),
         "orders": len(result["orders"]),
@@ -164,7 +168,8 @@ def summarize(result) -> dict:
         "desired_reductions": attempted,
         "unexecutable_reductions": reductions,
         "unexecutable_ratio": round(reductions / attempted, 6) if attempted else 0.0,
-        "actual_limit_violations": sum(len(item["actual_limit_violations"]) for item in result["decisions"]),
+        "actual_limit_violations": sum(violation_counts.values()),
+        "actual_limit_violations_by_constraint": dict(sorted(violation_counts.items())),
         "negative_cash_sessions": len([item for item in equity if item["cash"] < -1e-6]),
         "execution_statuses": {status: sum(1 for event in result["execution_events"] if event["status"] == status)
                                for status in sorted({event["status"] for event in result["execution_events"]})},
