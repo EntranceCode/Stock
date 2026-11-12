@@ -62,7 +62,8 @@ def _actual_violations(account: Account, snapshot: DataSnapshot, prices: Mapping
 
 def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
                  fee_config: FeeConfig = FeeConfig(), risk_config: RiskConfig = RiskConfig(),
-                 dividends: tuple[CashDividend, ...] = (), *, budgets: Mapping[str, float] | None = None) -> dict:
+                 dividends: tuple[CashDividend, ...] = (), *, budgets: Mapping[str, float] | None = None,
+                 extra_execution_delay_sessions: int = 0) -> dict:
     """Replay supplied actual-session snapshots without reading future prices.
 
     Future dates are an explicit fixture calendar and determine monthly/weekly
@@ -72,6 +73,8 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
     """
     if len(snapshots) < 2:
         raise ValueError("At least two actual-session snapshots are required")
+    if extra_execution_delay_sessions not in (0, 1):
+        raise ValueError("Only zero or one extra execution delay session is supported")
     days = tuple(snapshot.decision_at.date() for snapshot in snapshots)
     if any(current >= following for current, following in zip(days, days[1:])):
         raise ValueError("Snapshot actual-session dates must be strictly increasing")
@@ -93,6 +96,7 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
     risk_state = RiskState(high_watermark=initial_cash)
     targets: dict[str, StrategyTarget] = {}
     pending: tuple[Order, ...] = ()
+    deferred: tuple[Order, ...] = ()
     order_records: list[dict] = []
     fill_records: list[dict] = []
     decision_records: list[dict] = []
@@ -179,9 +183,22 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
                                     (violation["constraint"] == "equity_cap" or security.industry_exposure.get(violation["industry"], 0) > 0)))
                     if affected:
                         approved[symbol] = min(approved[symbol], actual_weights.get(symbol, 0))
-        pending = () if last else plan_orders(approved, snapshot, account, next_day, session_index)
-        order_records.extend(_order_record(order) for order in pending)
-        requested_exits = {order.symbol: order.quantity for order in pending if order.side.value == "sell"}
+        execution_index = session_index + 1 + extra_execution_delay_sessions
+        execution_day = None if execution_index >= len(days) else days[execution_index]
+        new_orders = (() if execution_day is None else
+                      plan_orders(approved, snapshot, account, execution_day,
+                                  session_index + extra_execution_delay_sessions))
+        if extra_execution_delay_sessions:
+            # Quantities stay fixed at the decision close, but the attempt moves
+            # one session later. The order's execute_on follows that later date
+            # so the execution adapter can still validate the bar's date.
+            pending, deferred = deferred, new_orders
+        else:
+            pending = new_orders
+        order_records.extend(_order_record(order) for order in new_orders)
+        # The reduction check compares today's approved weights against the
+        # orders planned today, even when their execution is deferred.
+        requested_exits = {order.symbol: order.quantity for order in new_orders if order.side.value == "sell"}
         unexecutable_reductions = []
         desired_reductions = 0
         for symbol, weight in actual_weights.items():
@@ -216,7 +233,8 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
             "final_prices": dict(prices),
             "execution_events": account.execution_events, "dividend_events": account.dividend_events,
             "decisions": decision_records, "config": {"initial_cash": initial_cash, "budgets": selected_budgets,
-                                                         "fees": asdict(fee_config), "risk": asdict(risk_config)},
+                                                         "fees": asdict(fee_config), "risk": asdict(risk_config),
+                                                         "extra_execution_delay_sessions": extra_execution_delay_sessions},
             "limitations": ["This is an explicit daily fixture replay, not evidence of investment performance.",
                             "Published fixture dates determine rebalance boundaries; no next-session price or factor determines original order quantity.",
                             "Daily open plus configured slippage approximates execution; opening auctions, queues and intraday liquidity are not reconstructed.",

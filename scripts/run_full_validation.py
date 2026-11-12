@@ -17,6 +17,9 @@ caveats that bound every number:
 * attribution - full-sample and last-window return correlation with the
   hybrid, plus drawdown-overlap ratios, explicitly diagnostic only;
 * slippage sensitivity - 0/5/10/20 basis points through the engine cost model;
+* pressure scenarios - commission multiples, budget and volatility-target
+  neighbourhoods, three chronological market phases, and one extra execution
+  session; all cells reported, none selected as a headline;
 * out-of-sample - a 60/20/20 time split of the same written series, explicitly
   recorded as NOT a sealed independent dataset, with the 15-20% drawdown
   research target verdict;
@@ -34,6 +37,7 @@ import json
 import math
 import sys
 from collections import Counter
+from dataclasses import replace
 from datetime import date, datetime
 from pathlib import Path
 
@@ -53,6 +57,13 @@ ABLATIONS = {
     "no_stock": {"stock": 0.0, "etf_rotation": 0.50, "defensive": 0.50},
 }
 SLIPPAGE_STEPS = (0.0, 5.0, 10.0, 20.0)
+COMMISSION_MULTIPLIERS = (0.5, 1.0, 2.0)
+BUDGET_NEIGHBORHOOD = {
+    "35_40_25": {"stock": 0.35, "etf_rotation": 0.40, "defensive": 0.25},
+    "40_35_25": BUDGETS,
+    "45_30_25": {"stock": 0.45, "etf_rotation": 0.30, "defensive": 0.25},
+}
+VOL_TARGET_NEIGHBORHOOD = (0.10, 0.12, 0.14)
 INITIAL_CASH = 1_000_000.0
 SESSIONS_PER_YEAR = 252
 
@@ -232,12 +243,16 @@ def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
     return tuple(snapshots)
 
 
-def engine_run(snapshots, budgets, slippage_bps):
+def engine_run(snapshots, budgets, slippage_bps, *, fee_config=None, risk_config=None,
+               execution_delay_sessions=0):
     # D5 (2026-11-10): no verified historical industry source. Disable the
     # industry cap explicitly and record it, rather than letting a synthetic
     # single bucket silently bind the whole equity sleeve.
-    return run_backtest(snapshots, initial_cash=INITIAL_CASH, fee_config=FeeConfig(slippage_bps=slippage_bps),
-                        risk_config=RiskConfig(industry_cap_enabled=False), budgets=budgets)
+    fees = fee_config if fee_config is not None else FeeConfig(slippage_bps=slippage_bps)
+    risk = risk_config if risk_config is not None else RiskConfig(industry_cap_enabled=False)
+    return run_backtest(snapshots, initial_cash=INITIAL_CASH, fee_config=fees,
+                        risk_config=risk, budgets=budgets,
+                        extra_execution_delay_sessions=execution_delay_sessions)
 
 
 def summarize(result) -> dict:
@@ -473,6 +488,90 @@ def main(argv=None):
         sensitivity[f"{slippage:g}bps"] = {**summarize(result), **reconcile(result)}
         print("slippage", slippage, "->", sensitivity[f"{slippage:g}bps"]["final_nav"], flush=True)
 
+    # §10.3: report the whole stress grid, never just its best cell.
+    base_fees = FeeConfig()
+    commission = {}
+    for multiplier in COMMISSION_MULTIPLIERS:
+        fees = replace(base_fees, commission_rate=base_fees.commission_rate * multiplier,
+                       slippage_bps=5.0)
+        result = engine_run(snapshots, BUDGETS, 5.0, fee_config=fees)
+        commission[f"{multiplier:g}x"] = {
+            **summarize(result), **reconcile(result),
+            "commission_rate": fees.commission_rate,
+            "minimum_commission": fees.minimum_commission,
+        }
+        print("commission", f"{multiplier:g}x", "->", commission[f"{multiplier:g}x"]["final_nav"], flush=True)
+
+    budget_neighbourhood = {}
+    for label, budgets in BUDGET_NEIGHBORHOOD.items():
+        result = engine_run(snapshots, budgets, 5.0)
+        budget_neighbourhood[label] = {**summarize(result), **reconcile(result), "budgets": budgets}
+        print("budget", label, "->", budget_neighbourhood[label]["final_nav"], flush=True)
+
+    volatility_neighbourhood = {}
+    for target in VOL_TARGET_NEIGHBORHOOD:
+        risk = RiskConfig(industry_cap_enabled=False, target_annual_vol=target)
+        result = engine_run(snapshots, BUDGETS, 5.0, risk_config=risk)
+        volatility_neighbourhood[f"{target:g}"] = {
+            **summarize(result), **reconcile(result), "target_annual_vol": target}
+        print("vol target", target, "->", volatility_neighbourhood[f"{target:g}"]["final_nav"], flush=True)
+
+    # A flat neighbourhood is not robustness evidence: if the volatility cap
+    # never binds in this window (or the run is all cash), the three targets
+    # replay into byte-identical results.
+    vol_comparison_keys = ("total_return", "max_drawdown", "annualized_volatility", "orders", "fills")
+    vol_signatures = {tuple(cell[key] for key in vol_comparison_keys)
+                      for cell in volatility_neighbourhood.values()}
+    vol_assessment = {
+        "status": "indistinguishable_in_this_window" if len(vol_signatures) == 1 else "differentiated",
+        "comparison_keys": list(vol_comparison_keys),
+        "interpretation": "Identical cells mean the volatility cap never changed a decision in this "
+                          "window (or the run held all cash); they are not proof of parameter robustness.",
+    }
+
+    phases = {}
+    if len(days) >= 6:
+        size = len(days) // 3
+        for phase_number in range(3):
+            start = days[phase_number * size]
+            end = days[(phase_number + 1) * size - 1] if phase_number < 2 else days[-1]
+            part = load_series(series_dir, relaxed, start, end)
+            if len(part) < 2:
+                continue
+            result = engine_run(part, BUDGETS, 5.0)
+            label = f"phase_{phase_number + 1}"
+            phases[label] = {"from": start.isoformat(), "to": end.isoformat(),
+                             **summarize(result), **reconcile(result)}
+            print("phase", phase_number + 1, "->", phases[label]["final_nav"], flush=True)
+
+    execution_delay = {}
+    for value in (0, 1):
+        result = engine_run(snapshots, BUDGETS, 5.0, execution_delay_sessions=value)
+        fills = result["fills"]
+        execution_delay[f"extra_delay_{value}"] = {
+            **summarize(result), **reconcile(result),
+            "extra_execution_delay_sessions": value,
+            "first_fill_trade_date": fills[0]["trade_date"] if fills else None,
+            "last_fill_trade_date": fills[-1]["trade_date"] if fills else None,
+            "rejection_reasons": dict(sorted(Counter(
+                event["reason"] for event in result["execution_events"]
+                if event["status"] == "rejected").items())),
+            "note": (
+                "orders keep decision-date quantities but are attempted one session later; "
+                "settled quantities and tradability may have changed by then, so rejections and "
+                "actual limit violations are reported rather than netted out; orders planned in "
+                "the final sessions may never be attempted"
+                if value else
+                "orders are attempted at the next session's open, the engine's plain T+1 replay"),
+        }
+        print("execution delay", value, "->", execution_delay[f"extra_delay_{value}"]["final_nav"], flush=True)
+
+    plain_first = execution_delay["extra_delay_0"]["first_fill_trade_date"]
+    delayed_first = execution_delay["extra_delay_1"]["first_fill_trade_date"]
+    delay_timing_check = (
+        "not_comparable" if not (plain_first and delayed_first) else
+        "shifted_later" if delayed_first > plain_first else "not_shifted")
+
     split = {}
     if len(days) >= 10:
         train_end = days[int(len(days) * 0.6) - 1]
@@ -551,6 +650,15 @@ def main(argv=None):
             "assumes costless cash/leverage and no margin interest (§10.3).",
             "Annualised return, volatility, Sharpe and Calmar use 252 sessions; on a short replay window "
             "annualisation is a stated convention, not an extrapolatable performance claim.",
+            "The whole pressure-scenario grid is reported and none of its cells is selected as a headline; "
+            "one extra execution session keeps decision-date quantities and may leave final-session orders unattempted.",
+            "Identical volatility-target cells mean the cap never bound in this window (or the run was all cash); "
+            "they are not evidence of parameter robustness.",
+            "The one-extra-session replay fixes order quantities at the decision close while prices, tradability "
+            "and settled quantities move; resulting rejected orders and actual security-cap breaches are "
+            "reported by reason and by constraint, not netted out.",
+            "The three market phases are equal-length chronological slices of one short written series with no "
+            "externally verified regime labels; they are diagnostics, not independent market regimes.",
         ],
         "ablations": runs,
         "strategy_gate_diagnostics": gate_diagnostics(hybrid_result) if hybrid_result else {},
@@ -561,6 +669,26 @@ def main(argv=None):
             "post_holiday_limits_applied_in_series": index.get("post_holiday_limits_applied_in_series", 0),
         },
         "slippage_sensitivity": sensitivity,
+        "pressure_scenarios": {
+            "status": "all_reported",
+            "selection": "none; every scenario is reported and none is selected as the headline",
+            "commission_sensitivity": commission,
+            "parameter_neighborhood": {
+                "budgets": budget_neighbourhood,
+                "target_annual_vol": volatility_neighbourhood,
+            },
+            "vol_target_assessment": vol_assessment,
+            "market_phases": {
+                "segments": 3,
+                "detail": phases,
+                "note": "Equal-length chronological slices of the same short written series, with no "
+                        "externally verified regime labels; diagnostics, not independent market regimes.",
+            },
+            "execution_delay": execution_delay,
+            "execution_delay_timing_check": delay_timing_check,
+            "note": "§10.3 asks for commission sensitivity, 5/10/20bp slippage, one extra execution "
+                    "session, parameter neighbourhood and different market phases to be reported together.",
+        },
         "time_split": split,
         "time_split_methodology": {
             "status": "time_slice_of_one_written_series",

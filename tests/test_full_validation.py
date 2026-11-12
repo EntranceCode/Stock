@@ -301,5 +301,54 @@ class FullValidationTests(unittest.TestCase):
                           ("not_evaluable", "not_met", "within_target", "below_target"))
 
 
+    def test_pressure_scenarios_report_every_cell_without_selection(self):
+        for report in (self.gated, self.relaxed):
+            pressure = report["pressure_scenarios"]
+            self.assertEqual(pressure["status"], "all_reported")
+            self.assertIn("none", pressure["selection"])
+            self.assertEqual(set(pressure["commission_sensitivity"]), {"0.5x", "1x", "2x"})
+            neighborhood = pressure["parameter_neighborhood"]
+            self.assertEqual(set(neighborhood["budgets"]),
+                             {"35_40_25", "40_35_25", "45_30_25"})
+            self.assertEqual(set(neighborhood["target_annual_vol"]), {"0.1", "0.12", "0.14"})
+            self.assertEqual(pressure["market_phases"]["segments"], 3)
+            self.assertEqual(len(pressure["market_phases"]["detail"]), 3)
+            self.assertEqual(set(pressure["execution_delay"]), {"extra_delay_0", "extra_delay_1"})
+            assessment = pressure["vol_target_assessment"]
+            self.assertIn(assessment["status"],
+                          ("indistinguishable_in_this_window", "differentiated"))
+            self.assertEqual(len(assessment["comparison_keys"]), 5)
+            self.assertTrue(any("regime labels" in text for text in report["caveats"]))
+            cells = (list(pressure["commission_sensitivity"].values())
+                     + list(neighborhood["budgets"].values())
+                     + list(neighborhood["target_annual_vol"].values())
+                     + list(pressure["market_phases"]["detail"].values())
+                     + list(pressure["execution_delay"].values()))
+            for cell in cells:
+                self.assertIn("final_nav", cell)
+                self.assertIn("cash_difference", cell)
+
+    def test_extra_execution_delay_is_disclosed_and_validated(self):
+        snapshots = full_validation.load_series(self.series, True, SESSIONS[0], SESSIONS[9])
+        delayed = full_validation.engine_run(snapshots, full_validation.BUDGETS, 5.0,
+                                             execution_delay_sessions=1)
+        self.assertEqual(delayed["config"]["extra_execution_delay_sessions"], 1)
+        with self.assertRaises(ValueError):
+            full_validation.engine_run(snapshots, full_validation.BUDGETS, 5.0,
+                                       execution_delay_sessions=2)
+        for report in (self.gated, self.relaxed):
+            pressure = report["pressure_scenarios"]
+            cells = pressure["execution_delay"]
+            self.assertEqual(cells["extra_delay_0"]["extra_execution_delay_sessions"], 0)
+            self.assertEqual(cells["extra_delay_1"]["extra_execution_delay_sessions"], 1)
+            self.assertIn(pressure["execution_delay_timing_check"],
+                          ("not_comparable", "shifted_later", "not_shifted"))
+            for cell in cells.values():
+                self.assertIn("first_fill_trade_date", cell)
+                self.assertIn("last_fill_trade_date", cell)
+                self.assertIsInstance(cell["rejection_reasons"], dict)
+                self.assertIn("actual_limit_violations_by_constraint", cell)
+
+
 if __name__ == "__main__":
     unittest.main()
