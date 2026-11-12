@@ -242,5 +242,64 @@ class FullValidationTests(unittest.TestCase):
         self.assertTrue(all(bar.volume == 100_000 for bar in bars))
 
 
+    def test_section_10_3_metric_set_is_complete_per_run(self):
+        required = ("annualized_return_net_of_fees", "calmar_zero_rf", "turnover",
+                    "drawdown_recovery", "concentration", "fee_ratio",
+                    "unexecutable_ratio", "max_drawdown", "annualized_volatility",
+                    "sharpe_zero_rf")
+        for report in (self.gated, self.relaxed):
+            for name, run in report["ablations"].items():
+                for key in required:
+                    self.assertIn(key, run, (name, key))
+                self.assertEqual(run["turnover"]["status"], "reported")
+                self.assertIn("basis", run["turnover"])
+                self.assertIn("basis", run["concentration"])
+                self.assertGreaterEqual(run["concentration"]["hhi"], 0.0)
+                self.assertLessEqual(run["concentration"]["hhi"], 1.0)
+
+    def test_annualised_helpers_declare_the_252_session_convention(self):
+        doubled = [1.0 + index / 252 for index in range(253)]
+        self.assertAlmostEqual(full_validation.annualized_return_net(doubled), 1.0, places=6)
+        self.assertIsNone(full_validation.calmar_zero_rf([1.0] * 10))
+
+    def test_drawdown_recovery_reports_peak_trough_and_unresolved_paths(self):
+        recovered = full_validation.drawdown_recovery([100.0, 110.0, 88.0, 99.0, 110.0, 115.0])
+        self.assertEqual(recovered["status"], "recovered")
+        self.assertEqual((recovered["peak_session_index"], recovered["trough_session_index"]), (1, 2))
+        self.assertEqual(recovered["sessions"], 2)
+        self.assertAlmostEqual(recovered["max_drawdown"], 0.2, places=6)
+        unresolved = full_validation.drawdown_recovery([100.0, 110.0, 88.0, 95.0])
+        self.assertEqual(unresolved["status"], "not_recovered_within_window")
+        self.assertIsNone(unresolved["sessions"])
+        self.assertEqual(full_validation.drawdown_recovery([100.0] * 5)["status"], "no_drawdown")
+
+    def test_correlation_and_drawdown_flags_are_deterministic(self):
+        self.assertAlmostEqual(full_validation.correlation([1.0, 2.0, 3.0], [2.0, 4.0, 6.0]),
+                               1.0, places=9)
+        self.assertIsNone(full_validation.correlation([1.0, 1.0], [1.0, 2.0]))
+        self.assertEqual(full_validation.drawdown_flags([100.0, 110.0, 99.0, 115.0]),
+                         [False, False, True, False])
+
+    def test_module_attribution_and_split_methodology_are_declared(self):
+        for report in (self.gated, self.relaxed):
+            attribution = report["module_attribution"]
+            self.assertEqual(attribution["status"], "diagnostic_only")
+            self.assertEqual(set(attribution["per_module"]),
+                             {"stock_only", "etf_only", "defensive_only", "no_stock"})
+            for name, detail in attribution["per_module"].items():
+                self.assertIn("full_sample_correlation_with_hybrid", detail, name)
+                self.assertIn("last_window_correlation_with_hybrid", detail, name)
+                self.assertGreaterEqual(detail["drawdown_overlap_ratio"], 0.0, name)
+                self.assertLessEqual(detail["drawdown_overlap_ratio"], 1.0, name)
+            methodology = report["time_split_methodology"]
+            self.assertFalse(methodology["sealed_oos_is_independent_dataset"])
+            self.assertFalse(methodology["parameter_selection_window_used"])
+            self.assertFalse(methodology["carry_in_holdings_at_split"])
+            target = methodology["drawdown_research_target"]
+            self.assertEqual((target["lower"], target["upper"]), (0.15, 0.20))
+            self.assertIn(target["status"],
+                          ("not_evaluable", "not_met", "within_target", "below_target"))
+
+
 if __name__ == "__main__":
     unittest.main()

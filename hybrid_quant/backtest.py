@@ -210,6 +210,10 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
                                "nav": nav, "holdings": account.holdings(), "stale_symbols": sorted(stale),
                                "drawdown": drawdown, "actual_limit_violations": violations})
     return {"equity": equity_records, "orders": order_records, "fills": fill_records,
+            # The engine's own final valuation prices (last fill or last known
+            # close) let the acceptance report compute position weights without
+            # guessing prices from adjusted closes or from a different snapshot.
+            "final_prices": dict(prices),
             "execution_events": account.execution_events, "dividend_events": account.dividend_events,
             "decisions": decision_records, "config": {"initial_cash": initial_cash, "budgets": selected_budgets,
                                                          "fees": asdict(fee_config), "risk": asdict(risk_config)},

@@ -9,13 +9,19 @@ caveats that bound every number:
 * risk-matched static - that same buy-and-hold path scaled by one exposure
   factor until its realised volatility equals the hybrid's (§10.2 #4), so a
   return difference cannot be explained by simply holding less equity;
-* section 10.3 metrics - annualised volatility, Sharpe under an explicitly
-  declared zero risk-free rate, and the fee ratio, per run;
+* section 10.3 metrics - net-of-fees annualised return, max drawdown,
+  annualised volatility, Sharpe and Calmar under a declared zero risk-free
+  rate, gross/one-way turnover, fee ratio, drawdown recovery sessions,
+  position concentration (HHI, top1/top3), and the unexecutable ratio;
 * ablations - each budget sleeve alone and without the stock sleeve;
+* attribution - full-sample and last-window return correlation with the
+  hybrid, plus drawdown-overlap ratios, explicitly diagnostic only;
 * slippage sensitivity - 0/5/10/20 basis points through the engine cost model;
-* out-of-sample - 60/20/20 time split with the last fifth reported sealed;
+* out-of-sample - a 60/20/20 time split of the same written series, explicitly
+  recorded as NOT a sealed independent dataset, with the 15-20% drawdown
+  research target verdict;
 * red lines - negative cash, ledger reconstruction, unexecutable-reduction
-  ratio, and actual limit violations, per run.
+  ratio, and actual limit violations by constraint, per run.
 
 ``--relax-gates`` relaxes the three verification gates for a mechanics check and
 is recorded in every output row; without it the engine holds cash by design and
@@ -82,6 +88,99 @@ def max_drawdown_of(navs: list[float]) -> float:
         peak = max(peak, nav)
         worst = max(worst, 1 - nav / peak)
     return worst
+
+
+def annualized_return_net(navs: list[float]) -> float:
+    """§10.3 annualised NAV return; the NAV path already carries all costs."""
+    if len(navs) < 2 or navs[0] <= 0 or navs[-1] <= 0:
+        return 0.0
+    return (navs[-1] / navs[0]) ** (SESSIONS_PER_YEAR / (len(navs) - 1)) - 1
+
+
+def calmar_zero_rf(navs: list[float]) -> float | None:
+    """§10.3 Calmar under zero risk-free rate; undefined without a drawdown."""
+    drawdown = max_drawdown_of(navs)
+    return annualized_return_net(navs) / drawdown if drawdown > 0 else None
+
+
+def turnover_metrics(result, navs: list[float]) -> dict:
+    """§10.3 turnover, with both numerator and denominator stated."""
+    buys = sum(abs(fill["notional"]) for fill in result["fills"] if fill["side"] == "buy")
+    sells = sum(abs(fill["notional"]) for fill in result["fills"] if fill["side"] == "sell")
+    mean_nav = sum(navs) / len(navs)
+    if mean_nav <= 0:
+        return {"status": "not_comparable", "reason": "non-positive mean NAV"}
+    return {"status": "reported", "buy_notional": round(buys, 2),
+            "sell_notional": round(sells, 2),
+            "gross_turnover": round((buys + sells) / mean_nav, 6),
+            "one_way_turnover": round(min(buys, sells) / mean_nav, 6),
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"}
+
+
+def drawdown_recovery(navs: list[float]) -> dict:
+    """§10.3 sessions needed to regain the peak preceding the worst drawdown."""
+    if len(navs) < 2:
+        return {"status": "insufficient_history", "sessions": None}
+    peak, peak_i, worst = navs[0], 0, 0.0
+    worst_peak_i, trough_i = 0, 0
+    for index, nav in enumerate(navs):
+        if nav > peak:
+            peak, peak_i = nav, index
+        depth = 1 - nav / peak
+        if depth > worst:
+            worst, worst_peak_i, trough_i = depth, peak_i, index
+    if worst <= 0:
+        return {"status": "no_drawdown", "sessions": 0, "max_drawdown": 0.0}
+    target = navs[worst_peak_i]
+    recovered = next((index for index in range(trough_i + 1, len(navs))
+                      if navs[index] >= target - 1e-9), None)
+    base = {"max_drawdown": round(worst, 6), "peak_session_index": worst_peak_i,
+            "trough_session_index": trough_i}
+    if recovered is None:
+        return {**base, "status": "not_recovered_within_window", "sessions": None,
+                "unrecovered_sessions": len(navs) - 1 - trough_i}
+    return {**base, "status": "recovered", "sessions": recovered - trough_i,
+            "unrecovered_sessions": 0}
+
+
+def concentration_metrics(result, navs: list[float]) -> dict:
+    """§10.3 position concentration from the engine's own final valuation prices."""
+    prices = result.get("final_prices", {})
+    holdings = result["equity"][-1]["holdings"]
+    weights = []
+    for symbol, quantity in holdings.items():
+        price = prices.get(symbol)
+        if price is not None and navs[-1] > 0:
+            weights.append(max(0.0, quantity * price / navs[-1]))
+    weights.sort(reverse=True)
+    return {"basis": "engine final-session valuation prices over final NAV",
+            "position_count": len(holdings), "valued_positions": len(weights),
+            "unvalued_positions": len(holdings) - len(weights),
+            "gross_exposure": round(sum(weights), 6),
+            "top1_weight": round(weights[0], 6) if weights else 0.0,
+            "top3_weight": round(sum(weights[:3]), 6),
+            "hhi": round(sum(weight * weight for weight in weights), 6)}
+
+
+def correlation(left: list[float], right: list[float]) -> float | None:
+    if len(left) != len(right) or len(left) < 2:
+        return None
+    mean_left, mean_right = sum(left) / len(left), sum(right) / len(right)
+    var_left = sum((item - mean_left) ** 2 for item in left)
+    var_right = sum((item - mean_right) ** 2 for item in right)
+    if var_left <= 0 or var_right <= 0:
+        return None
+    covariance = sum((a - mean_left) * (b - mean_right) for a, b in zip(left, right))
+    return covariance / math.sqrt(var_left * var_right)
+
+
+def drawdown_flags(navs: list[float]) -> list[bool]:
+    peak = navs[0]
+    flags = []
+    for nav in navs:
+        peak = max(peak, nav)
+        flags.append(nav < peak - 1e-9)
+    return flags
 
 
 def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
@@ -153,6 +252,7 @@ def summarize(result) -> dict:
     violation_counts = Counter(
         violation["constraint"] for decision in result["decisions"]
         for violation in decision["actual_limit_violations"])
+    calmar = calmar_zero_rf(navs)
     return {
         "sessions": len(equity),
         "orders": len(result["orders"]),
@@ -161,7 +261,12 @@ def summarize(result) -> dict:
         "total_return": round(navs[-1] / navs[0] - 1, 6),
         "max_drawdown": round(max_drawdown_of(navs), 6),
         "annualized_volatility": round(annualized_volatility(navs), 6),
+        "annualized_return_net_of_fees": round(annualized_return_net(navs), 6),
         "sharpe_zero_rf": round(sharpe_zero_rf(navs), 6),
+        "calmar_zero_rf": round(calmar, 6) if calmar is not None else None,
+        "turnover": turnover_metrics(result, navs),
+        "drawdown_recovery": drawdown_recovery(navs),
+        "concentration": concentration_metrics(result, navs),
         "fees_paid": round(fees, 2),
         "fee_ratio": round(fees / INITIAL_CASH, 6),
         "distinct_symbols_bought": len({fill["symbol"] for fill in result["fills"] if fill["side"] == "buy"}),
@@ -268,6 +373,7 @@ def benchmark(snapshots, budgets) -> dict:
             "total_return": round(navs[-1] / navs[0] - 1, 6),
             "max_drawdown": round(max_drawdown_of(navs), 6),
             "annualized_volatility": round(annualized_volatility(navs), 6),
+            "annualized_return_entry_costs_only": round(annualized_return_net(navs), 6),
             "sharpe_zero_rf": round(sharpe_zero_rf(navs), 6),
             "symbols_held": symbols_held,
             "note": "equal-weight buy-and-hold of the same candidate universe per sleeve; entry costs once"}
@@ -349,10 +455,15 @@ def main(argv=None):
     runs = {}
     hybrid_navs = [INITIAL_CASH]
     hybrid_result = None
+    returns_by_run: dict[str, list[float]] = {}
+    drawdown_by_run: dict[str, list[bool]] = {}
     for name, budgets in ABLATIONS.items():
         result = engine_run(snapshots, budgets, 5.0)
+        navs = [item["nav"] for item in result["equity"]]
+        returns_by_run[name] = daily_returns(navs)
+        drawdown_by_run[name] = drawdown_flags(navs)
         if name == "hybrid_full":
-            hybrid_navs = [item["nav"] for item in result["equity"]]
+            hybrid_navs = navs
             hybrid_result = result
         runs[name] = {**summarize(result), **reconcile(result), "budgets": budgets}
         print("ablation", name, "->", runs[name]["final_nav"], flush=True)
@@ -376,6 +487,43 @@ def main(argv=None):
             result = engine_run(part, BUDGETS, 5.0)
             split[name] = {**summarize(result), **reconcile(result), "budgets": BUDGETS}
             print("split", name, "->", split[name]["final_nav"], flush=True)
+
+    # §10.2 attribution: correlation and drawdown overlap are diagnostics on
+    # independent runs, never a substitute for the shared-account result.
+    window = min(10, len(days) - 1)
+    hybrid_returns = returns_by_run.get("hybrid_full", [])
+    hybrid_flags = drawdown_by_run.get("hybrid_full", [])
+    per_module = {}
+    for name in ABLATIONS:
+        if name == "hybrid_full":
+            continue
+        module_returns = returns_by_run[name]
+        full_corr = correlation(module_returns, hybrid_returns)
+        rolling_corr = (correlation(module_returns[-window:], hybrid_returns[-window:])
+                        if window >= 2 else None)
+        compared = min(len(drawdown_by_run[name]), len(hybrid_flags))
+        overlap = (sum(1 for index in range(compared)
+                       if drawdown_by_run[name][index] and hybrid_flags[index]) / compared
+                   if compared else 0.0)
+        per_module[name] = {
+            "full_sample_correlation_with_hybrid": round(full_corr, 6) if full_corr is not None else None,
+            "rolling_window_sessions": window,
+            "last_window_correlation_with_hybrid": round(rolling_corr, 6) if rolling_corr is not None else None,
+            "drawdown_overlap_ratio": round(overlap, 6),
+        }
+
+    # §10.3: the split is a time slice of one written series, not a genuinely
+    # sealed independent dataset. Record the 15-20% drawdown target verdict
+    # without claiming the window is long enough to substantiate it.
+    oos_drawdown = split.get("sealed_oos_20", {}).get("max_drawdown")
+    if oos_drawdown is None:
+        target_status = "not_evaluable"
+    elif oos_drawdown > 0.20:
+        target_status = "not_met"
+    elif oos_drawdown >= 0.15:
+        target_status = "within_target"
+    else:
+        target_status = "below_target"
 
     report = {
         "generated_at": datetime.now().isoformat(),
@@ -401,6 +549,8 @@ def main(argv=None):
             "The benchmark shares the universe and budgets but not the strategy logic.",
             "Volatility and Sharpe declare a zero risk-free rate; the risk-matched static portfolio "
             "assumes costless cash/leverage and no margin interest (§10.3).",
+            "Annualised return, volatility, Sharpe and Calmar use 252 sessions; on a short replay window "
+            "annualisation is a stated convention, not an extrapolatable performance claim.",
         ],
         "ablations": runs,
         "strategy_gate_diagnostics": gate_diagnostics(hybrid_result) if hybrid_result else {},
@@ -412,6 +562,28 @@ def main(argv=None):
         },
         "slippage_sensitivity": sensitivity,
         "time_split": split,
+        "time_split_methodology": {
+            "status": "time_slice_of_one_written_series",
+            "sealed_oos_is_independent_dataset": False,
+            "parameter_selection_window_used": False,
+            "carry_in_holdings_at_split": False,
+            "note": "Each segment replays a slice of the same written series from a fresh initial cash balance; "
+                    "it is a diagnostic, not a sealed independent dataset, and no parameter was selected on the "
+                    "development slice. The split boundary carries no holdings into the test segment.",
+            "drawdown_research_target": {
+                "lower": 0.15, "upper": 0.20,
+                "observed_sealed_oos_max_drawdown": oos_drawdown,
+                "status": target_status,
+                "note": "A short replay cannot substantiate a 15-20% drawdown target; the verdict is recorded, not claimed.",
+            },
+        },
+        "module_attribution": {
+            "status": "diagnostic_only",
+            "method": "daily NAV returns of each independent run against the shared-risk hybrid run",
+            "per_module": per_module,
+            "note": "Independent-run returns must not be weighted and summed into a shared-account result; "
+                    "per-strategy virtual-account contribution attribution is not implemented.",
+        },
         "benchmark": benchmark(snapshots, BUDGETS),
         "risk_matched_static": risk_matched_static(snapshots, BUDGETS, hybrid_navs),
     }
