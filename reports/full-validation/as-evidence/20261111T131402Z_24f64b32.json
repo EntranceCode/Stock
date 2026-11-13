@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-11-12T21:21:37.878160",
+  "generated_at": "2026-11-13T18:48:17.559296",
   "series": {
     "id": "20261111T131402Z_24f64b32",
     "path": "D:\\vscode\\Stock\\data\\external\\snapshot_series\\20261111T131402Z_24f64b32",
     "sessions": 22,
     "symbols": 19,
+    "declared_symbols": 19,
     "first_session": "2024-01-02",
     "last_session": "2024-01-31",
     "self_check": {
@@ -12,6 +13,16 @@
       "payload_hashes_verified": 22,
       "engine_compatible": true
     }
+  },
+  "universe_scope": {
+    "mode": "all_declared_symbols",
+    "selection": "all symbols declared by the written series",
+    "declared_symbols": 19,
+    "loaded_symbols": 19,
+    "is_symbol_subset": false,
+    "is_full_registered_universe": false,
+    "selected_symbols": [],
+    "note": "The written series is itself a candidate subset of the registered datasets; a symbol subset replay is not a full-universe result."
   },
   "gates": "as_evidence_leaves_them",
   "industry_neutralization": {
@@ -29,7 +40,8 @@
     "The whole pressure-scenario grid is reported and none of its cells is selected as a headline; one extra execution session keeps decision-date quantities and may leave final-session orders unattempted.",
     "Identical volatility-target cells mean the cap never bound in this window (or the run was all cash); they are not evidence of parameter robustness.",
     "The one-extra-session replay fixes order quantities at the decision close while prices, tradability and settled quantities move; resulting rejected orders and actual security-cap breaches are reported by reason and by constraint, not netted out.",
-    "The three market phases are equal-length chronological slices of one short written series with no externally verified regime labels; they are diagnostics, not independent market regimes."
+    "The three market phases are equal-length chronological slices of one short written series with no externally verified regime labels; they are diagnostics, not independent market regimes.",
+    "The written series declares only a candidate subset of the registered datasets; even a replay of every symbol it declares is not a full registered-universe result."
   ],
   "ablations": {
     "hybrid_full": {

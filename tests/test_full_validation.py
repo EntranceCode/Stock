@@ -9,6 +9,7 @@ reconcile.
 from datetime import date, datetime, time, timedelta, timezone
 import json
 from pathlib import Path
+import shutil
 import sys
 import tempfile
 import unittest
@@ -348,6 +349,85 @@ class FullValidationTests(unittest.TestCase):
                 self.assertIn("last_fill_trade_date", cell)
                 self.assertIsInstance(cell["rejection_reasons"], dict)
                 self.assertIn("actual_limit_violations_by_constraint", cell)
+
+    def test_series_scope_never_invents_symbols(self):
+        for report in (self.gated, self.relaxed):
+            self.assertTrue(any("candidate subset" in text for text in report["caveats"]))
+            self.assertFalse(report["universe_scope"]["is_full_registered_universe"])
+        index = json.loads((self.series / "series.json").read_text(encoding="utf-8"))
+        scope = full_validation.series_scope(index, ("600000", "600004"))
+        self.assertEqual(scope["mode"], "symbol_subset")
+        self.assertEqual(scope["loaded_symbols"], 2)
+        self.assertEqual(scope["selected_symbols"], ["600000", "600004"])
+        self.assertFalse(scope["is_full_registered_universe"])
+        limit = full_validation.series_scope(index, symbol_limit=2)
+        self.assertEqual(limit["selection"], "first 2 declared symbols in sorted order")
+        self.assertEqual(limit["selected_symbols"], ["600000", "600004"])
+        whole = full_validation.series_scope(index)
+        self.assertEqual(whole["mode"], "all_declared_symbols")
+        self.assertEqual(whole["loaded_symbols"], whole["declared_symbols"])
+        with self.assertRaises(ValueError):
+            full_validation.series_scope(index, ("999999",))
+        with self.assertRaises(ValueError):
+            full_validation.series_scope(index, ("600000",), 1)
+        with self.assertRaises(ValueError):
+            full_validation.series_scope(index, symbol_limit=0)
+
+    def test_symbol_subset_loads_only_declared_symbols_and_is_value_identical(self):
+        full = full_validation.load_series(self.series, True)
+        subset = full_validation.load_series(self.series, True, symbols=("600000",))
+        self.assertEqual(len(subset), len(full))
+        for whole, part in zip(full, subset):
+            for mapping in (part.securities, part.histories, part.stock_factors,
+                            part.listing_age_sessions):
+                self.assertEqual(set(mapping), {"600000"})
+            self.assertEqual(part.securities["600000"], whole.securities["600000"])
+            self.assertEqual(part.histories["600000"], whole.histories["600000"])
+            self.assertEqual(part.stock_factors["600000"], whole.stock_factors["600000"])
+        # The trailing window repeats across sessions; immutable parsed values
+        # are shared instead of allocating one object per repeated bar.
+        self.assertIs(subset[0].histories["600000"][0].trade_date,
+                      subset[1].histories["600000"][0].trade_date)
+        self.assertIs(subset[0].histories["600000"][0].available_at,
+                      subset[1].histories["600000"][0].available_at)
+
+    def test_incompatible_bundle_schema_is_rejected_without_inventing_fields(self):
+        root = Path(tempfile.mkdtemp(dir=PROJECT / ".test-tmp"))
+        self.addCleanup(remove_tree, root)
+        index = json.loads((self.series / "series.json").read_text(encoding="utf-8"))
+        chosen = index["sessions"][:2]
+        for entry in chosen:
+            source = (self.series / entry["manifest"]).parent
+            target = root / Path(entry["manifest"]).parent
+            target.mkdir(parents=True, exist_ok=True)
+            shutil.copy(source / "manifest.json", target / "manifest.json")
+            payload = json.loads((source / "payload.json").read_text(encoding="utf-8"))
+            payload["securities"][0].pop("exchange")
+            (target / "payload.json").write_text(json.dumps(payload), encoding="utf-8")
+        (root / "series.json").write_text(json.dumps({
+            "series_id": "old-schema", "sessions": chosen,
+            "symbols": index["symbols"], "self_check": index["self_check"]}), encoding="utf-8")
+        with self.assertRaises(ValueError) as failure:
+            full_validation.load_series(root, True)
+        self.assertIn("incompatible bundle schema", str(failure.exception))
+        self.assertIn("exchange", str(failure.exception))
+        self.assertIn("never invented", str(failure.exception))
+
+    def test_subset_report_declares_scope_and_disclaims_full_universe(self):
+        output = self.root / "subset"
+        code = full_validation.main(["--series", str(self.series), "--out", str(output),
+                                     "--symbol-limit", "2"])
+        self.assertEqual(code, 0)
+        report = json.loads((output / "test-series.json").read_text(encoding="utf-8"))
+        scope = report["universe_scope"]
+        self.assertEqual(scope["mode"], "symbol_subset")
+        self.assertEqual(scope["loaded_symbols"], 2)
+        self.assertEqual(scope["declared_symbols"], 3)
+        self.assertEqual(report["series"]["symbols"], 2)
+        self.assertEqual(report["series"]["declared_symbols"], 3)
+        self.assertTrue(any("symbol subset" in text for text in report["caveats"]))
+        self.assertEqual(set(report["pressure_scenarios"]["commission_sensitivity"]),
+                         {"0.5x", "1x", "2x"})
 
 
 if __name__ == "__main__":

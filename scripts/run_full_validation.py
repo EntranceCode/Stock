@@ -20,6 +20,10 @@ caveats that bound every number:
 * pressure scenarios - commission multiples, budget and volatility-target
   neighbourhoods, three chronological market phases, and one extra execution
   session; all cells reported, none selected as a headline;
+* universe scope - ``--symbols`` / ``--symbol-limit`` replay only symbols the
+  written series declares; the subset is recorded and disclaimed as NOT a
+  full-universe result, and older bundles missing contract fields are refused
+  with an explicit reason rather than padded with invented values;
 * out-of-sample - a 60/20/20 time split of the same written series, explicitly
   recorded as NOT a sealed independent dataset, with the 15-20% drawdown
   research target verdict;
@@ -194,13 +198,82 @@ def drawdown_flags(navs: list[float]) -> list[bool]:
     return flags
 
 
+REQUIRED_SECURITY_FIELDS = (
+    "symbol", "exchange", "asset_type", "listed_on", "buy_lot_size",
+    "settlement_sessions", "industry_exposure", "tracking_index",
+    "historical_metadata_verified", "lookthrough_verified",
+    "eligible_for_new_positions",
+)
+
+
+def series_scope(index: dict, symbols=None, symbol_limit: int | None = None) -> dict:
+    """Resolve the replay universe from symbols the written series declares.
+
+    A subset is never silently padded from the registry: unknown codes are
+    rejected, and the report has to state that a subset is not full-universe.
+    """
+    declared = tuple(sorted(index["symbols"]["included"]))
+    if symbols is not None and symbol_limit is not None:
+        raise ValueError("Use either --symbols or --symbol-limit, not both")
+    subset = symbols is not None or symbol_limit is not None
+    if symbols is not None:
+        requested = tuple(sorted(set(symbols)))
+        unknown = [item for item in requested if item not in declared]
+        if unknown:
+            raise ValueError(f"Symbols not declared by the series: {unknown}")
+        selected, selection = requested, "explicit --symbols list"
+    elif symbol_limit is not None:
+        if symbol_limit < 1:
+            raise ValueError("--symbol-limit must be at least 1")
+        selected = declared[:symbol_limit]
+        selection = f"first {symbol_limit} declared symbols in sorted order"
+    else:
+        selected, selection = declared, "all symbols declared by the written series"
+    return {
+        "mode": "symbol_subset" if subset else "all_declared_symbols",
+        "selection": selection,
+        "declared_symbols": len(declared),
+        "loaded_symbols": len(selected),
+        "is_symbol_subset": subset,
+        "is_full_registered_universe": False,
+        "selected_symbols": list(selected) if subset else [],
+        "note": "The written series is itself a candidate subset of the registered datasets; "
+                "a symbol subset replay is not a full-universe result.",
+    }
+
+
 def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
-                end: date | None = None) -> tuple[DataSnapshot, ...]:
-    """Rebuild engine snapshots from a written series, optionally gated open."""
+                end: date | None = None, *, symbols=None,
+                symbol_limit: int | None = None) -> tuple[DataSnapshot, ...]:
+    """Rebuild engine snapshots from a written series, optionally gated open.
+
+    ``symbols`` / ``symbol_limit`` keep only a declared subset so a large
+    series can be replayed without materialising every symbol. Bundles from an
+    older schema are rejected with an explicit reason; no field is invented to
+    make them load. Parsed dates are shared across sessions because every
+    bundle repeats its trailing window and the values are immutable.
+    """
     index = json.loads((series_dir / "series.json").read_text(encoding="utf-8"))
+    scope = series_scope(index, symbols, symbol_limit)
+    wanted = frozenset(scope["selected_symbols"]) if scope["is_symbol_subset"] else None
+    dates: dict[str, date] = {}
+    instants: dict[str, datetime] = {}
+
+    def as_date(text: str) -> date:
+        value = dates.get(text)
+        if value is None:
+            value = dates[text] = date.fromisoformat(text)
+        return value
+
+    def as_instant(text: str) -> datetime:
+        value = instants.get(text)
+        if value is None:
+            value = instants[text] = datetime.fromisoformat(text)
+        return value
+
     snapshots = []
     for entry in index["sessions"]:
-        day = date.fromisoformat(entry["trade_date"])
+        day = as_date(entry["trade_date"])
         if start is not None and day < start:
             continue
         if end is not None and day > end:
@@ -208,12 +281,18 @@ def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
         payload = json.loads((series_dir / entry["manifest"]).parent.joinpath("payload.json").read_text(encoding="utf-8"))
         securities = {}
         for record in payload["securities"]:
+            if wanted is not None and record["symbol"] not in wanted:
+                continue
+            missing = [key for key in REQUIRED_SECURITY_FIELDS if key not in record]
+            if missing:
+                raise ValueError(
+                    f"Series {index['series_id']} session {day.isoformat()}: incompatible bundle "
+                    f"schema, missing {missing}; rebuild with the current builder (fields are "
+                    f"never invented to make an old series load)")
             securities[record["symbol"]] = Security(
                 symbol=record["symbol"], asset_type=AssetType(record["asset_type"]),
-                listed_on=date.fromisoformat(record["listed_on"]),
-                exchange=record["exchange"],
-                delist_date=(date.fromisoformat(record["delist_date"])
-                             if record.get("delist_date") else None),
+                listed_on=as_date(record["listed_on"]), exchange=record["exchange"],
+                delist_date=(as_date(record["delist_date"]) if record.get("delist_date") else None),
                 buy_lot_size=record["buy_lot_size"], settlement_sessions=record["settlement_sessions"],
                 industry_exposure={"unclassified": 1.0} if relaxed else dict(record["industry_exposure"]),
                 tracking_index=record["tracking_index"],
@@ -222,24 +301,31 @@ def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
                 eligible_for_new_positions=True if relaxed else record["eligible_for_new_positions"])
         histories = {symbol: [] for symbol in securities}
         for record in payload["bars"]:
+            if wanted is not None and record["symbol"] not in wanted:
+                continue
             histories[record["symbol"]].append(DailyBar(
-                symbol=record["symbol"], trade_date=date.fromisoformat(record["trade_date"]),
+                symbol=record["symbol"], trade_date=as_date(record["trade_date"]),
                 open=record["open"], high=record["high"], low=record["low"], close=record["close"],
-                turnover=record["turnover"], available_at=datetime.fromisoformat(record["available_at"]),
+                turnover=record["turnover"], available_at=as_instant(record["available_at"]),
                 adjusted_close=record["adjusted_close"], volume=record.get("volume"),
                 tradable=record["tradable"],
                 buyable=record["buyable"], sellable=record["sellable"]))
         factors = {symbol: [] for symbol in securities}
         for record in payload["factors"]:
+            if wanted is not None and record["symbol"] not in wanted:
+                continue
             factors[record["symbol"]].append(StockFactorObservation(
                 symbol=record["symbol"], quality=record["quality"], value=record["value"],
-                available_at=datetime.fromisoformat(record["available_at"]),
+                available_at=as_instant(record["available_at"]),
                 original_version_verified=True if relaxed else record["original_version_verified"]))
+        ages = payload["listing_age_sessions"]
+        if wanted is not None:
+            ages = {key: value for key, value in ages.items() if key in wanted}
         snapshots.append(DataSnapshot(
-            datetime.fromisoformat(payload["decision_at"]), securities,
+            as_instant(payload["decision_at"]), securities,
             {symbol: tuple(items) for symbol, items in histories.items()},
             {symbol: tuple(items) for symbol, items in factors.items()},
-            payload["listing_age_sessions"]))
+            ages))
     return tuple(snapshots)
 
 
@@ -456,17 +542,28 @@ def main(argv=None):
     parser.add_argument("--out", type=Path, default=PROJECT / "reports/full-validation", help="报告输出目录")
     parser.add_argument("--relax-gates", action="store_true",
                         help="放开三门做机制检查（记录在案；不加则引擎按证据原状全现金）")
+    parser.add_argument("--symbols", default=None,
+                        help="逗号分隔的证券代码，只回放该序列声明的这些符号（子集，报告登记）")
+    parser.add_argument("--symbol-limit", type=int, default=None,
+                        help="按代码排序只回放该序列声明的前 N 只（子集，报告登记）")
     args = parser.parse_args(argv)
 
     series_dir = args.series.resolve()
     index = json.loads((series_dir / "series.json").read_text(encoding="utf-8"))
     days = [date.fromisoformat(item["trade_date"]) for item in index["sessions"]]
     relaxed = args.relax_gates
+    scope_symbols = (tuple(sorted({item.strip() for item in args.symbols.split(",") if item.strip()}))
+                     if args.symbols else None)
+    scope = series_scope(index, scope_symbols, args.symbol_limit)
     print("series:", index["series_id"], "| sessions:", len(days), "| symbols:",
-          len(index["symbols"]["included"]), "| gates:", "relaxed" if relaxed else "as evidence leaves them",
-          flush=True)
+          scope["loaded_symbols"], "/", scope["declared_symbols"], "| scope:", scope["mode"],
+          "| gates:", "relaxed" if relaxed else "as evidence leaves them", flush=True)
 
-    snapshots = load_series(series_dir, relaxed)
+    def scoped_load(start=None, end=None):
+        return load_series(series_dir, relaxed, start, end, symbols=scope_symbols,
+                           symbol_limit=args.symbol_limit)
+
+    snapshots = scoped_load()
     runs = {}
     hybrid_navs = [INITIAL_CASH]
     hybrid_result = None
@@ -535,7 +632,7 @@ def main(argv=None):
         for phase_number in range(3):
             start = days[phase_number * size]
             end = days[(phase_number + 1) * size - 1] if phase_number < 2 else days[-1]
-            part = load_series(series_dir, relaxed, start, end)
+            part = scoped_load(start, end)
             if len(part) < 2:
                 continue
             result = engine_run(part, BUDGETS, 5.0)
@@ -579,7 +676,7 @@ def main(argv=None):
         for name, (start, end) in {"full": (None, None),
                                    "train_60": (None, train_end),
                                    "sealed_oos_20": (oos_start, None)}.items():
-            part = load_series(series_dir, relaxed, start, end)
+            part = scoped_load(start, end)
             if len(part) < 2:
                 split[name] = {"sessions": len(part), "note": "too few sessions to replay"}
                 continue
@@ -627,9 +724,11 @@ def main(argv=None):
     report = {
         "generated_at": datetime.now().isoformat(),
         "series": {"id": index["series_id"], "path": str(series_dir),
-                   "sessions": len(days), "symbols": len(index["symbols"]["included"]),
+                   "sessions": len(days), "symbols": scope["loaded_symbols"],
+                   "declared_symbols": scope["declared_symbols"],
                    "first_session": days[0].isoformat(), "last_session": days[-1].isoformat(),
                    "self_check": index["self_check"]},
+        "universe_scope": scope,
         "gates": "relaxed_for_mechanics_check" if relaxed else "as_evidence_leaves_them",
         "industry_neutralization": {
             "status": "not_performed",
@@ -659,6 +758,8 @@ def main(argv=None):
             "reported by reason and by constraint, not netted out.",
             "The three market phases are equal-length chronological slices of one short written series with no "
             "externally verified regime labels; they are diagnostics, not independent market regimes.",
+            "The written series declares only a candidate subset of the registered datasets; even a replay "
+            "of every symbol it declares is not a full registered-universe result.",
         ],
         "ablations": runs,
         "strategy_gate_diagnostics": gate_diagnostics(hybrid_result) if hybrid_result else {},
@@ -715,6 +816,11 @@ def main(argv=None):
         "benchmark": benchmark(snapshots, BUDGETS),
         "risk_matched_static": risk_matched_static(snapshots, BUDGETS, hybrid_navs),
     }
+    if scope["is_symbol_subset"]:
+        report["caveats"].append(
+            f"Only {scope['loaded_symbols']} of {scope['declared_symbols']} symbols declared by the "
+            "written series were replayed; the result is a symbol subset, not a full-universe result, "
+            "and must not be compared with an all-symbol replay as if they shared a candidate pool.")
     args.out.mkdir(parents=True, exist_ok=True)
     destination = args.out / f"{index['series_id']}.json"
     destination.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
