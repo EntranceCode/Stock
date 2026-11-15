@@ -24,6 +24,9 @@ caveats that bound every number:
   written series declares; the subset is recorded and disclaimed as NOT a
   full-universe result, and older bundles missing contract fields are refused
   with an explicit reason rather than padded with invented values;
+* time slices - market phases and the 60/20/20 split are memory slices of the
+  immutable snapshots, verified equal to reloading those sessions from disk,
+  so a multi-GB series is read once instead of seven times;
 * out-of-sample - a 60/20/20 time split of the same written series, explicitly
   recorded as NOT a sealed independent dataset, with the 15-20% drawdown
   research target verdict;
@@ -329,6 +332,20 @@ def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
     return tuple(snapshots)
 
 
+def slice_snapshots(snapshots, start: date | None = None,
+                    end: date | None = None) -> tuple[DataSnapshot, ...]:
+    """Chronological slice of already-materialised, immutable snapshots.
+
+    Market phases and the 60/20/20 split used to re-read the same bundles from
+    disk six times. A full-pool series is several GB, so that is pure I/O
+    duplication: the engine owns all mutable account state and never writes to
+    a snapshot. ``load_series(..., start, end)`` produces identical values.
+    """
+    return tuple(snapshot for snapshot in snapshots
+                 if (start is None or snapshot.decision_at.date() >= start)
+                 and (end is None or snapshot.decision_at.date() <= end))
+
+
 def engine_run(snapshots, budgets, slippage_bps, *, fee_config=None, risk_config=None,
                execution_delay_sessions=0):
     # D5 (2026-11-10): no verified historical industry source. Disable the
@@ -559,11 +576,11 @@ def main(argv=None):
           scope["loaded_symbols"], "/", scope["declared_symbols"], "| scope:", scope["mode"],
           "| gates:", "relaxed" if relaxed else "as evidence leaves them", flush=True)
 
-    def scoped_load(start=None, end=None):
-        return load_series(series_dir, relaxed, start, end, symbols=scope_symbols,
-                           symbol_limit=args.symbol_limit)
+    snapshots = load_series(series_dir, relaxed, symbols=scope_symbols,
+                            symbol_limit=args.symbol_limit)
 
-    snapshots = scoped_load()
+    def scoped_slice(start=None, end=None):
+        return slice_snapshots(snapshots, start, end)
     runs = {}
     hybrid_navs = [INITIAL_CASH]
     hybrid_result = None
@@ -632,7 +649,7 @@ def main(argv=None):
         for phase_number in range(3):
             start = days[phase_number * size]
             end = days[(phase_number + 1) * size - 1] if phase_number < 2 else days[-1]
-            part = scoped_load(start, end)
+            part = scoped_slice(start, end)
             if len(part) < 2:
                 continue
             result = engine_run(part, BUDGETS, 5.0)
@@ -676,7 +693,7 @@ def main(argv=None):
         for name, (start, end) in {"full": (None, None),
                                    "train_60": (None, train_end),
                                    "sealed_oos_20": (oos_start, None)}.items():
-            part = scoped_load(start, end)
+            part = scoped_slice(start, end)
             if len(part) < 2:
                 split[name] = {"sessions": len(part), "note": "too few sessions to replay"}
                 continue

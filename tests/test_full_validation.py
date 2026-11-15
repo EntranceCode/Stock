@@ -350,6 +350,20 @@ class FullValidationTests(unittest.TestCase):
                 self.assertIsInstance(cell["rejection_reasons"], dict)
                 self.assertIn("actual_limit_violations_by_constraint", cell)
 
+    def test_memory_slices_equal_reloading_the_same_sessions_from_disk(self):
+        full = full_validation.load_series(self.series, True)
+        for start, end in ((SESSIONS[0], SESSIONS[9]),
+                           (SESSIONS[-10], None), (None, SESSIONS[4])):
+            from_disk = full_validation.load_series(self.series, True, start, end)
+            in_memory = full_validation.slice_snapshots(full, start, end)
+            self.assertEqual(len(in_memory), len(from_disk))
+            for left, right in zip(from_disk, in_memory):
+                self.assertEqual(left.decision_at, right.decision_at)
+                self.assertEqual(left.securities, right.securities)
+                self.assertEqual(left.histories, right.histories)
+                self.assertEqual(left.stock_factors, right.stock_factors)
+                self.assertEqual(left.listing_age_sessions, right.listing_age_sessions)
+
     def test_series_scope_never_invents_symbols(self):
         for report in (self.gated, self.relaxed):
             self.assertTrue(any("candidate subset" in text for text in report["caveats"]))
