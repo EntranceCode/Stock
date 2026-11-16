@@ -1,0 +1,1593 @@
+{
+  "run_id": "20261116T124144Z_0bb5355c",
+  "generated_at": "2026-11-16T12:41:44.108056+00:00",
+  "etf_evidence_manifest": "D:\\vscode\\Stock\\data\\external\\etf_evidence\\20261015T124135Z_44ecbcba\\manifest.json",
+  "etf_evidence_sha256": "8d646c1721a15b17916663fde31da4dbd618c47e5e401f6c968df9d7cdb2a49b",
+  "official_fund_list_manifest": "D:\\vscode\\Stock\\data\\external\\sse_fund_list\\20261116T123119Z_b8f30db0\\manifest.json",
+  "official_raw_sha256": "16c81f8a4bb193f8040cb6fce8877d8727535f80c110a6b4d5d175001fd27d5d",
+  "symbols": 157,
+  "outcome_counts": {
+    "mismatch": 31,
+    "no_derived_index": 84,
+    "match": 42
+  },
+  "replacements_available": 152,
+  "readiness_gaps": [
+    "only_sse_listed_funds_are_covered",
+    "this_report_does_not_open_any_gate_or_change_any_bundle"
+  ],
+  "gate_action": "unchanged_until_explicitly_supplied_to_a_builder",
+  "backtest_ready": false,
+  "comparisons": [
+    {
+      "symbol": "510010",
+      "registered_derived_index": "上证180",
+      "official_index_name": "上证180公司治理指数",
+      "normalized_registered": "上证180",
+      "normalized_official": "上证180公司治理",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "上证180公司治理指数"
+    },
+    {
+      "symbol": "510020",
+      "registered_derived_index": null,
+      "official_index_name": "上证超级大盘指数",
+      "normalized_registered": "",
+      "normalized_official": "上证超级大盘",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证超级大盘指数"
+    },
+    {
+      "symbol": "510030",
+      "registered_derived_index": "上证180",
+      "official_index_name": "上证180价值指数",
+      "normalized_registered": "上证180",
+      "normalized_official": "上证180价值",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "上证180价值指数"
+    },
+    {
+      "symbol": "510040",
+      "registered_derived_index": "上证180",
+      "official_index_name": "上证180指数",
+      "normalized_registered": "上证180",
+      "normalized_official": "上证180",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证180指数"
+    },
+    {
+      "symbol": "510050",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证50指数"
+    },
+    {
+      "symbol": "510060",
+      "registered_derived_index": null,
+      "official_index_name": "上证中央企业50指数",
+      "normalized_registered": "",
+      "normalized_official": "上证中央企业50",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证中央企业50指数"
+    },
+    {
+      "symbol": "510090",
+      "registered_derived_index": "社会责任",
+      "official_index_name": "上证社会责任指数",
+      "normalized_registered": "社会责任",
+      "normalized_official": "上证社会责任",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "上证社会责任指数"
+    },
+    {
+      "symbol": "510100",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证50指数"
+    },
+    {
+      "symbol": "510130",
+      "registered_derived_index": null,
+      "official_index_name": "上证中盘指数",
+      "normalized_registered": "",
+      "normalized_official": "上证中盘",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证中盘指数"
+    },
+    {
+      "symbol": "510140",
+      "registered_derived_index": null,
+      "official_index_name": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_official": "上证综合",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证综合指数"
+    },
+    {
+      "symbol": "510150",
+      "registered_derived_index": null,
+      "official_index_name": "上证消费80指数",
+      "normalized_registered": "",
+      "normalized_official": "上证消费80",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证消费80指数"
+    },
+    {
+      "symbol": "510160",
+      "registered_derived_index": null,
+      "official_index_name": "中证南方小康产业指数",
+      "normalized_registered": "",
+      "normalized_official": "中证南方小康产业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证南方小康产业指数"
+    },
+    {
+      "symbol": "510180",
+      "registered_derived_index": "上证180",
+      "official_index_name": "上证180指数",
+      "normalized_registered": "上证180",
+      "normalized_official": "上证180",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证180指数"
+    },
+    {
+      "symbol": "510190",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证龙头企业指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证龙头企业",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "上证龙头企业指数"
+    },
+    {
+      "symbol": "510200",
+      "registered_derived_index": null,
+      "official_index_name": "上证证券行业指数",
+      "normalized_registered": "",
+      "normalized_official": "上证证券行业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证证券行业指数"
+    },
+    {
+      "symbol": "510210",
+      "registered_derived_index": null,
+      "official_index_name": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_official": "上证综合",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证综合指数"
+    },
+    {
+      "symbol": "510230",
+      "registered_derived_index": "上证180",
+      "official_index_name": "上证180金融股指数",
+      "normalized_registered": "上证180",
+      "normalized_official": "上证180金融股",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "上证180金融股指数"
+    },
+    {
+      "symbol": "510270",
+      "registered_derived_index": null,
+      "official_index_name": "上证国有企业100指数",
+      "normalized_registered": "",
+      "normalized_official": "上证国有企业100",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证国有企业100指数"
+    },
+    {
+      "symbol": "510290",
+      "registered_derived_index": "上证380",
+      "official_index_name": "上证380指数",
+      "normalized_registered": "上证380",
+      "normalized_official": "上证380",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证380指数"
+    },
+    {
+      "symbol": "510300",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510310",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510320",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510330",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510350",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510360",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510370",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510380",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510390",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "沪深300指数"
+    },
+    {
+      "symbol": "510410",
+      "registered_derived_index": null,
+      "official_index_name": "上证自然资源指数",
+      "normalized_registered": "",
+      "normalized_official": "上证自然资源",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证自然资源指数"
+    },
+    {
+      "symbol": "510500",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "510510",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "510530",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "510550",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "510560",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "510570",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "510580",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "510590",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "510600",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证50指数"
+    },
+    {
+      "symbol": "510630",
+      "registered_derived_index": null,
+      "official_index_name": "上证主要消费行业指数",
+      "normalized_registered": "",
+      "normalized_official": "上证主要消费行业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证主要消费行业指数"
+    },
+    {
+      "symbol": "510650",
+      "registered_derived_index": null,
+      "official_index_name": "上证金融地产行业指数",
+      "normalized_registered": "",
+      "normalized_official": "上证金融地产行业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证金融地产行业指数"
+    },
+    {
+      "symbol": "510660",
+      "registered_derived_index": null,
+      "official_index_name": "上证医药卫生行业指数",
+      "normalized_registered": "",
+      "normalized_official": "上证医药卫生行业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证医药卫生行业指数"
+    },
+    {
+      "symbol": "510670",
+      "registered_derived_index": "上证180",
+      "official_index_name": "上证180指数",
+      "normalized_registered": "上证180",
+      "normalized_official": "上证180",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证180指数"
+    },
+    {
+      "symbol": "510680",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证50指数"
+    },
+    {
+      "symbol": "510710",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证50指数"
+    },
+    {
+      "symbol": "510720",
+      "registered_derived_index": null,
+      "official_index_name": "上证国有企业红利指数",
+      "normalized_registered": "",
+      "normalized_official": "上证国有企业红利",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证国有企业红利指数"
+    },
+    {
+      "symbol": "510760",
+      "registered_derived_index": null,
+      "official_index_name": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_official": "上证综合",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证综合指数"
+    },
+    {
+      "symbol": "510770",
+      "registered_derived_index": null,
+      "official_index_name": "上证G60战略新兴产业成份指数",
+      "normalized_registered": "",
+      "normalized_official": "上证G60战略新兴产业成份",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证G60战略新兴产业成份指数"
+    },
+    {
+      "symbol": "510800",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证50指数"
+    },
+    {
+      "symbol": "510810",
+      "registered_derived_index": null,
+      "official_index_name": "中证上海国企指数",
+      "normalized_registered": "",
+      "normalized_official": "中证上海国企",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证上海国企指数"
+    },
+    {
+      "symbol": "510850",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证50指数"
+    },
+    {
+      "symbol": "510880",
+      "registered_derived_index": "上证红利",
+      "official_index_name": "上证红利指数",
+      "normalized_registered": "上证红利",
+      "normalized_official": "上证红利",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证红利指数"
+    },
+    {
+      "symbol": "510900",
+      "registered_derived_index": null,
+      "official_index_name": "恒生中国企业指数",
+      "normalized_registered": "",
+      "normalized_official": "恒生中国企业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "恒生中国企业指数"
+    },
+    {
+      "symbol": "510910",
+      "registered_derived_index": null,
+      "official_index_name": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_official": "上证综合",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证综合指数"
+    },
+    {
+      "symbol": "510950",
+      "registered_derived_index": "上证50",
+      "official_index_name": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_official": "上证50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "上证50指数"
+    },
+    {
+      "symbol": "510980",
+      "registered_derived_index": null,
+      "official_index_name": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_official": "上证综合",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证综合指数"
+    },
+    {
+      "symbol": "510990",
+      "registered_derived_index": "180ESG",
+      "official_index_name": "中证180ESG指数",
+      "normalized_registered": "180ESG",
+      "normalized_official": "中证180ESG",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证180ESG指数"
+    },
+    {
+      "symbol": "511010",
+      "registered_derived_index": null,
+      "official_index_name": "上证5年期国债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证5年期国债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证5年期国债指数"
+    },
+    {
+      "symbol": "511020",
+      "registered_derived_index": null,
+      "official_index_name": "中证5-10年期国债活跃券指数",
+      "normalized_registered": "",
+      "normalized_official": "中证5-10年期国债活跃券",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证5-10年期国债活跃券指数"
+    },
+    {
+      "symbol": "511030",
+      "registered_derived_index": null,
+      "official_index_name": "中债-中高等级公司债利差因子指数",
+      "normalized_registered": "",
+      "normalized_official": "中债-中高等级公司债利差因子",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中债-中高等级公司债利差因子指数"
+    },
+    {
+      "symbol": "511060",
+      "registered_derived_index": null,
+      "official_index_name": "上证5年期地方政府债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证5年期地方政府债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证5年期地方政府债指数"
+    },
+    {
+      "symbol": "511070",
+      "registered_derived_index": null,
+      "official_index_name": "上证基准做市公司债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证基准做市公司债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证基准做市公司债指数"
+    },
+    {
+      "symbol": "511090",
+      "registered_derived_index": null,
+      "official_index_name": "中债-30年期国债指数",
+      "normalized_registered": "",
+      "normalized_official": "中债-30年期国债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中债-30年期国债指数"
+    },
+    {
+      "symbol": "511100",
+      "registered_derived_index": null,
+      "official_index_name": "上证基准做市国债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证基准做市国债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证基准做市国债指数"
+    },
+    {
+      "symbol": "511110",
+      "registered_derived_index": null,
+      "official_index_name": "上证基准做市公司债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证基准做市公司债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证基准做市公司债指数"
+    },
+    {
+      "symbol": "511120",
+      "registered_derived_index": null,
+      "official_index_name": "上证AAA科技创新公司债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证AAA科技创新公司债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证AAA科技创新公司债指数"
+    },
+    {
+      "symbol": "511130",
+      "registered_derived_index": null,
+      "official_index_name": "上证30年期国债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证30年期国债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证30年期国债指数"
+    },
+    {
+      "symbol": "511150",
+      "registered_derived_index": null,
+      "official_index_name": "上证AAA科技创新公司债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证AAA科技创新公司债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证AAA科技创新公司债指数"
+    },
+    {
+      "symbol": "511160",
+      "registered_derived_index": null,
+      "official_index_name": "中证1-3年国债指数",
+      "normalized_registered": "",
+      "normalized_official": "中证1-3年国债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证1-3年国债指数"
+    },
+    {
+      "symbol": "511180",
+      "registered_derived_index": null,
+      "official_index_name": "上证投资级可转债及可交换债券指数",
+      "normalized_registered": "",
+      "normalized_official": "上证投资级可转债及可交换债券",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证投资级可转债及可交换债券指数"
+    },
+    {
+      "symbol": "511190",
+      "registered_derived_index": null,
+      "official_index_name": "上证基准做市公司债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证基准做市公司债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证基准做市公司债指数"
+    },
+    {
+      "symbol": "511200",
+      "registered_derived_index": null,
+      "official_index_name": "上证基准做市公司债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证基准做市公司债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证基准做市公司债指数"
+    },
+    {
+      "symbol": "511220",
+      "registered_derived_index": null,
+      "official_index_name": "上证城投债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证城投债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证城投债指数"
+    },
+    {
+      "symbol": "511260",
+      "registered_derived_index": null,
+      "official_index_name": "上证10年期国债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证10年期国债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证10年期国债指数"
+    },
+    {
+      "symbol": "511270",
+      "registered_derived_index": null,
+      "official_index_name": "上证10年期地方政府债指数",
+      "normalized_registered": "",
+      "normalized_official": "上证10年期地方政府债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "上证10年期地方政府债指数"
+    },
+    {
+      "symbol": "511360",
+      "registered_derived_index": null,
+      "official_index_name": "中证短融指数",
+      "normalized_registered": "",
+      "normalized_official": "中证短融",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证短融指数"
+    },
+    {
+      "symbol": "511380",
+      "registered_derived_index": null,
+      "official_index_name": "中证可转债及可交换债券指数",
+      "normalized_registered": "",
+      "normalized_official": "中证可转债及可交换债券",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证可转债及可交换债券指数"
+    },
+    {
+      "symbol": "511520",
+      "registered_derived_index": null,
+      "official_index_name": "中债-7-10年政策性金融债指数",
+      "normalized_registered": "",
+      "normalized_official": "中债-7-10年政策性金融债",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中债-7-10年政策性金融债指数"
+    },
+    {
+      "symbol": "511580",
+      "registered_derived_index": null,
+      "official_index_name": "中证国债及政策性金融债 0-3 年指数",
+      "normalized_registered": "",
+      "normalized_official": "中证国债及政策性金融债0-3年",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证国债及政策性金融债 0-3 年指数"
+    },
+    {
+      "symbol": "511700",
+      "registered_derived_index": null,
+      "official_index_name": null,
+      "normalized_registered": "",
+      "normalized_official": "",
+      "outcome": "no_derived_index",
+      "replace_with_official": false,
+      "replacement_index": null
+    },
+    {
+      "symbol": "511880",
+      "registered_derived_index": null,
+      "official_index_name": null,
+      "normalized_registered": "",
+      "normalized_official": "",
+      "outcome": "no_derived_index",
+      "replace_with_official": false,
+      "replacement_index": null
+    },
+    {
+      "symbol": "511930",
+      "registered_derived_index": null,
+      "official_index_name": null,
+      "normalized_registered": "",
+      "normalized_official": "",
+      "outcome": "no_derived_index",
+      "replace_with_official": false,
+      "replacement_index": null
+    },
+    {
+      "symbol": "511990",
+      "registered_derived_index": null,
+      "official_index_name": null,
+      "normalized_registered": "",
+      "normalized_official": "",
+      "outcome": "no_derived_index",
+      "replace_with_official": false,
+      "replacement_index": null
+    },
+    {
+      "symbol": "512000",
+      "registered_derived_index": null,
+      "official_index_name": "中证全指证券公司指数",
+      "normalized_registered": "",
+      "normalized_official": "中证全指证券公司",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证全指证券公司指数"
+    },
+    {
+      "symbol": "512010",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300医药卫生指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300医药卫生",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "沪深300医药卫生指数"
+    },
+    {
+      "symbol": "512020",
+      "registered_derived_index": "中证A500",
+      "official_index_name": "中证A500指数",
+      "normalized_registered": "中证A500",
+      "normalized_official": "中证A500",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证A500指数"
+    },
+    {
+      "symbol": "512030",
+      "registered_derived_index": "中证A50",
+      "official_index_name": "中证A50指数",
+      "normalized_registered": "中证A50",
+      "normalized_official": "中证A50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证A50指数"
+    },
+    {
+      "symbol": "512040",
+      "registered_derived_index": null,
+      "official_index_name": "中证国信价值指数",
+      "normalized_registered": "",
+      "normalized_official": "中证国信价值",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证国信价值指数"
+    },
+    {
+      "symbol": "512050",
+      "registered_derived_index": "中证A500",
+      "official_index_name": "中证A500指数",
+      "normalized_registered": "中证A500",
+      "normalized_official": "中证A500",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证A500指数"
+    },
+    {
+      "symbol": "512060",
+      "registered_derived_index": null,
+      "official_index_name": "中证A100指数",
+      "normalized_registered": "",
+      "normalized_official": "中证A100",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证A100指数"
+    },
+    {
+      "symbol": "512070",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300非银行金融指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300非银行金融",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "沪深300非银行金融指数"
+    },
+    {
+      "symbol": "512080",
+      "registered_derived_index": "中证A500",
+      "official_index_name": "中证A500指数",
+      "normalized_registered": "中证A500",
+      "normalized_official": "中证A500",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证A500指数"
+    },
+    {
+      "symbol": "512090",
+      "registered_derived_index": null,
+      "official_index_name": "MSCI中国A股国际通人民币指数",
+      "normalized_registered": "",
+      "normalized_official": "MSCI中国A股国际通人民币",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "MSCI中国A股国际通人民币指数"
+    },
+    {
+      "symbol": "512100",
+      "registered_derived_index": "中证1000",
+      "official_index_name": "中证1000指数",
+      "normalized_registered": "中证1000",
+      "normalized_official": "中证1000",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证1000指数"
+    },
+    {
+      "symbol": "512120",
+      "registered_derived_index": null,
+      "official_index_name": "中证细分医药产业主题指数",
+      "normalized_registered": "",
+      "normalized_official": "中证细分医药产业主题",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证细分医药产业主题指数"
+    },
+    {
+      "symbol": "512130",
+      "registered_derived_index": null,
+      "official_index_name": "中证全指自由现金流指数",
+      "normalized_registered": "",
+      "normalized_official": "中证全指自由现金流",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证全指自由现金流指数"
+    },
+    {
+      "symbol": "512140",
+      "registered_derived_index": null,
+      "official_index_name": "中证全指电力公用事业指数",
+      "normalized_registered": "",
+      "normalized_official": "中证全指电力公用事业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证全指电力公用事业指数"
+    },
+    {
+      "symbol": "512150",
+      "registered_derived_index": null,
+      "official_index_name": "富时中国A50指数",
+      "normalized_registered": "",
+      "normalized_official": "富时中国A50",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "富时中国A50指数"
+    },
+    {
+      "symbol": "512160",
+      "registered_derived_index": null,
+      "official_index_name": "MSCI中国A股国际通人民币指数",
+      "normalized_registered": "",
+      "normalized_official": "MSCI中国A股国际通人民币",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "MSCI中国A股国际通人民币指数"
+    },
+    {
+      "symbol": "512170",
+      "registered_derived_index": "中证医疗",
+      "official_index_name": "中证医疗指数",
+      "normalized_registered": "中证医疗",
+      "normalized_official": "中证医疗",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证医疗指数"
+    },
+    {
+      "symbol": "512180",
+      "registered_derived_index": null,
+      "official_index_name": "MSCI中国A股国际通人民币指数",
+      "normalized_registered": "",
+      "normalized_official": "MSCI中国A股国际通人民币",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "MSCI中国A股国际通人民币指数"
+    },
+    {
+      "symbol": "512190",
+      "registered_derived_index": "中证浙江",
+      "official_index_name": "中证浙江凤凰行动50指数",
+      "normalized_registered": "中证浙江",
+      "normalized_official": "中证浙江凤凰行动50",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证浙江凤凰行动50指数"
+    },
+    {
+      "symbol": "512200",
+      "registered_derived_index": null,
+      "official_index_name": "中证全指房地产指数",
+      "normalized_registered": "",
+      "normalized_official": "中证全指房地产",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证全指房地产指数"
+    },
+    {
+      "symbol": "512220",
+      "registered_derived_index": null,
+      "official_index_name": "中证科技传媒通信150指数",
+      "normalized_registered": "",
+      "normalized_official": "中证科技传媒通信150",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证科技传媒通信150指数"
+    },
+    {
+      "symbol": "512240",
+      "registered_derived_index": "中证A50",
+      "official_index_name": "中证A50指数",
+      "normalized_registered": "中证A50",
+      "normalized_official": "中证A50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证A50指数"
+    },
+    {
+      "symbol": "512250",
+      "registered_derived_index": "中证A50",
+      "official_index_name": "中证A50指数",
+      "normalized_registered": "中证A50",
+      "normalized_official": "中证A50",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证A50指数"
+    },
+    {
+      "symbol": "512260",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证500行业中性低波动指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证500行业中性低波动",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证500行业中性低波动指数"
+    },
+    {
+      "symbol": "512290",
+      "registered_derived_index": null,
+      "official_index_name": "中证生物医药指数",
+      "normalized_registered": "",
+      "normalized_official": "中证生物医药",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证生物医药指数"
+    },
+    {
+      "symbol": "512330",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证500信息技术指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证500信息技术",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证500信息技术指数"
+    },
+    {
+      "symbol": "512360",
+      "registered_derived_index": null,
+      "official_index_name": "MSCI中国A股国际指数",
+      "normalized_registered": "",
+      "normalized_official": "MSCI中国A股国际",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "MSCI中国A股国际指数"
+    },
+    {
+      "symbol": "512370",
+      "registered_derived_index": "中证A500",
+      "official_index_name": "中证A500指数",
+      "normalized_registered": "中证A500",
+      "normalized_official": "中证A500",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证A500指数"
+    },
+    {
+      "symbol": "512380",
+      "registered_derived_index": null,
+      "official_index_name": "MSCI中国A股人民币指数",
+      "normalized_registered": "",
+      "normalized_official": "MSCI中国A股人民币",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "MSCI中国A股人民币指数"
+    },
+    {
+      "symbol": "512390",
+      "registered_derived_index": null,
+      "official_index_name": null,
+      "normalized_registered": "",
+      "normalized_official": "",
+      "outcome": "no_derived_index",
+      "replace_with_official": false,
+      "replacement_index": null
+    },
+    {
+      "symbol": "512430",
+      "registered_derived_index": null,
+      "official_index_name": "中证家居家电指数",
+      "normalized_registered": "",
+      "normalized_official": "中证家居家电",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证家居家电指数"
+    },
+    {
+      "symbol": "512450",
+      "registered_derived_index": "中证畜牧",
+      "official_index_name": "中证畜牧养殖产业指数",
+      "normalized_registered": "中证畜牧",
+      "normalized_official": "中证畜牧养殖产业",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证畜牧养殖产业指数"
+    },
+    {
+      "symbol": "512460",
+      "registered_derived_index": null,
+      "official_index_name": "中证电池主题指数",
+      "normalized_registered": "",
+      "normalized_official": "中证电池主题",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证电池主题指数"
+    },
+    {
+      "symbol": "512480",
+      "registered_derived_index": null,
+      "official_index_name": "中证全指半导体产品与设备指数",
+      "normalized_registered": "",
+      "normalized_official": "中证全指半导体产品与设备",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证全指半导体产品与设备指数"
+    },
+    {
+      "symbol": "512500",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "512510",
+      "registered_derived_index": "中证500",
+      "official_index_name": "中证小盘500指数",
+      "normalized_registered": "中证500",
+      "normalized_official": "中证小盘500",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证小盘500指数"
+    },
+    {
+      "symbol": "512520",
+      "registered_derived_index": null,
+      "official_index_name": "MSCI中国A股国际通人民币指数",
+      "normalized_registered": "",
+      "normalized_official": "MSCI中国A股国际通人民币",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "MSCI中国A股国际通人民币指数"
+    },
+    {
+      "symbol": "512530",
+      "registered_derived_index": "沪深300",
+      "official_index_name": "沪深300红利指数",
+      "normalized_registered": "沪深300",
+      "normalized_official": "沪深300红利",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "沪深300红利指数"
+    },
+    {
+      "symbol": "512550",
+      "registered_derived_index": null,
+      "official_index_name": "富时中国A50指数",
+      "normalized_registered": "",
+      "normalized_official": "富时中国A50",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "富时中国A50指数"
+    },
+    {
+      "symbol": "512560",
+      "registered_derived_index": "中证军工",
+      "official_index_name": "中证军工指数",
+      "normalized_registered": "中证军工",
+      "normalized_official": "中证军工",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证军工指数"
+    },
+    {
+      "symbol": "512570",
+      "registered_derived_index": null,
+      "official_index_name": "中证全指证券公司指数",
+      "normalized_registered": "",
+      "normalized_official": "中证全指证券公司",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证全指证券公司指数"
+    },
+    {
+      "symbol": "512580",
+      "registered_derived_index": null,
+      "official_index_name": "中证环保产业指数",
+      "normalized_registered": "",
+      "normalized_official": "中证环保产业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证环保产业指数"
+    },
+    {
+      "symbol": "512600",
+      "registered_derived_index": "主要消费",
+      "official_index_name": "中证主要消费指数",
+      "normalized_registered": "主要消费",
+      "normalized_official": "中证主要消费",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证主要消费指数"
+    },
+    {
+      "symbol": "512620",
+      "registered_derived_index": "中证农业",
+      "official_index_name": "中证农业主题指数",
+      "normalized_registered": "中证农业",
+      "normalized_official": "中证农业主题",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证农业主题指数"
+    },
+    {
+      "symbol": "512630",
+      "registered_derived_index": null,
+      "official_index_name": "中证卫星产业指数",
+      "normalized_registered": "",
+      "normalized_official": "中证卫星产业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证卫星产业指数"
+    },
+    {
+      "symbol": "512640",
+      "registered_derived_index": null,
+      "official_index_name": "中证金融地产指数",
+      "normalized_registered": "",
+      "normalized_official": "中证金融地产",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证金融地产指数"
+    },
+    {
+      "symbol": "512650",
+      "registered_derived_index": "长三角",
+      "official_index_name": "中证长三角一体化发展主题指数",
+      "normalized_registered": "长三角",
+      "normalized_official": "中证长三角一体化发展主题",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证长三角一体化发展主题指数"
+    },
+    {
+      "symbol": "512660",
+      "registered_derived_index": "中证军工",
+      "official_index_name": "中证军工指数",
+      "normalized_registered": "中证军工",
+      "normalized_official": "中证军工",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证军工指数"
+    },
+    {
+      "symbol": "512670",
+      "registered_derived_index": null,
+      "official_index_name": "中证国防指数",
+      "normalized_registered": "",
+      "normalized_official": "中证国防",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证国防指数"
+    },
+    {
+      "symbol": "512680",
+      "registered_derived_index": "中证军工",
+      "official_index_name": "中证军工指数",
+      "normalized_registered": "中证军工",
+      "normalized_official": "中证军工",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证军工指数"
+    },
+    {
+      "symbol": "512690",
+      "registered_derived_index": null,
+      "official_index_name": "中证酒指数",
+      "normalized_registered": "",
+      "normalized_official": "中证酒",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证酒指数"
+    },
+    {
+      "symbol": "512700",
+      "registered_derived_index": "中证银行",
+      "official_index_name": "中证银行指数",
+      "normalized_registered": "中证银行",
+      "normalized_official": "中证银行",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证银行指数"
+    },
+    {
+      "symbol": "512710",
+      "registered_derived_index": "中证军工",
+      "official_index_name": "中证军工龙头指数",
+      "normalized_registered": "中证军工",
+      "normalized_official": "中证军工龙头",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证军工龙头指数"
+    },
+    {
+      "symbol": "512720",
+      "registered_derived_index": null,
+      "official_index_name": "中证计算机主题指数",
+      "normalized_registered": "",
+      "normalized_official": "中证计算机主题",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证计算机主题指数"
+    },
+    {
+      "symbol": "512730",
+      "registered_derived_index": "中证银行",
+      "official_index_name": "中证银行指数",
+      "normalized_registered": "中证银行",
+      "normalized_official": "中证银行",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证银行指数"
+    },
+    {
+      "symbol": "512750",
+      "registered_derived_index": null,
+      "official_index_name": "中证锐联基本面50指数",
+      "normalized_registered": "",
+      "normalized_official": "中证锐联基本面50",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证锐联基本面50指数"
+    },
+    {
+      "symbol": "512760",
+      "registered_derived_index": null,
+      "official_index_name": "中华交易服务半导体芯片行业指数",
+      "normalized_registered": "",
+      "normalized_official": "中华交易服务半导体芯片行业",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中华交易服务半导体芯片行业指数"
+    },
+    {
+      "symbol": "512770",
+      "registered_derived_index": null,
+      "official_index_name": "中国战略新兴产业成份指数",
+      "normalized_registered": "",
+      "normalized_official": "中国战略新兴产业成份",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中国战略新兴产业成份指数"
+    },
+    {
+      "symbol": "512800",
+      "registered_derived_index": "中证银行",
+      "official_index_name": "中证银行指数",
+      "normalized_registered": "中证银行",
+      "normalized_official": "中证银行",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证银行指数"
+    },
+    {
+      "symbol": "512810",
+      "registered_derived_index": "中证军工",
+      "official_index_name": "中证军工指数",
+      "normalized_registered": "中证军工",
+      "normalized_official": "中证军工",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证军工指数"
+    },
+    {
+      "symbol": "512820",
+      "registered_derived_index": "中证银行",
+      "official_index_name": "中证银行指数",
+      "normalized_registered": "中证银行",
+      "normalized_official": "中证银行",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证银行指数"
+    },
+    {
+      "symbol": "512870",
+      "registered_derived_index": null,
+      "official_index_name": "中证杭州湾区指数",
+      "normalized_registered": "",
+      "normalized_official": "中证杭州湾区",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证杭州湾区指数"
+    },
+    {
+      "symbol": "512880",
+      "registered_derived_index": null,
+      "official_index_name": "中证全指证券公司指数",
+      "normalized_registered": "",
+      "normalized_official": "中证全指证券公司",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证全指证券公司指数"
+    },
+    {
+      "symbol": "512890",
+      "registered_derived_index": "中证红利",
+      "official_index_name": "中证红利低波动指数",
+      "normalized_registered": "中证红利",
+      "normalized_official": "中证红利低波动",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证红利低波动指数"
+    },
+    {
+      "symbol": "512900",
+      "registered_derived_index": null,
+      "official_index_name": "中证全指证券公司指数",
+      "normalized_registered": "",
+      "normalized_official": "中证全指证券公司",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证全指证券公司指数"
+    },
+    {
+      "symbol": "512910",
+      "registered_derived_index": null,
+      "official_index_name": "中证100指数",
+      "normalized_registered": "",
+      "normalized_official": "中证100",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证100指数"
+    },
+    {
+      "symbol": "512930",
+      "registered_derived_index": "人工智能",
+      "official_index_name": "中证人工智能主题指数",
+      "normalized_registered": "人工智能",
+      "normalized_official": "中证人工智能主题",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证人工智能主题指数"
+    },
+    {
+      "symbol": "512950",
+      "registered_derived_index": null,
+      "official_index_name": "中证央企结构调整指数",
+      "normalized_registered": "",
+      "normalized_official": "中证央企结构调整",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证央企结构调整指数"
+    },
+    {
+      "symbol": "512960",
+      "registered_derived_index": null,
+      "official_index_name": "中证央企结构调整指数",
+      "normalized_registered": "",
+      "normalized_official": "中证央企结构调整",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "中证央企结构调整指数"
+    },
+    {
+      "symbol": "512970",
+      "registered_derived_index": "粤港澳",
+      "official_index_name": "中证粤港澳大湾区发展主题指数",
+      "normalized_registered": "粤港澳",
+      "normalized_official": "中证粤港澳大湾区发展主题",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证粤港澳大湾区发展主题指数"
+    },
+    {
+      "symbol": "512980",
+      "registered_derived_index": "中证传媒",
+      "official_index_name": "中证传媒指数",
+      "normalized_registered": "中证传媒",
+      "normalized_official": "中证传媒",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "中证传媒指数"
+    },
+    {
+      "symbol": "512990",
+      "registered_derived_index": null,
+      "official_index_name": "MSCI中国A股国际通人民币指数",
+      "normalized_registered": "",
+      "normalized_official": "MSCI中国A股国际通人民币",
+      "outcome": "no_derived_index",
+      "replace_with_official": true,
+      "replacement_index": "MSCI中国A股国际通人民币指数"
+    },
+    {
+      "symbol": "513000",
+      "registered_derived_index": "日经225",
+      "official_index_name": "日经225指数",
+      "normalized_registered": "日经225",
+      "normalized_official": "日经225",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "日经225指数"
+    },
+    {
+      "symbol": "513010",
+      "registered_derived_index": "恒生科技",
+      "official_index_name": "恒生科技指数",
+      "normalized_registered": "恒生科技",
+      "normalized_official": "恒生科技",
+      "outcome": "match",
+      "replace_with_official": true,
+      "replacement_index": "恒生科技指数"
+    },
+    {
+      "symbol": "513020",
+      "registered_derived_index": "港股通科技",
+      "official_index_name": "中证港股通科技指数",
+      "normalized_registered": "港股通科技",
+      "normalized_official": "中证港股通科技",
+      "outcome": "mismatch",
+      "replace_with_official": true,
+      "replacement_index": "中证港股通科技指数"
+    }
+  ]
+}

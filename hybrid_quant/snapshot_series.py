@@ -151,6 +151,7 @@ class SeriesRequest:
     factors_dir: Path | None = None
     etf_dir: Path | None = None
     etf_listing_verification: Path | None = None
+    etf_index_verification: Path | None = None
 
     def __post_init__(self):
         if self.start > self.end:
@@ -687,12 +688,39 @@ def _load_verified_listing_symbols(path: Path | None) -> frozenset[str]:
     return verified
 
 
+def _load_official_index_map(path: Path | None) -> dict[str, str]:
+    """Official tracking-index names keyed by symbol, from a verification report.
+
+    Only rows explicitly recorded as replaceable contribute. Supplying a report
+    is an explicit act: an empty or malformed report must never silently fall
+    back to name-derived values under the appearance of having been checked.
+    """
+    if path is None:
+        return {}
+    report_path = Path(path)
+    if not report_path.is_file():
+        raise SeriesError(f"index verification report not found: {report_path}")
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    index_map: dict[str, str] = {}
+    for item in report.get("comparisons", []):
+        symbol, official = item.get("symbol"), item.get("replacement_index")
+        if (item.get("replace_with_official") is True
+                and isinstance(symbol, str) and isinstance(official, str)
+                and official.strip()):
+            index_map[symbol] = official
+    if not index_map:
+        raise SeriesError(f"index verification has no replacements: {report_path}")
+    return index_map
+
+
 def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str, dict],
                       assume: frozenset[str],
-                      verified_listing: frozenset[str] = frozenset()
+                      verified_listing: frozenset[str] = frozenset(),
+                      official_index: Mapping[str, str] | None = None
                       ) -> tuple[dict[str, Security], list[dict]]:
     securities: dict[str, Security] = {}
     excluded: list[dict] = []
+    official_index = official_index or {}
     for source in eligible:
         if source.dataset == "etf_evidence":
             listed_on, delist_date, exchange = (source.provider_listed_on, source.provider_delist_date,
@@ -718,6 +746,13 @@ def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str,
         # other verification boolean is inferred from this cross-check.
         listing_cross_checked = (source.dataset == "etf_evidence"
                                  and source.symbol in verified_listing)
+        # An official exchange index name, when explicitly supplied and verified,
+        # replaces the provider's name-derived value. This changes only the index
+        # identity used for ETF deduplication; it never opens a gate or marks any
+        # other field verified. Stocks keep None until a source exists.
+        tracking_index = source.provider_tracking_index
+        if source.dataset == "etf_evidence" and source.symbol in official_index:
+            tracking_index = official_index[source.symbol]
         try:
             securities[source.symbol] = Security(
                 symbol=source.symbol,
@@ -728,9 +763,7 @@ def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str,
                 buy_lot_size=100,
                 settlement_sessions=1,
                 industry_exposure={},
-                # ETF tracking indices come from the provider evidence product and
-                # stay declared as name-derived; stocks keep None until a source exists.
-                tracking_index=source.provider_tracking_index,
+                tracking_index=tracking_index,
                 historical_metadata_verified=listing_cross_checked,
                 lookthrough_verified=False,
                 eligible_for_new_positions=listing_cross_checked,
@@ -848,8 +881,9 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
         eligible.append(source)
 
     verified_listing = _load_verified_listing_symbols(request.etf_listing_verification)
+    official_index = _load_official_index_map(request.etf_index_verification)
     securities, security_exclusions = _build_securities(eligible, candidates, assume,
-                                                         verified_listing)
+                                                         verified_listing, official_index)
     excluded.extend(security_exclusions)
     included = [source for source in eligible if source.symbol in securities]
 
@@ -1018,6 +1052,12 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             "verified_listing_symbols_opened":
                 sum(1 for security in securities.values()
                     if security.eligible_for_new_positions),
+            "etf_index_verification":
+                str(Path(request.etf_index_verification).resolve())
+                if request.etf_index_verification else None,
+            "official_tracking_indices_applied":
+                sum(1 for source in included
+                    if source.dataset == "etf_evidence" and source.symbol in official_index),
         },
         "symbols": {
             "requested": list(request.symbols),
