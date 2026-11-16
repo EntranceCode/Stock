@@ -150,6 +150,7 @@ class SeriesRequest:
     trailing_window: int = ENGINE_TRAILING_WINDOW_SESSIONS
     factors_dir: Path | None = None
     etf_dir: Path | None = None
+    etf_listing_verification: Path | None = None
 
     def __post_init__(self):
         if self.start > self.end:
@@ -665,8 +666,31 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
     return bars
 
 
+def _load_verified_listing_symbols(path: Path | None) -> frozenset[str]:
+    """Symbols whose listing date was cross-checked against an official list.
+
+    Supplying a report is an explicit act: an empty or malformed report must
+    never silently leave the gate in its fail-closed state under the appearance
+    of having been checked.
+    """
+    if path is None:
+        return frozenset()
+    report_path = Path(path)
+    if not report_path.is_file():
+        raise SeriesError(f"listing verification report not found: {report_path}")
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    verified = frozenset(
+        str(item["symbol"]) for item in report.get("comparisons", [])
+        if item.get("verified") is True and item.get("outcome") == "match")
+    if not verified:
+        raise SeriesError(f"listing verification has no matched symbols: {report_path}")
+    return verified
+
+
 def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str, dict],
-                      assume: frozenset[str]) -> tuple[dict[str, Security], list[dict]]:
+                      assume: frozenset[str],
+                      verified_listing: frozenset[str] = frozenset()
+                      ) -> tuple[dict[str, Security], list[dict]]:
     securities: dict[str, Security] = {}
     excluded: list[dict] = []
     for source in eligible:
@@ -689,6 +713,11 @@ def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str,
         if "settlement_conventional_default" not in assume:
             excluded.append({"symbol": source.symbol, "reason": "settlement_assumption_not_granted"})
             continue
+        # Only an ETF whose listing date was cross-checked against an official
+        # exchange list is admitted. Everything else stays fail-closed, and no
+        # other verification boolean is inferred from this cross-check.
+        listing_cross_checked = (source.dataset == "etf_evidence"
+                                 and source.symbol in verified_listing)
         try:
             securities[source.symbol] = Security(
                 symbol=source.symbol,
@@ -702,9 +731,9 @@ def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str,
                 # ETF tracking indices come from the provider evidence product and
                 # stay declared as name-derived; stocks keep None until a source exists.
                 tracking_index=source.provider_tracking_index,
-                historical_metadata_verified=False,
+                historical_metadata_verified=listing_cross_checked,
                 lookthrough_verified=False,
-                eligible_for_new_positions=False,
+                eligible_for_new_positions=listing_cross_checked,
             )
         except ValueError as exc:
             # A contradictory security master (e.g. termination before listing)
@@ -818,7 +847,9 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             continue
         eligible.append(source)
 
-    securities, security_exclusions = _build_securities(eligible, candidates, assume)
+    verified_listing = _load_verified_listing_symbols(request.etf_listing_verification)
+    securities, security_exclusions = _build_securities(eligible, candidates, assume,
+                                                         verified_listing)
     excluded.extend(security_exclusions)
     included = [source for source in eligible if source.symbol in securities]
 
@@ -981,6 +1012,12 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             "enriched_daily_bars": str(Path(request.enriched_dir).resolve()),
             "factors": str(Path(request.factors_dir).resolve()) if request.factors_dir else None,
             "etf": str(Path(request.etf_dir).resolve()) if request.etf_dir else None,
+            "etf_listing_verification":
+                str(Path(request.etf_listing_verification).resolve())
+                if request.etf_listing_verification else None,
+            "verified_listing_symbols_opened":
+                sum(1 for security in securities.values()
+                    if security.eligible_for_new_positions),
         },
         "symbols": {
             "requested": list(request.symbols),

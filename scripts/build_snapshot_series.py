@@ -46,6 +46,8 @@ def main(argv=None):
                         help="因子产品目录（build_factors.py 输出）；提供后载荷携带时点因子观测")
     parser.add_argument("--etf", type=Path, default=None,
                         help="ETF 证据产品目录（build_etf_evidence 输出）；提供后序列包含 ETF 证券")
+    parser.add_argument("--etf-listing-verification", type=Path, default=None,
+                        help="官方上市日期双源核验报告；仅对 match 的 ETF 打开身份门，默认全部 fail-closed")
     parser.add_argument("--calendar", type=Path, default=None,
                         help="交易日历 Parquet；默认取注册表 sse_calendar")
     parser.add_argument("--symbols", default="", help="逗号分隔的证券代码；默认全部")
@@ -68,6 +70,7 @@ def main(argv=None):
         verify_hashes=not args.no_verify_hashes,
         factors_dir=args.factors,
         etf_dir=args.etf,
+        etf_listing_verification=args.etf_listing_verification,
     )
     try:
         index = build_series(PROJECT, request, args.output)

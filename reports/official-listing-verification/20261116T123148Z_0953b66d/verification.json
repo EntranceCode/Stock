@@ -1,0 +1,1122 @@
+{
+  "run_id": "20261116T123148Z_0953b66d",
+  "generated_at": "2026-11-16T12:31:48.292862+00:00",
+  "etf_evidence_manifest": "D:\\vscode\\Stock\\data\\external\\etf_evidence\\20261015T124135Z_44ecbcba\\manifest.json",
+  "etf_evidence_sha256": "8d646c1721a15b17916663fde31da4dbd618c47e5e401f6c968df9d7cdb2a49b",
+  "official_fund_list_manifest": "D:\\vscode\\Stock\\data\\external\\sse_fund_list\\20261116T123119Z_b8f30db0\\manifest.json",
+  "official_fund_list_sha256": "6926356482c1b9b5b0ce03e80da0ff9fb0b91738c0acd964aae9e0f931f43f22",
+  "official_raw_sha256": "16c81f8a4bb193f8040cb6fce8877d8727535f80c110a6b4d5d175001fd27d5d",
+  "official_rows": 1260,
+  "symbols": 157,
+  "outcome_counts": {
+    "match": 156,
+    "missing_official_entry": 1
+  },
+  "readiness_gaps": [
+    "only_shareholder_rights_are_cross_checked_tracking_indices_remain_name_derived",
+    "factor_versions_and_industry_lookthrough_are_unchanged"
+  ],
+  "gate_action": "unchanged_until_explicitly_supplied_to_a_builder",
+  "backtest_ready": false,
+  "comparisons": [
+    {
+      "symbol": "510010",
+      "registered_listed_on": "2009-12-15",
+      "official_listing_date": "2009-12-15",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510020",
+      "registered_listed_on": "2010-03-19",
+      "official_listing_date": "2010-03-19",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510030",
+      "registered_listed_on": "2010-05-28",
+      "official_listing_date": "2010-05-28",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510040",
+      "registered_listed_on": "2025-01-06",
+      "official_listing_date": "2025-01-06",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510050",
+      "registered_listed_on": "2005-02-23",
+      "official_listing_date": "2005-02-23",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510060",
+      "registered_listed_on": "2009-10-27",
+      "official_listing_date": "2009-10-27",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510090",
+      "registered_listed_on": "2010-08-09",
+      "official_listing_date": "2010-08-09",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510100",
+      "registered_listed_on": "2019-10-09",
+      "official_listing_date": "2019-10-09",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510130",
+      "registered_listed_on": "2010-06-23",
+      "official_listing_date": "2010-06-23",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510140",
+      "registered_listed_on": "2026-07-03",
+      "official_listing_date": "2026-07-03",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510150",
+      "registered_listed_on": "2011-02-25",
+      "official_listing_date": "2011-02-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510160",
+      "registered_listed_on": "2010-11-01",
+      "official_listing_date": "2010-11-01",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510180",
+      "registered_listed_on": "2006-05-18",
+      "official_listing_date": "2006-05-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510190",
+      "registered_listed_on": "2011-01-10",
+      "official_listing_date": "2011-01-10",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510200",
+      "registered_listed_on": "2020-05-08",
+      "official_listing_date": "2020-05-08",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510210",
+      "registered_listed_on": "2011-03-25",
+      "official_listing_date": "2011-03-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510230",
+      "registered_listed_on": "2011-05-23",
+      "official_listing_date": "2011-05-23",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510270",
+      "registered_listed_on": "2011-08-18",
+      "official_listing_date": "2011-08-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510290",
+      "registered_listed_on": "2011-11-08",
+      "official_listing_date": "2011-11-08",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510300",
+      "registered_listed_on": "2012-05-28",
+      "official_listing_date": "2012-05-28",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510310",
+      "registered_listed_on": "2013-03-25",
+      "official_listing_date": "2013-03-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510320",
+      "registered_listed_on": "2025-04-25",
+      "official_listing_date": "2025-04-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510330",
+      "registered_listed_on": "2013-01-16",
+      "official_listing_date": "2013-01-16",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510350",
+      "registered_listed_on": "2019-08-16",
+      "official_listing_date": "2019-08-16",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510360",
+      "registered_listed_on": "2015-09-09",
+      "official_listing_date": "2015-09-09",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510370",
+      "registered_listed_on": "2020-10-27",
+      "official_listing_date": "2020-10-27",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510380",
+      "registered_listed_on": "2018-02-07",
+      "official_listing_date": "2018-02-07",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510390",
+      "registered_listed_on": "2018-01-26",
+      "official_listing_date": "2018-01-26",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510410",
+      "registered_listed_on": "2012-05-11",
+      "official_listing_date": "2012-05-11",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510500",
+      "registered_listed_on": "2013-03-15",
+      "official_listing_date": "2013-03-15",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510510",
+      "registered_listed_on": "2013-05-24",
+      "official_listing_date": "2013-05-24",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510530",
+      "registered_listed_on": "2020-01-03",
+      "official_listing_date": "2020-01-03",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510550",
+      "registered_listed_on": "2019-01-16",
+      "official_listing_date": "2019-01-16",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510560",
+      "registered_listed_on": "2015-07-03",
+      "official_listing_date": "2015-07-03",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510570",
+      "registered_listed_on": "2020-08-12",
+      "official_listing_date": "2020-08-12",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510580",
+      "registered_listed_on": "2015-09-14",
+      "official_listing_date": "2015-09-14",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510590",
+      "registered_listed_on": "2018-05-04",
+      "official_listing_date": "2018-05-04",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510600",
+      "registered_listed_on": "2018-09-20",
+      "official_listing_date": "2018-09-20",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510630",
+      "registered_listed_on": "2013-05-08",
+      "official_listing_date": "2013-05-08",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510650",
+      "registered_listed_on": "2013-05-08",
+      "official_listing_date": "2013-05-08",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510660",
+      "registered_listed_on": "2013-05-08",
+      "official_listing_date": "2013-05-08",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510670",
+      "registered_listed_on": "2025-10-29",
+      "official_listing_date": "2025-10-29",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510680",
+      "registered_listed_on": "2013-12-02",
+      "official_listing_date": "2013-12-02",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510710",
+      "registered_listed_on": "2015-06-15",
+      "official_listing_date": "2015-06-15",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510720",
+      "registered_listed_on": "2024-05-15",
+      "official_listing_date": "2024-05-15",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510760",
+      "registered_listed_on": "2020-09-09",
+      "official_listing_date": "2020-09-09",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510770",
+      "registered_listed_on": "2021-09-28",
+      "official_listing_date": "2021-09-28",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510800",
+      "registered_listed_on": "2018-01-15",
+      "official_listing_date": "2018-01-15",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510810",
+      "registered_listed_on": "2016-08-29",
+      "official_listing_date": "2016-08-29",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510850",
+      "registered_listed_on": "2019-03-06",
+      "official_listing_date": "2019-03-06",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510880",
+      "registered_listed_on": "2007-01-18",
+      "official_listing_date": "2007-01-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510900",
+      "registered_listed_on": "2012-10-22",
+      "official_listing_date": "2012-10-22",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510910",
+      "registered_listed_on": "2026-06-03",
+      "official_listing_date": "2026-06-03",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510950",
+      "registered_listed_on": "2024-05-10",
+      "official_listing_date": "2024-05-10",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510980",
+      "registered_listed_on": "2023-12-01",
+      "official_listing_date": "2023-12-01",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "510990",
+      "registered_listed_on": "2021-07-01",
+      "official_listing_date": "2021-07-01",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511010",
+      "registered_listed_on": "2013-03-25",
+      "official_listing_date": "2013-03-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511020",
+      "registered_listed_on": "2019-02-22",
+      "official_listing_date": "2019-02-22",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511030",
+      "registered_listed_on": "2019-03-22",
+      "official_listing_date": "2019-03-22",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511060",
+      "registered_listed_on": "2019-12-12",
+      "official_listing_date": "2019-12-12",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511070",
+      "registered_listed_on": "2025-01-22",
+      "official_listing_date": "2025-01-22",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511090",
+      "registered_listed_on": "2023-06-13",
+      "official_listing_date": "2023-06-13",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511100",
+      "registered_listed_on": "2023-12-25",
+      "official_listing_date": "2023-12-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511110",
+      "registered_listed_on": "2025-01-24",
+      "official_listing_date": "2025-01-24",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511120",
+      "registered_listed_on": "2025-07-17",
+      "official_listing_date": "2025-07-17",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511130",
+      "registered_listed_on": "2024-03-28",
+      "official_listing_date": "2024-03-28",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511150",
+      "registered_listed_on": "2025-09-24",
+      "official_listing_date": "2025-09-24",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511160",
+      "registered_listed_on": "2025-01-06",
+      "official_listing_date": "2025-01-06",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511180",
+      "registered_listed_on": "2020-08-26",
+      "official_listing_date": "2020-08-26",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511190",
+      "registered_listed_on": "2025-02-05",
+      "official_listing_date": "2025-02-05",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511200",
+      "registered_listed_on": "2025-02-07",
+      "official_listing_date": "2025-02-07",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511220",
+      "registered_listed_on": "2014-12-16",
+      "official_listing_date": "2014-12-16",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511260",
+      "registered_listed_on": "2017-08-24",
+      "official_listing_date": "2017-08-24",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511270",
+      "registered_listed_on": "2018-11-22",
+      "official_listing_date": "2018-11-22",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511360",
+      "registered_listed_on": "2020-09-25",
+      "official_listing_date": "2020-09-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511380",
+      "registered_listed_on": "2020-04-07",
+      "official_listing_date": "2020-04-07",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511520",
+      "registered_listed_on": "2022-10-25",
+      "official_listing_date": "2022-10-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511580",
+      "registered_listed_on": "2022-12-14",
+      "official_listing_date": "2022-12-14",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511700",
+      "registered_listed_on": "2016-10-17",
+      "official_listing_date": "2016-10-17",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511880",
+      "registered_listed_on": "2013-04-18",
+      "official_listing_date": "2013-04-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511930",
+      "registered_listed_on": "2015-12-15",
+      "official_listing_date": "2015-12-15",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "511990",
+      "registered_listed_on": "2013-01-28",
+      "official_listing_date": "2013-01-28",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512000",
+      "registered_listed_on": "2016-09-14",
+      "official_listing_date": "2016-09-14",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512010",
+      "registered_listed_on": "2013-10-28",
+      "official_listing_date": "2013-10-28",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512020",
+      "registered_listed_on": "2024-12-02",
+      "official_listing_date": "2024-12-02",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512030",
+      "registered_listed_on": "2025-08-13",
+      "official_listing_date": "2025-08-13",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512040",
+      "registered_listed_on": "2018-11-29",
+      "official_listing_date": "2018-11-29",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512050",
+      "registered_listed_on": "2024-11-15",
+      "official_listing_date": "2024-11-15",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512060",
+      "registered_listed_on": "2025-07-18",
+      "official_listing_date": "2025-07-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512070",
+      "registered_listed_on": "2014-07-18",
+      "official_listing_date": "2014-07-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512080",
+      "registered_listed_on": "2025-01-21",
+      "official_listing_date": "2025-01-21",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512090",
+      "registered_listed_on": "2018-06-01",
+      "official_listing_date": "2018-06-01",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512100",
+      "registered_listed_on": "2016-11-04",
+      "official_listing_date": "2016-11-04",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512120",
+      "registered_listed_on": "2014-01-06",
+      "official_listing_date": "2014-01-06",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512130",
+      "registered_listed_on": "2025-07-01",
+      "official_listing_date": "2025-07-01",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512140",
+      "registered_listed_on": "2026-05-11",
+      "official_listing_date": "2026-05-11",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512150",
+      "registered_listed_on": "2019-01-21",
+      "official_listing_date": "2019-01-21",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512160",
+      "registered_listed_on": "2018-04-27",
+      "official_listing_date": "2018-04-27",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512170",
+      "registered_listed_on": "2019-06-17",
+      "official_listing_date": "2019-06-17",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512180",
+      "registered_listed_on": "2018-05-21",
+      "official_listing_date": "2018-05-21",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512190",
+      "registered_listed_on": "2019-09-09",
+      "official_listing_date": "2019-09-09",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512200",
+      "registered_listed_on": "2017-09-25",
+      "official_listing_date": "2017-09-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512220",
+      "registered_listed_on": "2014-08-19",
+      "official_listing_date": "2014-08-19",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512240",
+      "registered_listed_on": "2025-04-07",
+      "official_listing_date": "2025-04-07",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512250",
+      "registered_listed_on": "2025-04-14",
+      "official_listing_date": "2025-04-14",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512260",
+      "registered_listed_on": "2019-01-11",
+      "official_listing_date": "2019-01-11",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512290",
+      "registered_listed_on": "2019-05-20",
+      "official_listing_date": "2019-05-20",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512330",
+      "registered_listed_on": "2015-07-20",
+      "official_listing_date": "2015-07-20",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512360",
+      "registered_listed_on": "2018-07-20",
+      "official_listing_date": "2018-07-20",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512370",
+      "registered_listed_on": "2025-08-18",
+      "official_listing_date": "2025-08-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512380",
+      "registered_listed_on": "2019-04-30",
+      "official_listing_date": "2019-04-30",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512390",
+      "registered_listed_on": "2018-07-13",
+      "official_listing_date": null,
+      "outcome": "missing_official_entry",
+      "verified": false
+    },
+    {
+      "symbol": "512430",
+      "registered_listed_on": "2026-04-30",
+      "official_listing_date": "2026-04-30",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512450",
+      "registered_listed_on": "2026-04-01",
+      "official_listing_date": "2026-04-01",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512460",
+      "registered_listed_on": "2026-03-20",
+      "official_listing_date": "2026-03-20",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512480",
+      "registered_listed_on": "2019-06-12",
+      "official_listing_date": "2019-06-12",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512500",
+      "registered_listed_on": "2015-05-29",
+      "official_listing_date": "2015-05-29",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512510",
+      "registered_listed_on": "2015-06-12",
+      "official_listing_date": "2015-06-12",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512520",
+      "registered_listed_on": "2018-05-18",
+      "official_listing_date": "2018-05-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512530",
+      "registered_listed_on": "2019-09-23",
+      "official_listing_date": "2019-09-23",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512550",
+      "registered_listed_on": "2017-08-07",
+      "official_listing_date": "2017-08-07",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512560",
+      "registered_listed_on": "2017-07-28",
+      "official_listing_date": "2017-07-28",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512570",
+      "registered_listed_on": "2017-08-11",
+      "official_listing_date": "2017-08-11",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512580",
+      "registered_listed_on": "2017-02-28",
+      "official_listing_date": "2017-02-28",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512600",
+      "registered_listed_on": "2014-07-25",
+      "official_listing_date": "2014-07-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512620",
+      "registered_listed_on": "2025-11-21",
+      "official_listing_date": "2025-11-21",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512630",
+      "registered_listed_on": "2025-10-22",
+      "official_listing_date": "2025-10-22",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512640",
+      "registered_listed_on": "2014-07-25",
+      "official_listing_date": "2014-07-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512650",
+      "registered_listed_on": "2019-10-25",
+      "official_listing_date": "2019-10-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512660",
+      "registered_listed_on": "2016-08-08",
+      "official_listing_date": "2016-08-08",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512670",
+      "registered_listed_on": "2019-08-01",
+      "official_listing_date": "2019-08-01",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512680",
+      "registered_listed_on": "2016-10-14",
+      "official_listing_date": "2016-10-14",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512690",
+      "registered_listed_on": "2019-05-06",
+      "official_listing_date": "2019-05-06",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512700",
+      "registered_listed_on": "2017-07-26",
+      "official_listing_date": "2017-07-26",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512710",
+      "registered_listed_on": "2019-08-26",
+      "official_listing_date": "2019-08-26",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512720",
+      "registered_listed_on": "2019-08-16",
+      "official_listing_date": "2019-08-16",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512730",
+      "registered_listed_on": "2020-02-07",
+      "official_listing_date": "2020-02-07",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512750",
+      "registered_listed_on": "2019-07-05",
+      "official_listing_date": "2019-07-05",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512760",
+      "registered_listed_on": "2019-06-12",
+      "official_listing_date": "2019-06-12",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512770",
+      "registered_listed_on": "2018-08-16",
+      "official_listing_date": "2018-08-16",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512800",
+      "registered_listed_on": "2017-08-03",
+      "official_listing_date": "2017-08-03",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512810",
+      "registered_listed_on": "2016-08-22",
+      "official_listing_date": "2016-08-22",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512820",
+      "registered_listed_on": "2018-11-23",
+      "official_listing_date": "2018-11-23",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512870",
+      "registered_listed_on": "2019-02-22",
+      "official_listing_date": "2019-02-22",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512880",
+      "registered_listed_on": "2016-08-08",
+      "official_listing_date": "2016-08-08",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512890",
+      "registered_listed_on": "2019-01-18",
+      "official_listing_date": "2019-01-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512900",
+      "registered_listed_on": "2017-03-31",
+      "official_listing_date": "2017-03-31",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512910",
+      "registered_listed_on": "2019-07-01",
+      "official_listing_date": "2019-07-01",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512930",
+      "registered_listed_on": "2019-08-23",
+      "official_listing_date": "2019-08-23",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512950",
+      "registered_listed_on": "2019-01-18",
+      "official_listing_date": "2019-01-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512960",
+      "registered_listed_on": "2019-01-18",
+      "official_listing_date": "2019-01-18",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512970",
+      "registered_listed_on": "2019-11-11",
+      "official_listing_date": "2019-11-11",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512980",
+      "registered_listed_on": "2018-01-19",
+      "official_listing_date": "2018-01-19",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "512990",
+      "registered_listed_on": "2015-03-25",
+      "official_listing_date": "2015-03-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "513000",
+      "registered_listed_on": "2019-06-25",
+      "official_listing_date": "2019-06-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "513010",
+      "registered_listed_on": "2021-05-25",
+      "official_listing_date": "2021-05-25",
+      "outcome": "match",
+      "verified": true
+    },
+    {
+      "symbol": "513020",
+      "registered_listed_on": "2022-02-08",
+      "official_listing_date": "2022-02-08",
+      "outcome": "match",
+      "verified": true
+    }
+  ]
+}
