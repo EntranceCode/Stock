@@ -1,0 +1,1610 @@
+{
+  "run_id": "20261116T120036Z_ce1d66b2",
+  "generated_at": "2026-11-16T12:00:36.182614+00:00",
+  "etf_evidence_manifest": "D:\\vscode\\Stock\\data\\external\\etf_evidence\\20261015T124135Z_44ecbcba\\manifest.json",
+  "etf_evidence_sha256": "8d646c1721a15b17916663fde31da4dbd618c47e5e401f6c968df9d7cdb2a49b",
+  "fund_profiles_manifest": "D:\\vscode\\Stock\\data\\external\\etf_fund_profiles\\20261116T115916Z_a534fd37\\manifest.json",
+  "fund_profiles_sha256": "333a3985c04bcd5e43194f7087b98d567b742aac389f3fe099c0888eadd36ddb",
+  "normalization_removes": [
+    "交易型开放式指数证券投资基金",
+    "开放式指数证券投资基金",
+    "交易型开放式指数基金",
+    "指数证券投资基金",
+    "指数型证券投资基金",
+    "ETF",
+    "etf",
+    "指数",
+    "基金",
+    "（",
+    "）",
+    "(",
+    ")",
+    " ",
+    "　"
+  ],
+  "symbols": 157,
+  "outcome_counts": {
+    "mismatch": 21,
+    "no_derived_index": 84,
+    "match": 52
+  },
+  "readiness_gaps": [
+    "profile_provider_is_third_party_not_official_fund_document",
+    "listing_date_gate_remains_single_source_and_unchanged",
+    "normalized_exact_match_only_partial_index_names_are_mismatches"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "comparisons": [
+    {
+      "symbol": "510010",
+      "registered_derived_index": "上证180",
+      "profile_tracking_index": "上证180公司治理指数",
+      "normalized_registered": "上证180",
+      "normalized_profile": "上证180公司治理",
+      "outcome": "mismatch",
+      "profile_sha256": "8bdb50c2959bd623623c2d7b4417034cd42a2343fd8bca63546d707a9204cdad",
+      "verified": false
+    },
+    {
+      "symbol": "510020",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证超级大盘指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证超级大盘",
+      "outcome": "no_derived_index",
+      "profile_sha256": "e7331b47e7c09b850973494e3b21cc93d917887928626fdcfb5ae9205bb59e15",
+      "verified": false
+    },
+    {
+      "symbol": "510030",
+      "registered_derived_index": "上证180",
+      "profile_tracking_index": "上证180价值指数",
+      "normalized_registered": "上证180",
+      "normalized_profile": "上证180价值",
+      "outcome": "mismatch",
+      "profile_sha256": "6d13ed54c026e5c2f7e9dd437d13bd42e9d0df9a997a8b7eda0233f8f634ea96",
+      "verified": false
+    },
+    {
+      "symbol": "510040",
+      "registered_derived_index": "上证180",
+      "profile_tracking_index": "上证180指数",
+      "normalized_registered": "上证180",
+      "normalized_profile": "上证180",
+      "outcome": "match",
+      "profile_sha256": "b765c38e0a80a7afcfb0ac7eb767cac366ad1798bbfefaa62d30973028400a2d",
+      "verified": true
+    },
+    {
+      "symbol": "510050",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "8be673ac181fadf94e266ddb6482e4a94da4b441f4d06a8117cff528f3fddfd5",
+      "verified": true
+    },
+    {
+      "symbol": "510060",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证中央企业50指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证中央企业50",
+      "outcome": "no_derived_index",
+      "profile_sha256": "ec4ac3f104ac89bfa495e33bbdd4934edd6fc03af5136f8a1309cf49bd96a24f",
+      "verified": false
+    },
+    {
+      "symbol": "510090",
+      "registered_derived_index": "社会责任",
+      "profile_tracking_index": "责任指数",
+      "normalized_registered": "社会责任",
+      "normalized_profile": "责任",
+      "outcome": "mismatch",
+      "profile_sha256": "49aeb28d420480e43170eb24d098871cf3ece8198585c5ffa874b4dd5a0e1af8",
+      "verified": false
+    },
+    {
+      "symbol": "510100",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "7f2df12cc14eba34af5ae6e7caa305024622cb8d4cfaeccaaef3c93a5dba5d03",
+      "verified": true
+    },
+    {
+      "symbol": "510130",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证中盘",
+      "normalized_registered": "",
+      "normalized_profile": "上证中盘",
+      "outcome": "no_derived_index",
+      "profile_sha256": "87722ec05934a9f647f8f94b4296ba370e527bd54117ffaa77ed26a6fd2f7678",
+      "verified": false
+    },
+    {
+      "symbol": "510140",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证综合",
+      "outcome": "no_derived_index",
+      "profile_sha256": "fbd1d1ddff7399f9d0e4f80db2aee6b48f97ddb10fc1112c2b4001be7b669f46",
+      "verified": false
+    },
+    {
+      "symbol": "510150",
+      "registered_derived_index": null,
+      "profile_tracking_index": "消费80",
+      "normalized_registered": "",
+      "normalized_profile": "消费80",
+      "outcome": "no_derived_index",
+      "profile_sha256": "63dfe39beb38f8699ba6490449631d49efb509c34194c699db8eeae4d0a43525",
+      "verified": false
+    },
+    {
+      "symbol": "510160",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证南方小康产业指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证南方小康产业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "5972fd6258c03039bc44c5334b996eaec2ba0f807b74e8168d34c0469df00264",
+      "verified": false
+    },
+    {
+      "symbol": "510180",
+      "registered_derived_index": "上证180",
+      "profile_tracking_index": "上证180指数",
+      "normalized_registered": "上证180",
+      "normalized_profile": "上证180",
+      "outcome": "match",
+      "profile_sha256": "a103c59a1f7b5eb66b64a895fcef68cb009ac55ab1a3fa1d3c8cda9e4b0b9ad8",
+      "verified": true
+    },
+    {
+      "symbol": "510190",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "e6dcaa2f4345a6e14d0589c67115185164dcfc8124cc0d880853beaa2289595b",
+      "verified": true
+    },
+    {
+      "symbol": "510200",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证证券行业指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证证券行业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "32f5f4fe3b4a5819fafeaea118d7f8d8db4915b478f37d45c5a8ad9331d8b760",
+      "verified": false
+    },
+    {
+      "symbol": "510210",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证综合",
+      "outcome": "no_derived_index",
+      "profile_sha256": "3fd023cdeb559bfa253ba04c8e0833c5c2d6dcc7628f8c5edf05dba12ac3e2d8",
+      "verified": false
+    },
+    {
+      "symbol": "510230",
+      "registered_derived_index": "上证180",
+      "profile_tracking_index": "上证180金融股指数",
+      "normalized_registered": "上证180",
+      "normalized_profile": "上证180金融股",
+      "outcome": "mismatch",
+      "profile_sha256": "b1611bcc3326a71bf2938e3bc49f5c8cbe8f12d32e13076b7eaced5f32613d34",
+      "verified": false
+    },
+    {
+      "symbol": "510270",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证国企",
+      "normalized_registered": "",
+      "normalized_profile": "上证国企",
+      "outcome": "no_derived_index",
+      "profile_sha256": "12ee76ea2666bcc8a75068c9e3beb1e1849c70a15e76735ca70b1a2a5c09cced",
+      "verified": false
+    },
+    {
+      "symbol": "510290",
+      "registered_derived_index": "上证380",
+      "profile_tracking_index": "上证380",
+      "normalized_registered": "上证380",
+      "normalized_profile": "上证380",
+      "outcome": "match",
+      "profile_sha256": "d347831521efbf0e6d62d6e85f31a50d23ea35525dff66491feef1aad66ae1d5",
+      "verified": true
+    },
+    {
+      "symbol": "510300",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "3a760c5087ff318c4ef1b35c03f8ea3dd82d4ed0f0a7caa3da951778d5d74a25",
+      "verified": true
+    },
+    {
+      "symbol": "510310",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "67366c9db7e43cf231aa9230851f0225f9db727531f1db70095b8d25dfb31460",
+      "verified": true
+    },
+    {
+      "symbol": "510320",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "eb59384e63d027b82617f973f5ab854a8b8beec520dcabfcd3f3348cd2fe2567",
+      "verified": true
+    },
+    {
+      "symbol": "510330",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "2dfbcd1ed70f7cf0700c16d85e567a49d666afa87aa7eb9ef25349ed97b06597",
+      "verified": true
+    },
+    {
+      "symbol": "510350",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "c20368b6bf200bc5cf4166b74e52739a5f1d0abdd3e54f3bf86379d4a28b69ec",
+      "verified": true
+    },
+    {
+      "symbol": "510360",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "930d3bb6f94ad5b1f1e89bed5e73332f087a2edf1fdc137b2cbdf5d1b88fb574",
+      "verified": true
+    },
+    {
+      "symbol": "510370",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "488bec7a6ea068a20aa24fefb8ba503fb9c3eac8edefac9ce1737bb795100e40",
+      "verified": true
+    },
+    {
+      "symbol": "510380",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "6e1b1277d3b48149e2f0c183c74fb783a718b38b9cdee613fd0720d115238a94",
+      "verified": true
+    },
+    {
+      "symbol": "510390",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300",
+      "outcome": "match",
+      "profile_sha256": "7f07db364c44a97f6fd24d90f3d9d82c759e952749b6c93a9958da7a62d8ab6d",
+      "verified": true
+    },
+    {
+      "symbol": "510410",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证资源",
+      "normalized_registered": "",
+      "normalized_profile": "上证资源",
+      "outcome": "no_derived_index",
+      "profile_sha256": "729b179cc8750a030df9161d589000cdad148e934acd0a2a5d8350c9a69c9051",
+      "verified": false
+    },
+    {
+      "symbol": "510500",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "09bdf38872cf4d0cd5ac72be4a649e029decce481a663b6eb5fdfaeb3f04140b",
+      "verified": true
+    },
+    {
+      "symbol": "510510",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "1252b88390ae1d8d19e3a459a009c18292009b4d89f3fbbc0a01b2508af9be70",
+      "verified": true
+    },
+    {
+      "symbol": "510530",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "5b88473688b44ac180cb06016325a4832e35d34b7fbdf0d657ae38bb43b5e5cd",
+      "verified": true
+    },
+    {
+      "symbol": "510550",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "bf389ff8b8020ff984c641c5bc386865c20681d6a44ad3ded0e17d5277ff01c1",
+      "verified": true
+    },
+    {
+      "symbol": "510560",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "1ebfcf69dd188d6fe184876fc184f96d3365ed35f408aa7e0172d6cdc145811c",
+      "verified": true
+    },
+    {
+      "symbol": "510570",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "59c9b4ad6a5729094000005127b6dc859643c09042bc46bc82ce9cec43b5796c",
+      "verified": true
+    },
+    {
+      "symbol": "510580",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "de2deb8b1ebc548ef9a32a9c76a4454f90c048553c8b79a009fb80d36277e805",
+      "verified": true
+    },
+    {
+      "symbol": "510590",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "cb3a21df9010795570ee845e8f20accb86faa30ebf2ab99a82c457576de3f6d4",
+      "verified": true
+    },
+    {
+      "symbol": "510600",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "852efedf27f3e278781a448386e2cbaa7db49c4ba0362698320e04fd38fcf5f8",
+      "verified": true
+    },
+    {
+      "symbol": "510630",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证主要消费行业指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证主要消费行业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "c064428ca46c778b89e377139a76605e2be8844ba8ee78dd6a76dadf7e33ee25",
+      "verified": false
+    },
+    {
+      "symbol": "510650",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证金融地产行业指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证金融地产行业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "0d2b70fd85b344cdba2578801c986088d67b8dbc77aee6347feda4ed48d0ec52",
+      "verified": false
+    },
+    {
+      "symbol": "510660",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证医药卫生行业指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证医药卫生行业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "ad04e45b9f514a5d2ab258f2d730ad41df6ae2aa72c48851e8d383ddc83290a0",
+      "verified": false
+    },
+    {
+      "symbol": "510670",
+      "registered_derived_index": "上证180",
+      "profile_tracking_index": "上证180指数",
+      "normalized_registered": "上证180",
+      "normalized_profile": "上证180",
+      "outcome": "match",
+      "profile_sha256": "175456530700e5e4a0fe1fa28e768d88a5f0ba74213c78c419938c71e6aecc56",
+      "verified": true
+    },
+    {
+      "symbol": "510680",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "28467914341b2a1896edabe84de4d6184e0e8018c5ac251f12b7d0eab51ef013",
+      "verified": true
+    },
+    {
+      "symbol": "510710",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "e2ad6a00189ce86a0575836647ea2952479251cf6689e4d744e57c3827d7243d",
+      "verified": true
+    },
+    {
+      "symbol": "510720",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证国有企业红利指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证国有企业红利",
+      "outcome": "no_derived_index",
+      "profile_sha256": "b7a78b38452b6b1215a52b87fecd29fbceed8f600bca686c75971ec3d7b9d744",
+      "verified": false
+    },
+    {
+      "symbol": "510760",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证综合",
+      "outcome": "no_derived_index",
+      "profile_sha256": "b375244f354eb85a2641b7693457c42ea740b33a14956db98375a26f571f263b",
+      "verified": false
+    },
+    {
+      "symbol": "510770",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证G60战略新兴产业成份指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证G60战略新兴产业成份",
+      "outcome": "no_derived_index",
+      "profile_sha256": "609c03f8090e62de9ba537ba171840127935068bc23b4f8751de2a17da6f5f8b",
+      "verified": false
+    },
+    {
+      "symbol": "510800",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "2738335ae9cb0d35c3b219c8ad51fede713c868ecfb4f68e1380ab38fd6f7387",
+      "verified": true
+    },
+    {
+      "symbol": "510810",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证上海国企指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证上海国企",
+      "outcome": "no_derived_index",
+      "profile_sha256": "52a3d36e1fd734cef98404ff96f01920f35c15d79685eac866eb18498d74305d",
+      "verified": false
+    },
+    {
+      "symbol": "510850",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "ff139ebc9055721b6b0c115e3245ce28e55120182617eee90c9450b01e0e795e",
+      "verified": true
+    },
+    {
+      "symbol": "510880",
+      "registered_derived_index": "上证红利",
+      "profile_tracking_index": "上证红利指数",
+      "normalized_registered": "上证红利",
+      "normalized_profile": "上证红利",
+      "outcome": "match",
+      "profile_sha256": "9c72240033ec7d9bb420e31367cece12809055340ec77adb751f47f953393faf",
+      "verified": true
+    },
+    {
+      "symbol": "510900",
+      "registered_derived_index": null,
+      "profile_tracking_index": "恒生中国企业指数",
+      "normalized_registered": "",
+      "normalized_profile": "恒生中国企业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "628d8dacef5f3a37ee9601d3579cce1c8442365b9eda6215464dfcbc2a626e01",
+      "verified": false
+    },
+    {
+      "symbol": "510910",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证综合",
+      "outcome": "no_derived_index",
+      "profile_sha256": "9b8b84a7edc1f57c181ec3fcd865aee5617c0ae0d062fd73ada4ab543fab3c47",
+      "verified": false
+    },
+    {
+      "symbol": "510950",
+      "registered_derived_index": "上证50",
+      "profile_tracking_index": "上证50指数",
+      "normalized_registered": "上证50",
+      "normalized_profile": "上证50",
+      "outcome": "match",
+      "profile_sha256": "358040a354bb07c98b80315b3f6d7e2824553c0d710c01ccc96e5a5c64e8ad52",
+      "verified": true
+    },
+    {
+      "symbol": "510980",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证综合指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证综合",
+      "outcome": "no_derived_index",
+      "profile_sha256": "182ed6beca608a1a1282fc07b9bc62cd2fce52aa72ae4ae6b68e91654834c49a",
+      "verified": false
+    },
+    {
+      "symbol": "510990",
+      "registered_derived_index": "180ESG",
+      "profile_tracking_index": "中证180 ESG指数",
+      "normalized_registered": "180ESG",
+      "normalized_profile": "中证180ESG",
+      "outcome": "mismatch",
+      "profile_sha256": "bed938ffbb575aee34c0c4c9e53dbcb59e7a892ec645846b1ca8c079def41638",
+      "verified": false
+    },
+    {
+      "symbol": "511010",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证5年期国债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证5年期国债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "3dd931fa5e238469864f3d10338839d60480d1fbb44b83cba802d29eedea82a5",
+      "verified": false
+    },
+    {
+      "symbol": "511020",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证5-10年期国债活跃券指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证5-10年期国债活跃券",
+      "outcome": "no_derived_index",
+      "profile_sha256": "0fd4f81b48dbc650cc2298a9ca2b04328375103bf845b5fbd462fe99dd278165",
+      "verified": false
+    },
+    {
+      "symbol": "511030",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中债-中高等级公司债利差因子财富(总值)指数",
+      "normalized_registered": "",
+      "normalized_profile": "中债-中高等级公司债利差因子财富总值",
+      "outcome": "no_derived_index",
+      "profile_sha256": "0721da96b445f40bc41da638f57392c299f8868d0f6ad56235d0f8f033d47f90",
+      "verified": false
+    },
+    {
+      "symbol": "511060",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证5年期地方政府债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证5年期地方政府债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "1e1fdd1641f1f306ede901710ae4a0e87f898e4250995c69c6abc1365b14f514",
+      "verified": false
+    },
+    {
+      "symbol": "511070",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证基准做市公司债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证基准做市公司债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "2edec1f351f914111d3a8ae8c1af11fa4020bdc71ebea7a9b3c13db53e75a6d8",
+      "verified": false
+    },
+    {
+      "symbol": "511090",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中债-30年期国债财富(总值)指数",
+      "normalized_registered": "",
+      "normalized_profile": "中债-30年期国债财富总值",
+      "outcome": "no_derived_index",
+      "profile_sha256": "90c51000d3d4742c61827548c7eaf7bc28812bb581297b75cd172abcee461163",
+      "verified": false
+    },
+    {
+      "symbol": "511100",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证基准做市国债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证基准做市国债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "3f67df7defe7e6949c59612299b4c9c54c2bf0eaa129251fb1725bbec2681a59",
+      "verified": false
+    },
+    {
+      "symbol": "511110",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证基准做市公司债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证基准做市公司债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "00c2710e6cb3540233a8427e10efe145877f4301891f79a99b55a0c35a4c0d1f",
+      "verified": false
+    },
+    {
+      "symbol": "511120",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证AAA科技创新公司债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证AAA科技创新公司债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "eabfee0192e1768b563d3e1201008e09e5871aa8e4980459240d90281d3b1497",
+      "verified": false
+    },
+    {
+      "symbol": "511130",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证30年期国债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证30年期国债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "97330c060ddfd4cd37ff686f3a86ad0b9197b2542e4388006d9ec5e0775d2565",
+      "verified": false
+    },
+    {
+      "symbol": "511150",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证AAA科技创新公司债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证AAA科技创新公司债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "2510c049f5c2b03646324e2f4174f3f1f29b32b6d3e3ccdf63fd6d8f32786802",
+      "verified": false
+    },
+    {
+      "symbol": "511160",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证1-3年国债指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证1-3年国债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "2dc52bacd344b95d4a2b22705838c696aef4f02af4eeb853a2ae619538f5276d",
+      "verified": false
+    },
+    {
+      "symbol": "511180",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证投资级可转债及可交换债券指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证投资级可转债及可交换债券",
+      "outcome": "no_derived_index",
+      "profile_sha256": "d08b79c958bf81b833487c1c8666daec2a1d4bd61ec3d5c44e832f1b4ec688fa",
+      "verified": false
+    },
+    {
+      "symbol": "511190",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证基准做市公司债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证基准做市公司债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "4789f83faf88615d957d04ef6211d445180fcce4c93ef37083362f3d42a020c5",
+      "verified": false
+    },
+    {
+      "symbol": "511200",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证基准做市公司债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证基准做市公司债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "2a779e2b27d3558f524347591a2cee10cd90bd4ff3a3b614f67b38dcd856ad55",
+      "verified": false
+    },
+    {
+      "symbol": "511220",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证城投债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证城投债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "ee93d1d0e5ebd86cd2327a5a6a534d38ba48e398489b2497dee319dfa179c8b0",
+      "verified": false
+    },
+    {
+      "symbol": "511260",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证10年期国债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证10年期国债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "e41b5b1b8b62d12b8465ce9c41d2507e654f836b44da51d2cfe9c306498482b8",
+      "verified": false
+    },
+    {
+      "symbol": "511270",
+      "registered_derived_index": null,
+      "profile_tracking_index": "上证10年期地方政府债指数",
+      "normalized_registered": "",
+      "normalized_profile": "上证10年期地方政府债",
+      "outcome": "no_derived_index",
+      "profile_sha256": "06a0ac880a1bfd11aa735dbe47a449dc63532f70edf13d05e8cd3a939e28b536",
+      "verified": false
+    },
+    {
+      "symbol": "511360",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证短融指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证短融",
+      "outcome": "no_derived_index",
+      "profile_sha256": "ff99df0d498f3668ad1480bcd3cf263f9da9f2d41523f502349d9d14e2f2284b",
+      "verified": false
+    },
+    {
+      "symbol": "511380",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证可转债及可交换债券指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证可转债及可交换债券",
+      "outcome": "no_derived_index",
+      "profile_sha256": "c4213ae08d6efd9aaca0e7dd4f51456ba7eea68eb07685d14b5a5e1478c521b5",
+      "verified": false
+    },
+    {
+      "symbol": "511520",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中债-7-10年政策性金融债全价(总值)指数",
+      "normalized_registered": "",
+      "normalized_profile": "中债-7-10年政策性金融债全价总值",
+      "outcome": "no_derived_index",
+      "profile_sha256": "f207240d6094f8bc37eb8d238b85d90c70564b2075613fe6aba026a8c1fc986d",
+      "verified": false
+    },
+    {
+      "symbol": "511580",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证国债及政策性金融债0-3年指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证国债及政策性金融债0-3年",
+      "outcome": "no_derived_index",
+      "profile_sha256": "a6bd400798889c27f8e62789cb5bd513e9bf8964ed8a0d4152a06066a5554a1f",
+      "verified": false
+    },
+    {
+      "symbol": "511700",
+      "registered_derived_index": null,
+      "profile_tracking_index": "该基金无跟踪标的",
+      "normalized_registered": "",
+      "normalized_profile": "该无跟踪标的",
+      "outcome": "no_derived_index",
+      "profile_sha256": "36f255382810c833a63c28c9a78244bb159ffcb4c9fc5eae8b105eb9cd165221",
+      "verified": false
+    },
+    {
+      "symbol": "511880",
+      "registered_derived_index": null,
+      "profile_tracking_index": "该基金无跟踪标的",
+      "normalized_registered": "",
+      "normalized_profile": "该无跟踪标的",
+      "outcome": "no_derived_index",
+      "profile_sha256": "3ff57acdc1e4f426063e22fab0259de9514b208a10d7561b7ca323242ed4a4a7",
+      "verified": false
+    },
+    {
+      "symbol": "511930",
+      "registered_derived_index": null,
+      "profile_tracking_index": "该基金无跟踪标的",
+      "normalized_registered": "",
+      "normalized_profile": "该无跟踪标的",
+      "outcome": "no_derived_index",
+      "profile_sha256": "9e6d2404b19888a1b2a431096da1c3943fd95594252b04976d95d2ad55a475ba",
+      "verified": false
+    },
+    {
+      "symbol": "511990",
+      "registered_derived_index": null,
+      "profile_tracking_index": "该基金无跟踪标的",
+      "normalized_registered": "",
+      "normalized_profile": "该无跟踪标的",
+      "outcome": "no_derived_index",
+      "profile_sha256": "b214eea7fa0f592320cb3d695eee0e19ba937e8e0006876e6c5b27260af98f54",
+      "verified": false
+    },
+    {
+      "symbol": "512000",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证全指证券公司指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证全指证券公司",
+      "outcome": "no_derived_index",
+      "profile_sha256": "afc4e13a7272987ca429d2a42d5a5e18c4eea4a7ef69b178b304b872ca02663e",
+      "verified": false
+    },
+    {
+      "symbol": "512010",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300医药卫生指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300医药卫生",
+      "outcome": "mismatch",
+      "profile_sha256": "56211e6eee63d7ff072833d7d1d2c36ea6f2a3becae583f6165a2b87fde7c011",
+      "verified": false
+    },
+    {
+      "symbol": "512020",
+      "registered_derived_index": "中证A500",
+      "profile_tracking_index": "中证A500指数",
+      "normalized_registered": "中证A500",
+      "normalized_profile": "中证A500",
+      "outcome": "match",
+      "profile_sha256": "398d75a0f7e2716d8230bf22820d166e923d71d0af2bca8407a9b0a4724bed8f",
+      "verified": true
+    },
+    {
+      "symbol": "512030",
+      "registered_derived_index": "中证A50",
+      "profile_tracking_index": "中证A50指数",
+      "normalized_registered": "中证A50",
+      "normalized_profile": "中证A50",
+      "outcome": "match",
+      "profile_sha256": "870561395bbf9f4cac5af434fff57148f2d40eeb9b154c5dada3ddcc60d1c110",
+      "verified": true
+    },
+    {
+      "symbol": "512040",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证国信价值指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证国信价值",
+      "outcome": "no_derived_index",
+      "profile_sha256": "5d1e6c2462410142a99a8d38388e78a466da3a173eee9035661c576326eff6df",
+      "verified": false
+    },
+    {
+      "symbol": "512050",
+      "registered_derived_index": "中证A500",
+      "profile_tracking_index": "中证A500指数",
+      "normalized_registered": "中证A500",
+      "normalized_profile": "中证A500",
+      "outcome": "match",
+      "profile_sha256": "97f6060a490e3c6ddd4fd8d5a7ad351a870c41237aa8e0c723e884586af7f875",
+      "verified": true
+    },
+    {
+      "symbol": "512060",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证A100指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证A100",
+      "outcome": "no_derived_index",
+      "profile_sha256": "98524efc2158c09aa3aa7302f0b47b200e5fad5c5bac88c9a5f60fe351ac24cc",
+      "verified": false
+    },
+    {
+      "symbol": "512070",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300非银行金融指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300非银行金融",
+      "outcome": "mismatch",
+      "profile_sha256": "3543ace22ff02978b33b2b88c023c0262861871ae875da52b6835911d8d203cb",
+      "verified": false
+    },
+    {
+      "symbol": "512080",
+      "registered_derived_index": "中证A500",
+      "profile_tracking_index": "中证A500指数",
+      "normalized_registered": "中证A500",
+      "normalized_profile": "中证A500",
+      "outcome": "match",
+      "profile_sha256": "59b1ea25ed15dd9fcd63be09814c2065ac8b254a49ccc25833ec3cc783ee878d",
+      "verified": true
+    },
+    {
+      "symbol": "512090",
+      "registered_derived_index": null,
+      "profile_tracking_index": "MSCI中国A股国际通指数",
+      "normalized_registered": "",
+      "normalized_profile": "MSCI中国A股国际通",
+      "outcome": "no_derived_index",
+      "profile_sha256": "38cd7294c777f83c608bd8b0bd4b2bdde80660a46a11438f64e35c1c2fb65a5c",
+      "verified": false
+    },
+    {
+      "symbol": "512100",
+      "registered_derived_index": "中证1000",
+      "profile_tracking_index": "中证1000指数",
+      "normalized_registered": "中证1000",
+      "normalized_profile": "中证1000",
+      "outcome": "match",
+      "profile_sha256": "11553ad80a2855ab47ccf39d9a72bf78b3c807971de45bd69b0034bcd96a84ba",
+      "verified": true
+    },
+    {
+      "symbol": "512120",
+      "registered_derived_index": null,
+      "profile_tracking_index": "细分医药",
+      "normalized_registered": "",
+      "normalized_profile": "细分医药",
+      "outcome": "no_derived_index",
+      "profile_sha256": "25a1b27c5d6edfacbe9e34193da006dca100349f59c182a48c0ff3795ee9005d",
+      "verified": false
+    },
+    {
+      "symbol": "512130",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证全指自由现金流指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证全指自由现金流",
+      "outcome": "no_derived_index",
+      "profile_sha256": "d2d6f855ada7301458b4ca33fe3930efbd3af150989d61c9401bd825a084db8e",
+      "verified": false
+    },
+    {
+      "symbol": "512140",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证全指电力公用事业指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证全指电力公用事业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "701753b5cd70f0327b4e30bc3a355b16380f0e08588b9b3e6796a7111f984fd5",
+      "verified": false
+    },
+    {
+      "symbol": "512150",
+      "registered_derived_index": null,
+      "profile_tracking_index": "富时中国A50指数",
+      "normalized_registered": "",
+      "normalized_profile": "富时中国A50",
+      "outcome": "no_derived_index",
+      "profile_sha256": "2ce46828ada33caf004c01c2e58eb0d39ed7295062d772951af13221c020b410",
+      "verified": false
+    },
+    {
+      "symbol": "512160",
+      "registered_derived_index": null,
+      "profile_tracking_index": "MSCI中国A股国际通指数",
+      "normalized_registered": "",
+      "normalized_profile": "MSCI中国A股国际通",
+      "outcome": "no_derived_index",
+      "profile_sha256": "2b47ade4e9bda1a626076f8bb47f83c46807f2535881cbc04912933633b485a2",
+      "verified": false
+    },
+    {
+      "symbol": "512170",
+      "registered_derived_index": "中证医疗",
+      "profile_tracking_index": "中证医疗指数",
+      "normalized_registered": "中证医疗",
+      "normalized_profile": "中证医疗",
+      "outcome": "match",
+      "profile_sha256": "a0aac7abed992f3287a1b83adddbfce0680a91c77452502889407323fed0aa8f",
+      "verified": true
+    },
+    {
+      "symbol": "512180",
+      "registered_derived_index": null,
+      "profile_tracking_index": "MSCI中国A股国际通指数",
+      "normalized_registered": "",
+      "normalized_profile": "MSCI中国A股国际通",
+      "outcome": "no_derived_index",
+      "profile_sha256": "e341314b663204e7f9c5852a6a862a57da33468c4c70986f9c2bb955ebe03c1b",
+      "verified": false
+    },
+    {
+      "symbol": "512190",
+      "registered_derived_index": "中证浙江",
+      "profile_tracking_index": "中证浙江凤凰行动50指数",
+      "normalized_registered": "中证浙江",
+      "normalized_profile": "中证浙江凤凰行动50",
+      "outcome": "mismatch",
+      "profile_sha256": "2639b7b3c37ec3304756fdae368efa0ef8a2dc70041acce49e42f7af6eb55d5a",
+      "verified": false
+    },
+    {
+      "symbol": "512200",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证全指房地产指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证全指房地产",
+      "outcome": "no_derived_index",
+      "profile_sha256": "8174c3ba8e2f61e16f5bf7123ffe19eed33365fa9f868204ea5ff9b734c825dc",
+      "verified": false
+    },
+    {
+      "symbol": "512220",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证科技传媒通信150指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证科技传媒通信150",
+      "outcome": "no_derived_index",
+      "profile_sha256": "cd2bd75b12fd06c2a5941455cc95f14f4711adb3bdba7ecdf97112a41ba0d063",
+      "verified": false
+    },
+    {
+      "symbol": "512240",
+      "registered_derived_index": "中证A50",
+      "profile_tracking_index": "中证A50指数",
+      "normalized_registered": "中证A50",
+      "normalized_profile": "中证A50",
+      "outcome": "match",
+      "profile_sha256": "e47b3536690ce55c97dabbac6afafad9cc252ec74450e7d102f4ae3da602ade7",
+      "verified": true
+    },
+    {
+      "symbol": "512250",
+      "registered_derived_index": "中证A50",
+      "profile_tracking_index": "中证A50指数",
+      "normalized_registered": "中证A50",
+      "normalized_profile": "中证A50",
+      "outcome": "match",
+      "profile_sha256": "3b288ce57369715fd55f8b9daa7fa7bdae2072837a0cb93fe115f2e3a8e93444",
+      "verified": true
+    },
+    {
+      "symbol": "512260",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500行业中性低波动指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500行业中性低波动",
+      "outcome": "mismatch",
+      "profile_sha256": "4af906bdcd36d9bc0ca771bac4c68c9e420bb213a6aaca9a2ba554544aecd7d1",
+      "verified": false
+    },
+    {
+      "symbol": "512290",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证生物医药指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证生物医药",
+      "outcome": "no_derived_index",
+      "profile_sha256": "9a3477337f66a4a7d06c38d07aa982fb412a9b936862391db00fce5ba26cc2d1",
+      "verified": false
+    },
+    {
+      "symbol": "512330",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500信息技术指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500信息技术",
+      "outcome": "mismatch",
+      "profile_sha256": "198128851440b09fe482119674b242cb2a9ee9a0519cfe3545b5a3492f71d490",
+      "verified": false
+    },
+    {
+      "symbol": "512360",
+      "registered_derived_index": null,
+      "profile_tracking_index": "MSCI中国A股国际指数",
+      "normalized_registered": "",
+      "normalized_profile": "MSCI中国A股国际",
+      "outcome": "no_derived_index",
+      "profile_sha256": "50e8bbf9afa4a96ede15e293dc6ad7de0dedc5d9207c3c0bf0169e323275660b",
+      "verified": false
+    },
+    {
+      "symbol": "512370",
+      "registered_derived_index": "中证A500",
+      "profile_tracking_index": "中证A500指数",
+      "normalized_registered": "中证A500",
+      "normalized_profile": "中证A500",
+      "outcome": "match",
+      "profile_sha256": "a04c82796c59fe04348f5998af8662e99443ab7956f12252945dadc59cdd50e0",
+      "verified": true
+    },
+    {
+      "symbol": "512380",
+      "registered_derived_index": null,
+      "profile_tracking_index": "MSCI中国A股人民币指数",
+      "normalized_registered": "",
+      "normalized_profile": "MSCI中国A股人民币",
+      "outcome": "no_derived_index",
+      "profile_sha256": "58b0287f00183eac306fa0fb7c8477cfe91e8e40427afe9b801a252e68fe5c0d",
+      "verified": false
+    },
+    {
+      "symbol": "512390",
+      "registered_derived_index": null,
+      "profile_tracking_index": "MSCI中国A股低波指数",
+      "normalized_registered": "",
+      "normalized_profile": "MSCI中国A股低波",
+      "outcome": "no_derived_index",
+      "profile_sha256": "1dce1d768c9121ed2263179756e8aab752f151a6fc2112222a3cf58fb47380f9",
+      "verified": false
+    },
+    {
+      "symbol": "512430",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证家居家电指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证家居家电",
+      "outcome": "no_derived_index",
+      "profile_sha256": "4c4b3a465c24c2cd56539b66640d59a15dd0660bdada1d217e8ffddf88a97a8b",
+      "verified": false
+    },
+    {
+      "symbol": "512450",
+      "registered_derived_index": "中证畜牧",
+      "profile_tracking_index": "中证畜牧养殖产业指数",
+      "normalized_registered": "中证畜牧",
+      "normalized_profile": "中证畜牧养殖产业",
+      "outcome": "mismatch",
+      "profile_sha256": "457f493e0c5bc5aad38c5806225b09dc172261ce4339c94505808d332c634c91",
+      "verified": false
+    },
+    {
+      "symbol": "512460",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证电池主题指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证电池主题",
+      "outcome": "no_derived_index",
+      "profile_sha256": "d57113a5b614466f5264627991d96ddf896fa4d4d4ab49fbf0f2576d6fec3b3d",
+      "verified": false
+    },
+    {
+      "symbol": "512480",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证全指半导体产品与设备指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证全指半导体产品与设备",
+      "outcome": "no_derived_index",
+      "profile_sha256": "4627ad1921fa957908afff1e01aac1ecdcd7f2a51594686220cda238da916c29",
+      "verified": false
+    },
+    {
+      "symbol": "512500",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "600aafc8abd0694b7557b2b012c47b5bdfc6cbbc887f3cbc03c15cbbb818e961",
+      "verified": true
+    },
+    {
+      "symbol": "512510",
+      "registered_derived_index": "中证500",
+      "profile_tracking_index": "中证500指数",
+      "normalized_registered": "中证500",
+      "normalized_profile": "中证500",
+      "outcome": "match",
+      "profile_sha256": "f9f8a449c724abc113cefe3a0a740507c2cd47daa38feeac0759e85f1a073b70",
+      "verified": true
+    },
+    {
+      "symbol": "512520",
+      "registered_derived_index": null,
+      "profile_tracking_index": "MSCI中国A股国际通指数",
+      "normalized_registered": "",
+      "normalized_profile": "MSCI中国A股国际通",
+      "outcome": "no_derived_index",
+      "profile_sha256": "24a16b714a68b8ad57c06c80efc8348407e87971c2afa57af2a4e0ad02752d4d",
+      "verified": false
+    },
+    {
+      "symbol": "512530",
+      "registered_derived_index": "沪深300",
+      "profile_tracking_index": "沪深300红利指数",
+      "normalized_registered": "沪深300",
+      "normalized_profile": "沪深300红利",
+      "outcome": "mismatch",
+      "profile_sha256": "66ca8902c38f8325f772f71c5e67c08fe7ac40117f94c8d8639e9d3705742a5a",
+      "verified": false
+    },
+    {
+      "symbol": "512550",
+      "registered_derived_index": null,
+      "profile_tracking_index": "富时中国A50指数",
+      "normalized_registered": "",
+      "normalized_profile": "富时中国A50",
+      "outcome": "no_derived_index",
+      "profile_sha256": "264447ec9ccc912d7f3bb57efc767b57794953c01a0b577bb3a84526f419c779",
+      "verified": false
+    },
+    {
+      "symbol": "512560",
+      "registered_derived_index": "中证军工",
+      "profile_tracking_index": "中证军工指数",
+      "normalized_registered": "中证军工",
+      "normalized_profile": "中证军工",
+      "outcome": "match",
+      "profile_sha256": "babfd504dabea262b78ae95673e771af2515ac2392bb453f7f7a49d113345478",
+      "verified": true
+    },
+    {
+      "symbol": "512570",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证全指证券公司指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证全指证券公司",
+      "outcome": "no_derived_index",
+      "profile_sha256": "3e8fa24925a9ecd18e082aad97da4f84d74b3cb9b1045d75f1a76696c6fdedeb",
+      "verified": false
+    },
+    {
+      "symbol": "512580",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证环保产业指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证环保产业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "0d49df63ec1109a44a159749171dafbaf3dc8038526ec3878ddd34a401488017",
+      "verified": false
+    },
+    {
+      "symbol": "512600",
+      "registered_derived_index": "主要消费",
+      "profile_tracking_index": "中证主要消费指数",
+      "normalized_registered": "主要消费",
+      "normalized_profile": "中证主要消费",
+      "outcome": "mismatch",
+      "profile_sha256": "6a8bd4bb56e6e24cd95d54916597026469a2c5dc0510b557d5cb4b3cf1159d44",
+      "verified": false
+    },
+    {
+      "symbol": "512620",
+      "registered_derived_index": "中证农业",
+      "profile_tracking_index": "中证农业主题指数",
+      "normalized_registered": "中证农业",
+      "normalized_profile": "中证农业主题",
+      "outcome": "mismatch",
+      "profile_sha256": "a9fac457bbd925fd28e9c0fd3b8d10dd053c7e930da7322cb493729d367c9ac0",
+      "verified": false
+    },
+    {
+      "symbol": "512630",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证卫星产业指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证卫星产业",
+      "outcome": "no_derived_index",
+      "profile_sha256": "4c0e6feeeba03c89f2500f49c414b770e9ea2806c2224e14c9ad48b23b5204d3",
+      "verified": false
+    },
+    {
+      "symbol": "512640",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证金融地产指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证金融地产",
+      "outcome": "no_derived_index",
+      "profile_sha256": "dae9c9fd9b485faf88ac2bf044a9e4c3e8e72e33d9409b9c2d3ff9113886f434",
+      "verified": false
+    },
+    {
+      "symbol": "512650",
+      "registered_derived_index": "长三角",
+      "profile_tracking_index": "中证长三角一体化发展主题指数",
+      "normalized_registered": "长三角",
+      "normalized_profile": "中证长三角一体化发展主题",
+      "outcome": "mismatch",
+      "profile_sha256": "cab4db8c45282940c4f898f682755913f48430786954bd00cf4e92699d8cbb0c",
+      "verified": false
+    },
+    {
+      "symbol": "512660",
+      "registered_derived_index": "中证军工",
+      "profile_tracking_index": "中证军工指数",
+      "normalized_registered": "中证军工",
+      "normalized_profile": "中证军工",
+      "outcome": "match",
+      "profile_sha256": "d92bef61201f444da113535ab4ca9fecffd211ee20597d4aa82f432163aaae43",
+      "verified": true
+    },
+    {
+      "symbol": "512670",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证国防指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证国防",
+      "outcome": "no_derived_index",
+      "profile_sha256": "6dfa6b6a682755bd36a41a36fa64a9bea8094f3da8f8ad8ac242d3195d778e31",
+      "verified": false
+    },
+    {
+      "symbol": "512680",
+      "registered_derived_index": "中证军工",
+      "profile_tracking_index": "中证军工指数",
+      "normalized_registered": "中证军工",
+      "normalized_profile": "中证军工",
+      "outcome": "match",
+      "profile_sha256": "f7595a7ce90a5d931a2cbe33ac4c50fa09b84fa708ab60f16cee9d3f7ed20794",
+      "verified": true
+    },
+    {
+      "symbol": "512690",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证酒指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证酒",
+      "outcome": "no_derived_index",
+      "profile_sha256": "174397b679c6a8d86f5c80590b5be0954d2d59867a9d724de6179245d921da6e",
+      "verified": false
+    },
+    {
+      "symbol": "512700",
+      "registered_derived_index": "中证银行",
+      "profile_tracking_index": "中证银行指数",
+      "normalized_registered": "中证银行",
+      "normalized_profile": "中证银行",
+      "outcome": "match",
+      "profile_sha256": "64d4df26581dd9c086e9c6fe07c41fb20c0d38d04db8e4a0b4f44c38e645c48c",
+      "verified": true
+    },
+    {
+      "symbol": "512710",
+      "registered_derived_index": "中证军工",
+      "profile_tracking_index": "中证军工龙头指数",
+      "normalized_registered": "中证军工",
+      "normalized_profile": "中证军工龙头",
+      "outcome": "mismatch",
+      "profile_sha256": "7d46d83d82ce783381f65c46ace94504e0dc555b24489c6ea95b69ec5ba82d00",
+      "verified": false
+    },
+    {
+      "symbol": "512720",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证计算机主题指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证计算机主题",
+      "outcome": "no_derived_index",
+      "profile_sha256": "0553a8e8279138df0800be1dc7018a4c785306d8bd0be0322fa892d4eb4aa1f4",
+      "verified": false
+    },
+    {
+      "symbol": "512730",
+      "registered_derived_index": "中证银行",
+      "profile_tracking_index": "中证银行指数",
+      "normalized_registered": "中证银行",
+      "normalized_profile": "中证银行",
+      "outcome": "match",
+      "profile_sha256": "ceae5ba0b5bc7664c5b99c7372339980f49ddfc80ec41ef4b3a0795f5fb1140a",
+      "verified": true
+    },
+    {
+      "symbol": "512750",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证锐联基本面50指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证锐联基本面50",
+      "outcome": "no_derived_index",
+      "profile_sha256": "2db6d929595b2b8812137109fdfdbd61048cca9c24630e830d3b1b4fc1b8310e",
+      "verified": false
+    },
+    {
+      "symbol": "512760",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中华交易服务半导体芯片行业人民币指数",
+      "normalized_registered": "",
+      "normalized_profile": "中华交易服务半导体芯片行业人民币",
+      "outcome": "no_derived_index",
+      "profile_sha256": "8aa95dc0f997bdbd9508962d0c0dd1fc374fe72d847a3bcaea4dd037560f4bf3",
+      "verified": false
+    },
+    {
+      "symbol": "512770",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中国战略新兴产业成份指数",
+      "normalized_registered": "",
+      "normalized_profile": "中国战略新兴产业成份",
+      "outcome": "no_derived_index",
+      "profile_sha256": "deb55bac4ff091089aece37370599cfc1955547d3826fd6372cd46891619ff43",
+      "verified": false
+    },
+    {
+      "symbol": "512800",
+      "registered_derived_index": "中证银行",
+      "profile_tracking_index": "中证银行指数",
+      "normalized_registered": "中证银行",
+      "normalized_profile": "中证银行",
+      "outcome": "match",
+      "profile_sha256": "374f6be01694fb9bd3849e0643c40da54cc580a9f75af489eded52e9202c03ae",
+      "verified": true
+    },
+    {
+      "symbol": "512810",
+      "registered_derived_index": "中证军工",
+      "profile_tracking_index": "中证军工指数",
+      "normalized_registered": "中证军工",
+      "normalized_profile": "中证军工",
+      "outcome": "match",
+      "profile_sha256": "96ddcb44e877e1cb626e9760104c6fb04032644a599792cccb0e5c601339b2d7",
+      "verified": true
+    },
+    {
+      "symbol": "512820",
+      "registered_derived_index": "中证银行",
+      "profile_tracking_index": "中证银行指数",
+      "normalized_registered": "中证银行",
+      "normalized_profile": "中证银行",
+      "outcome": "match",
+      "profile_sha256": "eff83854f0e1ea6976be81e32e7590c68bac19125bd23a17b240a685a829e60f",
+      "verified": true
+    },
+    {
+      "symbol": "512870",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证杭州湾区指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证杭州湾区",
+      "outcome": "no_derived_index",
+      "profile_sha256": "963793d7874a4f2b7fbf8242f1a4e52396d13a81c7b072121ad567a355b6871d",
+      "verified": false
+    },
+    {
+      "symbol": "512880",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证全指证券公司指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证全指证券公司",
+      "outcome": "no_derived_index",
+      "profile_sha256": "cb35d20fe66b596034de1fd2ddde182cacd77a5249a4245301ef62a979b4a1ba",
+      "verified": false
+    },
+    {
+      "symbol": "512890",
+      "registered_derived_index": "中证红利",
+      "profile_tracking_index": "中证红利低波动指数",
+      "normalized_registered": "中证红利",
+      "normalized_profile": "中证红利低波动",
+      "outcome": "mismatch",
+      "profile_sha256": "fc34b2cae3d5a437225c80a13caa83f9c34b933e168637d2e02afd53f728dc16",
+      "verified": false
+    },
+    {
+      "symbol": "512900",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证全指证券公司指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证全指证券公司",
+      "outcome": "no_derived_index",
+      "profile_sha256": "2cded9f06d15d7a0656da3494eb69d1c0f486b5f16647c7993c3cbec86d585af",
+      "verified": false
+    },
+    {
+      "symbol": "512910",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证A100指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证A100",
+      "outcome": "no_derived_index",
+      "profile_sha256": "674a1c5e4a969b67cdb9ee72ddb01d35eb179a0deabab110c7182df9d2c3d178",
+      "verified": false
+    },
+    {
+      "symbol": "512930",
+      "registered_derived_index": "人工智能",
+      "profile_tracking_index": "中证人工智能主题指数",
+      "normalized_registered": "人工智能",
+      "normalized_profile": "中证人工智能主题",
+      "outcome": "mismatch",
+      "profile_sha256": "46417395032b8dbc4aebba04e8c49a9b103b6ceaaaf623ee92fcd0278110ec38",
+      "verified": false
+    },
+    {
+      "symbol": "512950",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证央企结构调整指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证央企结构调整",
+      "outcome": "no_derived_index",
+      "profile_sha256": "a249730fca156e6ee2ae9405e4327b00d96c64d4681e343ce04813c637599481",
+      "verified": false
+    },
+    {
+      "symbol": "512960",
+      "registered_derived_index": null,
+      "profile_tracking_index": "中证央企结构调整指数",
+      "normalized_registered": "",
+      "normalized_profile": "中证央企结构调整",
+      "outcome": "no_derived_index",
+      "profile_sha256": "7a38ef05cfd34c5f7316532f849bf9b8c107c3b9658e8d23391957244fcc5902",
+      "verified": false
+    },
+    {
+      "symbol": "512970",
+      "registered_derived_index": "粤港澳",
+      "profile_tracking_index": "中证粤港澳大湾区发展主题指数",
+      "normalized_registered": "粤港澳",
+      "normalized_profile": "中证粤港澳大湾区发展主题",
+      "outcome": "mismatch",
+      "profile_sha256": "28dac98eba13c01dc4ed3d67b029b6dcb8dfd12793f42bb2af314a71def8e23b",
+      "verified": false
+    },
+    {
+      "symbol": "512980",
+      "registered_derived_index": "中证传媒",
+      "profile_tracking_index": "中证传媒指数",
+      "normalized_registered": "中证传媒",
+      "normalized_profile": "中证传媒",
+      "outcome": "match",
+      "profile_sha256": "60a5b88088bd7d140cf085e5f4f082a9f3282f41ad0af2731d398b17a7c0c423",
+      "verified": true
+    },
+    {
+      "symbol": "512990",
+      "registered_derived_index": null,
+      "profile_tracking_index": "MSCI中国A股国际通指数",
+      "normalized_registered": "",
+      "normalized_profile": "MSCI中国A股国际通",
+      "outcome": "no_derived_index",
+      "profile_sha256": "4c1231eea537e9ddd827d63051c1a47bf368bc4bcf0bb8497476a42c5f879f39",
+      "verified": false
+    },
+    {
+      "symbol": "513000",
+      "registered_derived_index": "日经225",
+      "profile_tracking_index": "东京日经225指数",
+      "normalized_registered": "日经225",
+      "normalized_profile": "东京日经225",
+      "outcome": "mismatch",
+      "profile_sha256": "970b270ca6da1ed35e36b3026a3841199043bfe18199d2b1d87ef21794ff0b3c",
+      "verified": false
+    },
+    {
+      "symbol": "513010",
+      "registered_derived_index": "恒生科技",
+      "profile_tracking_index": "恒生科技指数",
+      "normalized_registered": "恒生科技",
+      "normalized_profile": "恒生科技",
+      "outcome": "match",
+      "profile_sha256": "b2a3f98a8dd0456628d05ea8d6d9505bc58ef4c0da303912a81831d157fffe58",
+      "verified": true
+    },
+    {
+      "symbol": "513020",
+      "registered_derived_index": "港股通科技",
+      "profile_tracking_index": "中证港股通科技指数",
+      "normalized_registered": "港股通科技",
+      "normalized_profile": "中证港股通科技",
+      "outcome": "mismatch",
+      "profile_sha256": "ed7237e282d36e7a88dd3a0db3c12df10668817d26b3a14db11c911e00e0fa94",
+      "verified": false
+    }
+  ]
+}
