@@ -1,0 +1,3817 @@
+{
+  "run_id": "20261116T115408Z_038668a3",
+  "generated_at": "2026-11-16T11:54:08.873544+00:00",
+  "series_scope": {
+    "series_id": "20261115T103545Z_dc2f3191",
+    "included_symbols": [
+      "510010",
+      "510020",
+      "510030",
+      "510050",
+      "510060",
+      "510090",
+      "510100",
+      "510130",
+      "510150",
+      "510160",
+      "510180",
+      "510190",
+      "510200",
+      "510210",
+      "510230",
+      "510270",
+      "510290",
+      "510300",
+      "510310",
+      "510330",
+      "510350",
+      "510360",
+      "510370",
+      "510380",
+      "510390",
+      "510410",
+      "510500",
+      "510510",
+      "510530",
+      "510550",
+      "510560",
+      "510570",
+      "510580",
+      "510590",
+      "510600",
+      "510630",
+      "510650",
+      "510660",
+      "510680",
+      "510710",
+      "510720",
+      "510760",
+      "510770",
+      "510800",
+      "510810",
+      "510850",
+      "510880",
+      "510900",
+      "510950",
+      "510980",
+      "510990",
+      "511010",
+      "511020",
+      "511030",
+      "511060",
+      "511090",
+      "511100",
+      "511130",
+      "511180",
+      "511220",
+      "511260",
+      "511270",
+      "511360",
+      "511380",
+      "511520",
+      "511580",
+      "511700",
+      "511880",
+      "511930",
+      "511990",
+      "512000",
+      "512010",
+      "512040",
+      "512070",
+      "512090",
+      "512100",
+      "512120",
+      "512150",
+      "512160",
+      "512170",
+      "512180",
+      "512190",
+      "512200",
+      "512220",
+      "512260",
+      "512290",
+      "512330",
+      "512360",
+      "512380",
+      "512390",
+      "512480",
+      "512500",
+      "512510",
+      "512520",
+      "512530",
+      "512550",
+      "512560",
+      "512570",
+      "512580",
+      "512600",
+      "512640",
+      "512650",
+      "512660",
+      "600000",
+      "600004",
+      "600006",
+      "600007",
+      "600008",
+      "600009",
+      "600010",
+      "600011",
+      "600012",
+      "600015",
+      "600016",
+      "600017",
+      "600018",
+      "600019",
+      "600020",
+      "600021",
+      "600022",
+      "600023",
+      "600025",
+      "600026",
+      "600027",
+      "600028",
+      "600029",
+      "600030",
+      "600031",
+      "600032",
+      "600033",
+      "600035",
+      "600036",
+      "600037",
+      "600038",
+      "600039",
+      "600048",
+      "600050",
+      "600051",
+      "600052",
+      "600054",
+      "600055",
+      "600056",
+      "600057",
+      "600058",
+      "600059",
+      "600060",
+      "600061",
+      "600062",
+      "600063",
+      "600064",
+      "600066",
+      "600067",
+      "600072",
+      "600073",
+      "600075",
+      "600076",
+      "600078",
+      "600081",
+      "600085",
+      "600088",
+      "600089",
+      "600094",
+      "600095",
+      "600096",
+      "600097",
+      "600098",
+      "600099",
+      "600100",
+      "600101",
+      "600103",
+      "600104",
+      "600105",
+      "600106",
+      "600108",
+      "600109",
+      "600110",
+      "600111",
+      "600113",
+      "600114",
+      "600115",
+      "600116",
+      "600118",
+      "600120",
+      "600121",
+      "600123",
+      "600125",
+      "600126",
+      "600128",
+      "600129",
+      "600131",
+      "600132",
+      "600133",
+      "600135",
+      "600137",
+      "600138",
+      "600141",
+      "600143",
+      "600148",
+      "600150",
+      "600153",
+      "600155",
+      "600156",
+      "600157",
+      "600158",
+      "600159",
+      "600160",
+      "600161",
+      "600162",
+      "600163",
+      "600166",
+      "600167",
+      "600168",
+      "600170",
+      "600171",
+      "600173",
+      "600176",
+      "600177",
+      "600178",
+      "600179",
+      "600182",
+      "600183",
+      "600184",
+      "600185",
+      "600188",
+      "600189",
+      "600191",
+      "600192",
+      "600195",
+      "600196",
+      "600197",
+      "600199",
+      "600201",
+      "600202",
+      "600203",
+      "600206",
+      "600208",
+      "600210",
+      "600211",
+      "600215",
+      "600216",
+      "600217",
+      "600218",
+      "600219",
+      "600221",
+      "600222",
+      "600223",
+      "600226",
+      "600229",
+      "600230",
+      "600231",
+      "600232",
+      "600233",
+      "600235",
+      "600236",
+      "600237",
+      "600241",
+      "600246",
+      "600248",
+      "600249",
+      "600251",
+      "600252",
+      "600255",
+      "600256",
+      "600258",
+      "600259",
+      "600261",
+      "600262",
+      "600266",
+      "600267",
+      "600268",
+      "600269",
+      "600271",
+      "600272",
+      "600273",
+      "600276",
+      "600278",
+      "600279",
+      "600280",
+      "600282",
+      "600283",
+      "600284",
+      "600285",
+      "600287",
+      "600288",
+      "600292",
+      "600293",
+      "600295",
+      "600298",
+      "600299",
+      "600300",
+      "600301",
+      "600303",
+      "600305",
+      "600308",
+      "600309",
+      "600310",
+      "600312",
+      "600313",
+      "600315",
+      "600316",
+      "600318",
+      "600320",
+      "600323",
+      "600325",
+      "600326",
+      "600327",
+      "600328",
+      "600329",
+      "600330",
+      "600332",
+      "600333",
+      "600335",
+      "600336",
+      "600338",
+      "600339",
+      "600343",
+      "600345",
+      "600346",
+      "600348",
+      "600350",
+      "600351",
+      "600352",
+      "600353",
+      "600356",
+      "600360",
+      "600361",
+      "600362",
+      "600366",
+      "600367",
+      "600368",
+      "600369",
+      "600371",
+      "600372",
+      "600373",
+      "600376",
+      "600377",
+      "600378",
+      "600379",
+      "600380",
+      "600382",
+      "600383",
+      "600386",
+      "600388",
+      "600389",
+      "600390",
+      "600391",
+      "600392",
+      "600395",
+      "600398",
+      "600399",
+      "600400",
+      "600403",
+      "600406",
+      "600409",
+      "600410",
+      "600415",
+      "600416",
+      "600418",
+      "600419",
+      "600420",
+      "600422",
+      "600425",
+      "600426",
+      "600428",
+      "600429",
+      "600433",
+      "600435",
+      "600436",
+      "600438",
+      "600444",
+      "600446",
+      "600448",
+      "600449",
+      "600452",
+      "600456",
+      "600458",
+      "600459",
+      "600460",
+      "600461",
+      "600463",
+      "600467",
+      "600468",
+      "600469",
+      "600470",
+      "600475",
+      "600477",
+      "600478",
+      "600479",
+      "600480",
+      "600481",
+      "600482",
+      "600483",
+      "600486",
+      "600487",
+      "600488",
+      "600489",
+      "600490",
+      "600493",
+      "600495",
+      "600496",
+      "600497",
+      "600498",
+      "600499",
+      "600500",
+      "600501",
+      "600502"
+    ],
+    "excluded_entries": 0
+  },
+  "gates": {
+    "listing_metadata": {
+      "symbols_in_scope": 406,
+      "independent_source_distribution": {
+        "1": 406
+      },
+      "symbols_backed_by_at_most_one_provider": 406,
+      "single_source_symbols_preview": [
+        "510010",
+        "510020",
+        "510030",
+        "510050",
+        "510060",
+        "510090",
+        "510100",
+        "510130",
+        "510150",
+        "510160",
+        "510180",
+        "510190"
+      ],
+      "official_listing_candidates_rows": 4901,
+      "official_interval_verification_flags": {
+        "False": 4901
+      },
+      "official_coverage_of_etf_like_symbols_in_scope": 0,
+      "official_provider_date_conflicts_on_record": 6,
+      "status": "open_single_source",
+      "what_would_close_it": [
+        "an official exchange fund list covering ETF listing dates (current official metadata covers zero ETFs)",
+        "a second provider for ETF listing metadata to cross-check",
+        "closure of the recorded official-vs-provider date conflicts"
+      ],
+      "gate_action": "fail_closed_kept",
+      "backtest_ready": false
+    },
+    "tracking_index": {
+      "etf_symbols_in_scope": 103,
+      "with_any_tracking_index": 47,
+      "without_tracking_index": [
+        "510020",
+        "510060",
+        "510130",
+        "510150",
+        "510160",
+        "510200",
+        "510210",
+        "510270",
+        "510410",
+        "510630",
+        "510650",
+        "510660",
+        "510720",
+        "510760",
+        "510770",
+        "510810",
+        "510900",
+        "510980",
+        "511010",
+        "511020",
+        "511030",
+        "511060",
+        "511090",
+        "511100",
+        "511130",
+        "511180",
+        "511220",
+        "511260",
+        "511270",
+        "511360",
+        "511380",
+        "511520",
+        "511580",
+        "511700",
+        "511880",
+        "511930",
+        "511990",
+        "512000",
+        "512040",
+        "512090",
+        "512120",
+        "512150",
+        "512160",
+        "512180",
+        "512200",
+        "512220",
+        "512290",
+        "512360",
+        "512380",
+        "512390",
+        "512480",
+        "512520",
+        "512550",
+        "512570",
+        "512580",
+        "512640"
+      ],
+      "declared_gaps": [
+        "tracking_index_derived_from_name_unverified"
+      ],
+      "second_source_available": false,
+      "status": "derived_from_name_unverified",
+      "what_would_close_it": [
+        "an official fund-profile source stating each ETF's tracking index, replacing the name-derived label"
+      ],
+      "gate_action": "fail_closed_kept",
+      "backtest_ready": false
+    },
+    "financial_original_versions": {
+      "figure": "basic earnings per share (yuan per share)",
+      "comparisons": 54,
+      "outcome_counts": {
+        "match": 41,
+        "mismatch": 0,
+        "not_extracted": 7,
+        "no_snapshot_row": 6
+      },
+      "symbols_covered": 6,
+      "original_documents_available": 66,
+      "declared_gaps": [
+        "tolerance_and_rounding_review",
+        "restatement_attribution",
+        "non_headline_figures_unchecked",
+        "full_stock_universe_coverage"
+      ],
+      "verified_declared_by_comparator": 0,
+      "status": "comparison_available_but_declared_gaps_open",
+      "what_would_close_it": [
+        "tolerance_and_rounding_review",
+        "restatement_attribution",
+        "non_headline_figures_unchecked",
+        "full_stock_universe_coverage"
+      ],
+      "gate_action": "fail_closed_kept",
+      "backtest_ready": false
+    },
+    "industry_lookthrough": {
+      "registered_industry_datasets": [],
+      "status": "no_evidence",
+      "note": "industry_exposure stays {} and lookthrough_verified False; the harness keeps the industry cap disabled so this does not block orders today, but the boolean stays False",
+      "what_would_close_it": [
+        "a verified industry-classification dataset able to fill industry_exposure per security"
+      ],
+      "gate_action": "fail_closed_kept",
+      "backtest_ready": false
+    }
+  },
+  "as_evidence_orders_expected": 0,
+  "conclusion": "Every gate stays fail-closed: no evidence in the repository today is strong enough to flip any verification boolean, and this audit changes nothing.",
+  "backtest_ready": false,
+  "per_symbol": [
+    {
+      "symbol": "510010",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510020",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510030",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510050",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510060",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510090",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510100",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510130",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510150",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510160",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510180",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510190",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510200",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510210",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510230",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510270",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510290",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510300",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510310",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510330",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510350",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510360",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510370",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510380",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510390",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510410",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510500",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510510",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510530",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510550",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510560",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510570",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510580",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510590",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510600",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510630",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510650",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510660",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510680",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510710",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510720",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510760",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510770",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510800",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510810",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510850",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510880",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510900",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510950",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510980",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "510990",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511010",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511020",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511030",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511060",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511090",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511100",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511130",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511180",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511220",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511260",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511270",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511360",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511380",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511520",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511580",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511700",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511880",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511930",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "511990",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512000",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512010",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512040",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512070",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512090",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512100",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512120",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512150",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512160",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512170",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512180",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512190",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512200",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512220",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512260",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512290",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512330",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512360",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512380",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512390",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512480",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512500",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512510",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512520",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512530",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512550",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512560",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512570",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512580",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512600",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512640",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512650",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "512660",
+      "kind": "etf",
+      "sources": [
+        "baostock_stock_basic"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600000",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600004",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600006",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600007",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600008",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600009",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600010",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600011",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600012",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600015",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600016",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600017",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600018",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600019",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600020",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600021",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600022",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600023",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600025",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600026",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600027",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600028",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600029",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600030",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600031",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600032",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600033",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600035",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600036",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600037",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600038",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600039",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600048",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600050",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600051",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600052",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600054",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600055",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600056",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600057",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600058",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600059",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600060",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600061",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600062",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600063",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600064",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600066",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600067",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600072",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600073",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600075",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600076",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600078",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600081",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600085",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600088",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600089",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600094",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600095",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600096",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600097",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600098",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600099",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600100",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600101",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600103",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600104",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600105",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600106",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600108",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600109",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600110",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600111",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600113",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600114",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600115",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600116",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600118",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600120",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600121",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600123",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600125",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600126",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600128",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600129",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600131",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600132",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600133",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600135",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600137",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600138",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600141",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600143",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600148",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600150",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600153",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600155",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600156",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600157",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600158",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600159",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600160",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600161",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600162",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600163",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600166",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600167",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600168",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600170",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600171",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600173",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600176",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600177",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600178",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600179",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600182",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600183",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600184",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600185",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600188",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600189",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600191",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600192",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600195",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600196",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600197",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600199",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600201",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600202",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600203",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600206",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600208",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600210",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600211",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600215",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600216",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600217",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600218",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600219",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600221",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600222",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600223",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600226",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600229",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600230",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600231",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600232",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600233",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600235",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600236",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600237",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600241",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600246",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600248",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600249",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600251",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600252",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600255",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600256",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600258",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600259",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600261",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600262",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600266",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600267",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600268",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600269",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600271",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600272",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600273",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600276",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600278",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600279",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600280",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600282",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600283",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600284",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600285",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600287",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600288",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600292",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600293",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600295",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600298",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600299",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600300",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600301",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600303",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600305",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600308",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600309",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600310",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600312",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600313",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600315",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600316",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600318",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600320",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600323",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600325",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600326",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600327",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600328",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600329",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600330",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600332",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600333",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600335",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600336",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600338",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600339",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600343",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600345",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600346",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600348",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600350",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600351",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600352",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600353",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600356",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600360",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600361",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600362",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600366",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600367",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600368",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600369",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600371",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600372",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600373",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600376",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600377",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600378",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600379",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600380",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600382",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600383",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600386",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600388",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600389",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600390",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600391",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600392",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600395",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600398",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600399",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600400",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600403",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600406",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600409",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600410",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600415",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600416",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600418",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600419",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600420",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600422",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600425",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600426",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600428",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600429",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600433",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600435",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600436",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600438",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600444",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600446",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600448",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600449",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600452",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600456",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600458",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600459",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600460",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600461",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600463",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600467",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600468",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600469",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600470",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600475",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600477",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600478",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600479",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600480",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600481",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600482",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600483",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600486",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600487",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600488",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600489",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600490",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600493",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600495",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600496",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600497",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600498",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600499",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600500",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600501",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    },
+    {
+      "symbol": "600502",
+      "kind": "stock",
+      "sources": [
+        "official_exchange_lists"
+      ],
+      "independent_source_count": 1
+    }
+  ],
+  "output": "D:\\vscode\\Stock\\reports\\admission-gate-audit\\20261116T115408Z_038668a3"
+}
