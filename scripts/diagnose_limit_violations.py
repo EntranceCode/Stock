@@ -88,15 +88,19 @@ def classify_violations(decisions, cap_by_asset, equity_cap, min_cash, tolerance
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--series", type=Path, required=True)
+    parser.add_argument("--cap-buffer", type=float, default=1.0,
+                        help="目标权重占 cap 的比例 (0,1]；默认 1.0 为历史行为")
     parser.add_argument("--out", type=Path,
                         default=PROJECT / "reports/limit-violation-diagnostics")
     args = parser.parse_args()
+    if not 0 < args.cap_buffer <= 1:
+        parser.error("--cap-buffer must be in (0, 1]")
 
     from hybrid_quant.backtest import run_backtest
     from hybrid_quant.models import FeeConfig, RiskConfig
     fv = _load_harness()
     snaps = fv.load_series(args.series, relaxed=False)
-    risk = RiskConfig(industry_cap_enabled=False)
+    risk = RiskConfig(industry_cap_enabled=False, cap_buffer=args.cap_buffer)
     result = run_backtest(snaps, initial_cash=fv.INITIAL_CASH, fee_config=FeeConfig(),
                           risk_config=risk, budgets=fv.BUDGETS)
 
@@ -114,6 +118,7 @@ def main():
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "series": str(args.series / "series.json"),
         "relaxed": False,
+        "cap_buffer": args.cap_buffer,
         "risk_caps": {"stock": risk.stock_cap, "etf": risk.etf_cap,
                       "bond_etf": risk.bond_etf_cap, "equity": risk.equity_cap,
                       "min_cash": risk.min_cash},

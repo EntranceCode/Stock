@@ -385,6 +385,11 @@ class RiskConfig:
     industry_cap_enabled: bool = True
     equity_cap: float = 0.80
     min_cash: float = 0.05
+    # Fraction of each cap used as the *target* weight, leaving headroom for the
+    # T+1 price drift between the decision close (where targets are computed)
+    # and the execution open. 1.0 keeps the historical behaviour; <1.0 pins the
+    # target below the cap so small drifts do not constitute a limit breach.
+    cap_buffer: float = 1.0
     target_annual_vol: float = 0.12
     annualization: int = 252
     vol_window: int = 60
@@ -397,6 +402,9 @@ class RiskConfig:
             if not 0 <= value <= 1:
                 raise ValueError(f"Invalid risk limit: {name}")
         boolean(self.industry_cap_enabled, "industry_cap_enabled")
+        finite(self.cap_buffer, "cap_buffer")
+        if not 0 < self.cap_buffer <= 1:
+            raise ValueError("cap_buffer must be in (0, 1]")
         integer(self.annualization, "annualization", 1)
         integer(self.vol_window, "vol_window", 2)
         integer(self.recovery_sessions, "recovery_sessions", 1)

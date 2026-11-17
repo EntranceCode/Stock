@@ -203,6 +203,25 @@ class PortfolioRiskTests(unittest.TestCase):
         self.assertGreaterEqual(clipped.cash_weight, 0.5 - 1e-12)
         self.assertLessEqual(sum(weight for symbol, weight in clipped.approved_weights.items() if symbol != "b"), 0.4 + 1e-12)
 
+    def test_cap_buffer_pins_target_below_cap_and_default_unchanged(self):
+        b = security("b", AssetType.BOND_ETF)
+        proposal = {"b": 0.5}
+        # default buffer 1.0: target equals the cap exactly (historical behaviour)
+        base = apply_risk(proposal, snapshot(b), RiskState(),
+                          RiskConfig(target_annual_vol=1))
+        self.assertAlmostEqual(base.approved_weights["b"], 0.15)
+        # buffer 0.98: target capped at 0.98 * cap = 0.147
+        buffered = apply_risk(proposal, snapshot(b), RiskState(),
+                              RiskConfig(target_annual_vol=1, cap_buffer=0.98))
+        self.assertAlmostEqual(buffered.approved_weights["b"], 0.147)
+        self.assertLess(buffered.approved_weights["b"], base.approved_weights["b"])
+
+    def test_cap_buffer_validation(self):
+        for bad in (0.0, -0.1, 1.01):
+            with self.assertRaises(ValueError):
+                RiskConfig(cap_buffer=bad)
+        self.assertEqual(RiskConfig(cap_buffer=1.0).cap_buffer, 1.0)
+
     def test_unverified_and_incomplete_lookthrough_reject_new_equity(self):
         for sec in (
             replace(security("e"), historical_metadata_verified=False),

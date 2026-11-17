@@ -227,8 +227,12 @@ def apply_risk(
             AssetType.EQUITY_ETF: config.etf_cap,
             AssetType.BOND_ETF: config.bond_etf_cap,
         }[security.asset_type]
-        if approved[symbol] > cap:
-            approved[symbol] = cap
+        # Target the cap reduced by the configured buffer so T+1 price drift has
+        # headroom. The compliance cap itself is unchanged (see backtest's
+        # _actual_violations), so any real breach is still recorded honestly.
+        target_cap = cap * config.cap_buffer
+        if approved[symbol] > target_cap:
+            approved[symbol] = target_cap
             reasons.append(f"security_cap:{symbol}")
 
     equity_weight = math.fsum(approved[symbol] for symbol in equities)

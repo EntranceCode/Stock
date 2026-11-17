@@ -563,7 +563,12 @@ def main(argv=None):
                         help="逗号分隔的证券代码，只回放该序列声明的这些符号（子集，报告登记）")
     parser.add_argument("--symbol-limit", type=int, default=None,
                         help="按代码排序只回放该序列声明的前 N 只（子集，报告登记）")
+    parser.add_argument("--cap-buffer", type=float, default=1.0,
+                        help="目标权重占 cap 的比例 (0,1]；0.98 给 T+1 价格漂移留 2%% headroom，默认 1.0 为历史行为")
     args = parser.parse_args(argv)
+    if not 0 < args.cap_buffer <= 1:
+        parser.error("--cap-buffer must be in (0, 1]")
+    base_risk = RiskConfig(industry_cap_enabled=False, cap_buffer=args.cap_buffer)
 
     series_dir = args.series.resolve()
     index = json.loads((series_dir / "series.json").read_text(encoding="utf-8"))
@@ -587,7 +592,7 @@ def main(argv=None):
     returns_by_run: dict[str, list[float]] = {}
     drawdown_by_run: dict[str, list[bool]] = {}
     for name, budgets in ABLATIONS.items():
-        result = engine_run(snapshots, budgets, 5.0)
+        result = engine_run(snapshots, budgets, 5.0, risk_config=base_risk)
         navs = [item["nav"] for item in result["equity"]]
         returns_by_run[name] = daily_returns(navs)
         drawdown_by_run[name] = drawdown_flags(navs)
@@ -598,7 +603,7 @@ def main(argv=None):
         print("ablation", name, "->", runs[name]["final_nav"], flush=True)
     sensitivity = {}
     for slippage in SLIPPAGE_STEPS:
-        result = engine_run(snapshots, BUDGETS, slippage)
+        result = engine_run(snapshots, BUDGETS, slippage, risk_config=base_risk)
         sensitivity[f"{slippage:g}bps"] = {**summarize(result), **reconcile(result)}
         print("slippage", slippage, "->", sensitivity[f"{slippage:g}bps"]["final_nav"], flush=True)
 
@@ -608,7 +613,7 @@ def main(argv=None):
     for multiplier in COMMISSION_MULTIPLIERS:
         fees = replace(base_fees, commission_rate=base_fees.commission_rate * multiplier,
                        slippage_bps=5.0)
-        result = engine_run(snapshots, BUDGETS, 5.0, fee_config=fees)
+        result = engine_run(snapshots, BUDGETS, 5.0, fee_config=fees, risk_config=base_risk)
         commission[f"{multiplier:g}x"] = {
             **summarize(result), **reconcile(result),
             "commission_rate": fees.commission_rate,
@@ -618,13 +623,13 @@ def main(argv=None):
 
     budget_neighbourhood = {}
     for label, budgets in BUDGET_NEIGHBORHOOD.items():
-        result = engine_run(snapshots, budgets, 5.0)
+        result = engine_run(snapshots, budgets, 5.0, risk_config=base_risk)
         budget_neighbourhood[label] = {**summarize(result), **reconcile(result), "budgets": budgets}
         print("budget", label, "->", budget_neighbourhood[label]["final_nav"], flush=True)
 
     volatility_neighbourhood = {}
     for target in VOL_TARGET_NEIGHBORHOOD:
-        risk = RiskConfig(industry_cap_enabled=False, target_annual_vol=target)
+        risk = replace(base_risk, target_annual_vol=target)
         result = engine_run(snapshots, BUDGETS, 5.0, risk_config=risk)
         volatility_neighbourhood[f"{target:g}"] = {
             **summarize(result), **reconcile(result), "target_annual_vol": target}
@@ -652,7 +657,7 @@ def main(argv=None):
             part = scoped_slice(start, end)
             if len(part) < 2:
                 continue
-            result = engine_run(part, BUDGETS, 5.0)
+            result = engine_run(part, BUDGETS, 5.0, risk_config=base_risk)
             label = f"phase_{phase_number + 1}"
             phases[label] = {"from": start.isoformat(), "to": end.isoformat(),
                              **summarize(result), **reconcile(result)}
@@ -660,7 +665,8 @@ def main(argv=None):
 
     execution_delay = {}
     for value in (0, 1):
-        result = engine_run(snapshots, BUDGETS, 5.0, execution_delay_sessions=value)
+        result = engine_run(snapshots, BUDGETS, 5.0, risk_config=base_risk,
+                            execution_delay_sessions=value)
         fills = result["fills"]
         execution_delay[f"extra_delay_{value}"] = {
             **summarize(result), **reconcile(result),
@@ -697,7 +703,7 @@ def main(argv=None):
             if len(part) < 2:
                 split[name] = {"sessions": len(part), "note": "too few sessions to replay"}
                 continue
-            result = engine_run(part, BUDGETS, 5.0)
+            result = engine_run(part, BUDGETS, 5.0, risk_config=base_risk)
             split[name] = {**summarize(result), **reconcile(result), "budgets": BUDGETS}
             print("split", name, "->", split[name]["final_nav"], flush=True)
 
@@ -747,6 +753,12 @@ def main(argv=None):
                    "self_check": index["self_check"]},
         "universe_scope": scope,
         "gates": "relaxed_for_mechanics_check" if relaxed else "as_evidence_leaves_them",
+        "cap_buffer": {
+            "value": args.cap_buffer,
+            "meaning": "target weight = cap * value; 1.0 is the historical behaviour, "
+                       "<1.0 leaves headroom for T+1 price drift",
+            "applied_to_all_runs": True,
+        },
         "industry_neutralization": {
             "status": "not_performed",
             "decision": "D5",
