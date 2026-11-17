@@ -152,6 +152,7 @@ class SeriesRequest:
     etf_dir: Path | None = None
     etf_listing_verification: Path | None = None
     etf_index_verification: Path | None = None
+    stock_listing_verification: Path | None = None
 
     def __post_init__(self):
         if self.start > self.end:
@@ -688,6 +689,16 @@ def _load_verified_listing_symbols(path: Path | None) -> frozenset[str]:
     return verified
 
 
+def _load_verified_stock_symbols(path: Path | None) -> frozenset[str]:
+    """Stocks whose listing date agrees across two independent providers.
+
+    Uses the same strict rule as the ETF report: explicit supply, exact match,
+    and a refusal on an empty/malformed report so a silent fail-closed cannot
+    masquerade as a completed cross-check.
+    """
+    return _load_verified_listing_symbols(path)
+
+
 def _load_official_index_map(path: Path | None) -> dict[str, str]:
     """Official tracking-index names keyed by symbol, from a verification report.
 
@@ -716,7 +727,8 @@ def _load_official_index_map(path: Path | None) -> dict[str, str]:
 def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str, dict],
                       assume: frozenset[str],
                       verified_listing: frozenset[str] = frozenset(),
-                      official_index: Mapping[str, str] | None = None
+                      official_index: Mapping[str, str] | None = None,
+                      verified_stock_listing: frozenset[str] = frozenset()
                       ) -> tuple[dict[str, Security], list[dict]]:
     securities: dict[str, Security] = {}
     excluded: list[dict] = []
@@ -741,11 +753,16 @@ def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str,
         if "settlement_conventional_default" not in assume:
             excluded.append({"symbol": source.symbol, "reason": "settlement_assumption_not_granted"})
             continue
-        # Only an ETF whose listing date was cross-checked against an official
-        # exchange list is admitted. Everything else stays fail-closed, and no
-        # other verification boolean is inferred from this cross-check.
-        listing_cross_checked = (source.dataset == "etf_evidence"
-                                 and source.symbol in verified_listing)
+        # Identity gate opens only on an exact two-provider cross-check: an ETF
+        # against the official exchange fund list, or a stock against the second
+        # provider (BaoStock ipoDate) with the official exchange snapshot. Every
+        # other symbol stays fail-closed, and no verification boolean other than
+        # the two identity flags is inferred. Lifecycle intervals, delisting
+        # boundaries, financial vintages and industry lookthrough stay closed.
+        if source.dataset == "etf_evidence":
+            listing_cross_checked = source.symbol in verified_listing
+        else:
+            listing_cross_checked = source.symbol in verified_stock_listing
         # An official exchange index name, when explicitly supplied and verified,
         # replaces the provider's name-derived value. This changes only the index
         # identity used for ETF deduplication; it never opens a gate or marks any
@@ -882,8 +899,10 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
 
     verified_listing = _load_verified_listing_symbols(request.etf_listing_verification)
     official_index = _load_official_index_map(request.etf_index_verification)
+    verified_stock_listing = _load_verified_stock_symbols(request.stock_listing_verification)
     securities, security_exclusions = _build_securities(eligible, candidates, assume,
-                                                         verified_listing, official_index)
+                                                         verified_listing, official_index,
+                                                         verified_stock_listing)
     excluded.extend(security_exclusions)
     included = [source for source in eligible if source.symbol in securities]
 
@@ -1058,6 +1077,13 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             "official_tracking_indices_applied":
                 sum(1 for source in included
                     if source.dataset == "etf_evidence" and source.symbol in official_index),
+            "stock_listing_verification":
+                str(Path(request.stock_listing_verification).resolve())
+                if request.stock_listing_verification else None,
+            "verified_stock_symbols_opened":
+                sum(1 for security in securities.values()
+                    if security.asset_type in (AssetType.STOCK,)
+                    and security.eligible_for_new_positions),
         },
         "symbols": {
             "requested": list(request.symbols),

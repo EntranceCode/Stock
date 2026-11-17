@@ -1,0 +1,2751 @@
+{
+  "run_id": "20261117T103905Z_0dbb7329",
+  "generated_at": "2026-11-17T10:39:05.553349+00:00",
+  "official_candidates": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261014T115907Z_5c19f323\\listing_candidates.parquet",
+  "official_sha256": "77c8ad40894d29f795051147cb94c6e2644e57b40a450e88f1ea373eb32f046f",
+  "second_source_raw": "D:\\vscode\\Stock\\data\\external\\etf_universe\\20261029T100916Z_94e68cdf\\query_stock_basic.json",
+  "second_source_sha256": "2fcf1b33896f14445cf100617cd40877d227527cee32cf05473682224637c202",
+  "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+  "series_scope": "data\\external\\snapshot_series\\20261115T103545Z_dc2f3191\\series.json",
+  "symbols": 303,
+  "outcome_counts": {
+    "match": 302,
+    "mismatch": 1
+  },
+  "readiness_gaps": [
+    "listing_interval_verification_and_delisting_boundaries_unchanged",
+    "financial_vintages_and_industry_lookthrough_unchanged",
+    "lifecycle_replay_before_listing_date_still_applied_by_engine"
+  ],
+  "gate_action": "unchanged_until_explicitly_supplied_to_a_builder",
+  "backtest_ready": false,
+  "comparisons": [
+    {
+      "symbol": "600000",
+      "official_listing_date": "1999-11-10",
+      "second_source_listing_date": "1999-11-10",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600004",
+      "official_listing_date": "2003-04-28",
+      "second_source_listing_date": "2003-04-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600006",
+      "official_listing_date": "1999-07-27",
+      "second_source_listing_date": "1999-07-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600007",
+      "official_listing_date": "1999-03-12",
+      "second_source_listing_date": "1999-03-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600008",
+      "official_listing_date": "2000-04-27",
+      "second_source_listing_date": "2000-04-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600009",
+      "official_listing_date": "1998-02-18",
+      "second_source_listing_date": "1998-02-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600010",
+      "official_listing_date": "2001-03-09",
+      "second_source_listing_date": "2001-03-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600011",
+      "official_listing_date": "2001-12-06",
+      "second_source_listing_date": "2001-12-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600012",
+      "official_listing_date": "2003-01-07",
+      "second_source_listing_date": "2003-01-07",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600015",
+      "official_listing_date": "2003-09-12",
+      "second_source_listing_date": "2003-09-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600016",
+      "official_listing_date": "2000-12-19",
+      "second_source_listing_date": "2000-12-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600017",
+      "official_listing_date": "2006-10-17",
+      "second_source_listing_date": "2006-10-17",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600018",
+      "official_listing_date": "2000-07-19",
+      "second_source_listing_date": "2006-10-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "mismatch",
+      "verified": false,
+      "official_authoritative_on_conflict": true
+    },
+    {
+      "symbol": "600019",
+      "official_listing_date": "2000-12-12",
+      "second_source_listing_date": "2000-12-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600020",
+      "official_listing_date": "2003-08-08",
+      "second_source_listing_date": "2003-08-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600021",
+      "official_listing_date": "2003-10-29",
+      "second_source_listing_date": "2003-10-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600022",
+      "official_listing_date": "2004-06-29",
+      "second_source_listing_date": "2004-06-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600023",
+      "official_listing_date": "2013-12-19",
+      "second_source_listing_date": "2013-12-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600025",
+      "official_listing_date": "2017-12-15",
+      "second_source_listing_date": "2017-12-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600026",
+      "official_listing_date": "2002-05-23",
+      "second_source_listing_date": "2002-05-23",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600027",
+      "official_listing_date": "2005-02-03",
+      "second_source_listing_date": "2005-02-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600028",
+      "official_listing_date": "2001-08-08",
+      "second_source_listing_date": "2001-08-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600029",
+      "official_listing_date": "2003-07-25",
+      "second_source_listing_date": "2003-07-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600030",
+      "official_listing_date": "2003-01-06",
+      "second_source_listing_date": "2003-01-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600031",
+      "official_listing_date": "2003-07-03",
+      "second_source_listing_date": "2003-07-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600032",
+      "official_listing_date": "2021-05-25",
+      "second_source_listing_date": "2021-05-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600033",
+      "official_listing_date": "2001-02-09",
+      "second_source_listing_date": "2001-02-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600035",
+      "official_listing_date": "2004-03-10",
+      "second_source_listing_date": "2004-03-10",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600036",
+      "official_listing_date": "2002-04-09",
+      "second_source_listing_date": "2002-04-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600037",
+      "official_listing_date": "2001-02-08",
+      "second_source_listing_date": "2001-02-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600038",
+      "official_listing_date": "2000-12-18",
+      "second_source_listing_date": "2000-12-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600039",
+      "official_listing_date": "2003-03-25",
+      "second_source_listing_date": "2003-03-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600048",
+      "official_listing_date": "2006-07-31",
+      "second_source_listing_date": "2006-07-31",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600050",
+      "official_listing_date": "2002-10-09",
+      "second_source_listing_date": "2002-10-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600051",
+      "official_listing_date": "1997-04-10",
+      "second_source_listing_date": "1997-04-10",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600052",
+      "official_listing_date": "1997-04-15",
+      "second_source_listing_date": "1997-04-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600054",
+      "official_listing_date": "1997-05-06",
+      "second_source_listing_date": "1997-05-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600055",
+      "official_listing_date": "1997-05-19",
+      "second_source_listing_date": "1997-05-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600056",
+      "official_listing_date": "1997-05-15",
+      "second_source_listing_date": "1997-05-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600057",
+      "official_listing_date": "1997-06-04",
+      "second_source_listing_date": "1997-06-04",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600058",
+      "official_listing_date": "1997-05-28",
+      "second_source_listing_date": "1997-05-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600059",
+      "official_listing_date": "1997-05-16",
+      "second_source_listing_date": "1997-05-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600060",
+      "official_listing_date": "1997-04-22",
+      "second_source_listing_date": "1997-04-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600061",
+      "official_listing_date": "1997-05-19",
+      "second_source_listing_date": "1997-05-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600062",
+      "official_listing_date": "1997-05-22",
+      "second_source_listing_date": "1997-05-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600063",
+      "official_listing_date": "1997-05-28",
+      "second_source_listing_date": "1997-05-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600064",
+      "official_listing_date": "1997-05-06",
+      "second_source_listing_date": "1997-05-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600066",
+      "official_listing_date": "1997-05-08",
+      "second_source_listing_date": "1997-05-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600067",
+      "official_listing_date": "1997-05-08",
+      "second_source_listing_date": "1997-05-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600072",
+      "official_listing_date": "1997-06-03",
+      "second_source_listing_date": "1997-06-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600073",
+      "official_listing_date": "1997-07-04",
+      "second_source_listing_date": "1997-07-04",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600075",
+      "official_listing_date": "1997-06-17",
+      "second_source_listing_date": "1997-06-17",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600076",
+      "official_listing_date": "1997-05-26",
+      "second_source_listing_date": "1997-05-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600078",
+      "official_listing_date": "1997-06-27",
+      "second_source_listing_date": "1997-06-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600081",
+      "official_listing_date": "1997-07-03",
+      "second_source_listing_date": "1997-07-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600085",
+      "official_listing_date": "1997-06-25",
+      "second_source_listing_date": "1997-06-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600088",
+      "official_listing_date": "1997-06-16",
+      "second_source_listing_date": "1997-06-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600089",
+      "official_listing_date": "1997-06-18",
+      "second_source_listing_date": "1997-06-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600094",
+      "official_listing_date": "1997-07-03",
+      "second_source_listing_date": "1997-07-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600095",
+      "official_listing_date": "1997-07-08",
+      "second_source_listing_date": "1997-07-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600096",
+      "official_listing_date": "1997-07-09",
+      "second_source_listing_date": "1997-07-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600097",
+      "official_listing_date": "1997-06-19",
+      "second_source_listing_date": "1997-06-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600098",
+      "official_listing_date": "1997-07-18",
+      "second_source_listing_date": "1997-07-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600099",
+      "official_listing_date": "1997-07-04",
+      "second_source_listing_date": "1997-07-04",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600100",
+      "official_listing_date": "1997-06-27",
+      "second_source_listing_date": "1997-06-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600101",
+      "official_listing_date": "1997-06-27",
+      "second_source_listing_date": "1997-06-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600103",
+      "official_listing_date": "1997-07-03",
+      "second_source_listing_date": "1997-07-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600104",
+      "official_listing_date": "1997-11-25",
+      "second_source_listing_date": "1997-11-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600105",
+      "official_listing_date": "1997-09-29",
+      "second_source_listing_date": "1997-09-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600106",
+      "official_listing_date": "1997-06-18",
+      "second_source_listing_date": "1997-06-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600108",
+      "official_listing_date": "1997-08-18",
+      "second_source_listing_date": "1997-08-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600109",
+      "official_listing_date": "1997-08-07",
+      "second_source_listing_date": "1997-08-07",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600110",
+      "official_listing_date": "1997-10-07",
+      "second_source_listing_date": "1997-10-07",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600111",
+      "official_listing_date": "1997-09-24",
+      "second_source_listing_date": "1997-09-24",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600113",
+      "official_listing_date": "1997-10-21",
+      "second_source_listing_date": "1997-10-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600114",
+      "official_listing_date": "2004-05-11",
+      "second_source_listing_date": "2004-05-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600115",
+      "official_listing_date": "1997-11-05",
+      "second_source_listing_date": "1997-11-05",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600116",
+      "official_listing_date": "1997-08-04",
+      "second_source_listing_date": "1997-08-04",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600118",
+      "official_listing_date": "1997-09-08",
+      "second_source_listing_date": "1997-09-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600120",
+      "official_listing_date": "1997-12-01",
+      "second_source_listing_date": "1997-12-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600121",
+      "official_listing_date": "1998-01-07",
+      "second_source_listing_date": "1998-01-07",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600123",
+      "official_listing_date": "1998-12-17",
+      "second_source_listing_date": "1998-12-17",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600125",
+      "official_listing_date": "1998-05-11",
+      "second_source_listing_date": "1998-05-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600126",
+      "official_listing_date": "1998-03-11",
+      "second_source_listing_date": "1998-03-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600128",
+      "official_listing_date": "1997-09-01",
+      "second_source_listing_date": "1997-09-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600129",
+      "official_listing_date": "1997-11-18",
+      "second_source_listing_date": "1997-11-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600131",
+      "official_listing_date": "1998-04-02",
+      "second_source_listing_date": "1998-04-02",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600132",
+      "official_listing_date": "1997-10-30",
+      "second_source_listing_date": "1997-10-30",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600133",
+      "official_listing_date": "1998-02-12",
+      "second_source_listing_date": "1998-02-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600135",
+      "official_listing_date": "1998-01-22",
+      "second_source_listing_date": "1998-01-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600137",
+      "official_listing_date": "1998-04-16",
+      "second_source_listing_date": "1998-04-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600138",
+      "official_listing_date": "1997-12-03",
+      "second_source_listing_date": "1997-12-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600141",
+      "official_listing_date": "1999-06-16",
+      "second_source_listing_date": "1999-06-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600143",
+      "official_listing_date": "2004-06-23",
+      "second_source_listing_date": "2004-06-23",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600148",
+      "official_listing_date": "1998-05-20",
+      "second_source_listing_date": "1998-05-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600150",
+      "official_listing_date": "1998-05-20",
+      "second_source_listing_date": "1998-05-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600153",
+      "official_listing_date": "1998-06-16",
+      "second_source_listing_date": "1998-06-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600155",
+      "official_listing_date": "1998-09-18",
+      "second_source_listing_date": "1998-09-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600156",
+      "official_listing_date": "1998-05-27",
+      "second_source_listing_date": "1998-05-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600157",
+      "official_listing_date": "1998-05-13",
+      "second_source_listing_date": "1998-05-13",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600158",
+      "official_listing_date": "1998-03-27",
+      "second_source_listing_date": "1998-03-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600159",
+      "official_listing_date": "1998-05-26",
+      "second_source_listing_date": "1998-05-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600160",
+      "official_listing_date": "1998-06-26",
+      "second_source_listing_date": "1998-06-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600161",
+      "official_listing_date": "1998-06-16",
+      "second_source_listing_date": "1998-06-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600162",
+      "official_listing_date": "1998-06-09",
+      "second_source_listing_date": "1998-06-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600163",
+      "official_listing_date": "1998-06-02",
+      "second_source_listing_date": "1998-06-02",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600166",
+      "official_listing_date": "1998-06-02",
+      "second_source_listing_date": "1998-06-02",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600167",
+      "official_listing_date": "1999-01-28",
+      "second_source_listing_date": "1999-01-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600168",
+      "official_listing_date": "1998-04-27",
+      "second_source_listing_date": "1998-04-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600170",
+      "official_listing_date": "1998-06-23",
+      "second_source_listing_date": "1998-06-23",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600171",
+      "official_listing_date": "1998-09-24",
+      "second_source_listing_date": "1998-09-24",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600173",
+      "official_listing_date": "1999-04-15",
+      "second_source_listing_date": "1999-04-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600176",
+      "official_listing_date": "1999-04-22",
+      "second_source_listing_date": "1999-04-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600177",
+      "official_listing_date": "1998-11-19",
+      "second_source_listing_date": "1998-11-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600178",
+      "official_listing_date": "1998-10-14",
+      "second_source_listing_date": "1998-10-14",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600179",
+      "official_listing_date": "1998-11-04",
+      "second_source_listing_date": "1998-11-04",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600182",
+      "official_listing_date": "1999-05-07",
+      "second_source_listing_date": "1999-05-07",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600183",
+      "official_listing_date": "1998-10-28",
+      "second_source_listing_date": "1998-10-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600184",
+      "official_listing_date": "2003-11-06",
+      "second_source_listing_date": "2003-11-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600185",
+      "official_listing_date": "1999-06-11",
+      "second_source_listing_date": "1999-06-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600188",
+      "official_listing_date": "1998-07-01",
+      "second_source_listing_date": "1998-07-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600189",
+      "official_listing_date": "1998-10-07",
+      "second_source_listing_date": "1998-10-07",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600191",
+      "official_listing_date": "1998-12-10",
+      "second_source_listing_date": "1998-12-10",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600192",
+      "official_listing_date": "1998-12-24",
+      "second_source_listing_date": "1998-12-24",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600195",
+      "official_listing_date": "1999-01-07",
+      "second_source_listing_date": "1999-01-07",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600196",
+      "official_listing_date": "1998-08-07",
+      "second_source_listing_date": "1998-08-07",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600197",
+      "official_listing_date": "1999-09-16",
+      "second_source_listing_date": "1999-09-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600199",
+      "official_listing_date": "1998-08-12",
+      "second_source_listing_date": "1998-08-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600201",
+      "official_listing_date": "1999-01-15",
+      "second_source_listing_date": "1999-01-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600202",
+      "official_listing_date": "1999-06-03",
+      "second_source_listing_date": "1999-06-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600203",
+      "official_listing_date": "1999-05-14",
+      "second_source_listing_date": "1999-05-14",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600206",
+      "official_listing_date": "1999-03-19",
+      "second_source_listing_date": "1999-03-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600208",
+      "official_listing_date": "1999-06-23",
+      "second_source_listing_date": "1999-06-23",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600210",
+      "official_listing_date": "1999-08-24",
+      "second_source_listing_date": "1999-08-24",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600211",
+      "official_listing_date": "1999-07-21",
+      "second_source_listing_date": "1999-07-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600215",
+      "official_listing_date": "1999-09-09",
+      "second_source_listing_date": "1999-09-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600216",
+      "official_listing_date": "1999-10-21",
+      "second_source_listing_date": "1999-10-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600217",
+      "official_listing_date": "1999-12-16",
+      "second_source_listing_date": "1999-12-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600218",
+      "official_listing_date": "1998-12-03",
+      "second_source_listing_date": "1998-12-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600219",
+      "official_listing_date": "1999-12-23",
+      "second_source_listing_date": "1999-12-23",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600221",
+      "official_listing_date": "1999-11-25",
+      "second_source_listing_date": "1999-11-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600222",
+      "official_listing_date": "1999-11-05",
+      "second_source_listing_date": "1999-11-05",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600223",
+      "official_listing_date": "2000-01-13",
+      "second_source_listing_date": "2000-01-13",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600226",
+      "official_listing_date": "1999-11-16",
+      "second_source_listing_date": "1999-11-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600229",
+      "official_listing_date": "2000-03-09",
+      "second_source_listing_date": "2000-03-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600230",
+      "official_listing_date": "2000-04-06",
+      "second_source_listing_date": "2000-04-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600231",
+      "official_listing_date": "2000-05-11",
+      "second_source_listing_date": "2000-05-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600232",
+      "official_listing_date": "2000-06-02",
+      "second_source_listing_date": "2000-06-02",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600233",
+      "official_listing_date": "2000-06-08",
+      "second_source_listing_date": "2000-06-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600235",
+      "official_listing_date": "2000-06-15",
+      "second_source_listing_date": "2000-06-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600236",
+      "official_listing_date": "2000-03-23",
+      "second_source_listing_date": "2000-03-23",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600237",
+      "official_listing_date": "2000-06-09",
+      "second_source_listing_date": "2000-06-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600241",
+      "official_listing_date": "2000-11-28",
+      "second_source_listing_date": "2000-11-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600246",
+      "official_listing_date": "2000-09-22",
+      "second_source_listing_date": "2000-09-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600248",
+      "official_listing_date": "2000-06-22",
+      "second_source_listing_date": "2000-06-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600249",
+      "official_listing_date": "2004-01-30",
+      "second_source_listing_date": "2004-01-30",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600251",
+      "official_listing_date": "2003-06-09",
+      "second_source_listing_date": "2003-06-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600252",
+      "official_listing_date": "2000-11-30",
+      "second_source_listing_date": "2000-11-30",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600255",
+      "official_listing_date": "2000-11-22",
+      "second_source_listing_date": "2000-11-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600256",
+      "official_listing_date": "2000-05-26",
+      "second_source_listing_date": "2000-05-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600258",
+      "official_listing_date": "2000-06-01",
+      "second_source_listing_date": "2000-06-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600259",
+      "official_listing_date": "2000-05-25",
+      "second_source_listing_date": "2000-05-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600261",
+      "official_listing_date": "2000-07-20",
+      "second_source_listing_date": "2000-07-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600262",
+      "official_listing_date": "2000-06-30",
+      "second_source_listing_date": "2000-06-30",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600266",
+      "official_listing_date": "1999-02-03",
+      "second_source_listing_date": "1999-02-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600267",
+      "official_listing_date": "2000-07-25",
+      "second_source_listing_date": "2000-07-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600268",
+      "official_listing_date": "1999-11-18",
+      "second_source_listing_date": "1999-11-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600269",
+      "official_listing_date": "2000-05-18",
+      "second_source_listing_date": "2000-05-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600271",
+      "official_listing_date": "2003-07-11",
+      "second_source_listing_date": "2003-07-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600272",
+      "official_listing_date": "2001-02-28",
+      "second_source_listing_date": "2001-02-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600273",
+      "official_listing_date": "2003-06-27",
+      "second_source_listing_date": "2003-06-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600276",
+      "official_listing_date": "2000-10-18",
+      "second_source_listing_date": "2000-10-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600278",
+      "official_listing_date": "2000-07-12",
+      "second_source_listing_date": "2000-07-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600279",
+      "official_listing_date": "2000-07-31",
+      "second_source_listing_date": "2000-07-31",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600280",
+      "official_listing_date": "2000-09-26",
+      "second_source_listing_date": "2000-09-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600282",
+      "official_listing_date": "2000-09-19",
+      "second_source_listing_date": "2000-09-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600283",
+      "official_listing_date": "2000-10-18",
+      "second_source_listing_date": "2000-10-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600284",
+      "official_listing_date": "2004-03-16",
+      "second_source_listing_date": "2004-03-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600285",
+      "official_listing_date": "2000-10-18",
+      "second_source_listing_date": "2000-10-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600287",
+      "official_listing_date": "2000-09-01",
+      "second_source_listing_date": "2000-09-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600288",
+      "official_listing_date": "2000-11-29",
+      "second_source_listing_date": "2000-11-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600292",
+      "official_listing_date": "2000-11-01",
+      "second_source_listing_date": "2000-11-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600293",
+      "official_listing_date": "2000-09-19",
+      "second_source_listing_date": "2000-09-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600295",
+      "official_listing_date": "2001-04-26",
+      "second_source_listing_date": "2001-04-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600298",
+      "official_listing_date": "2000-08-18",
+      "second_source_listing_date": "2000-08-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600299",
+      "official_listing_date": "2000-04-20",
+      "second_source_listing_date": "2000-04-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600300",
+      "official_listing_date": "2000-06-30",
+      "second_source_listing_date": "2000-06-30",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600301",
+      "official_listing_date": "2000-07-12",
+      "second_source_listing_date": "2000-07-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600303",
+      "official_listing_date": "2000-12-26",
+      "second_source_listing_date": "2000-12-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600305",
+      "official_listing_date": "2001-02-06",
+      "second_source_listing_date": "2001-02-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600308",
+      "official_listing_date": "2000-09-28",
+      "second_source_listing_date": "2000-09-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600309",
+      "official_listing_date": "2001-01-05",
+      "second_source_listing_date": "2001-01-05",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600310",
+      "official_listing_date": "2001-02-28",
+      "second_source_listing_date": "2001-02-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600312",
+      "official_listing_date": "2001-02-21",
+      "second_source_listing_date": "2001-02-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600313",
+      "official_listing_date": "2001-01-19",
+      "second_source_listing_date": "2001-01-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600315",
+      "official_listing_date": "2001-03-15",
+      "second_source_listing_date": "2001-03-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600316",
+      "official_listing_date": "2000-12-15",
+      "second_source_listing_date": "2000-12-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600318",
+      "official_listing_date": "2000-12-08",
+      "second_source_listing_date": "2000-12-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600320",
+      "official_listing_date": "2000-12-21",
+      "second_source_listing_date": "2000-12-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600323",
+      "official_listing_date": "2000-12-25",
+      "second_source_listing_date": "2000-12-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600325",
+      "official_listing_date": "2004-02-25",
+      "second_source_listing_date": "2004-02-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600326",
+      "official_listing_date": "2001-01-16",
+      "second_source_listing_date": "2001-01-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600327",
+      "official_listing_date": "2002-06-25",
+      "second_source_listing_date": "2002-06-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600328",
+      "official_listing_date": "2000-12-22",
+      "second_source_listing_date": "2000-12-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600329",
+      "official_listing_date": "2001-06-06",
+      "second_source_listing_date": "2001-06-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600330",
+      "official_listing_date": "2001-01-18",
+      "second_source_listing_date": "2001-01-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600332",
+      "official_listing_date": "2001-02-06",
+      "second_source_listing_date": "2001-02-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600333",
+      "official_listing_date": "2000-12-11",
+      "second_source_listing_date": "2000-12-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600335",
+      "official_listing_date": "2001-03-05",
+      "second_source_listing_date": "2001-03-05",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600336",
+      "official_listing_date": "2000-12-29",
+      "second_source_listing_date": "2000-12-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600338",
+      "official_listing_date": "2000-12-27",
+      "second_source_listing_date": "2000-12-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600339",
+      "official_listing_date": "2000-12-25",
+      "second_source_listing_date": "2000-12-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600343",
+      "official_listing_date": "2003-04-08",
+      "second_source_listing_date": "2003-04-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600345",
+      "official_listing_date": "2000-12-22",
+      "second_source_listing_date": "2000-12-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600346",
+      "official_listing_date": "2001-08-20",
+      "second_source_listing_date": "2001-08-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600348",
+      "official_listing_date": "2003-08-21",
+      "second_source_listing_date": "2003-08-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600350",
+      "official_listing_date": "2002-03-18",
+      "second_source_listing_date": "2002-03-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600351",
+      "official_listing_date": "2002-09-26",
+      "second_source_listing_date": "2002-09-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600352",
+      "official_listing_date": "2003-08-01",
+      "second_source_listing_date": "2003-08-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600353",
+      "official_listing_date": "2002-11-20",
+      "second_source_listing_date": "2002-11-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600356",
+      "official_listing_date": "2001-04-19",
+      "second_source_listing_date": "2001-04-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600360",
+      "official_listing_date": "2001-03-16",
+      "second_source_listing_date": "2001-03-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600361",
+      "official_listing_date": "2001-11-29",
+      "second_source_listing_date": "2001-11-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600362",
+      "official_listing_date": "2002-01-11",
+      "second_source_listing_date": "2002-01-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600366",
+      "official_listing_date": "2000-10-30",
+      "second_source_listing_date": "2000-10-30",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600367",
+      "official_listing_date": "2001-03-20",
+      "second_source_listing_date": "2001-03-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600368",
+      "official_listing_date": "2000-12-21",
+      "second_source_listing_date": "2000-12-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600369",
+      "official_listing_date": "2001-01-09",
+      "second_source_listing_date": "2001-01-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600371",
+      "official_listing_date": "2002-09-16",
+      "second_source_listing_date": "2002-09-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600372",
+      "official_listing_date": "2001-07-06",
+      "second_source_listing_date": "2001-07-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600373",
+      "official_listing_date": "2002-03-04",
+      "second_source_listing_date": "2002-03-04",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600376",
+      "official_listing_date": "2001-03-12",
+      "second_source_listing_date": "2001-03-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600377",
+      "official_listing_date": "2001-01-16",
+      "second_source_listing_date": "2001-01-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600378",
+      "official_listing_date": "2001-01-11",
+      "second_source_listing_date": "2001-01-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600379",
+      "official_listing_date": "2002-01-16",
+      "second_source_listing_date": "2002-01-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600380",
+      "official_listing_date": "2001-06-08",
+      "second_source_listing_date": "2001-06-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600382",
+      "official_listing_date": "2001-01-18",
+      "second_source_listing_date": "2001-01-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600383",
+      "official_listing_date": "2001-04-12",
+      "second_source_listing_date": "2001-04-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600386",
+      "official_listing_date": "2001-02-16",
+      "second_source_listing_date": "2001-02-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600388",
+      "official_listing_date": "2000-12-29",
+      "second_source_listing_date": "2000-12-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600389",
+      "official_listing_date": "2001-01-10",
+      "second_source_listing_date": "2001-01-10",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600390",
+      "official_listing_date": "2001-01-15",
+      "second_source_listing_date": "2001-01-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600391",
+      "official_listing_date": "2001-12-12",
+      "second_source_listing_date": "2001-12-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600392",
+      "official_listing_date": "2003-05-29",
+      "second_source_listing_date": "2003-05-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600395",
+      "official_listing_date": "2001-05-31",
+      "second_source_listing_date": "2001-05-31",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600398",
+      "official_listing_date": "2000-12-28",
+      "second_source_listing_date": "2000-12-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600399",
+      "official_listing_date": "2000-12-29",
+      "second_source_listing_date": "2000-12-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600400",
+      "official_listing_date": "2001-01-08",
+      "second_source_listing_date": "2001-01-08",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600403",
+      "official_listing_date": "2003-10-09",
+      "second_source_listing_date": "2003-10-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600406",
+      "official_listing_date": "2003-10-16",
+      "second_source_listing_date": "2003-10-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600409",
+      "official_listing_date": "2003-06-18",
+      "second_source_listing_date": "2003-06-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600410",
+      "official_listing_date": "2004-04-27",
+      "second_source_listing_date": "2004-04-27",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600415",
+      "official_listing_date": "2002-05-09",
+      "second_source_listing_date": "2002-05-09",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600416",
+      "official_listing_date": "2002-07-18",
+      "second_source_listing_date": "2002-07-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600418",
+      "official_listing_date": "2001-08-24",
+      "second_source_listing_date": "2001-08-24",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600419",
+      "official_listing_date": "2001-06-28",
+      "second_source_listing_date": "2001-06-28",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600420",
+      "official_listing_date": "2004-06-16",
+      "second_source_listing_date": "2004-06-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600422",
+      "official_listing_date": "2000-12-06",
+      "second_source_listing_date": "2000-12-06",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600425",
+      "official_listing_date": "2003-07-24",
+      "second_source_listing_date": "2003-07-24",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600426",
+      "official_listing_date": "2002-06-20",
+      "second_source_listing_date": "2002-06-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600428",
+      "official_listing_date": "2002-04-18",
+      "second_source_listing_date": "2002-04-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600429",
+      "official_listing_date": "2003-09-15",
+      "second_source_listing_date": "2003-09-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600433",
+      "official_listing_date": "2003-06-19",
+      "second_source_listing_date": "2003-06-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600435",
+      "official_listing_date": "2003-07-04",
+      "second_source_listing_date": "2003-07-04",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600436",
+      "official_listing_date": "2003-06-16",
+      "second_source_listing_date": "2003-06-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600438",
+      "official_listing_date": "2004-03-02",
+      "second_source_listing_date": "2004-03-02",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600444",
+      "official_listing_date": "2004-02-19",
+      "second_source_listing_date": "2004-02-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600446",
+      "official_listing_date": "2003-12-24",
+      "second_source_listing_date": "2003-12-24",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600448",
+      "official_listing_date": "2001-09-03",
+      "second_source_listing_date": "2001-09-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600449",
+      "official_listing_date": "2003-08-29",
+      "second_source_listing_date": "2003-08-29",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600452",
+      "official_listing_date": "2004-03-03",
+      "second_source_listing_date": "2004-03-03",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600456",
+      "official_listing_date": "2002-04-12",
+      "second_source_listing_date": "2002-04-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600458",
+      "official_listing_date": "2002-12-19",
+      "second_source_listing_date": "2002-12-19",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600459",
+      "official_listing_date": "2003-05-16",
+      "second_source_listing_date": "2003-05-16",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600460",
+      "official_listing_date": "2003-03-11",
+      "second_source_listing_date": "2003-03-11",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600461",
+      "official_listing_date": "2004-06-01",
+      "second_source_listing_date": "2004-06-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600463",
+      "official_listing_date": "2004-03-18",
+      "second_source_listing_date": "2004-03-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600467",
+      "official_listing_date": "2004-04-05",
+      "second_source_listing_date": "2004-04-05",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600468",
+      "official_listing_date": "2001-06-15",
+      "second_source_listing_date": "2001-06-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600469",
+      "official_listing_date": "2003-10-21",
+      "second_source_listing_date": "2003-10-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600470",
+      "official_listing_date": "2004-03-05",
+      "second_source_listing_date": "2004-03-05",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600475",
+      "official_listing_date": "2003-07-21",
+      "second_source_listing_date": "2003-07-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600477",
+      "official_listing_date": "2003-11-10",
+      "second_source_listing_date": "2003-11-10",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600478",
+      "official_listing_date": "2003-09-18",
+      "second_source_listing_date": "2003-09-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600479",
+      "official_listing_date": "2004-03-12",
+      "second_source_listing_date": "2004-03-12",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600480",
+      "official_listing_date": "2003-08-15",
+      "second_source_listing_date": "2003-08-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600481",
+      "official_listing_date": "2003-04-22",
+      "second_source_listing_date": "2003-04-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600482",
+      "official_listing_date": "2004-07-14",
+      "second_source_listing_date": "2004-07-14",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600483",
+      "official_listing_date": "2004-05-31",
+      "second_source_listing_date": "2004-05-31",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600486",
+      "official_listing_date": "2002-04-25",
+      "second_source_listing_date": "2002-04-25",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600487",
+      "official_listing_date": "2003-08-22",
+      "second_source_listing_date": "2003-08-22",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600488",
+      "official_listing_date": "2001-06-18",
+      "second_source_listing_date": "2001-06-18",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600489",
+      "official_listing_date": "2003-08-14",
+      "second_source_listing_date": "2003-08-14",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600490",
+      "official_listing_date": "2003-06-26",
+      "second_source_listing_date": "2003-06-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600493",
+      "official_listing_date": "2004-04-21",
+      "second_source_listing_date": "2004-04-21",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600495",
+      "official_listing_date": "2004-05-26",
+      "second_source_listing_date": "2004-05-26",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600496",
+      "official_listing_date": "2002-06-05",
+      "second_source_listing_date": "2002-06-05",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600497",
+      "official_listing_date": "2004-04-20",
+      "second_source_listing_date": "2004-04-20",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600498",
+      "official_listing_date": "2001-08-23",
+      "second_source_listing_date": "2001-08-23",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600499",
+      "official_listing_date": "2002-10-10",
+      "second_source_listing_date": "2002-10-10",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600500",
+      "official_listing_date": "2000-03-01",
+      "second_source_listing_date": "2000-03-01",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600501",
+      "official_listing_date": "2001-06-15",
+      "second_source_listing_date": "2001-06-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    },
+    {
+      "symbol": "600502",
+      "official_listing_date": "2003-04-15",
+      "second_source_listing_date": "2003-04-15",
+      "second_source_provider": "BaoStock query_stock_basic.ipoDate",
+      "outcome": "match",
+      "verified": true,
+      "official_authoritative_on_conflict": false
+    }
+  ]
+}
