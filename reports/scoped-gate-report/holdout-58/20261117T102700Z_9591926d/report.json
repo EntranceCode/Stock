@@ -1,0 +1,43 @@
+{
+  "run_id": "20261117T102700Z_9591926d",
+  "generated_at": "2026-11-17T10:27:00.095721+00:00",
+  "series_id": "20261116T122138Z_4a069aad",
+  "series_index": "data\\external\\snapshot_series\\20261116T122138Z_4a069aad\\series.json",
+  "series_index_sha256": "44811d1eec0118438ad2833da77411787126c5fbe3e089882c9289bf4cc0284d",
+  "listing_verification": "reports\\official-listing-verification\\20261116T123148Z_0953b66d\\verification.json",
+  "listing_verification_sha256": "042bce10f020d7cccb0d610545a448eaba73dd5472191a934fef09e0dc0e71d1",
+  "index_verification": "reports\\official-index-verification\\20261116T124144Z_0bb5355c\\verification.json",
+  "index_verification_sha256": "4637aa550b6e91e6551d9f2fcdfb8abe9a0daa5c93d436b10f0ec5d3f42134b6",
+  "readiness_gaps": [
+    "scope_view_only_does_not_open_any_gate",
+    "stock_metadata_and_financial_gates_unchanged"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "scope_symbols": 58,
+  "etf_symbols": 9,
+  "stock_symbols": 49,
+  "listing_outcome_counts": {
+    "match": 9
+  },
+  "index_outcome_counts": {
+    "match": 2,
+    "mismatch": 3,
+    "no_derived_index": 4
+  },
+  "openable_etf_count": 9,
+  "openable_etf_symbols": [
+    "510010",
+    "510020",
+    "510030",
+    "510050",
+    "510300",
+    "510500",
+    "511010",
+    "511020",
+    "511030"
+  ],
+  "fail_closed_etf_symbols": [],
+  "official_index_replacements_available": 9,
+  "stock_gate_note": "stocks have no official listing/index cross-check and stay fail-closed"
+}
