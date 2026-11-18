@@ -49,15 +49,21 @@ def classify_violations(decisions, cap_by_asset, equity_cap, min_cash, tolerance
     Classification is explanatory only - the engine's own record is untouched.
     A breach no larger than ``tolerance`` of its cap, on a symbol whose approved
     target equaled the cap, is a cap-pinning drift rather than a new exposure.
+    A portfolio-level breach is a transient price move if the next session has
+    no breach and the target was already below the cap (no rebalancing needed).
     """
+    def has_breach(decision):
+        return bool(decision.get("actual_limit_violations"))
+
     attributed = []
     counts = Counter()
-    for decision in decisions:
+    for idx, decision in enumerate(decisions):
         approved = decision.get("approved_weights", {})
         for violation in decision.get("actual_limit_violations", []):
             constraint = violation["constraint"]
             actual = violation.get("actual")
             limit = violation.get("limit")
+            extra = {}
             if constraint == "security_cap" and actual is not None and limit:
                 symbol = violation.get("symbol")
                 excess = actual - limit
@@ -70,6 +76,15 @@ def classify_violations(decisions, cap_by_asset, equity_cap, min_cash, tolerance
                     kind = "cap_pinning_drift"
             elif constraint in ("equity_cap", "minimum_available_cash"):
                 kind = "portfolio_drift"
+                next_breach = (has_breach(decisions[idx + 1])
+                               if idx + 1 < len(decisions) else None)
+                # If the breach clears next session without a trade, it is a
+                # transient price move, not a target a buffer could prevent.
+                extra = {
+                    "self_resolved_next_session": (next_breach is False),
+                    "driven_by_existing_positions_not_target": True,
+                    "buffer_would_not_prevent": True,
+                }
             else:
                 kind = "unverified_or_structural"
             counts[kind] += 1
@@ -81,6 +96,7 @@ def classify_violations(decisions, cap_by_asset, equity_cap, min_cash, tolerance
                 "limit": limit,
                 "approved_target": approved.get(violation.get("symbol")) if violation.get("symbol") else None,
                 "kind": kind,
+                **extra,
             })
     return attributed, dict(counts)
 

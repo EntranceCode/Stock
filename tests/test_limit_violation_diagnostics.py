@@ -45,6 +45,27 @@ class Attribution(unittest.TestCase):
         self.assertEqual(counts, {"portfolio_drift": 2,
                                   "unverified_or_structural": 1})
 
+    def test_portfolio_drift_marked_transient_when_next_session_clear(self):
+        decisions = [
+            decision("2024-03-04",
+                     [{"constraint": "equity_cap", "actual": 0.8255, "limit": 0.8}]),
+            decision("2024-03-05", []),
+        ]
+        rows, _ = diag.classify_violations(decisions, {}, 0.8, 0.05)
+        self.assertTrue(rows[0]["self_resolved_next_session"])
+        self.assertTrue(rows[0]["buffer_would_not_prevent"])
+        self.assertTrue(rows[0]["driven_by_existing_positions_not_target"])
+
+    def test_portfolio_drift_persistent_not_marked_transient(self):
+        decisions = [
+            decision("2024-03-04",
+                     [{"constraint": "equity_cap", "actual": 0.83, "limit": 0.8}]),
+            decision("2024-03-05",
+                     [{"constraint": "equity_cap", "actual": 0.82, "limit": 0.8}]),
+        ]
+        rows, _ = diag.classify_violations(decisions, {}, 0.8, 0.05)
+        self.assertFalse(rows[0]["self_resolved_next_session"])
+
     def test_no_violations_empty(self):
         rows, counts = diag.classify_violations([], {}, 0.8, 0.05)
         self.assertEqual(rows, [])

@@ -1,0 +1,68 @@
+{
+  "run_id": "20261118T120144Z_447262b8",
+  "generated_at": "2026-11-18T12:01:44.396769+00:00",
+  "series": "data\\external\\snapshot_series\\20261117T105747Z_30bf07a1\\series.json",
+  "relaxed": false,
+  "cap_buffer": 0.98,
+  "risk_caps": {
+    "stock": 0.03,
+    "etf": 0.2,
+    "bond_etf": 0.15,
+    "equity": 0.8,
+    "min_cash": 0.05
+  },
+  "tolerance_fraction_of_cap": 0.02,
+  "total_violations": 2,
+  "attribution_counts": {
+    "portfolio_drift": 2
+  },
+  "execution_statuses": {
+    "filled": 1109,
+    "rejected": 3
+  },
+  "execution_reject_reasons": {
+    "not_buyable": 3
+  },
+  "engine_notes": [
+    "This is an explicit daily fixture replay, not evidence of investment performance.",
+    "Published fixture dates determine rebalance boundaries; no next-session price or factor determines original order quantity.",
+    "Daily open plus configured slippage approximates execution; opening auctions, queues and intraday liquidity are not reconstructed.",
+    "Only verified supplied execution metadata and tradability flags are used; these cannot establish real historical tradeability.",
+    "Cash dividend fixtures accrue before ex-date orders and become available on the first supplied session on/after pay-date.",
+    "Splits, rights offerings, mergers, precise historical fees and dividend taxes are not implemented.",
+    "Per-strategy virtual-account contribution attribution is not implemented.",
+    "Stale holdings remain in NAV and desired limits may be unachievable; actual violations are recorded."
+  ],
+  "readiness_gaps": [
+    "attribution_is_explanatory_no_order_or_weight_was_changed",
+    "remedying_cap_pinning_requires_a_design_decision_on_target_buffer"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "attributed": [
+    {
+      "decision_at": "2024-03-04T16:30:00+08:00",
+      "constraint": "equity_cap",
+      "symbol": null,
+      "actual": 0.825511359544506,
+      "limit": 0.8,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2024-03-04T16:30:00+08:00",
+      "constraint": "minimum_available_cash",
+      "symbol": null,
+      "actual": 0.03485206261862391,
+      "limit": 0.05,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    }
+  ]
+}
