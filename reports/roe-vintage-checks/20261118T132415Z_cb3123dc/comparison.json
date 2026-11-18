@@ -1,0 +1,531 @@
+{
+  "run_id": "20261118T132415Z_cb3123dc",
+  "generated_at": "2026-11-18T13:24:15.775293+00:00",
+  "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+  "tolerance": 0.005,
+  "source_manifest": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\manifest.json",
+  "source_manifest_sha256": "86ad4b4c1f60880a3e72b37c661cb002da7f6e1e2c9591e47b0b57077b7fc3d9",
+  "financials_manifest": "data/external/financials/20261008T235336Z_a4fbe81c/manifest.json",
+  "outcome_counts": {
+    "no_snapshot_row": 6,
+    "not_extracted": 30,
+    "match": 17,
+    "differs_review_required": 1
+  },
+  "readiness_gaps": [
+    "roe_not_extracted_in_most_interim_reports",
+    "one_difference_requires_review_not_reconciled",
+    "non_headline_figures_other_than_roe_not_reviewed"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "financial_values_verified": 0,
+  "comparisons": [
+    {
+      "symbol": "000695",
+      "report_period": "2017-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": null,
+      "pdf_page_1based": null,
+      "outcome": "no_snapshot_row"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2018-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 0.53,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2018-06-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": -2.9,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2018-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 10.46,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2018-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 10.26,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 0.35,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-06-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 0.76,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 1.76,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 3.6,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2017-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": null,
+      "pdf_page_1based": null,
+      "outcome": "no_snapshot_row"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": -1.41,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-06-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": -2.28,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": -4.05,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": -18.67,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": -1.31,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-06-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": -3.01,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 4.71,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 3.8,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2017-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": null,
+      "pdf_page_1based": null,
+      "outcome": "no_snapshot_row"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2018-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 0.53,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2018-06-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 1.76,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2018-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 5.31,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2018-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 9.15,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2019-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 0.86,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2019-06-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 1.99,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2019-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 5.06,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2019-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 8.6,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2017-12-31",
+      "roe_values_on_label_row": [
+        258.08
+      ],
+      "roe_stored": null,
+      "pdf_page_1based": 7,
+      "outcome": "no_snapshot_row"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2018-03-31",
+      "roe_values_on_label_row": [
+        -24.7,
+        -36.64
+      ],
+      "roe_stored": -24.7,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2018-06-30",
+      "roe_values_on_label_row": [
+        -54.74
+      ],
+      "roe_stored": -55.28,
+      "pdf_page_1based": 6,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2018-09-30",
+      "roe_values_on_label_row": [
+        -116.72,
+        -104.2
+      ],
+      "roe_stored": -116.72,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2018-12-31",
+      "roe_values_on_label_row": [
+        19.1
+      ],
+      "roe_stored": 19.1,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2019-03-31",
+      "roe_values_on_label_row": [
+        0.43,
+        -24.7
+      ],
+      "roe_stored": 0.43,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2019-06-30",
+      "roe_values_on_label_row": [
+        -5.32,
+        -55.28
+      ],
+      "roe_stored": -5.32,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2019-09-30",
+      "roe_values_on_label_row": [
+        -19.95,
+        -116.72
+      ],
+      "roe_stored": -19.95,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2019-12-31",
+      "roe_values_on_label_row": [
+        9.15,
+        19.1,
+        -9.95
+      ],
+      "roe_stored": 9.15,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2017-12-31",
+      "roe_values_on_label_row": [
+        9.17,
+        8.1,
+        1.07,
+        11.4
+      ],
+      "roe_stored": null,
+      "pdf_page_1based": 6,
+      "outcome": "no_snapshot_row"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2018-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 2.12,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2018-06-30",
+      "roe_values_on_label_row": [
+        4.66,
+        6.02,
+        1.36
+      ],
+      "roe_stored": 4.66,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2018-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 5.89,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2018-12-31",
+      "roe_values_on_label_row": [
+        7.44,
+        9.17,
+        1.73,
+        8.1
+      ],
+      "roe_stored": 7.44,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2019-03-31",
+      "roe_values_on_label_row": [
+        2.24,
+        2.12,
+        0.12
+      ],
+      "roe_stored": 2.24,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2019-06-30",
+      "roe_values_on_label_row": [
+        3.95,
+        4.66,
+        0.71
+      ],
+      "roe_stored": 3.95,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2019-09-30",
+      "roe_values_on_label_row": [
+        5.33,
+        5.89,
+        0.56
+      ],
+      "roe_stored": 5.33,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2019-12-31",
+      "roe_values_on_label_row": [
+        6.31,
+        7.44,
+        1.13,
+        9.17
+      ],
+      "roe_stored": 6.31,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2017-12-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": null,
+      "pdf_page_1based": null,
+      "outcome": "no_snapshot_row"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2018-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 1.92,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2018-06-30",
+      "roe_values_on_label_row": [
+        4.52,
+        6.42,
+        1.9
+      ],
+      "roe_stored": 4.52,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2018-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 7.21,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2018-12-31",
+      "roe_values_on_label_row": [
+        9.63,
+        12.27,
+        2.64,
+        15.31
+      ],
+      "roe_stored": 9.63,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2019-03-31",
+      "roe_values_on_label_row": null,
+      "roe_stored": 2.03,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2019-06-30",
+      "roe_values_on_label_row": [
+        4.7,
+        4.52,
+        0.18
+      ],
+      "roe_stored": 4.7,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2019-09-30",
+      "roe_values_on_label_row": null,
+      "roe_stored": 7.06,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2019-12-31",
+      "roe_values_on_label_row": [
+        8.29,
+        9.63,
+        1.34,
+        12.27
+      ],
+      "roe_stored": 8.29,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    }
+  ]
+}
