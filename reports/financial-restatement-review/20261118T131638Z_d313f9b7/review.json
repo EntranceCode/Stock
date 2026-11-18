@@ -1,0 +1,370 @@
+{
+  "run_id": "20261118T131638Z_d313f9b7",
+  "generated_at": "2026-11-18T13:16:38.201490+00:00",
+  "figure": "basic earnings per share (yuan per share)",
+  "source_manifest": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\manifest.json",
+  "source_manifest_sha256": "86ad4b4c1f60880a3e72b37c661cb002da7f6e1e2c9591e47b0b57077b7fc3d9",
+  "periods_with_multiple_versions": 9,
+  "classification_counts": {
+    "single_version_or_body_full_duplicate": 7,
+    "correction_present_eps_unchanged": 1,
+    "correction_unresolved_no_eps_in_correction": 1
+  },
+  "readiness_gaps": [
+    "evidence_layer_review_does_not_change_snapshot_or_vintage_comparison",
+    "correction_documents_are_ignored_by_the_current_vintage_chosen_selector",
+    "non_headline_figures_not_reviewed"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "financial_values_verified": 0,
+  "periods": [
+    {
+      "symbol": "000695",
+      "report_period": "2018-03-31",
+      "stored": 0.011,
+      "version_count": 2,
+      "original_count": 2,
+      "correction_count": 0,
+      "classification": "single_version_or_body_full_duplicate",
+      "stored_matches_any_original": true,
+      "stored_matches_any_correction": false,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-04-27",
+          "title": "2018年第一季度报告全文",
+          "eps_values": [
+            0.011,
+            -0.075
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-04-27",
+          "title": "2018年第一季度报告正文",
+          "eps_values": [
+            0.011,
+            -0.075
+          ],
+          "page": 3,
+          "matches_stored": true
+        }
+      ]
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2018-09-30",
+      "stored": 0.1653,
+      "version_count": 5,
+      "original_count": 2,
+      "correction_count": 3,
+      "classification": "correction_present_eps_unchanged",
+      "stored_matches_any_original": true,
+      "stored_matches_any_correction": true,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-10-30",
+          "title": "2018年第三季度报告全文（已取消）",
+          "eps_values": [
+            0.2281,
+            0.1653
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-10-30",
+          "title": "2018年第三季度报告正文（已取消）",
+          "eps_values": [
+            0.2281,
+            0.1653
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "correction_or_supplement_candidate",
+          "publication_date": "2019-04-17",
+          "title": "关于2018年第三季度报告更正公告",
+          "eps_values": [
+            0.2281,
+            0.1653
+          ],
+          "page": 2,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "correction_or_supplement_candidate",
+          "publication_date": "2019-04-17",
+          "title": "2018年第三季度报告全文（更新后）",
+          "eps_values": [
+            0.2281,
+            0.1653
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "correction_or_supplement_candidate",
+          "publication_date": "2019-04-17",
+          "title": "2018年第三季度报告正文（更新后）",
+          "eps_values": [
+            0.2281,
+            0.1653
+          ],
+          "page": 3,
+          "matches_stored": true
+        }
+      ]
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-03-31",
+      "stored": 0.0058,
+      "version_count": 2,
+      "original_count": 2,
+      "correction_count": 0,
+      "classification": "single_version_or_body_full_duplicate",
+      "stored_matches_any_original": true,
+      "stored_matches_any_correction": false,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2019-04-29",
+          "title": "2019年第一季度报告全文",
+          "eps_values": [
+            0.0058,
+            0.011
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2019-04-29",
+          "title": "2019年第一季度报告正文",
+          "eps_values": [
+            0.0058,
+            0.011
+          ],
+          "page": 3,
+          "matches_stored": true
+        }
+      ]
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-09-30",
+      "stored": 0.0291,
+      "version_count": 2,
+      "original_count": 2,
+      "correction_count": 0,
+      "classification": "single_version_or_body_full_duplicate",
+      "stored_matches_any_original": true,
+      "stored_matches_any_correction": false,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2019-10-29",
+          "title": "2019年第三季度报告全文",
+          "eps_values": [
+            0.0165,
+            0.0291
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2019-10-29",
+          "title": "2019年第三季度报告正文",
+          "eps_values": [
+            0.0165,
+            0.0291
+          ],
+          "page": 3,
+          "matches_stored": true
+        }
+      ]
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-03-31",
+      "stored": -0.0265,
+      "version_count": 2,
+      "original_count": 2,
+      "correction_count": 0,
+      "classification": "single_version_or_body_full_duplicate",
+      "stored_matches_any_original": true,
+      "stored_matches_any_correction": false,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-04-28",
+          "title": "2018年第一季度报告正文",
+          "eps_values": [
+            -0.0265,
+            0.0041
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-04-28",
+          "title": "2018年第一季度报告全文",
+          "eps_values": [
+            -0.0265,
+            0.0041
+          ],
+          "page": 3,
+          "matches_stored": true
+        }
+      ]
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-09-30",
+      "stored": -0.0751,
+      "version_count": 2,
+      "original_count": 2,
+      "correction_count": 0,
+      "classification": "single_version_or_body_full_duplicate",
+      "stored_matches_any_original": true,
+      "stored_matches_any_correction": false,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-10-26",
+          "title": "2018年第三季度报告正文",
+          "eps_values": [
+            -0.0325,
+            -0.0751
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-10-26",
+          "title": "2018年第三季度报告全文",
+          "eps_values": [
+            -0.0325,
+            -0.0751
+          ],
+          "page": 3,
+          "matches_stored": true
+        }
+      ]
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-03-31",
+      "stored": -0.0204,
+      "version_count": 2,
+      "original_count": 2,
+      "correction_count": 0,
+      "classification": "single_version_or_body_full_duplicate",
+      "stored_matches_any_original": true,
+      "stored_matches_any_correction": false,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2019-04-30",
+          "title": "2019年第一季度报告正文",
+          "eps_values": [
+            -0.0204,
+            -0.0265
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2019-04-30",
+          "title": "2019年第一季度报告全文",
+          "eps_values": [
+            -0.0204,
+            -0.0265
+          ],
+          "page": 3,
+          "matches_stored": true
+        }
+      ]
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-09-30",
+      "stored": 0.0757,
+      "version_count": 2,
+      "original_count": 2,
+      "correction_count": 0,
+      "classification": "single_version_or_body_full_duplicate",
+      "stored_matches_any_original": true,
+      "stored_matches_any_correction": false,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2019-10-25",
+          "title": "2019年第三季度报告正文",
+          "eps_values": [
+            0.1221,
+            0.0757
+          ],
+          "page": 3,
+          "matches_stored": true
+        },
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2019-10-25",
+          "title": "2019年第三季度报告全文",
+          "eps_values": [
+            0.1221,
+            0.0757
+          ],
+          "page": 3,
+          "matches_stored": true
+        }
+      ]
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2017-12-31",
+      "stored": null,
+      "version_count": 2,
+      "original_count": 1,
+      "correction_count": 1,
+      "classification": "correction_unresolved_no_eps_in_correction",
+      "stored_matches_any_original": false,
+      "stored_matches_any_correction": false,
+      "versions": [
+        {
+          "document_kind": "original_report_candidate",
+          "publication_date": "2018-03-24",
+          "title": "2017年年度报告",
+          "eps_values": [
+            -0.24,
+            0.26,
+            -192.31,
+            -0.7
+          ],
+          "page": 7,
+          "matches_stored": false
+        },
+        {
+          "document_kind": "correction_or_supplement_candidate",
+          "publication_date": "2018-03-27",
+          "title": "关于2017年年度股东大会更正补充公告",
+          "eps_values": null,
+          "page": null,
+          "matches_stored": false
+        }
+      ]
+    }
+  ]
+}

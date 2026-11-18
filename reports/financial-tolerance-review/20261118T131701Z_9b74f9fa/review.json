@@ -1,0 +1,345 @@
+{
+  "run_id": "20261118T131701Z_9b74f9fa",
+  "generated_at": "2026-11-18T13:17:01.083441+00:00",
+  "comparison": "D:\\vscode\\Stock\\data\\external\\financial_vintage_checks\\20261118T130905Z_e67022f8\\comparison.json",
+  "comparison_sha256": "6fac2d0d63d73ee6077bfaf7c8d17893ba4698bcbdb6d144f2b232c23c4bd495",
+  "tolerance": 0.005,
+  "match_count": 46,
+  "gap_counts": {
+    "exact": 46,
+    "nonzero_within_tolerance": 0,
+    "outside_tolerance": 0
+  },
+  "tolerance_unused": true,
+  "conclusion": "every match is digit-for-digit exact; the tolerance carried no classification in this sample",
+  "readiness_gaps": [
+    "sample_limited_to_the_acquired_periods",
+    "non_headline_figures_not_reviewed"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "details": [
+    {
+      "symbol": "000695",
+      "report_period": "2018-03-31",
+      "stored": 0.011,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2018-06-30",
+      "stored": -0.06,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2018-09-30",
+      "stored": 0.1653,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2018-12-31",
+      "stored": 0.1644,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-03-31",
+      "stored": 0.0058,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-06-30",
+      "stored": 0.0126,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-09-30",
+      "stored": 0.0291,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "000695",
+      "report_period": "2019-12-31",
+      "stored": 0.06,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-03-31",
+      "stored": -0.0265,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-06-30",
+      "stored": -0.0426,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-09-30",
+      "stored": -0.0751,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2018-12-31",
+      "stored": -0.32,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-03-31",
+      "stored": -0.0204,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-06-30",
+      "stored": -0.0465,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-09-30",
+      "stored": 0.0757,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "002199",
+      "report_period": "2019-12-31",
+      "stored": 0.06,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2018-03-31",
+      "stored": 0.03,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2018-06-30",
+      "stored": 0.0999,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2018-09-30",
+      "stored": 0.3056,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2018-12-31",
+      "stored": 0.536,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2019-03-31",
+      "stored": 0.0524,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2019-06-30",
+      "stored": 0.1182,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2019-09-30",
+      "stored": 0.31,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "300631",
+      "report_period": "2019-12-31",
+      "stored": 0.5408,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2018-03-31",
+      "stored": -0.05,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2018-06-30",
+      "stored": -0.1,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2018-09-30",
+      "stored": -0.16,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2018-12-31",
+      "stored": 0.0467,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2019-03-31",
+      "stored": 0.001,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2019-06-30",
+      "stored": -0.014,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2019-09-30",
+      "stored": -0.05,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "600265",
+      "report_period": "2019-12-31",
+      "stored": 0.03,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2018-03-31",
+      "stored": 0.06,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2018-06-30",
+      "stored": 0.12,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2018-09-30",
+      "stored": 0.16,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2018-12-31",
+      "stored": 0.2,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2019-03-31",
+      "stored": 0.07,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2019-06-30",
+      "stored": 0.11,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2019-09-30",
+      "stored": 0.15,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "601086",
+      "report_period": "2019-12-31",
+      "stored": 0.17,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2018-03-31",
+      "stored": 0.18,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2018-06-30",
+      "stored": 0.42,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2018-12-31",
+      "stored": 0.91,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2019-03-31",
+      "stored": 0.2,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2019-06-30",
+      "stored": 0.47,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    },
+    {
+      "symbol": "603535",
+      "report_period": "2019-12-31",
+      "stored": 0.85,
+      "closest_gap": 0.0,
+      "bucket": "exact"
+    }
+  ]
+}
