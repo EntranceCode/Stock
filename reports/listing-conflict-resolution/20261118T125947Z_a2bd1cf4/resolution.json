@@ -1,0 +1,115 @@
+{
+  "run_id": "20261118T125947Z_a2bd1cf4",
+  "generated_at": "2026-11-18T12:59:47.472148+00:00",
+  "supplement_manifest": "D:\\vscode\\Stock\\data\\external\\listing_supplement\\20261101T100834Z_7f9991f6\\manifest.json",
+  "supplement_sha256": "d029ee782642dd8fb5f92c6e91db36a6799a4f7bea5bff51f4785373afe3b76e",
+  "third_source_manifest": "D:\\vscode\\Stock\\data\\external\\stock_listing_third_source\\20261118T125913Z_a9533117\\manifest.json",
+  "third_source_sha256": "cdb6a6b7d7ede8dfbbcf1f2bcab164faa87dcf67bcf9e7e8caf6d72fc6a0245e",
+  "conflicts": 6,
+  "classification_counts": {
+    "third_parties_on_provider_relisting_date": 4,
+    "third_parties_split_definitional_conflict": 2
+  },
+  "resolution_policy": "official_exchange_date_authoritative; provider and third-party dates preserved, never substituted",
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "readiness_gaps": [
+    "no_official_historical_relitisting_document_obtained",
+    "sina_month_precision_cannot_confirm_exact_day",
+    "conflicts_remain_open_as_definition_differences"
+  ],
+  "rows": [
+    {
+      "symbol": "000003",
+      "official_listing_date": "1991-01-14",
+      "provider_listing_date": "1991-07-03",
+      "sina_in_market_date": "1991-07",
+      "eastmoney_f189": "1991-07-03",
+      "official_month_corroborations": [],
+      "provider_month_corroborations": [
+        "1991-07",
+        "1991-07"
+      ],
+      "classification": "third_parties_on_provider_relisting_date",
+      "resolution": "official_exchange_date_stays_authoritative",
+      "rationale": "third-party feeds disagree among themselves about the definition of listing date; provider date is recorded as a probable re-listing/rebrand date, not substituted"
+    },
+    {
+      "symbol": "000004",
+      "official_listing_date": "1990-12-01",
+      "provider_listing_date": "1991-01-14",
+      "sina_in_market_date": "1991-01",
+      "eastmoney_f189": "1990-12-01",
+      "official_month_corroborations": [
+        "1990-12"
+      ],
+      "provider_month_corroborations": [
+        "1991-01"
+      ],
+      "classification": "third_parties_split_definitional_conflict",
+      "resolution": "official_exchange_date_stays_authoritative",
+      "rationale": "third-party feeds disagree among themselves about the definition of listing date; provider date is recorded as a probable re-listing/rebrand date, not substituted"
+    },
+    {
+      "symbol": "600018",
+      "official_listing_date": "2000-07-19",
+      "provider_listing_date": "2006-10-26",
+      "sina_in_market_date": "2000-07",
+      "eastmoney_f189": "2006-10-26",
+      "official_month_corroborations": [
+        "2000-07"
+      ],
+      "provider_month_corroborations": [
+        "2006-10"
+      ],
+      "classification": "third_parties_split_definitional_conflict",
+      "resolution": "official_exchange_date_stays_authoritative",
+      "rationale": "third-party feeds disagree among themselves about the definition of listing date; provider date is recorded as a probable re-listing/rebrand date, not substituted"
+    },
+    {
+      "symbol": "600555",
+      "official_listing_date": "1999-01-18",
+      "provider_listing_date": "2001-03-28",
+      "sina_in_market_date": "2001-03",
+      "eastmoney_f189": "2001-03-28",
+      "official_month_corroborations": [],
+      "provider_month_corroborations": [
+        "2001-03",
+        "2001-03"
+      ],
+      "classification": "third_parties_on_provider_relisting_date",
+      "resolution": "official_exchange_date_stays_authoritative",
+      "rationale": "third-party feeds disagree among themselves about the definition of listing date; provider date is recorded as a probable re-listing/rebrand date, not substituted"
+    },
+    {
+      "symbol": "600614",
+      "official_listing_date": "1992-07-28",
+      "provider_listing_date": "1992-08-28",
+      "sina_in_market_date": "1992-08",
+      "eastmoney_f189": "1992-08-28",
+      "official_month_corroborations": [],
+      "provider_month_corroborations": [
+        "1992-08",
+        "1992-08"
+      ],
+      "classification": "third_parties_on_provider_relisting_date",
+      "resolution": "official_exchange_date_stays_authoritative",
+      "rationale": "third-party feeds disagree among themselves about the definition of listing date; provider date is recorded as a probable re-listing/rebrand date, not substituted"
+    },
+    {
+      "symbol": "600625",
+      "official_listing_date": "1994-11-10",
+      "provider_listing_date": "1993-01-06",
+      "sina_in_market_date": "1993-01",
+      "eastmoney_f189": "1993-01-06",
+      "official_month_corroborations": [],
+      "provider_month_corroborations": [
+        "1993-01",
+        "1993-01"
+      ],
+      "classification": "third_parties_on_provider_relisting_date",
+      "resolution": "official_exchange_date_stays_authoritative",
+      "rationale": "third-party feeds disagree among themselves about the definition of listing date; provider date is recorded as a probable re-listing/rebrand date, not substituted"
+    }
+  ]
+}
