@@ -51,5 +51,58 @@ class VintageCheckTests(unittest.TestCase):
         self.assertEqual(checker.compare([1.44], None), "no_snapshot_row")
 
 
+def _dict_page(text, rows):
+    """Build a fake page: get_text('text') -> text, get_text('dict') -> spans.
+
+    rows is a list of visual lines, each a list of (x0, y, text) tuples.
+    """
+    class Page:
+        def get_text(self, mode, sort=False):
+            if mode == "text":
+                return text
+            blocks = []
+            for y, row in enumerate(rows):
+                spans = [{"bbox": (x, y * 20, x + 40, y * 20 + 10), "text": t}
+                         for x, _, t in row]
+                blocks.append({"lines": [{"spans": spans}]})
+            return {"blocks": blocks}
+    return Page()
+
+
+class FakeDocument(list):
+    pass
+
+
+@unittest.skipUnless(checker is not None, SKIP_REASON)
+class ExtractTwoPassTests(unittest.TestCase):
+    def test_strict_page_wins_over_later_fallback_page(self):
+        # page 1: EPS label + ROE marker on the same page with a 2-number row.
+        p1 = _dict_page("基本每股收益 加权平均净资产收益率",
+                        [[(10, 0, "基本每股收益"), (100, 0, "0.5"), (130, 0, "0.6")]])
+        # page 2: EPS label with numbers but no ROE marker (fallback only).
+        p2 = _dict_page("基本每股收益",
+                        [[(10, 0, "基本每股收益"), (100, 0, "0.9"), (130, 0, "0.8")]])
+        values, page = checker.extract_published_values(FakeDocument([p1, p2]))
+        self.assertEqual(values, [0.5, 0.6])
+        self.assertEqual(page, 1)  # strict pass resolved it, page 2 never used
+
+    def test_fallback_recovers_when_strict_marker_absent(self):
+        # Only a page with EPS label and a 2-number row, no ROE marker.
+        p = _dict_page("基本每股收益",
+                       [[(10, 0, "基本每股收益"), (100, 0, "0.16"), (130, 0, "0.18")]])
+        values, page = checker.extract_published_values(FakeDocument([p]))
+        self.assertEqual(values, [0.16, 0.18])
+        self.assertEqual(page, 1)
+
+    def test_fallback_rejects_single_narrative_number(self):
+        # A narrative line: one unit-bearing token, not a two-column table row.
+        p = _dict_page("基本每股收益",
+                       [[(10, 0, "基本每股收益"), (100, 0, "0.16元/股")]])
+        values, page = checker.extract_published_values(FakeDocument([p]))
+        self.assertIsNone(values)
+        self.assertIsNone(page)
+
+
+
 if __name__ == "__main__":
     unittest.main()

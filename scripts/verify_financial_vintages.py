@@ -118,6 +118,39 @@ def compare(published_values, stored, tolerance=0.005):
     return "mismatch"
 
 
+def extract_published_values(document, max_pages=60):
+    """Find basic EPS on the label row, returning (values, page) or (None, None).
+
+    Two conservative passes:
+      1. strict - pages whose text carries both the EPS label and the summary
+         ROE marker (the original rule; unchanged answers for every page it
+         already resolved);
+      2. fallback - only if pass 1 found nothing, accept a page whose EPS label
+         row prints at least two numeric cells. Interim/short reports split the
+         EPS table and the ROE marker across pages, so the strict marker is
+         absent. Requiring two numbers keeps narrative mentions ("basic EPS
+        0.16 yuan/share") out, since those are a single unit-bearing token.
+    """
+    spans_by_page = {}
+    for index in range(min(len(document), max_pages)):
+        content = document[index].get_text("text", sort=True)
+        compact = re.sub(r"\s+", "", content)
+        if not EPS_LABEL.search(compact):
+            continue
+        spans = page_spans(document[index])
+        spans_by_page[index] = spans
+        values = row_values(label_row(spans, EPS_LABEL))
+        strict = all(marker in compact for marker in SUMMARY_MARKERS)
+        if strict and values:
+            return values, index + 1
+    # fallback: only after the strict pass failed across every page
+    for index, spans in spans_by_page.items():
+        values = row_values(label_row(spans, EPS_LABEL))
+        if len(values) >= 2:
+            return values, index + 1
+    return None, None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, required=True)
@@ -159,17 +192,8 @@ def main():
         pdf = Path(entry["path"])
         if sha(pdf) != entry["sha256"]:
             raise ValueError("Original document changed after acquisition")
-        published, page_number = None, None
         with pymupdf.open(pdf) as document:
-            for index in range(min(len(document), args.max_pages)):
-                content = document[index].get_text("text", sort=True)
-                compact = re.sub(r"\s+", "", content)
-                if not (EPS_LABEL.search(compact) and all(marker in compact for marker in SUMMARY_MARKERS)):
-                    continue
-                values = row_values(label_row(page_spans(document[index]), EPS_LABEL))
-                if values:
-                    published, page_number = values, index + 1
-                    break
+            published, page_number = extract_published_values(document, args.max_pages)
         value_stored = stored.get((symbol, period))
         outcome = compare(published, value_stored)
         counts[outcome] = counts.get(outcome, 0) + 1
