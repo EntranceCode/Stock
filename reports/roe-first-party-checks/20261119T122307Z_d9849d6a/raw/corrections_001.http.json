@@ -1,0 +1,41 @@
+{
+  "method": "POST",
+  "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "response_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "request_form": {
+    "stock": "600265,gssh0600265",
+    "tabName": "fulltext",
+    "pageSize": 30,
+    "pageNum": 1,
+    "column": "sse",
+    "seDate": "2018-01-01~2020-12-31",
+    "sortName": "time",
+    "sortType": "asc",
+    "isHLtitle": "false",
+    "searchkey": "更正"
+  },
+  "retrieved_at": "2026-11-19T12:23:07.854193+00:00",
+  "status_code": 200,
+  "response_headers": {
+    "Date": "Thu, 19 Nov 2026 12:23:06 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Server": "openresty",
+    "Set-Cookie": "JSESSIONID=9F9B353DE53D5E140FFFA8A2299B2F73; Path=/new; HttpOnly, JSESSIONID=9F9B353DE53D5E140FFFA8A2299B2F73;Path=/new;HttpOnly, SF_cookie_4=17470996; path=/",
+    "Vary": "Accept-Encoding",
+    "Content-Encoding": "gzip",
+    "Content-Security-Policy": "default-src *;style-src 'self' 'unsafe-inline' *.cninfo.com.cn *.szse.cn ;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.cninfo.com.cn *.szse.cn;img-src * *.cninfo.com.cn *.szse.cn data:;worker-src * *.cninfo.com.cn *.szse.cn blob:;font-src 'self' *.cninfo.com.cn *.szse.cn data:;",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Allow-Headers": "X-Requested-With",
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "X-CCDN-Origin-Time": "80",
+    "via": "CHN-BJ-CUCC8-CACHE18[113],CHN-BJ-CUCC8-CACHE5[108,TCP_MISS,111],CHN-TJ-GLOBAL6-CACHE4[92],CHN-TJ-GLOBAL6-CACHE119[80,TCP_MISS,89]",
+    "x-hcs-proxy-type": "0",
+    "X-CCDN-CacheTTL": "0",
+    "X-CCDN-REQ-ID-46B1": "05e0195f18de518b7ad152a6593789d2"
+  },
+  "response_body_path": "D:\\vscode\\Stock\\reports\\roe-first-party-checks\\20261119T122307Z_d9849d6a\\raw\\corrections_001.body",
+  "response_body_sha256": "136b6c1257e3d196e06e8e856a66df41111ad9e61233b029cb208bfa69fc83a4",
+  "response_body_bytes": 1476
+}

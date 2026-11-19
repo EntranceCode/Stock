@@ -1,0 +1,168 @@
+{
+  "run_id": "20261119T122307Z_d9849d6a",
+  "generated_at": "2026-11-19T12:23:08.491704+00:00",
+  "symbol": "600265",
+  "period": "2018-06-30",
+  "snapshot_roe_same_definition": -55.28,
+  "original_report_roe_same_definition": -54.74,
+  "source": "CNINFO official disclosure archive (first-party)",
+  "org_id": "gssh0600265",
+  "org_id_provenance": {
+    "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\raw\\600265_reports_001.http.json",
+    "sha256": "2167a35ef4c537221ac3937e51b52e1bae4705664cc5eb4c89976842b4fea5c9",
+    "stock_field": "600265,gssh0600265",
+    "archived_response_body_sha256": "37e2358f819f95adc21f2e8c1992b7b5008d696bf93e10a612111803c0ce1b89",
+    "archived_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query"
+  },
+  "query_window": {
+    "start": "2018-01-01",
+    "end": "2020-12-31",
+    "column": "sse"
+  },
+  "queries": [
+    {
+      "query": "interim_reports",
+      "rows": 6,
+      "pages": 1,
+      "advertised_total": 6,
+      "complete_directory_query": true
+    },
+    {
+      "query": "corrections",
+      "rows": 2,
+      "pages": 1,
+      "advertised_total": 2,
+      "complete_directory_query": true
+    },
+    {
+      "query": "revisions",
+      "rows": 12,
+      "pages": 1,
+      "advertised_total": 12,
+      "complete_directory_query": true
+    },
+    {
+      "query": "updates",
+      "rows": 0,
+      "pages": 1,
+      "advertised_total": 0,
+      "complete_directory_query": true
+    }
+  ],
+  "distinct_filings": 20,
+  "classification": {
+    "target_interim_versions": [
+      {
+        "announcement_id": "1205361084",
+        "title": "2018年半年度报告摘要",
+        "publication_date": "2018-08-31",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-08-31/1205361084.PDF",
+        "is_correction_marked": false
+      },
+      {
+        "announcement_id": "1205361088",
+        "title": "2018年半年度报告",
+        "publication_date": "2018-08-31",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-08-31/1205361088.PDF",
+        "is_correction_marked": false
+      }
+    ],
+    "correction_candidates": [],
+    "unrelated_corrections": [
+      {
+        "announcement_id": "1204518269",
+        "title": "关于2017年年度股东大会更正补充公告",
+        "publication_date": "2018-03-27",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-03-27/1204518269.PDF"
+      },
+      {
+        "announcement_id": "1207059949",
+        "title": "关于股东简式权益变动报告书更正的公告",
+        "publication_date": "2019-11-02",
+        "url": "https://static.cninfo.com.cn/finalpage/2019-11-02/1207059949.PDF"
+      },
+      {
+        "announcement_id": "1204513889",
+        "title": "章程（草案）（2018年3月修订）",
+        "publication_date": "2018-03-24",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-03-24/1204513889.PDF"
+      },
+      {
+        "announcement_id": "1204641336",
+        "title": "章程（2018年修订）",
+        "publication_date": "2018-04-17",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-04-17/1204641336.PDF"
+      },
+      {
+        "announcement_id": "1205181373",
+        "title": "国泰君安证券股份有限公司关于云南景谷林业股份有限公司详式权益变动报告书（修订稿）之财务顾问补充核查意见",
+        "publication_date": "2018-07-18",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-07-18/1205181373.PDF"
+      },
+      {
+        "announcement_id": "1205181371",
+        "title": "详式权益变动报告书（修订稿）",
+        "publication_date": "2018-07-18",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-07-18/1205181371.PDF"
+      },
+      {
+        "announcement_id": "1205820900",
+        "title": "关于增加经营范围并修订《公司章程》的公告",
+        "publication_date": "2019-02-02",
+        "url": "https://static.cninfo.com.cn/finalpage/2019-02-02/1205820900.PDF"
+      },
+      {
+        "announcement_id": "1205820899",
+        "title": "公司章程（2019年修订）",
+        "publication_date": "2019-02-02",
+        "url": "https://static.cninfo.com.cn/finalpage/2019-02-02/1205820899.PDF"
+      },
+      {
+        "announcement_id": "1206167520",
+        "title": "公司章程（2019年4月修订）",
+        "publication_date": "2019-04-30",
+        "url": "https://static.cninfo.com.cn/finalpage/2019-04-30/1206167520.PDF"
+      },
+      {
+        "announcement_id": "1206167521",
+        "title": "关于增加经营范围并修订《公司章程》部分条款的公告",
+        "publication_date": "2019-04-30",
+        "url": "https://static.cninfo.com.cn/finalpage/2019-04-30/1206167521.PDF"
+      },
+      {
+        "announcement_id": "1206342128",
+        "title": "章程（2019年修订）",
+        "publication_date": "2019-06-07",
+        "url": "https://static.cninfo.com.cn/finalpage/2019-06-07/1206342128.PDF"
+      },
+      {
+        "announcement_id": "1208405204",
+        "title": "关于变更注册地址暨修订《公司章程》的公告",
+        "publication_date": "2020-09-08",
+        "url": "https://static.cninfo.com.cn/finalpage/2020-09-08/1208405204.PDF"
+      },
+      {
+        "announcement_id": "1208405205",
+        "title": "公司章程（2020年修订）",
+        "publication_date": "2020-09-08",
+        "url": "https://static.cninfo.com.cn/finalpage/2020-09-08/1208405205.PDF"
+      },
+      {
+        "announcement_id": "1208577498",
+        "title": "公司章程（2020年修订）",
+        "publication_date": "2020-10-17",
+        "url": "https://static.cninfo.com.cn/finalpage/2020-10-17/1208577498.PDF"
+      }
+    ]
+  },
+  "decision": "no_first_party_corrected_filing_for_target_period",
+  "resolution": "no_company_corrected_filing_exists_for_target_period; the only first-party version prints the original ROE; provider value is not a company corrected figure; maintain_differs_review_required",
+  "absence_scope": "Bounded to CNINFO public disclosure directory for this symbol and window as of retrieved_at; not a claim that no other channel exists.",
+  "readiness_gaps": [
+    "provider_value_origin_not_established_by_first_party_filings",
+    "first_party_absence_does_not_explain_the_roe_difference"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "snapshot_changed": false
+}

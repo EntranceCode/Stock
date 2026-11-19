@@ -1,0 +1,41 @@
+{
+  "method": "POST",
+  "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "response_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "request_form": {
+    "stock": "600265,gssh0600265",
+    "tabName": "fulltext",
+    "pageSize": 30,
+    "pageNum": 1,
+    "column": "sse",
+    "seDate": "2018-01-01~2020-12-31",
+    "sortName": "time",
+    "sortType": "asc",
+    "isHLtitle": "false",
+    "category": "category_bndbg_szsh"
+  },
+  "retrieved_at": "2026-11-19T12:23:07.529282+00:00",
+  "status_code": 200,
+  "response_headers": {
+    "Date": "Thu, 19 Nov 2026 12:23:06 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Server": "openresty",
+    "Set-Cookie": "JSESSIONID=E513DAE64179D50C683F1D1779D0741D; Path=/new; HttpOnly, JSESSIONID=E513DAE64179D50C683F1D1779D0741D;Path=/new;HttpOnly",
+    "Vary": "Accept-Encoding",
+    "Content-Security-Policy": "default-src *;style-src 'self' 'unsafe-inline' *.cninfo.com.cn *.szse.cn ;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.cninfo.com.cn *.szse.cn;img-src * *.cninfo.com.cn *.szse.cn data:;worker-src * *.cninfo.com.cn *.szse.cn blob:;font-src 'self' *.cninfo.com.cn *.szse.cn data:;",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Allow-Headers": "X-Requested-With",
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Content-Encoding": "br",
+    "X-CCDN-Origin-Time": "63",
+    "via": "CHN-BJ-CUCC8-CACHE15[77],CHN-BJ-CUCC8-CACHE5[72,TCP_MISS,74],CHN-TJ-GLOBAL6-CACHE145[66],CHN-TJ-GLOBAL6-CACHE119[63,TCP_MISS,65]",
+    "x-hcs-proxy-type": "0",
+    "X-CCDN-CacheTTL": "0",
+    "X-CCDN-REQ-ID-46B1": "301047a32693e56d7ff68315092b6934"
+  },
+  "response_body_path": "D:\\vscode\\Stock\\reports\\roe-first-party-checks\\20261119T122307Z_d9849d6a\\raw\\interim_reports_001.body",
+  "response_body_sha256": "c733232a01c26e8a171425f6ea86a46801b2790000348ba60095f2b58f246d3d",
+  "response_body_bytes": 3861
+}

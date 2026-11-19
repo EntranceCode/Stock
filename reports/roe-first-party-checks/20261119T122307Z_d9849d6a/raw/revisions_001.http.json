@@ -1,0 +1,41 @@
+{
+  "method": "POST",
+  "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "response_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "request_form": {
+    "stock": "600265,gssh0600265",
+    "tabName": "fulltext",
+    "pageSize": 30,
+    "pageNum": 1,
+    "column": "sse",
+    "seDate": "2018-01-01~2020-12-31",
+    "sortName": "time",
+    "sortType": "asc",
+    "isHLtitle": "false",
+    "searchkey": "修订"
+  },
+  "retrieved_at": "2026-11-19T12:23:08.179344+00:00",
+  "status_code": 200,
+  "response_headers": {
+    "Date": "Thu, 19 Nov 2026 12:23:07 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Server": "openresty",
+    "Set-Cookie": "JSESSIONID=905DA6640D9FCD432603051B408F7C07; Path=/new; HttpOnly, JSESSIONID=905DA6640D9FCD432603051B408F7C07;Path=/new;HttpOnly, SF_cookie_4=27783614; path=/",
+    "Vary": "Accept-Encoding",
+    "Content-Security-Policy": "default-src *;style-src 'self' 'unsafe-inline' *.cninfo.com.cn *.szse.cn ;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.cninfo.com.cn *.szse.cn;img-src * *.cninfo.com.cn *.szse.cn data:;worker-src * *.cninfo.com.cn *.szse.cn blob:;font-src 'self' *.cninfo.com.cn *.szse.cn data:;",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Allow-Headers": "X-Requested-With",
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Content-Encoding": "br",
+    "X-CCDN-Origin-Time": "88",
+    "via": "CHN-BJ-CUCC8-CACHE12[103],CHN-BJ-CUCC8-CACHE5[98,TCP_MISS,100],CHN-TJ-GLOBAL6-CACHE51[91],CHN-TJ-GLOBAL6-CACHE119[88,TCP_MISS,90]",
+    "x-hcs-proxy-type": "0",
+    "X-CCDN-CacheTTL": "0",
+    "X-CCDN-REQ-ID-46B1": "5d38b5f226956d1a2c10e2eb50d30b49"
+  },
+  "response_body_path": "D:\\vscode\\Stock\\reports\\roe-first-party-checks\\20261119T122307Z_d9849d6a\\raw\\revisions_001.body",
+  "response_body_sha256": "95f58c20afce9d69a6da5fba883ec1433a59a8ec841e06c625157c9ff9e57ed1",
+  "response_body_bytes": 8072
+}
