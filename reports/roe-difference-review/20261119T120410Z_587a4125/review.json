@@ -1,0 +1,28 @@
+{
+  "run_id": "20261119T120410Z_587a4125",
+  "generated_at": "2026-11-19T12:04:11.126388+00:00",
+  "symbol": "600265",
+  "period": "2018-06-30",
+  "snapshot_roe_same_definition": -55.28,
+  "original_report_roe_same_definition": -54.74,
+  "snapshot_source": "Eastmoney datacenter ROEJQ (same provider as the snapshot)",
+  "third_source": "Sina financial indicators",
+  "third_source_url": "https://money.finance.sina.com.cn/corp/go.php/vFD_FinancialGuideLine/stockid/600265/ctrl/2018/displaytype/4.phtml",
+  "third_source_raw_sha256": "29741674e73fc5bfd38b87acd67522a4d6d0f07341819ed7799f086aa2b1b0e9",
+  "sina_indicators_for_period": {
+    "净资产收益率": "-76.4"
+  },
+  "classification": "third_source_weighted_roe_missing_diluted_is_different_definition",
+  "detail": {
+    "weighted": "absent",
+    "fully_diluted": "-76.4"
+  },
+  "resolution": "difference_cannot_be_arbitrated_by_third_source; first_party_corrected_filing_required",
+  "readiness_gaps": [
+    "sina_weighted_average_roe_missing_for_this_period",
+    "sina_fully_diluted_roe_is_a_different_definition",
+    "eastmoney_is_the_snapshot_source_not_an_independent_check"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false
+}
