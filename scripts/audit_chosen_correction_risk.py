@@ -1,16 +1,14 @@
-"""Audit whether the chosen-original rule ignores correction documents.
+"""Audit whether a period's comparison basis spans divergent document versions.
 
-``verify_financial_vintages`` and ``verify_roe_vintages`` pick, per (symbol,
-report period), the largest ``original_report_candidate`` PDF and compare the
-snapshot against it. The acquisition manifest also stores documents flagged
-``correction_or_supplement_candidate`` and titles carrying cancellation
-markers such as 已取消; the comparisons ignore both, so a correction that
-changes a headline figure would silently leave the comparison anchored to a
-superseded document. This audit measures that risk: it re-extracts basic EPS
-and ROE from every version of each affected period, checks whether all
-versions print identical headline values, and classifies how the snapshot
-relates to the version set. It changes no snapshot, no gate, and no
-comparison behaviour; disagreements are recorded for review, never resolved.
+Since the user decision of 2026-11-20 the vintage comparisons prefer a
+correction re-issue titled 更新后 over the largest original document, so a
+cancelled issue can no longer become the basis silently. This audit still
+measures the residual risk: it re-extracts basic EPS and ROE from every
+version of each period that carries correction documents or cancellation
+markers, checks whether all versions print identical headline values, and
+classifies how the snapshot relates to the version set. It changes no
+snapshot, no gate, and no comparison behaviour; disagreements are recorded
+for review, never resolved.
 """
 from __future__ import annotations
 
@@ -60,7 +58,12 @@ def group_periods(files):
 
 
 def choose_original(originals):
-    """The same largest-bytes rule the vintage comparisons use."""
+    """Fallback tier of the shared rule: largest-bytes among originals.
+
+    The comparisons now prefer the issuer's updated re-issue first (user
+    decision 2026-11-20, see verify_financial_vintages.choose_comparison_document);
+    this helper remains for auditing periods without one.
+    """
     return max(originals, key=lambda entry: entry["bytes"])
 
 
@@ -144,12 +147,13 @@ def audit(manifest_path: Path):
 
     stored, registry = load_snapshot_lookup()
     periods = group_periods(manifest["files"])
+    chosen_map = vv.choose_comparison_document(manifest["files"])
     per_period, flagged = {}, []
     for key in sorted(periods):
         slot = periods[key]
         if not slot["originals"]:
             continue
-        chosen = choose_original(slot["originals"])
+        chosen = chosen_map.get(key) or choose_original(slot["originals"])
         financial_corrections = [entry for entry in slot["corrections"]
                                  if not is_non_financial_correction(entry["title"])]
         other_corrections = [entry for entry in slot["corrections"]
@@ -159,6 +163,7 @@ def audit(manifest_path: Path):
         result = {
             "chosen_document": {
                 "path": chosen["path"], "title": chosen["title"],
+                "document_kind": chosen.get("document_kind"),
                 "bytes": chosen["bytes"],
                 "cancellation_markers": chosen_markers,
             },
@@ -196,9 +201,9 @@ def audit(manifest_path: Path):
         "decision": decision,
         "periods_with_comparison_basis_risk": [f"{k[0]}|{k[1]}" for k in risk_periods],
         "periods_where_versions_differ": [f"{k[0]}|{k[1]}" for k in differing],
-        "chosen_rule": "largest original_report_candidate by bytes (unchanged)",
+        "chosen_rule": vv.SELECTION_RULE,
         "readiness_gaps": [
-            "chosen_rule_still_ignores_correction_documents_by_design",
+            "updated_version_preferred_but_correction_history_still_requires_consistency_check",
             "audit_covers_pilot_corpus_only_not_full_stock_universe",
         ],
         "snapshot_changed": False,

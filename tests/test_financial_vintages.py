@@ -103,6 +103,54 @@ class ExtractTwoPassTests(unittest.TestCase):
         self.assertIsNone(page)
 
 
+@unittest.skipUnless(checker is not None, SKIP_REASON)
+class ChooseComparisonDocumentTests(unittest.TestCase):
+    """User decision 2026-11-20: prefer the issuer's updated re-issue."""
+
+    def entry(self, kind, title, bytes_, symbol="000695", period="2018-09-30"):
+        return {"symbol": symbol, "report_period_candidate": period,
+                "document_kind": kind, "title": title, "bytes": bytes_,
+                "path": "x", "sha256": "y", "publication_date": "2018-10-20"}
+
+    def test_updated_reissue_wins_even_when_smaller(self):
+        files = [self.entry("original_report_candidate", "正文（已取消）", 499820),
+                 self.entry("correction_or_supplement_candidate", "正文（更新后）", 488874)]
+        chosen = checker.choose_comparison_document(files)
+        self.assertEqual(chosen[("000695", "2018-09-30")]["title"], "正文（更新后）")
+
+    def test_largest_updated_version_within_tier(self):
+        files = [self.entry("correction_or_supplement_candidate", "正文（更新后）", 488874),
+                 self.entry("correction_or_supplement_candidate", "全文（更新后）", 369728)]
+        chosen = checker.choose_comparison_document(files)
+        self.assertEqual(chosen[("000695", "2018-09-30")]["title"], "正文（更新后）")
+
+    def test_bare_correction_notice_never_becomes_the_basis(self):
+        # A 更正公告 is a notice, not the re-issued report: fall back to originals.
+        files = [self.entry("original_report_candidate", "第三季度报告", 100),
+                 self.entry("correction_or_supplement_candidate", "更正公告", 50)]
+        chosen = checker.choose_comparison_document(files)
+        self.assertEqual(chosen[("000695", "2018-09-30")]["title"], "第三季度报告")
+
+    def test_without_updated_version_the_original_rule_is_unchanged(self):
+        files = [self.entry("original_report_candidate", "a", 100),
+                 self.entry("original_report_candidate", "b", 300)]
+        chosen = checker.choose_comparison_document(files)
+        self.assertEqual(chosen[("000695", "2018-09-30")]["title"], "b")
+
+    def test_other_document_kinds_are_ignored(self):
+        files = [self.entry("something_else", "c", 999),
+                 self.entry("original_report_candidate", "a", 100)]
+        chosen = checker.choose_comparison_document(files)
+        self.assertEqual(chosen[("000695", "2018-09-30")]["title"], "a")
+
+    def test_periods_are_independent(self):
+        files = [self.entry("original_report_candidate", "a", 100, period="2018-03-31"),
+                 self.entry("correction_or_supplement_candidate", "u（更新后）", 90,
+                            period="2018-09-30")]
+        chosen = checker.choose_comparison_document(files)
+        self.assertEqual(chosen[("000695", "2018-03-31")]["title"], "a")
+        self.assertEqual(chosen[("000695", "2018-09-30")]["title"], "u（更新后）")
+
 
 if __name__ == "__main__":
     unittest.main()

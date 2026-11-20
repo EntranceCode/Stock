@@ -23,6 +23,8 @@ PROJECT = Path(__file__).resolve().parents[1]
 sys.path.append(str(PROJECT / ".deps/parquet"))
 sys.path.append(str(PROJECT / "scripts"))
 
+import verify_financial_vintages as vv
+
 ROE_LABEL = re.compile(r"加权平均净资产收益率")
 SNAPSHOT_FIELD = "ROEJQ"
 TOLERANCE = 0.005
@@ -98,13 +100,8 @@ def main():
             if row["REPORT_DATE"] is not None:
                 stored[(entry["symbol"], str(row["REPORT_DATE"])[:10])] = row[SNAPSHOT_FIELD]
 
-    chosen = {}
-    for entry in acquired["files"]:
-        if entry.get("document_kind") != "original_report_candidate":
-            continue
-        key = (entry["symbol"], entry.get("report_period_candidate"))
-        if key not in chosen or entry["bytes"] > chosen[key]["bytes"]:
-            chosen[key] = entry
+    # Shared rule with the EPS verifier: prefer the issuer's updated re-issue.
+    chosen = vv.choose_comparison_document(acquired["files"])
 
     results, counts = [], {}
     for (symbol, period), entry in sorted(chosen.items()):
@@ -117,6 +114,7 @@ def main():
         outcome = compare_rows(published, value_stored)
         counts[outcome] = counts.get(outcome, 0) + 1
         results.append({"symbol": symbol, "report_period": period,
+                        "title": entry["title"], "document_kind": entry.get("document_kind"),
                         "roe_values_on_label_row": published, "roe_stored": value_stored,
                         "pdf_page_1based": page, "outcome": outcome})
 
@@ -129,6 +127,7 @@ def main():
         "tolerance": TOLERANCE,
         "source_manifest": str(args.manifest.resolve()), "source_manifest_sha256": sha(args.manifest.resolve()),
         "financials_manifest": registry["datasets"]["financials"]["manifest"],
+        "selection_rule": vv.SELECTION_RULE,
         "outcome_counts": counts,
         "readiness_gaps": [
             "roe_not_extracted_in_six_quarterlies_where_label_mixes_with_deducted_profit_narrative",

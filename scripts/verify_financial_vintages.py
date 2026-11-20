@@ -118,6 +118,42 @@ def compare(published_values, stored, tolerance=0.005):
     return "mismatch"
 
 
+UPDATED_VERSION_MARKER = "更新后"
+SELECTION_RULE = ("updated_version_first (user decision 2026-11-20): when a period "
+                  "has a correction re-issue titled 更新后, compare against that "
+                  "version instead of the largest original_report_candidate, which "
+                  "can be a cancelled issue the issuer superseded; a bare correction "
+                  "notice is not a full report and never becomes the basis; with no "
+                  "updated version the largest-original rule is unchanged")
+
+
+def choose_comparison_document(files, updated_marker=UPDATED_VERSION_MARKER):
+    """Pick each period's comparison basis, preferring the updated version.
+
+    The prior largest-bytes rule over ``original_report_candidate`` selected a
+    cancelled document for 000695/2018-09-30 while ignoring its correction
+    re-issues (see 续六十). Within one tier the largest PDF still wins, so
+    every period without an updated re-issue keeps its previous answer.
+    """
+    periods = {}
+    for entry in files:
+        kind = entry.get("document_kind")
+        if kind not in ("original_report_candidate", "correction_or_supplement_candidate"):
+            continue
+        key = (entry["symbol"], entry.get("report_period_candidate"))
+        periods.setdefault(key, []).append(entry)
+    chosen = {}
+    for key, entries in periods.items():
+        updated = [entry for entry in entries
+                   if entry.get("document_kind") == "correction_or_supplement_candidate"
+                   and updated_marker in entry.get("title", "")]
+        pool = updated or [entry for entry in entries
+                           if entry.get("document_kind") == "original_report_candidate"]
+        if pool:
+            chosen[key] = max(pool, key=lambda entry: entry["bytes"])
+    return chosen
+
+
 def extract_published_values(document, max_pages=60):
     """Find basic EPS on the label row, returning (values, page) or (None, None).
 
@@ -178,14 +214,9 @@ def main():
             if row["REPORT_DATE"] is not None:
                 stored[(entry["symbol"], str(row["REPORT_DATE"])[:10])] = row["EPSJB"]
 
-    # Prefer the full report when a period also has a shorter body version.
-    chosen = {}
-    for entry in acquired["files"]:
-        if entry.get("document_kind") != "original_report_candidate":
-            continue
-        key = (entry["symbol"], entry["report_period_candidate"])
-        if key not in chosen or entry["bytes"] > chosen[key]["bytes"]:
-            chosen[key] = entry
+    # User decision 2026-11-20: prefer the issuer's updated re-issue when one
+    # exists, so the comparison is never anchored to a cancelled document.
+    chosen = choose_comparison_document(acquired["files"])
 
     results, counts = [], {}
     for (symbol, period), entry in sorted(chosen.items()):
@@ -198,6 +229,7 @@ def main():
         outcome = compare(published, value_stored)
         counts[outcome] = counts.get(outcome, 0) + 1
         results.append({"symbol": symbol, "report_period": period, "title": entry["title"],
+                        "document_kind": entry.get("document_kind"),
                         "publication_date": entry["publication_date"], "pdf": str(pdf),
                         "eps_values_on_label_row": published, "eps_stored": value_stored,
                         "pdf_page_1based": page_number, "outcome": outcome})
@@ -210,6 +242,7 @@ def main():
               "tolerance": args.tolerance if hasattr(args, "tolerance") else 0.005,
               "source_manifest": str(manifest_path), "source_manifest_sha256": sha(manifest_path),
               "financials_manifest": registry["datasets"]["financials"]["manifest"],
+              "selection_rule": SELECTION_RULE,
               "backtest_ready": False, "financial_values_verified": 0,
               "readiness_gaps": ["tolerance_and_rounding_review", "restatement_attribution",
                                  "non_headline_figures_unchecked", "full_stock_universe_coverage"],
