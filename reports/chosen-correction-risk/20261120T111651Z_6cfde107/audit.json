@@ -1,0 +1,745 @@
+{
+  "source_manifest": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\manifest.json",
+  "source_manifest_sha256": "86ad4b4c1f60880a3e72b37c661cb002da7f6e1e2c9591e47b0b57077b7fc3d9",
+  "financials_manifest": "data/external/financials/20261008T235336Z_a4fbe81c/manifest.json",
+  "decision": "risk_present_but_headline_values_stable",
+  "periods_with_comparison_basis_risk": [
+    "000695|2018-09-30"
+  ],
+  "periods_where_versions_differ": [],
+  "chosen_rule": "largest original_report_candidate by bytes (unchanged)",
+  "readiness_gaps": [
+    "chosen_rule_still_ignores_correction_documents_by_design",
+    "audit_covers_pilot_corpus_only_not_full_stock_universe"
+  ],
+  "snapshot_changed": false,
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "financial_values_verified": 0,
+  "per_period": {
+    "000695|2017-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1204479576.pdf",
+        "title": "2017年年度报告",
+        "bytes": 1063672,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "000695|2018-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1204799422.pdf",
+        "title": "2018年第一季度报告正文",
+        "bytes": 316740,
+        "cancellation_markers": []
+      },
+      "original_candidates": 2,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "000695|2018-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1205319486.pdf",
+        "title": "2018年半年度报告",
+        "bytes": 722497,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "000695|2018-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1205555034.pdf",
+        "title": "2018年第三季度报告正文（已取消）",
+        "bytes": 499820,
+        "cancellation_markers": [
+          "已取消"
+        ]
+      },
+      "original_candidates": 2,
+      "financial_correction_candidates": [
+        "关于2018年第三季度报告更正公告",
+        "2018年第三季度报告正文（更新后）",
+        "2018年第三季度报告全文（更新后）"
+      ],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": true,
+      "version_consistency": "headline_values_identical",
+      "snapshot_outcomes": {
+        "eps": "matches_version_set",
+        "roe": "matches_version_set"
+      },
+      "version_values": {
+        "chosen:2018年第三季度报告正文（已取消）": {
+          "eps": [
+            0.2281,
+            0.1653
+          ],
+          "roe": [
+            14.43,
+            12.1,
+            10.46,
+            12.81
+          ]
+        },
+        "2018年第三季度报告全文（已取消）": {
+          "eps": [
+            0.2281,
+            0.1653
+          ],
+          "roe": [
+            14.43,
+            12.1,
+            10.46,
+            12.81
+          ]
+        },
+        "关于2018年第三季度报告更正公告": {
+          "eps": [
+            0.2281,
+            0.1653
+          ],
+          "roe": [
+            14.43,
+            12.1,
+            10.46,
+            12.81
+          ]
+        },
+        "2018年第三季度报告正文（更新后）": {
+          "eps": [
+            0.2281,
+            0.1653
+          ],
+          "roe": [
+            14.43,
+            12.1,
+            10.46,
+            12.81
+          ]
+        },
+        "2018年第三季度报告全文（更新后）": {
+          "eps": [
+            0.2281,
+            0.1653
+          ],
+          "roe": [
+            14.43,
+            12.1,
+            10.46,
+            12.81
+          ]
+        }
+      }
+    },
+    "000695|2018-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1206043091.pdf",
+        "title": "2018年年度报告",
+        "bytes": 1186208,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "000695|2019-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1206114633.pdf",
+        "title": "2019年第一季度报告正文",
+        "bytes": 372770,
+        "cancellation_markers": []
+      },
+      "original_candidates": 2,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "000695|2019-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1206570902.pdf",
+        "title": "2019年半年度报告",
+        "bytes": 888954,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "000695|2019-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1207030432.pdf",
+        "title": "2019年第三季度报告正文",
+        "bytes": 399538,
+        "cancellation_markers": []
+      },
+      "original_candidates": 2,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "000695|2019-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\000695_1207609218.pdf",
+        "title": "2019年年度报告",
+        "bytes": 1131967,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2017-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1204741747.pdf",
+        "title": "2017年年度报告",
+        "bytes": 2779256,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2018-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1204826189.pdf",
+        "title": "2018年第一季度报告全文",
+        "bytes": 543106,
+        "cancellation_markers": []
+      },
+      "original_candidates": 2,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2018-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1205355358.pdf",
+        "title": "2018年半年度报告",
+        "bytes": 4488473,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2018-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1205536229.pdf",
+        "title": "2018年第三季度报告全文",
+        "bytes": 1154091,
+        "cancellation_markers": []
+      },
+      "original_candidates": 2,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2018-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1206009770.pdf",
+        "title": "2018年年度报告",
+        "bytes": 5140730,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2019-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1206159645.pdf",
+        "title": "2019年第一季度报告全文",
+        "bytes": 1200922,
+        "cancellation_markers": []
+      },
+      "original_candidates": 2,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2019-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1206867367.pdf",
+        "title": "2019年半年度报告",
+        "bytes": 4549844,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2019-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1207013672.pdf",
+        "title": "2019年第三季度报告全文",
+        "bytes": 1663200,
+        "cancellation_markers": []
+      },
+      "original_candidates": 2,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "002199|2019-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\002199_1207525471.pdf",
+        "title": "2019年年度报告",
+        "bytes": 5855157,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2017-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1204643032.pdf",
+        "title": "2017年年度报告",
+        "bytes": 3474669,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2018-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1204643035.pdf",
+        "title": "2018年第一季度报告全文",
+        "bytes": 721222,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2018-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1205342511.pdf",
+        "title": "2018年半年度报告",
+        "bytes": 4860393,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2018-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1205530559.pdf",
+        "title": "2018年第三季度报告全文",
+        "bytes": 1057203,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2018-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1206071094.pdf",
+        "title": "2018年年度报告",
+        "bytes": 6730948,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2019-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1206071099.pdf",
+        "title": "2019年第一季度报告全文",
+        "bytes": 1252288,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2019-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1206499540.pdf",
+        "title": "2019年半年度报告",
+        "bytes": 5924097,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2019-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1207020098.pdf",
+        "title": "2019年第三季度报告全文",
+        "bytes": 1498136,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "300631|2019-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\300631_1207632912.pdf",
+        "title": "2019年年度报告",
+        "bytes": 7251801,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "600265|2017-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1204513763.pdf",
+        "title": "2017年年度报告",
+        "bytes": 2431573,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [
+        "关于2017年年度股东大会更正补充公告"
+      ],
+      "comparison_basis_risk": false
+    },
+    "600265|2018-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1204804183.pdf",
+        "title": "2018年第一季度报告",
+        "bytes": 496062,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "600265|2018-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1205361088.pdf",
+        "title": "2018年半年度报告",
+        "bytes": 1862702,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "600265|2018-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1205556159.pdf",
+        "title": "2018年第三季度报告",
+        "bytes": 580418,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "600265|2018-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1206167518.pdf",
+        "title": "2018年年度报告",
+        "bytes": 2493703,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "600265|2019-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1206167517.pdf",
+        "title": "2019年第一季度报告",
+        "bytes": 528968,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "600265|2019-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1206574931.pdf",
+        "title": "2019年半年度报告",
+        "bytes": 2416567,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "600265|2019-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1207026438.pdf",
+        "title": "2019年第三季度报告",
+        "bytes": 715561,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "600265|2019-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\600265_1207582543.pdf",
+        "title": "2019年年度报告",
+        "bytes": 2918580,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2017-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1204622595.pdf",
+        "title": "2017年年度报告",
+        "bytes": 2704143,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2018-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1204826370.pdf",
+        "title": "2018年第一季度报告",
+        "bytes": 699196,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2018-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1205317395.pdf",
+        "title": "2018年半年度报告",
+        "bytes": 3577100,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2018-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1205538955.pdf",
+        "title": "2018年第三季度报告",
+        "bytes": 626751,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2018-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1206048938.pdf",
+        "title": "2018年年度报告",
+        "bytes": 2502220,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2019-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1206115439.pdf",
+        "title": "2019年第一季度报告",
+        "bytes": 2057859,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2019-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1206554451.pdf",
+        "title": "2019年半年度报告",
+        "bytes": 2609342,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2019-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1207021645.pdf",
+        "title": "2019年第三季度报告",
+        "bytes": 681137,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "601086|2019-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\601086_1207524560.pdf",
+        "title": "2019年年度报告",
+        "bytes": 3108659,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2017-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1204452791.pdf",
+        "title": "2017年年度报告",
+        "bytes": 2485472,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2018-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1204806934.pdf",
+        "title": "2018年第一季度报告",
+        "bytes": 498098,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2018-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1205342391.pdf",
+        "title": "2018年半年度报告",
+        "bytes": 2238900,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2018-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1205538904.pdf",
+        "title": "2018年第三季度报告",
+        "bytes": 572119,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2018-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1206010581.pdf",
+        "title": "2018年年度报告",
+        "bytes": 2592237,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2019-03-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1206093637.pdf",
+        "title": "2019年第一季度报告",
+        "bytes": 532824,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2019-06-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1206554048.pdf",
+        "title": "2019年半年度报告",
+        "bytes": 2725916,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2019-09-30": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1207014276.pdf",
+        "title": "2019年第三季度报告",
+        "bytes": 765297,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    },
+    "603535|2019-12-31": {
+      "chosen_document": {
+        "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\pdf\\603535_1207447923.pdf",
+        "title": "2019年年度报告",
+        "bytes": 3162263,
+        "cancellation_markers": []
+      },
+      "original_candidates": 1,
+      "financial_correction_candidates": [],
+      "non_financial_statement_corrections": [],
+      "comparison_basis_risk": false
+    }
+  },
+  "run_id": "20261120T111651Z_6cfde107"
+}
