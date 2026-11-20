@@ -26,6 +26,24 @@ sys.path.append(str(PROJECT / "scripts"))
 ROE_LABEL = re.compile(r"加权平均净资产收益率")
 SNAPSHOT_FIELD = "ROEJQ"
 TOLERANCE = 0.005
+# ROE is printed as a percentage; issuers suffix the numeric cell with '%'.
+# The shared EPS parser (vv.row_values) rejects such tokens because EPS never
+# carries a percent sign. Keep a ROE-only parser so the EPS script is untouched.
+ROE_NUMBER = re.compile(r"^-?\d[\d,]*(?:\.\d+)?%?$|^-?\.\d+%?$")
+
+
+def roe_row_values(tokens):
+    """Numeric cells on the ROE label row, accepting an optional percent sign."""
+    values = []
+    for token in tokens:
+        text = token.strip()
+        if not ROE_NUMBER.match(text):
+            continue
+        try:
+            values.append(float(text.rstrip("%").replace(",", "")))
+        except ValueError:
+            continue
+    return values
 
 
 def sha(path: Path) -> str:
@@ -50,7 +68,7 @@ def extract_roe(document, max_pages=60):
         content = re.sub(r"\s+", "", document[index].get_text("text", sort=True))
         if not ROE_LABEL.search(content):
             continue
-        values = vv.row_values(vv.label_row(vv.page_spans(document[index]), ROE_LABEL))
+        values = roe_row_values(vv.label_row(vv.page_spans(document[index]), ROE_LABEL))
         if values:
             return values, index + 1
     return None, None
@@ -113,7 +131,8 @@ def main():
         "financials_manifest": registry["datasets"]["financials"]["manifest"],
         "outcome_counts": counts,
         "readiness_gaps": [
-            "roe_not_extracted_in_most_interim_reports",
+            "roe_not_extracted_in_six_quarterlies_where_label_mixes_with_deducted_profit_narrative",
+            "extraction_accepts_percent_suffixed_cells_only_for_roe_not_generic",
             "one_difference_requires_review_not_reconciled",
             "non_headline_figures_other_than_roe_not_reviewed",
         ],
