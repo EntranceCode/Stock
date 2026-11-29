@@ -57,22 +57,53 @@ def net_row_values(tokens):
     return values
 
 
+def strict_values(tokens):
+    """Only token-shaped numbers (no narrative text glued around digits)."""
+    values = []
+    for token in tokens:
+        text = token.strip()
+        if not STRICT_NUMBER.match(text):
+            continue
+        try:
+            values.append(float(text.replace(",", "")))
+        except ValueError:
+            continue
+    return values
+
+
 def deducted_profit_row(spans):
-    """Value tokens of the deducted net-profit row; plain rows never match."""
+    """Value tokens of the deducted net-profit row; plain rows never match.
+
+    Narrative lines that merely mention the label ("注(2):…净利润为41,660万
+    元") carry the full label text, so the anchor branch accepts only clean
+    number-shaped cells; a mention line without such cells is skipped.
+    """
     anchors = [span for span in spans
                if DEDUCTED_LABEL.search(re.sub(r"\s+", "", span[3]))]
     if anchors:
-        anchor = min(anchors, key=lambda span: (len(span[3]), span[0]))
-        row = sorted((span for span in spans if abs(span[1] - anchor[1]) <= 3),
-                     key=lambda span: span[0])
-        return [span[3] for span in row if span[0] > anchor[0] + 1]
+        for anchor in sorted(anchors, key=lambda span: (len(span[3]), span[0])):
+            # a table-cell label ends right after the label text (optionally a
+            # unit suffix); a narrative mention continues with prose
+            # ("…净利润为41,660万元")
+            compact = re.sub(r"\s+", "", anchor[3])
+            remainder = re.sub(r"[（）元／股]", "",
+                               compact[DEDUCTED_LABEL.search(compact).end():])
+            if remainder and not NET_NUMBER.match(remainder):
+                continue
+            row = sorted((span for span in spans if abs(span[1] - anchor[1]) <= 3),
+                         key=lambda span: span[0])
+            tokens = [span[3] for span in row if span[0] > anchor[0] + 1]
+            if strict_values(tokens):
+                return tokens
     lines = vv._lines(spans)
     for index, line in enumerate(lines):
         joined = re.sub(r"\s+", "", "".join(piece[3] for piece in line))
         match = DEDUCTED_LABEL.search(joined)
         if match:
             remainder = joined[match.end():]
-            return ([remainder] if remainder else []) + [piece[3] for piece in line[1:]]
+            tokens = ([remainder] if remainder else []) + [piece[3] for piece in line[1:]]
+            if strict_values(tokens):
+                return tokens
         head_match = HEAD.search(joined)
         if head_match:
             head = next((p for p in line if HEAD.search(re.sub(r"\s+", "", p[3]))), None)
@@ -80,7 +111,9 @@ def deducted_profit_row(spans):
             if any(NET_NUMBER.search(t) for t in right):
                 return right
             tail_in_head = joined[head_match.end():]
-            if NET_NUMBER.search(tail_in_head):
+            # the first value must start right where the label half ends
+            # (glued-cell form); "…净利润为41,660万元" has text in between
+            if NET_NUMBER.match(tail_in_head):
                 return [tail_in_head] + right
             if "扣除非经常性损益的净" in joined and index >= 1:
                 above = [p[3].strip() for p in lines[index - 1]]

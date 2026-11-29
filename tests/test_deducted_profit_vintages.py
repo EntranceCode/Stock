@@ -62,6 +62,21 @@ class Locator(unittest.TestCase):
                   (300, 100, "0.33"), (360, 100, "0.41"))
         self.assertEqual(mod.deducted_profit_row(s), [])
 
+    def test_narrative_mention_line_is_not_treated_as_the_row(self):
+        # A footnote repeating the label with a value in narrative form
+        # ("…净利润为41,660万元") must not be harvested as the row.
+        s = spans((10, 300, "注(2):剔除股权激励费用分摊影响后，2018年1-6月归属于"
+                            "上市公司股东的扣除非经常性损益的净利润为41,660万元"))
+        self.assertEqual(mod.deducted_profit_row(s), [])
+
+    def test_anchor_branch_falls_through_when_only_narrative_cells_exist(self):
+        s = spans((10, 300, "归属于上市公司股东的扣除非经常性损益的净利润为41,660万元"),
+                  (10, 100, "归属于上市公司股东的扣除非经常性损益"),
+                  (300, 120, "416,600,000.00"),
+                  (10, 140, "的净利润（元）"))
+        self.assertEqual(mod.net_row_values(mod.deducted_profit_row(s)),
+                         [416600000.00])
+
 
 class Comparison(unittest.TestCase):
     def test_exact_yuan_match(self):
