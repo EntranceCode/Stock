@@ -1,0 +1,1028 @@
+{
+  "run_id": "20261129T110257Z_58ee4041",
+  "generated_at": "2026-11-29T11:02:57.342360+00:00",
+  "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+  "tolerance": 0.005,
+  "source_manifest": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261129T110157Z_49e4ab59\\manifest.json",
+  "source_manifest_sha256": "55c50d8f8ce3b90d276fae441e055b8b531a560cd87b275decc9ec506a384c7e",
+  "financials_manifest": "data/external/financials/20261008T235336Z_a4fbe81c/manifest.json",
+  "selection_rule": "updated_version_first (user decision 2026-11-20): when a period has a correction re-issue titled 更新后, compare against that version instead of the largest original_report_candidate, which can be a cancelled issue the issuer superseded; a bare correction notice is not a full report and never becomes the basis; with no updated version the largest-original rule is unchanged",
+  "outcome_counts": {
+    "match": 58,
+    "differs_review_required": 10,
+    "not_extracted": 2
+  },
+  "readiness_gaps": [
+    "roe_not_extracted_in_six_quarterlies_where_label_mixes_with_deducted_profit_narrative",
+    "extraction_accepts_percent_suffixed_cells_only_for_roe_not_generic",
+    "one_difference_requires_review_not_reconciled",
+    "non_headline_figures_other_than_roe_not_reviewed"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "financial_values_verified": 0,
+  "comparisons": [
+    {
+      "symbol": "000014",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.42,
+        -0.42,
+        0.84
+      ],
+      "roe_stored": 0.42,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000014",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.42,
+        0.54,
+        -0.12
+      ],
+      "roe_stored": 0.42,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000014",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -0.11,
+        -0.17,
+        0.31,
+        -0.25
+      ],
+      "roe_stored": 0.31,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000014",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        17.97,
+        1.03,
+        16.94,
+        3.95
+      ],
+      "roe_stored": 17.97,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000014",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -0.77,
+        0.42,
+        -1.19
+      ],
+      "roe_stored": -0.77,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000014",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -0.43,
+        0.42,
+        -0.85
+      ],
+      "roe_stored": -0.43,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000014",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -0.86,
+        -0.75,
+        -1.32,
+        -1.63
+      ],
+      "roe_stored": -1.32,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000016",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告正文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.7,
+        0.9,
+        -0.2
+      ],
+      "roe_stored": 0.7,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000016",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        4.19,
+        1.06,
+        3.13
+      ],
+      "roe_stored": 4.19,
+      "pdf_page_1based": 8,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000016",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告正文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.1,
+        -2.21,
+        5.24,
+        0.91
+      ],
+      "roe_stored": 5.24,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000016",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        5.11,
+        63.26,
+        -58.15,
+        3.35
+      ],
+      "roe_stored": 5.11,
+      "pdf_page_1based": 8,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000016",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告正文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.05,
+        0.7,
+        0.35
+      ],
+      "roe_stored": 1.05,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000016",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        4.25,
+        4.19,
+        0.06
+      ],
+      "roe_stored": 4.25,
+      "pdf_page_1based": 9,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000016",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告正文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.2,
+        0.1,
+        5.4,
+        0.16
+      ],
+      "roe_stored": 5.4,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000017",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.45,
+        1.47,
+        -0.02
+      ],
+      "roe_stored": 1.45,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000017",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        3.43,
+        -12.51,
+        15.94
+      ],
+      "roe_stored": 3.43,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000017",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "roe_values_on_label_row": [
+        3.17,
+        0.62,
+        6.6,
+        16.56
+      ],
+      "roe_stored": 6.6,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000017",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -10.54,
+        10.11,
+        -20.65,
+        19.93
+      ],
+      "roe_stored": -10.54,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000017",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -2.6,
+        1.45,
+        -4.05
+      ],
+      "roe_stored": -2.6,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000017",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -5.74,
+        3.43,
+        -9.17
+      ],
+      "roe_stored": -5.74,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000017",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        7.42,
+        4.25,
+        1.67,
+        -4.93
+      ],
+      "roe_stored": 1.67,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000019",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -1.15,
+        -0.97,
+        -0.18
+      ],
+      "roe_stored": 3.2,
+      "pdf_page_1based": 3,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000019",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -1.95,
+        -1.74,
+        -0.21
+      ],
+      "roe_stored": 5.06,
+      "pdf_page_1based": 6,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000019",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -1.27,
+        -0.4,
+        -3.22,
+        -0.61
+      ],
+      "roe_stored": -3.22,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000019",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": null,
+      "roe_stored": 7.7,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000019",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.87,
+        -1.15,
+        3.2,
+        -0.33
+      ],
+      "roe_stored": 2.87,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000019",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "roe_values_on_label_row": [
+        4.82,
+        -1.95,
+        5.06,
+        -0.24
+      ],
+      "roe_stored": 4.82,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000019",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.98,
+        0.73,
+        7.59,
+        0.32
+      ],
+      "roe_stored": 7.59,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000020",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.1,
+        0.13,
+        -0.03
+      ],
+      "roe_stored": 0.1,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000020",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.87,
+        0.67,
+        0.2
+      ],
+      "roe_stored": 0.87,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000020",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        -0.78,
+        -0.22,
+        0.16,
+        0.05
+      ],
+      "roe_stored": 0.16,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000020",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "roe_values_on_label_row": [
+        1.02,
+        0.3,
+        0.72,
+        1.72
+      ],
+      "roe_stored": 1.02,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000020",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.08,
+        0.1,
+        -0.02
+      ],
+      "roe_stored": 0.08,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000020",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.79,
+        0.87,
+        -0.08
+      ],
+      "roe_stored": 0.79,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000020",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文（已取消）",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.25,
+        1.03,
+        1.04,
+        0.88
+      ],
+      "roe_stored": 1.04,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000021",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告正文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.45,
+        2.2,
+        -0.75
+      ],
+      "roe_stored": 1.45,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000021",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.89,
+        5.68,
+        -2.79
+      ],
+      "roe_stored": 2.89,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000021",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        4.48,
+        1.67,
+        7.25,
+        -1.33
+      ],
+      "roe_stored": 7.25,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000021",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        8.67,
+        9.74,
+        -1.07,
+        4.07
+      ],
+      "roe_stored": 8.87,
+      "pdf_page_1based": 7,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000021",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.64,
+        1.45,
+        0.19
+      ],
+      "roe_stored": 1.65,
+      "pdf_page_1based": 3,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000021",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.35,
+        2.89,
+        -0.54
+      ],
+      "roe_stored": 2.4,
+      "pdf_page_1based": 6,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000021",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.93,
+        -2.55,
+        4.24,
+        -3.01
+      ],
+      "roe_stored": 3.89,
+      "pdf_page_1based": 3,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000025",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.66,
+        0.5,
+        1.16
+      ],
+      "roe_stored": 1.66,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000025",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.76,
+        2.71,
+        0.05
+      ],
+      "roe_stored": 2.76,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000025",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.9,
+        -0.83,
+        3.65,
+        -0.78
+      ],
+      "roe_stored": 3.65,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000025",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        8.63,
+        7.2,
+        1.43,
+        3.08
+      ],
+      "roe_stored": 8.63,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000025",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.7,
+        1.66,
+        0.04
+      ],
+      "roe_stored": 1.7,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000025",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        4.17,
+        2.76,
+        1.41
+      ],
+      "roe_stored": 4.17,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000025",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.74,
+        0.84,
+        5.92,
+        2.27
+      ],
+      "roe_stored": 5.92,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000026",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.38,
+        1.89,
+        0.49
+      ],
+      "roe_stored": 2.38,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000026",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        4.45,
+        3.65,
+        0.8
+      ],
+      "roe_stored": 4.45,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000026",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.09,
+        4.05,
+        6.55,
+        15.59
+      ],
+      "roe_stored": 6.55,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000026",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        7.3,
+        5.79,
+        1.51,
+        4.74
+      ],
+      "roe_stored": 7.3,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000026",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.47,
+        2.38,
+        0.09
+      ],
+      "roe_stored": 2.47,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000026",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        4.69,
+        4.45,
+        0.24
+      ],
+      "roe_stored": 4.69,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000026",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.05,
+        -2.06,
+        6.74,
+        2.9
+      ],
+      "roe_stored": 6.74,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000027",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.28,
+        0.52,
+        0.24
+      ],
+      "roe_stored": 0.28,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000027",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.49,
+        1.85,
+        0.64
+      ],
+      "roe_stored": 2.49,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000027",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        0.3,
+        1.53,
+        2.79,
+        0.89
+      ],
+      "roe_stored": 2.79,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000027",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": null,
+      "roe_stored": 3.22,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000027",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        1.52,
+        0.28,
+        1.24
+      ],
+      "roe_stored": 1.52,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000027",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        4.2,
+        2.49,
+        1.71
+      ],
+      "roe_stored": 4.2,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000027",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.49,
+        2.19,
+        6.69,
+        3.9
+      ],
+      "roe_stored": 6.69,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000028",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        3.07,
+        3.17,
+        -0.1
+      ],
+      "roe_stored": 3.07,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000028",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        6.62,
+        6.41,
+        0.21
+      ],
+      "roe_stored": 6.62,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000028",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.62,
+        0.13,
+        9.21,
+        0.06
+      ],
+      "roe_stored": 9.21,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000028",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        11.56,
+        11.91,
+        0.35,
+        15.05
+      ],
+      "roe_stored": 11.41,
+      "pdf_page_1based": 6,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000028",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告正文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.55,
+        3.07,
+        0.52
+      ],
+      "roe_stored": 2.52,
+      "pdf_page_1based": 3,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000028",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        5.44,
+        6.62,
+        1.18
+      ],
+      "roe_stored": 5.38,
+      "pdf_page_1based": 6,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000028",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "roe_values_on_label_row": [
+        2.53,
+        0.09,
+        7.94,
+        1.27
+      ],
+      "roe_stored": 7.85,
+      "pdf_page_1based": 3,
+      "outcome": "differs_review_required"
+    }
+  ]
+}
