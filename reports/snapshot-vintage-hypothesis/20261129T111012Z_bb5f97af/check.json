@@ -1,0 +1,900 @@
+{
+  "run_id": "20261129T111012Z_bb5f97af",
+  "generated_at": "2026-11-29T11:10:12.437071+00:00",
+  "source_manifests": [
+    "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\manifest.json",
+    "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261129T103418Z_d39b2882\\manifest.json",
+    "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261129T110157Z_49e4ab59\\manifest.json",
+    "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261129T110534Z_4a91a17e\\manifest.json"
+  ],
+  "source_manifests_sha256": [
+    "86ad4b4c1f60880a3e72b37c661cb002da7f6e1e2c9591e47b0b57077b7fc3d9",
+    "fee5a1a77a41efde4bd64ca96786ed7e7b25210996e8d154e4c0646aae364278",
+    "55c50d8f8ce3b90d276fae441e055b8b531a560cd87b275decc9ec506a384c7e",
+    "7e6f685e95db2e24dfb9de40fe397180a77b2f811ac44a952064b322960e29af"
+  ],
+  "hypothesis": "snapshot side may systematically carry restated/adjusted figures; a next-year prior-year-column hit supports this candidate hypothesis but proves nothing on its own",
+  "outcome_counts": {
+    "next_year_same_period_does_not_print_stored_value": 9,
+    "no_next_year_same_period_report": 47,
+    "next_year_same_period_prints_stored_value": 15
+  },
+  "resolution": "evidence_recorded_only; maintain_differs_review_required",
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "financial_values_verified": 0,
+  "snapshot_changed": false,
+  "checks": [
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000009",
+      "report_period": "2018-09-30",
+      "stored": 0.0382,
+      "next_year_period": "2019-09-30",
+      "next_year_values": [
+        0.0243,
+        0.0778
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000010",
+      "report_period": "2018-09-30",
+      "stored": -0.1037,
+      "next_year_period": "2019-09-30",
+      "next_year_values": [
+        0.0408,
+        0.0533
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2018-12-31",
+      "stored": 1.1713,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2019-03-31",
+      "stored": 0.1599,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2019-06-30",
+      "stored": 0.2616,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2019-09-30",
+      "stored": 0.2996,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000012",
+      "report_period": "2018-03-31",
+      "stored": 0.06,
+      "next_year_period": "2019-03-31",
+      "next_year_values": [
+        0.05,
+        0.06
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000012",
+      "report_period": "2018-06-30",
+      "stored": 0.12,
+      "next_year_period": "2019-06-30",
+      "next_year_values": [
+        0.12,
+        0.12
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000012",
+      "report_period": "2018-09-30",
+      "stored": 0.16,
+      "next_year_period": "2019-09-30",
+      "next_year_values": [
+        0.06,
+        0.18
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000012",
+      "report_period": "2018-12-31",
+      "stored": 0.15,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T103514Z_ef8f879e\\comparison.json",
+      "symbol": "000012",
+      "report_period": "2019-03-31",
+      "stored": 0.04,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110248Z_ea321bd8\\comparison.json",
+      "symbol": "000019",
+      "report_period": "2018-03-31",
+      "stored": 0.1086,
+      "next_year_period": "2019-03-31",
+      "next_year_values": [
+        0.1053,
+        -0.0218,
+        0.1086
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110248Z_ea321bd8\\comparison.json",
+      "symbol": "000019",
+      "report_period": "2018-06-30",
+      "stored": 0.1759,
+      "next_year_period": "2019-06-30",
+      "next_year_values": [
+        0.1763,
+        -0.0367,
+        0.1759
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110248Z_ea321bd8\\comparison.json",
+      "symbol": "000019",
+      "report_period": "2018-09-30",
+      "stored": 0.252,
+      "next_year_period": "2019-09-30",
+      "next_year_values": [
+        0.1095,
+        0.2858
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110248Z_ea321bd8\\comparison.json",
+      "symbol": "000021",
+      "report_period": "2018-12-31",
+      "stored": 0.3905,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110248Z_ea321bd8\\comparison.json",
+      "symbol": "000025",
+      "report_period": "2018-12-31",
+      "stored": 0.2017,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110248Z_ea321bd8\\comparison.json",
+      "symbol": "000027",
+      "report_period": "2019-06-30",
+      "stored": 0.217,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110248Z_ea321bd8\\comparison.json",
+      "symbol": "000027",
+      "report_period": "2019-09-30",
+      "stored": 0.36,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110248Z_ea321bd8\\comparison.json",
+      "symbol": "000028",
+      "report_period": "2019-09-30",
+      "stored": 2.24,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000030",
+      "report_period": "2018-03-31",
+      "stored": 0.1266,
+      "next_year_period": "2019-03-31",
+      "next_year_values": [
+        0.1125,
+        0.1266
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000030",
+      "report_period": "2018-06-30",
+      "stored": 0.2659,
+      "next_year_period": "2019-06-30",
+      "next_year_values": [
+        0.234,
+        0.2659
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-03-31",
+      "stored": 0.24,
+      "next_year_period": "2019-03-31",
+      "next_year_values": [
+        0.3,
+        0.14,
+        0.24
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-06-30",
+      "stored": 0.35,
+      "next_year_period": "2019-06-30",
+      "next_year_values": [
+        0.49,
+        0.34,
+        0.35
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-09-30",
+      "stored": 0.42,
+      "next_year_period": "2019-09-30",
+      "next_year_values": [
+        0.13,
+        0.62
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-12-31",
+      "stored": 0.53,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2019-06-30",
+      "stored": 0.48,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2019-09-30",
+      "stored": 0.6,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000039",
+      "report_period": "2018-09-30",
+      "stored": 0.6325,
+      "next_year_period": "2019-09-30",
+      "next_year_values": [
+        0.1357
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000039",
+      "report_period": "2018-12-31",
+      "stored": 0.92,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "eps",
+      "source_report": "data\\external\\financial_vintage_checks\\20261129T110629Z_e3afb263\\comparison.json",
+      "symbol": "000039",
+      "report_period": "2019-03-31",
+      "stored": 0.0993,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "mismatch"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000001",
+      "report_period": "2018-03-31",
+      "stored": 2.79,
+      "next_year_period": "2019-03-31",
+      "next_year_values": [
+        12.15,
+        11.87,
+        0.28
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000001",
+      "report_period": "2018-06-30",
+      "stored": 6.13,
+      "next_year_period": "2019-06-30",
+      "next_year_values": [
+        6.32,
+        6.13
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000001",
+      "report_period": "2018-09-30",
+      "stored": 9.48,
+      "next_year_period": "2019-09-30",
+      "next_year_values": [
+        12.85,
+        -0.31,
+        12.64
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000001",
+      "report_period": "2019-03-31",
+      "stored": 2.91,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000001",
+      "report_period": "2019-09-30",
+      "stored": 9.71,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2018-12-31",
+      "stored": 19.47,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2019-03-31",
+      "stored": 2.42,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2019-06-30",
+      "stored": 4.19,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T103523Z_613f7d08\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2019-09-30",
+      "stored": 4.85,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000019",
+      "report_period": "2018-03-31",
+      "stored": 3.2,
+      "next_year_period": "2019-03-31",
+      "next_year_values": [
+        2.87,
+        -1.15,
+        3.2,
+        -0.33
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000019",
+      "report_period": "2018-06-30",
+      "stored": 5.06,
+      "next_year_period": "2019-06-30",
+      "next_year_values": [
+        4.82,
+        -1.95,
+        5.06,
+        -0.24
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000021",
+      "report_period": "2018-12-31",
+      "stored": 8.87,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000021",
+      "report_period": "2019-03-31",
+      "stored": 1.65,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000021",
+      "report_period": "2019-06-30",
+      "stored": 2.4,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000021",
+      "report_period": "2019-09-30",
+      "stored": 3.89,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000028",
+      "report_period": "2018-12-31",
+      "stored": 11.41,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000028",
+      "report_period": "2019-03-31",
+      "stored": 2.52,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000028",
+      "report_period": "2019-06-30",
+      "stored": 5.38,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110257Z_58ee4041\\comparison.json",
+      "symbol": "000028",
+      "report_period": "2019-09-30",
+      "stored": 7.85,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110638Z_4f3a73f9\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-03-31",
+      "stored": 6.35,
+      "next_year_period": "2019-03-31",
+      "next_year_values": [
+        7.44,
+        3.8,
+        6.35
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110638Z_4f3a73f9\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-06-30",
+      "stored": 9.26,
+      "next_year_period": "2019-06-30",
+      "next_year_values": [
+        11.83,
+        9.03,
+        9.26,
+        2.57
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110638Z_4f3a73f9\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-12-31",
+      "stored": 12.91,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110638Z_4f3a73f9\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2019-03-31",
+      "stored": 7.26,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110638Z_4f3a73f9\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2019-06-30",
+      "stored": 11.28,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110638Z_4f3a73f9\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2019-09-30",
+      "stored": 12.15,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "roe",
+      "source_report": "reports\\roe-vintage-checks\\20261129T110638Z_4f3a73f9\\comparison.json",
+      "symbol": "000037",
+      "report_period": "2018-12-31",
+      "stored": 0.98,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T104202Z_915ae263\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2019-03-31",
+      "stored": 94455738.08,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T104202Z_915ae263\\comparison.json",
+      "symbol": "000011",
+      "report_period": "2019-09-30",
+      "stored": 166967234.95,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110321Z_075ab9bb\\comparison.json",
+      "symbol": "000019",
+      "report_period": "2018-12-31",
+      "stored": -70825168.94,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110321Z_075ab9bb\\comparison.json",
+      "symbol": "000020",
+      "report_period": "2019-06-30",
+      "stored": 190686.95,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110321Z_075ab9bb\\comparison.json",
+      "symbol": "000021",
+      "report_period": "2019-09-30",
+      "stored": 133059146.53,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110321Z_075ab9bb\\comparison.json",
+      "symbol": "000027",
+      "report_period": "2018-12-31",
+      "stored": 660294226.38,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-03-31",
+      "stored": 237907347.46,
+      "next_year_period": "2019-03-31",
+      "next_year_values": [
+        1125537365.27,
+        238850931.61,
+        237907347.46,
+        373.1
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-06-30",
+      "stored": 427148883.28,
+      "next_year_period": "2019-06-30",
+      "next_year_values": [
+        1465250254.62,
+        427280033.15,
+        427148883.28,
+        243.03
+      ],
+      "classification": "next_year_same_period_prints_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000031",
+      "report_period": "2018-12-31",
+      "stored": 1224444003.11,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000032",
+      "report_period": "2018-12-31",
+      "stored": 88165777.08,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000039",
+      "report_period": "2018-06-30",
+      "stored": 720016000,
+      "next_year_period": "2019-06-30",
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000039",
+      "report_period": "2018-09-30",
+      "stored": 1155678000,
+      "next_year_period": "2019-09-30",
+      "next_year_values": [
+        50846.0,
+        111.67,
+        399351.0,
+        65.44
+      ],
+      "classification": "next_year_same_period_does_not_print_stored_value",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000039",
+      "report_period": "2018-12-31",
+      "stored": 2258609000,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000039",
+      "report_period": "2019-09-30",
+      "stored": 399351000,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    },
+    {
+      "figure": "deducted_profit",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261129T110703Z_7317711e\\comparison.json",
+      "symbol": "000042",
+      "report_period": "2018-12-31",
+      "stored": 377569657.11,
+      "next_year_period": null,
+      "next_year_values": null,
+      "classification": "no_next_year_same_period_report",
+      "original_report_outcome": "differs_review_required"
+    }
+  ]
+}
