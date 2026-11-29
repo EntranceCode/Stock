@@ -1,0 +1,18 @@
+{
+  "run_id": "20261129T113923Z_c2cdb048",
+  "generated_at": "2026-11-29T11:39:23.062368+00:00",
+  "kind": "conflict_closure_user_approved",
+  "symbol": "600018",
+  "closure": "definition difference confirmed by first-party company announcement; original exchange date stays authoritative",
+  "approved_by": "user decision (2026-11-29)",
+  "resolution_run": "20261118T125947Z_a2bd1cf4",
+  "resolution_run_sha256": "2bd12e3b3e95fca7827fc1f595e77bf05ec5c46dd66602d757be1434a77dae11",
+  "evidence_run": "20261129T111948Z_a18a7534",
+  "evidence_artifact": "D:\\vscode\\Stock\\data\\external\\listing_official_documents\\20261129T111948Z_a18a7534\\docs\\600018_relisting_announcement_2006.pdf",
+  "evidence_artifact_sha256": "9bf9d845d5d72d1a450a5fb5cd1b029e37dfd0bbe59ff0d1f01da9eec0e7fed4",
+  "evidence_quote": "上交所上字[2006]687号文批准……2006年10月26日起上市交易，股票简称为上港集团，股票代码为600018",
+  "classification_kept": "third_parties_split_definitional_conflict",
+  "readiness_gaps_change": "600018 no longer relies on 'no_official_historical_relitisting_document_obtained'; the five remaining conflicts stay open unchanged",
+  "gate_action": "unchanged",
+  "backtest_ready": false
+}
