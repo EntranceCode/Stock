@@ -1,0 +1,168 @@
+{
+  "run_id": "20261129T100914Z_0f93b973",
+  "generated_at": "2026-11-29T10:09:18.250404+00:00",
+  "symbol": "600265",
+  "disputed_figures": {
+    "weighted_roe_printed_vs_stored": [
+      "-54.74",
+      "-55.28"
+    ],
+    "deducted_roe_printed_vs_stored": [
+      "-103.64",
+      "-67.46"
+    ]
+  },
+  "source": "CNINFO official disclosure archive (first-party)",
+  "org_id": "gssh0600265",
+  "org_id_provenance": {
+    "path": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261012T125432Z_56b69c82\\raw\\600265_reports_001.http.json",
+    "sha256": "2167a35ef4c537221ac3937e51b52e1bae4705664cc5eb4c89976842b4fea5c9",
+    "stock_field": "600265,gssh0600265"
+  },
+  "query_window": {
+    "start": "2018-01-01",
+    "end": "2020-12-31",
+    "column": "sse"
+  },
+  "queries": [
+    {
+      "query": "policy_change",
+      "rows": 5,
+      "pages": 1,
+      "advertised_total": 5,
+      "complete_directory_query": true
+    },
+    {
+      "query": "error_correction",
+      "rows": 0,
+      "pages": 1,
+      "advertised_total": 0,
+      "complete_directory_query": true
+    },
+    {
+      "query": "retrospective",
+      "rows": 0,
+      "pages": 1,
+      "advertised_total": 0,
+      "complete_directory_query": true
+    },
+    {
+      "query": "new_standards",
+      "rows": 0,
+      "pages": 1,
+      "advertised_total": 0,
+      "complete_directory_query": true
+    }
+  ],
+  "distinct_filings": 5,
+  "special_candidates": [
+    {
+      "announcement_id": "1204513888",
+      "title": "关于会计政策变更的公告",
+      "publication_date": "2018-03-24",
+      "adjunct_url": "finalpage/2018-03-24/1204513888.PDF",
+      "directory_evidence": {
+        "path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\raw\\policy_change_001.http.json",
+        "sha256": "19719ec6b5775802862f8f85de7dbeb28ccc9c4fa92f7843549e2f793d0b0fb7"
+      }
+    },
+    {
+      "announcement_id": "1206167519",
+      "title": "关于会计政策变更的公告",
+      "publication_date": "2019-04-30",
+      "adjunct_url": "finalpage/2019-04-30/1206167519.PDF",
+      "directory_evidence": {
+        "path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\raw\\policy_change_001.http.json",
+        "sha256": "19719ec6b5775802862f8f85de7dbeb28ccc9c4fa92f7843549e2f793d0b0fb7"
+      }
+    },
+    {
+      "announcement_id": "1206574928",
+      "title": "关于会计政策变更的公告",
+      "publication_date": "2019-08-27",
+      "adjunct_url": "finalpage/2019-08-27/1206574928.PDF",
+      "directory_evidence": {
+        "path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\raw\\policy_change_001.http.json",
+        "sha256": "19719ec6b5775802862f8f85de7dbeb28ccc9c4fa92f7843549e2f793d0b0fb7"
+      }
+    },
+    {
+      "announcement_id": "1206574927",
+      "title": "独立董事关于会计政策变更的独立意见",
+      "publication_date": "2019-08-27",
+      "adjunct_url": "finalpage/2019-08-27/1206574927.PDF",
+      "directory_evidence": {
+        "path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\raw\\policy_change_001.http.json",
+        "sha256": "19719ec6b5775802862f8f85de7dbeb28ccc9c4fa92f7843549e2f793d0b0fb7"
+      }
+    },
+    {
+      "announcement_id": "1208246138",
+      "title": "关于会计政策变更的公告",
+      "publication_date": "2020-08-26",
+      "adjunct_url": "finalpage/2020-08-26/1208246138.PDF",
+      "directory_evidence": {
+        "path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\raw\\policy_change_001.http.json",
+        "sha256": "19719ec6b5775802862f8f85de7dbeb28ccc9c4fa92f7843549e2f793d0b0fb7"
+      }
+    }
+  ],
+  "pdf_reports": [
+    {
+      "announcement_id": "1204513888",
+      "title": "关于会计政策变更的公告",
+      "publication_date": "2018-03-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2018-03-24/1204513888.PDF",
+      "pdf_sha256": "a27646e4bfed0dab540a380d82522cfda939a2827fadd60ef6e20808c5fe2401",
+      "text_pages_scanned": 3,
+      "mentions_basis_change": true,
+      "value_hits": []
+    },
+    {
+      "announcement_id": "1206167519",
+      "title": "关于会计政策变更的公告",
+      "publication_date": "2019-04-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-04-30/1206167519.PDF",
+      "pdf_sha256": "4e169c4154241cf605af5abef51b52acb068b065e10ab348aea68c2758b42ebf",
+      "text_pages_scanned": 3,
+      "mentions_basis_change": true,
+      "value_hits": []
+    },
+    {
+      "announcement_id": "1206574928",
+      "title": "关于会计政策变更的公告",
+      "publication_date": "2019-08-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-08-27/1206574928.PDF",
+      "pdf_sha256": "1b9e966a7a3a02d1771d3f8fda3c5a5fabbc22f0c1ab3fb3c35f46b86cee157c",
+      "text_pages_scanned": 2,
+      "mentions_basis_change": true,
+      "value_hits": []
+    },
+    {
+      "announcement_id": "1206574927",
+      "title": "独立董事关于会计政策变更的独立意见",
+      "publication_date": "2019-08-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-08-27/1206574927.PDF",
+      "pdf_sha256": "41726b7c9fa16fd2c652f19e63eeb24a4e10e83675bd5ab633ac27223e2686ab",
+      "text_pages_scanned": 3,
+      "mentions_basis_change": false,
+      "value_hits": []
+    },
+    {
+      "announcement_id": "1208246138",
+      "title": "关于会计政策变更的公告",
+      "publication_date": "2020-08-26",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-08-26/1208246138.PDF",
+      "pdf_sha256": "0420fec2821e11d525519846f8ca506816610e58f2c351a4c9673383db235d4a",
+      "text_pages_scanned": 3,
+      "mentions_basis_change": true,
+      "value_hits": []
+    }
+  ],
+  "decision": "special_announcements_found_values_not_printed_manual_review_required",
+  "resolution": "evidence_recorded_only; the accounting nature of the difference stays unverified; maintain_differs_review_required",
+  "absence_scope": "Bounded to CNINFO public disclosure directory for this symbol and window as of retrieved_at; not a claim that no other channel exists.",
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "snapshot_changed": false
+}

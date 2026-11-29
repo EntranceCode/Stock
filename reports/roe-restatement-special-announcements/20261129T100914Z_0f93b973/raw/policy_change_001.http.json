@@ -1,0 +1,41 @@
+{
+  "method": "POST",
+  "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "request_form": {
+    "stock": "600265,gssh0600265",
+    "tabName": "fulltext",
+    "pageSize": 30,
+    "pageNum": 1,
+    "column": "sse",
+    "seDate": "2018-01-01~2020-12-31",
+    "sortName": "time",
+    "sortType": "asc",
+    "isHLtitle": "false",
+    "searchkey": "会计政策变更"
+  },
+  "retrieved_at": "2026-11-29T10:09:15.350707+00:00",
+  "response_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "status_code": 200,
+  "response_headers": {
+    "Date": "Sun, 29 Nov 2026 10:09:15 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Server": "openresty",
+    "Set-Cookie": "JSESSIONID=912A3FE1E8E336452E8CAFF5678CC0AB; Path=/new; HttpOnly, JSESSIONID=912A3FE1E8E336452E8CAFF5678CC0AB;Path=/new;HttpOnly, SF_cookie_4=90357558; path=/",
+    "Vary": "Accept-Encoding",
+    "Content-Encoding": "gzip",
+    "Content-Security-Policy": "default-src *;style-src 'self' 'unsafe-inline' *.cninfo.com.cn *.szse.cn ;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.cninfo.com.cn *.szse.cn;img-src * *.cninfo.com.cn *.szse.cn data:;worker-src * *.cninfo.com.cn *.szse.cn blob:;font-src 'self' *.cninfo.com.cn *.szse.cn data:;",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Allow-Headers": "X-Requested-With",
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "X-CCDN-Origin-Time": "75",
+    "via": "CHN-BJ-CUCC8-CACHE18[92],CHN-BJ-CUCC8-CACHE5[88,TCP_MISS,90],CHN-TJ-GLOBAL6-CACHE74[81],CHN-TJ-GLOBAL6-CACHE119[75,TCP_MISS,78]",
+    "x-hcs-proxy-type": "0",
+    "X-CCDN-CacheTTL": "0",
+    "X-CCDN-REQ-ID-46B1": "3068eefe71c95dc32a58577371ee04c0"
+  },
+  "response_body_path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\raw\\policy_change_001.body",
+  "response_body_sha256": "e0f1e10e317ae919fce9ad970fea6403df293349a63250b35951c0760c5fad43",
+  "response_body_bytes": 3278
+}

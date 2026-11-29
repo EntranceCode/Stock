@@ -1,0 +1,31 @@
+{
+  "method": "GET",
+  "url": "https://static.cninfo.com.cn/finalpage/2020-08-26/1208246138.PDF",
+  "request_form": null,
+  "retrieved_at": "2026-11-29T10:09:18.220251+00:00",
+  "response_url": "https://static.cninfo.com.cn/finalpage/2020-08-26/1208246138.PDF",
+  "status_code": 200,
+  "response_headers": {
+    "Date": "Sun, 29 Nov 2026 10:09:18 GMT",
+    "Content-Type": "application/pdf",
+    "Content-Length": "231244",
+    "Connection": "keep-alive",
+    "Server": "openresty",
+    "Last-Modified": "Sat, 26 Sep 2020 17:13:12 GMT",
+    "IsLatest": "true",
+    "X-CCDN-Expires": "4669820",
+    "via": "CHN-HEshijiazhuang-AREACUCC12-CACHE63[44],CHN-HEshijiazhuang-AREACUCC12-CACHE21[31,TCP_MISS,42],CHN-TJ-GLOBAL6-CACHE69[8],CHN-TJ-GLOBAL6-CACHE20[0,TCP_HIT,4]",
+    "x-hcs-proxy-type": "1",
+    "X-CCDN-CacheTTL": "31104000",
+    "X-CCDN-REQ-ID-46B1": "21c96a3b3210c21360664971305d34c0",
+    "Age": "1",
+    "Accept-Ranges": "bytes",
+    "Access-Control-Allow-Origin": "http://*.cninfo.com.cn,https://*.cninfo.com.cn,https://*.cs.com.cn"
+  },
+  "response_body_path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\raw\\1208246138.body",
+  "response_body_sha256": "0420fec2821e11d525519846f8ca506816610e58f2c351a4c9673383db235d4a",
+  "response_body_bytes": 231244,
+  "pdf_path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\pdf\\1208246138.pdf",
+  "pdf_sha256": "0420fec2821e11d525519846f8ca506816610e58f2c351a4c9673383db235d4a",
+  "pdf_bytes": 231244
+}

@@ -1,0 +1,41 @@
+{
+  "method": "POST",
+  "url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "request_form": {
+    "stock": "600265,gssh0600265",
+    "tabName": "fulltext",
+    "pageSize": 30,
+    "pageNum": 1,
+    "column": "sse",
+    "seDate": "2018-01-01~2020-12-31",
+    "sortName": "time",
+    "sortType": "asc",
+    "isHLtitle": "false",
+    "searchkey": "追溯"
+  },
+  "retrieved_at": "2026-11-29T10:09:15.935435+00:00",
+  "response_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+  "status_code": 200,
+  "response_headers": {
+    "Date": "Sun, 29 Nov 2026 10:09:16 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Server": "openresty",
+    "Set-Cookie": "JSESSIONID=6BBFF1B84C0F65E7F4CEB43D73E4B993; Path=/new; HttpOnly, JSESSIONID=6BBFF1B84C0F65E7F4CEB43D73E4B993;Path=/new;HttpOnly, SF_cookie_4=17470996; path=/",
+    "Vary": "Accept-Encoding",
+    "Content-Encoding": "gzip",
+    "Content-Security-Policy": "default-src *;style-src 'self' 'unsafe-inline' *.cninfo.com.cn *.szse.cn ;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.cninfo.com.cn *.szse.cn;img-src * *.cninfo.com.cn *.szse.cn data:;worker-src * *.cninfo.com.cn *.szse.cn blob:;font-src 'self' *.cninfo.com.cn *.szse.cn data:;",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Allow-Headers": "X-Requested-With",
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "X-CCDN-Origin-Time": "65",
+    "via": "CHN-BJ-CUCC8-CACHE17[81],CHN-BJ-CUCC8-CACHE5[75,TCP_MISS,77],CHN-TJ-GLOBAL6-CACHE89[70],CHN-TJ-GLOBAL6-CACHE119[65,TCP_MISS,67]",
+    "x-hcs-proxy-type": "0",
+    "X-CCDN-CacheTTL": "0",
+    "X-CCDN-REQ-ID-46B1": "1ae2d792387bb337740c24b82f9ccba4"
+  },
+  "response_body_path": "D:\\vscode\\Stock\\reports\\roe-restatement-special-announcements\\20261129T100914Z_0f93b973\\raw\\retrospective_001.body",
+  "response_body_sha256": "c2a890bbf3a6a53ab02ddc6c1794bf1c72ba45799fe9f59dcc5ba2cc18467114",
+  "response_body_bytes": 165
+}
