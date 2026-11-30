@@ -1,0 +1,24 @@
+{
+  "run_id": "20261130T104933Z_4cb109aa",
+  "generated_at": "2026-11-30T10:49:33.771847+00:00",
+  "kind": "conflict_closure_user_approved",
+  "symbol": "600555",
+  "closure": "A/B dual listing dates confirmed by first-party company charter; definition difference, not a data error; official exchange date stays authoritative",
+  "approved_by": "user decision (2026-11-30)",
+  "resolution_run": "20261118T125947Z_a2bd1cf4",
+  "resolution_run_sha256": "2bd12e3b3e95fca7827fc1f595e77bf05ec5c46dd66602d757be1434a77dae11",
+  "evidence_upgrade_run": "20261130T104750Z_fee28b68",
+  "evidence_upgrade_sha256": "4c144b3823998010782fd4b6b2a568009058f82efd74c6e50b2a3f716c0eb13a",
+  "evidence_artifact": "D:\\vscode\\Stock\\data\\external\\listing_history_cninfo\\20261130T104738Z_8ba7c188\\docs\\600555_1117229520000_charter.pdf",
+  "evidence_artifact_sha256": "f7211befa181c973ccd2709e5f5edabd3c2a388a370acce81b0cd4bb91455fbe",
+  "evidence_quote": "境内上市外资股为11000万股,于1999年1月18日在上海证券交易所上市。公司于2001年二月六日经证监公司字[2001]26号文批准，向社会公开发行人民币普通股8100万股，于2001年3月28日在上海证券交易所上市",
+  "mapping": {
+    "official_listing_date_1999-01-18": "B-share listing",
+    "provider_listing_date_2001-03-28": "A-share listing"
+  },
+  "classification_kept": "third_parties_on_provider_relisting_date",
+  "resolution_kept": "official_exchange_date_stays_authoritative",
+  "readiness_gaps_change": "600555 no longer relies on 'no official historical relisting document obtained'; the four remaining conflicts stay open (000003/000004/600614/600625)",
+  "gate_action": "unchanged",
+  "backtest_ready": false
+}
