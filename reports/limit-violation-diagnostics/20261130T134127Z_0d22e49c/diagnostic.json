@@ -1,0 +1,132 @@
+{
+  "run_id": "20261130T134127Z_0d22e49c",
+  "generated_at": "2026-11-30T13:41:27.329094+00:00",
+  "series": "data\\external\\snapshot_series\\20261130T120119Z_7962fb77\\series.json",
+  "relaxed": false,
+  "cap_buffer": 0.98,
+  "risk_caps": {
+    "stock": 0.03,
+    "etf": 0.2,
+    "bond_etf": 0.15,
+    "equity": 0.8,
+    "min_cash": 0.05
+  },
+  "tolerance_fraction_of_cap": 0.02,
+  "total_violations": 8,
+  "attribution_counts": {
+    "portfolio_drift": 4,
+    "cap_pinning_drift": 3,
+    "material_security_breach": 1
+  },
+  "execution_statuses": {
+    "filled": 3805,
+    "rejected": 32
+  },
+  "execution_reject_reasons": {
+    "not_buyable": 23,
+    "not_sellable": 8,
+    "missing_execution_bar": 1
+  },
+  "engine_notes": [
+    "This is an explicit daily fixture replay, not evidence of investment performance.",
+    "Published fixture dates determine rebalance boundaries; no next-session price or factor determines original order quantity.",
+    "Daily open plus configured slippage approximates execution; opening auctions, queues and intraday liquidity are not reconstructed.",
+    "Only verified supplied execution metadata and tradability flags are used; these cannot establish real historical tradeability.",
+    "Cash dividend fixtures accrue before ex-date orders and become available on the first supplied session on/after pay-date.",
+    "Splits, rights offerings, mergers, precise historical fees and dividend taxes are not implemented.",
+    "Per-strategy virtual-account contribution attribution is not implemented.",
+    "Stale holdings remain in NAV and desired limits may be unachievable; actual violations are recorded."
+  ],
+  "readiness_gaps": [
+    "attribution_is_explanatory_no_order_or_weight_was_changed",
+    "remedying_cap_pinning_requires_a_design_decision_on_target_buffer"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "attributed": [
+    {
+      "decision_at": "2024-03-04T16:30:00+08:00",
+      "constraint": "equity_cap",
+      "symbol": null,
+      "actual": 0.8307073769850393,
+      "limit": 0.8,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2024-03-04T16:30:00+08:00",
+      "constraint": "minimum_available_cash",
+      "symbol": null,
+      "actual": 0.0269617040448991,
+      "limit": 0.05,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2024-09-24T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "512070",
+      "actual": 0.20326712459950802,
+      "limit": 0.2,
+      "approved_target": 0.196,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-26T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "512070",
+      "actual": 0.2030775432406099,
+      "limit": 0.2,
+      "approved_target": 0.196,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-27T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "512070",
+      "actual": 0.20736106308197452,
+      "limit": 0.2,
+      "approved_target": 0.1164874933126347,
+      "kind": "material_security_breach"
+    },
+    {
+      "decision_at": "2025-06-03T16:30:00+08:00",
+      "constraint": "equity_cap",
+      "symbol": null,
+      "actual": 0.8052095870384877,
+      "limit": 0.8,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2025-06-03T16:30:00+08:00",
+      "constraint": "minimum_available_cash",
+      "symbol": null,
+      "actual": 0.048743110207128695,
+      "limit": 0.05,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2025-07-07T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511090",
+      "actual": 0.15023067431908488,
+      "limit": 0.15,
+      "approved_target": 0.147,
+      "kind": "cap_pinning_drift"
+    }
+  ]
+}

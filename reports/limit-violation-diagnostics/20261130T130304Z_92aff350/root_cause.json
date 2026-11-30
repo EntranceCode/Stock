@@ -1,0 +1,32 @@
+{
+  "run_id": "20261130T130304Z_92aff350",
+  "generated_at": "2026-11-30T13:03:04.555278+00:00",
+  "kind": "limit_breach_root_cause_registration",
+  "diagnosis_run": "20261130T130156Z_9afcc14d",
+  "diagnosis_sha256": "fa5393c16f1739d49fd8303e770e4c42f7d15195ee90e54f3985fc3db8047409",
+  "violation_counts": {
+    "equity_cap": 2,
+    "minimum_available_cash": 2,
+    "security_cap": 35
+  },
+  "security_cap_evidence": {
+    "total": 35,
+    "approved_exactly_at_cap": 30,
+    "no_order_for_symbol_that_day": 18,
+    "max_relative_excess": 0.0575,
+    "mechanism": "risk target is approved at the cap with no buffer; an unchanged holding then drifts above the cap when the next-session price rises, so the independent actual-holding observer flags a breach"
+  },
+  "equity_cash_evidence": {
+    "count": 4,
+    "mechanism": "equity budget approved at the 0.80 cap; price drift raised equity to 0.83/0.805 and pushed cash below the 0.05 floor; one blocked reduction per date"
+  },
+  "root_cause_classification": "design-level cap-at-target interaction with next-session price drift; not a fill-engine bug, not fabricated data",
+  "candidate_fixes_not_applied": [
+    "introduce an explicit relative/absolute cap buffer in RiskConfig so approved targets stay below hard caps",
+    "on a detected actual breach, force a reduction target on the next decision instead of only freezing additions",
+    "plan orders with the cash floor as a first-class constraint at decision prices and again at execution prices"
+  ],
+  "policy": "evidence_only; engine/gates/reports unchanged; fixes need a separate user-approved change with tests",
+  "gate_action": "unchanged",
+  "backtest_ready": false
+}

@@ -1,0 +1,411 @@
+{
+  "run_id": "20261130T133516Z_29a28101",
+  "generated_at": "2026-11-30T13:35:16.708885+00:00",
+  "series": "data\\external\\snapshot_series\\20261130T120119Z_7962fb77\\series.json",
+  "relaxed": false,
+  "cap_buffer": 1.0,
+  "risk_caps": {
+    "stock": 0.03,
+    "etf": 0.2,
+    "bond_etf": 0.15,
+    "equity": 0.8,
+    "min_cash": 0.05
+  },
+  "tolerance_fraction_of_cap": 0.02,
+  "total_violations": 39,
+  "attribution_counts": {
+    "cap_pinning_drift": 32,
+    "portfolio_drift": 4,
+    "material_security_breach": 3
+  },
+  "execution_statuses": {
+    "filled": 3837,
+    "rejected": 32
+  },
+  "execution_reject_reasons": {
+    "not_buyable": 23,
+    "not_sellable": 8,
+    "missing_execution_bar": 1
+  },
+  "engine_notes": [
+    "This is an explicit daily fixture replay, not evidence of investment performance.",
+    "Published fixture dates determine rebalance boundaries; no next-session price or factor determines original order quantity.",
+    "Daily open plus configured slippage approximates execution; opening auctions, queues and intraday liquidity are not reconstructed.",
+    "Only verified supplied execution metadata and tradability flags are used; these cannot establish real historical tradeability.",
+    "Cash dividend fixtures accrue before ex-date orders and become available on the first supplied session on/after pay-date.",
+    "Splits, rights offerings, mergers, precise historical fees and dividend taxes are not implemented.",
+    "Per-strategy virtual-account contribution attribution is not implemented.",
+    "Stale holdings remain in NAV and desired limits may be unachievable; actual violations are recorded."
+  ],
+  "readiness_gaps": [
+    "attribution_is_explanatory_no_order_or_weight_was_changed",
+    "remedying_cap_pinning_requires_a_design_decision_on_target_buffer"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "attributed": [
+    {
+      "decision_at": "2024-01-17T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.1502955431669146,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-01-22T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.15069561027250056,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-01-30T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.1506855477009529,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-01-31T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.15062179360938505,
+      "limit": 0.15,
+      "approved_target": 0,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-02-01T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511010",
+      "actual": 0.1504388719330554,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-03-04T16:30:00+08:00",
+      "constraint": "equity_cap",
+      "symbol": null,
+      "actual": 0.8307098575245354,
+      "limit": 0.8,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2024-03-04T16:30:00+08:00",
+      "constraint": "minimum_available_cash",
+      "symbol": null,
+      "actual": 0.026958798497180192,
+      "limit": 0.05,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2024-04-30T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511090",
+      "actual": 0.151042168711713,
+      "limit": 0.15,
+      "approved_target": 0,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-05-08T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.15060657307567718,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-05-21T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.15146144844273834,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-05-23T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.15116817895672538,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-05-24T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.15064201832773486,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-06-05T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511030",
+      "actual": 0.15144773792189342,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-07-22T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511100",
+      "actual": 0.1500637609744029,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-08-27T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "512800",
+      "actual": 0.20119038646975484,
+      "limit": 0.2,
+      "approved_target": 0.2,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-02T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "510230",
+      "actual": 0.20002462583938227,
+      "limit": 0.2,
+      "approved_target": 0.2,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-04T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "510230",
+      "actual": 0.20044501724240368,
+      "limit": 0.2,
+      "approved_target": 0.2,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-05T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "510230",
+      "actual": 0.20065344870655713,
+      "limit": 0.2,
+      "approved_target": 0.2,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-06T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "510230",
+      "actual": 0.2012094236032148,
+      "limit": 0.2,
+      "approved_target": 0,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-11T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511100",
+      "actual": 0.15050124424987613,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-12T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "510650",
+      "actual": 0.20002116152107982,
+      "limit": 0.2,
+      "approved_target": 0.2,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-13T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "510650",
+      "actual": 0.20004141704806905,
+      "limit": 0.2,
+      "approved_target": 0,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-24T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "512070",
+      "actual": 0.20739152677034087,
+      "limit": 0.2,
+      "approved_target": 0.2,
+      "kind": "material_security_breach"
+    },
+    {
+      "decision_at": "2024-09-25T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "512070",
+      "actual": 0.2013976204881405,
+      "limit": 0.2,
+      "approved_target": 0.2,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-09-26T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "512070",
+      "actual": 0.20712399860838362,
+      "limit": 0.2,
+      "approved_target": 0.2,
+      "kind": "material_security_breach"
+    },
+    {
+      "decision_at": "2024-09-27T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "512070",
+      "actual": 0.21150457208674353,
+      "limit": 0.2,
+      "approved_target": 0.1164874933126347,
+      "kind": "material_security_breach"
+    },
+    {
+      "decision_at": "2024-10-29T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511130",
+      "actual": 0.15093699668839983,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-11-15T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511100",
+      "actual": 0.15096873951916878,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-12-04T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511090",
+      "actual": 0.1500936045611554,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2024-12-10T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511090",
+      "actual": 0.1517631863990796,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2025-01-02T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511090",
+      "actual": 0.15169023815629418,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2025-02-25T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511090",
+      "actual": 0.15037189939100068,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2025-06-03T16:30:00+08:00",
+      "constraint": "equity_cap",
+      "symbol": null,
+      "actual": 0.8052623210268903,
+      "limit": 0.8,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2025-06-03T16:30:00+08:00",
+      "constraint": "minimum_available_cash",
+      "symbol": null,
+      "actual": 0.04886986430266511,
+      "limit": 0.05,
+      "approved_target": null,
+      "kind": "portfolio_drift",
+      "self_resolved_next_session": true,
+      "driven_by_existing_positions_not_target": true,
+      "buffer_would_not_prevent": true
+    },
+    {
+      "decision_at": "2025-07-07T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511090",
+      "actual": 0.15008137981415146,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2025-07-15T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511090",
+      "actual": 0.15027242416391395,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2025-08-27T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511070",
+      "actual": 0.1506232651551778,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2025-09-04T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511160",
+      "actual": 0.15255758871230862,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    },
+    {
+      "decision_at": "2025-11-21T16:30:00+08:00",
+      "constraint": "security_cap",
+      "symbol": "511200",
+      "actual": 0.15061706078061177,
+      "limit": 0.15,
+      "approved_target": 0.15,
+      "kind": "cap_pinning_drift"
+    }
+  ]
+}

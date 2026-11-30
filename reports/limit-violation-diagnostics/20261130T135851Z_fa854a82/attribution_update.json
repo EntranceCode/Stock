@@ -1,0 +1,47 @@
+{
+  "run_id": "20261130T135851Z_fa854a82",
+  "generated_at": "2026-11-30T13:58:51.528969+00:00",
+  "kind": "limit_breach_attribution_update",
+  "supersedes": "20261130T130304Z_92aff350/root_cause.json (preliminary)",
+  "correction": "preliminary note called all 39 breaches design drift; official attribution classifies 3 as material security breaches needing review",
+  "official_diagnosis": {
+    "run": "20261130T133516Z_29a28101",
+    "sha256": "ccefce97bfa555e1b140c722674b2608251b11cbb6b723cc02a84a49c867f238",
+    "cap_buffer": 1.0,
+    "attribution": {
+      "cap_pinning_drift": 32,
+      "portfolio_drift": 4,
+      "material_security_breach": 3
+    }
+  },
+  "buffer_2pct_diagnosis": {
+    "run": "20261130T134127Z_0d22e49c",
+    "sha256": "97b8e88e47381f0082ed8876767a79a2e50e20a5b92f2e720ce2be5f602853ac",
+    "cap_buffer": 0.98,
+    "attribution": {
+      "portfolio_drift": 4,
+      "cap_pinning_drift": 3,
+      "material_security_breach": 1
+    }
+  },
+  "validation_comparison": {
+    "baseline": {
+      "report": "D:\\vscode\\Stock\\reports\\full-validation\\20261130T120119Z_7962fb77.json",
+      "sha256": "105d245cdc5ae83ba5d0bce88f0ee2a4abc4096efb2687b89b980b57e1a38d17",
+      "gates": "as_evidence_leaves_them",
+      "violations": 39,
+      "sealed_oos_violations": 13
+    },
+    "cap_buffer_0_98": {
+      "report": "D:\\vscode\\Stock\\reports\\full-validation\\cap-buffer-098\\20261130T120119Z_7962fb77.json",
+      "sha256": "3d2b1c84c0c96a65cc5b4df03567847c0206b16a9eadc4f6cbdae6e45934fca9",
+      "gates": "as_evidence_leaves_them",
+      "violations": 8,
+      "sealed_oos_violations": 2
+    }
+  },
+  "conclusion": "cap-at-target plus next-session price drift explains most breaches; 3 remain material and unreconciled; engine's existing cap_buffer=0.98 reduces but does not eliminate breaches - it is a parameter-neighbourhood run, NOT an evidence-gate relaxation or proof of strategy effectiveness",
+  "policy": "evidence_only; engine unchanged; no gate or snapshot modified",
+  "gate_action": "unchanged",
+  "backtest_ready": false
+}

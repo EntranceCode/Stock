@@ -1,0 +1,1768 @@
+{
+  "generated_at": "2026-11-30T21:58:31.913549",
+  "series": {
+    "id": "20261130T120119Z_7962fb77",
+    "path": "D:\\vscode\\Stock\\data\\external\\snapshot_series\\20261130T120119Z_7962fb77",
+    "sessions": 485,
+    "symbols": 370,
+    "declared_symbols": 370,
+    "first_session": "2024-01-02",
+    "last_session": "2025-12-31",
+    "self_check": {
+      "bundles_reconstructed": 485,
+      "payload_hashes_verified": 485,
+      "engine_compatible": true
+    }
+  },
+  "universe_scope": {
+    "mode": "all_declared_symbols",
+    "selection": "all symbols declared by the written series",
+    "declared_symbols": 370,
+    "loaded_symbols": 370,
+    "is_symbol_subset": false,
+    "is_full_registered_universe": false,
+    "selected_symbols": [],
+    "note": "The written series is itself a candidate subset of the registered datasets; a symbol subset replay is not a full-universe result."
+  },
+  "gates": "as_evidence_leaves_them",
+  "cap_buffer": {
+    "value": 0.98,
+    "meaning": "target weight = cap * value; 1.0 is the historical behaviour, <1.0 leaves headroom for T+1 price drift",
+    "applied_to_all_runs": true
+  },
+  "industry_neutralization": {
+    "status": "not_performed",
+    "decision": "D5",
+    "industry_cap_enabled": false,
+    "reason": "no verified historical industry classification source"
+  },
+  "relaxation_scope": [],
+  "caveats": [
+    "Not evidence of strategy effectiveness: no industry neutralisation was performed (D5, industry cap explicitly disabled), ETF tracking indices are name-derived, the universe is a fetched subset, and factor versions are sampled-verified only.",
+    "The benchmark shares the universe and budgets but not the strategy logic.",
+    "Volatility and Sharpe declare a zero risk-free rate; the risk-matched static portfolio assumes costless cash/leverage and no margin interest (§10.3).",
+    "Annualised return, volatility, Sharpe and Calmar use 252 sessions; on a short replay window annualisation is a stated convention, not an extrapolatable performance claim.",
+    "The whole pressure-scenario grid is reported and none of its cells is selected as a headline; one extra execution session keeps decision-date quantities and may leave final-session orders unattempted.",
+    "Identical volatility-target cells mean the cap never bound in this window (or the run was all cash); they are not evidence of parameter robustness.",
+    "The one-extra-session replay fixes order quantities at the decision close while prices, tradability and settled quantities move; resulting rejected orders and actual security-cap breaches are reported by reason and by constraint, not netted out.",
+    "The three market phases are equal-length chronological slices of one short written series with no externally verified regime labels; they are diagnostics, not independent market regimes.",
+    "The written series declares only a candidate subset of the registered datasets; even a replay of every symbol it declares is not a full registered-universe result."
+  ],
+  "ablations": {
+    "hybrid_full": {
+      "sessions": 485,
+      "orders": 3837,
+      "fills": 3805,
+      "final_nav": 1183718.88,
+      "total_return": 0.183719,
+      "max_drawdown": 0.109577,
+      "annualized_volatility": 0.110983,
+      "annualized_return_net_of_fees": 0.091786,
+      "sharpe_zero_rf": 0.84696,
+      "calmar_zero_rf": 0.837643,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 22218526.91,
+        "sell_notional": 21421388.45,
+        "gross_turnover": 39.458915,
+        "one_way_turnover": 19.369074,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.109577,
+        "peak_session_index": 205,
+        "trough_session_index": 370,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 114
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 28,
+        "valued_positions": 28,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.853121,
+        "top1_weight": 0.144307,
+        "top3_weight": 0.386334,
+        "hhi": 0.067909
+      },
+      "fees_paid": 28998.15,
+      "fee_ratio": 0.028998,
+      "distinct_symbols_bought": 115,
+      "desired_reductions": 1875,
+      "unexecutable_reductions": 89,
+      "unexecutable_ratio": 0.047467,
+      "actual_limit_violations": 8,
+      "actual_limit_violations_by_constraint": {
+        "equity_cap": 2,
+        "minimum_available_cash": 2,
+        "security_cap": 4
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 3805,
+        "rejected": 32
+      },
+      "cash_difference": 2e-09,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.4,
+        "etf_rotation": 0.35,
+        "defensive": 0.25
+      }
+    },
+    "stock_only": {
+      "sessions": 485,
+      "orders": 3891,
+      "fills": 3855,
+      "final_nav": 1390162.36,
+      "total_return": 0.390162,
+      "max_drawdown": 0.07009,
+      "annualized_volatility": 0.101578,
+      "annualized_return_net_of_fees": 0.187104,
+      "sharpe_zero_rf": 1.739182,
+      "calmar_zero_rf": 2.669463,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 10096630.79,
+        "sell_notional": 9559826.7,
+        "gross_turnover": 16.713794,
+        "one_way_turnover": 8.128676,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.07009,
+        "peak_session_index": 89,
+        "trough_session_index": 169,
+        "status": "recovered",
+        "sessions": 9,
+        "unrecovered_sessions": 0
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 24,
+        "valued_positions": 24,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.685352,
+        "top1_weight": 0.029914,
+        "top3_weight": 0.089206,
+        "hhi": 0.019612
+      },
+      "fees_paid": 25784.55,
+      "fee_ratio": 0.025785,
+      "distinct_symbols_bought": 54,
+      "desired_reductions": 1744,
+      "unexecutable_reductions": 17,
+      "unexecutable_ratio": 0.009748,
+      "actual_limit_violations": 142,
+      "actual_limit_violations_by_constraint": {
+        "security_cap": 142
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 3855,
+        "rejected": 36
+      },
+      "cash_difference": 1e-09,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 1.0,
+        "etf_rotation": 0.0,
+        "defensive": 0.0
+      }
+    },
+    "etf_only": {
+      "sessions": 485,
+      "orders": 1592,
+      "fills": 1592,
+      "final_nav": 1017755.08,
+      "total_return": 0.017755,
+      "max_drawdown": 0.146316,
+      "annualized_volatility": 0.130379,
+      "annualized_return_net_of_fees": 0.009205,
+      "sharpe_zero_rf": 0.136535,
+      "calmar_zero_rf": 0.062915,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 24245975.63,
+        "sell_notional": 23680962.6,
+        "gross_turnover": 46.843074,
+        "one_way_turnover": 23.145419,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.146316,
+        "peak_session_index": 205,
+        "trough_session_index": 370,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 114
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 3,
+        "valued_positions": 3,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.591429,
+        "top1_weight": 0.198985,
+        "top3_weight": 0.591429,
+        "hhi": 0.116611
+      },
+      "fees_paid": 19161.78,
+      "fee_ratio": 0.019162,
+      "distinct_symbols_bought": 55,
+      "desired_reductions": 831,
+      "unexecutable_reductions": 129,
+      "unexecutable_ratio": 0.155235,
+      "actual_limit_violations": 14,
+      "actual_limit_violations_by_constraint": {
+        "security_cap": 14
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 1592
+      },
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.0,
+        "etf_rotation": 1.0,
+        "defensive": 0.0
+      }
+    },
+    "defensive_only": {
+      "sessions": 485,
+      "orders": 54,
+      "fills": 54,
+      "final_nav": 1001552.83,
+      "total_return": 0.001553,
+      "max_drawdown": 0.009629,
+      "annualized_volatility": 0.00739,
+      "annualized_return_net_of_fees": 0.000808,
+      "sharpe_zero_rf": 0.113001,
+      "calmar_zero_rf": 0.083934,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 2265887.78,
+        "sell_notional": 2128129.3,
+        "gross_turnover": 4.386573,
+        "one_way_turnover": 2.124524,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.009629,
+        "peak_session_index": 261,
+        "trough_session_index": 289,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 195
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 1,
+        "valued_positions": 1,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.140457,
+        "top1_weight": 0.140457,
+        "top3_weight": 0.140457,
+        "hhi": 0.019728
+      },
+      "fees_paid": 1363.49,
+      "fee_ratio": 0.001363,
+      "distinct_symbols_bought": 9,
+      "desired_reductions": 26,
+      "unexecutable_reductions": 0,
+      "unexecutable_ratio": 0.0,
+      "actual_limit_violations": 0,
+      "actual_limit_violations_by_constraint": {},
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 54
+      },
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.0,
+        "etf_rotation": 0.0,
+        "defensive": 1.0
+      }
+    },
+    "no_stock": {
+      "sessions": 485,
+      "orders": 1652,
+      "fills": 1652,
+      "final_nav": 971569.83,
+      "total_return": -0.02843,
+      "max_drawdown": 0.141223,
+      "annualized_volatility": 0.11636,
+      "annualized_return_net_of_fees": -0.014905,
+      "sharpe_zero_rf": -0.069582,
+      "calmar_zero_rf": -0.105541,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 22359838.63,
+        "sell_notional": 21963558.33,
+        "gross_turnover": 43.580819,
+        "one_way_turnover": 21.595589,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.141223,
+        "peak_session_index": 205,
+        "trough_session_index": 391,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 93
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 4,
+        "valued_positions": 4,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.397368,
+        "top1_weight": 0.144791,
+        "top3_weight": 0.317721,
+        "hhi": 0.042298
+      },
+      "fees_paid": 18220.37,
+      "fee_ratio": 0.01822,
+      "distinct_symbols_bought": 64,
+      "desired_reductions": 849,
+      "unexecutable_reductions": 107,
+      "unexecutable_ratio": 0.126031,
+      "actual_limit_violations": 5,
+      "actual_limit_violations_by_constraint": {
+        "security_cap": 5
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 1652
+      },
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.0,
+        "etf_rotation": 0.5,
+        "defensive": 0.5
+      }
+    }
+  },
+  "strategy_gate_diagnostics": {
+    "orders": 3837,
+    "per_sleeve": {
+      "stock": {
+        "excluded_count": 65,
+        "distinct_exclusion_reasons": [
+          "history contains an untradable session",
+          "latest known financial version is unverified",
+          "no available bar for the decision date",
+          "quality/value factors are incomplete or value is not positive"
+        ],
+        "other_reasons": [
+          "Selected 25/25 stocks; each uses 1/25 of the strategy budget",
+          "Retained 0 eligible holdings inside the top-40 buffer"
+        ]
+      },
+      "defensive": {
+        "excluded_count": 9,
+        "distinct_exclusion_reasons": [
+          "insufficient known price history",
+          "listing date is in the future"
+        ],
+        "other_reasons": [
+          "Selected 511030 by known turnover; 40% of the defensive budget remains cash"
+        ]
+      },
+      "etf_rotation": {
+        "excluded_count": 131,
+        "distinct_exclusion_reasons": [
+          "60-session trend conditions are not met",
+          "historical security metadata is unverified",
+          "insufficient known price history",
+          "listing date is in the future",
+          "tracking index is unknown"
+        ],
+        "other_reasons": [
+          "Selected 3/3 independent indices; unused slots remain cash"
+        ]
+      }
+    }
+  },
+  "tradability_evidence": {
+    "reasons": {
+      "limit_down_touched": 363517,
+      "limit_model_not_applicable": 500,
+      "limit_up_touched": 742983
+    },
+    "reason_classes": {
+      "evidence_undecidable": 500,
+      "recorded_limitation": 1106500
+    },
+    "post_holiday_limits_completed_in_product": 69455,
+    "post_holiday_limits_applied_in_series": 230618
+  },
+  "slippage_sensitivity": {
+    "0bps": {
+      "sessions": 485,
+      "orders": 3907,
+      "fills": 3876,
+      "final_nav": 1208438.61,
+      "total_return": 0.208439,
+      "max_drawdown": 0.105143,
+      "annualized_volatility": 0.111198,
+      "annualized_return_net_of_fees": 0.103599,
+      "sharpe_zero_rf": 0.942338,
+      "calmar_zero_rf": 0.985308,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 22444666.6,
+        "sell_notional": 21657342.3,
+        "gross_turnover": 39.481443,
+        "one_way_turnover": 19.388303,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.105143,
+        "peak_session_index": 205,
+        "trough_session_index": 370,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 114
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 28,
+        "valued_positions": 28,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.848426,
+        "top1_weight": 0.141355,
+        "top3_weight": 0.383303,
+        "hhi": 0.066998
+      },
+      "fees_paid": 29508.19,
+      "fee_ratio": 0.029508,
+      "distinct_symbols_bought": 115,
+      "desired_reductions": 1889,
+      "unexecutable_reductions": 90,
+      "unexecutable_ratio": 0.047644,
+      "actual_limit_violations": 8,
+      "actual_limit_violations_by_constraint": {
+        "equity_cap": 2,
+        "minimum_available_cash": 2,
+        "security_cap": 4
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 3876,
+        "rejected": 31
+      },
+      "cash_difference": 1e-09,
+      "holdings_match": true
+    },
+    "5bps": {
+      "sessions": 485,
+      "orders": 3837,
+      "fills": 3805,
+      "final_nav": 1183718.88,
+      "total_return": 0.183719,
+      "max_drawdown": 0.109577,
+      "annualized_volatility": 0.110983,
+      "annualized_return_net_of_fees": 0.091786,
+      "sharpe_zero_rf": 0.84696,
+      "calmar_zero_rf": 0.837643,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 22218526.91,
+        "sell_notional": 21421388.45,
+        "gross_turnover": 39.458915,
+        "one_way_turnover": 19.369074,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.109577,
+        "peak_session_index": 205,
+        "trough_session_index": 370,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 114
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 28,
+        "valued_positions": 28,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.853121,
+        "top1_weight": 0.144307,
+        "top3_weight": 0.386334,
+        "hhi": 0.067909
+      },
+      "fees_paid": 28998.15,
+      "fee_ratio": 0.028998,
+      "distinct_symbols_bought": 115,
+      "desired_reductions": 1875,
+      "unexecutable_reductions": 89,
+      "unexecutable_ratio": 0.047467,
+      "actual_limit_violations": 8,
+      "actual_limit_violations_by_constraint": {
+        "equity_cap": 2,
+        "minimum_available_cash": 2,
+        "security_cap": 4
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 3805,
+        "rejected": 32
+      },
+      "cash_difference": 2e-09,
+      "holdings_match": true
+    },
+    "10bps": {
+      "sessions": 485,
+      "orders": 3900,
+      "fills": 3872,
+      "final_nav": 1159126.31,
+      "total_return": 0.159126,
+      "max_drawdown": 0.114905,
+      "annualized_volatility": 0.110925,
+      "annualized_return_net_of_fees": 0.079917,
+      "sharpe_zero_rf": 0.74877,
+      "calmar_zero_rf": 0.695506,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 21987873.61,
+        "sell_notional": 21190680.21,
+        "gross_turnover": 39.454473,
+        "one_way_turnover": 19.363018,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.114905,
+        "peak_session_index": 205,
+        "trough_session_index": 370,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 114
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 28,
+        "valued_positions": 28,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.850241,
+        "top1_weight": 0.1387,
+        "top3_weight": 0.380664,
+        "hhi": 0.066375
+      },
+      "fees_paid": 29217.29,
+      "fee_ratio": 0.029217,
+      "distinct_symbols_bought": 115,
+      "desired_reductions": 1885,
+      "unexecutable_reductions": 88,
+      "unexecutable_ratio": 0.046684,
+      "actual_limit_violations": 7,
+      "actual_limit_violations_by_constraint": {
+        "equity_cap": 2,
+        "minimum_available_cash": 1,
+        "security_cap": 4
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 3872,
+        "rejected": 28
+      },
+      "cash_difference": 0.0,
+      "holdings_match": true
+    },
+    "20bps": {
+      "sessions": 485,
+      "orders": 3661,
+      "fills": 3628,
+      "final_nav": 1084400.64,
+      "total_return": 0.084401,
+      "max_drawdown": 0.123181,
+      "annualized_volatility": 0.10442,
+      "annualized_return_net_of_fees": 0.04309,
+      "sharpe_zero_rf": 0.456396,
+      "calmar_zero_rf": 0.349814,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 20290291.28,
+        "sell_notional": 19646471.21,
+        "gross_turnover": 37.377772,
+        "one_way_turnover": 18.387603,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.123181,
+        "peak_session_index": 205,
+        "trough_session_index": 370,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 114
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 28,
+        "valued_positions": 28,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.696598,
+        "top1_weight": 0.138992,
+        "top3_weight": 0.332652,
+        "hhi": 0.049276
+      },
+      "fees_paid": 27170.69,
+      "fee_ratio": 0.027171,
+      "distinct_symbols_bought": 115,
+      "desired_reductions": 1789,
+      "unexecutable_reductions": 80,
+      "unexecutable_ratio": 0.044718,
+      "actual_limit_violations": 8,
+      "actual_limit_violations_by_constraint": {
+        "equity_cap": 2,
+        "minimum_available_cash": 2,
+        "security_cap": 4
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 3628,
+        "rejected": 33
+      },
+      "cash_difference": 1e-09,
+      "holdings_match": true
+    }
+  },
+  "pressure_scenarios": {
+    "status": "all_reported",
+    "selection": "none; every scenario is reported and none is selected as the headline",
+    "commission_sensitivity": {
+      "0.5x": {
+        "sessions": 485,
+        "orders": 3886,
+        "fills": 3855,
+        "final_nav": 1187745.07,
+        "total_return": 0.187745,
+        "max_drawdown": 0.108996,
+        "annualized_volatility": 0.111017,
+        "annualized_return_net_of_fees": 0.093718,
+        "sharpe_zero_rf": 0.862664,
+        "calmar_zero_rf": 0.859832,
+        "turnover": {
+          "status": "reported",
+          "buy_notional": 22342412.72,
+          "sell_notional": 21543675.67,
+          "gross_turnover": 39.612641,
+          "one_way_turnover": 19.445841,
+          "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+        },
+        "drawdown_recovery": {
+          "max_drawdown": 0.108996,
+          "peak_session_index": 205,
+          "trough_session_index": 370,
+          "status": "not_recovered_within_window",
+          "sessions": null,
+          "unrecovered_sessions": 114
+        },
+        "concentration": {
+          "basis": "engine final-session valuation prices over final NAV",
+          "position_count": 28,
+          "valued_positions": 28,
+          "unvalued_positions": 0,
+          "gross_exposure": 0.851345,
+          "top1_weight": 0.143818,
+          "top3_weight": 0.38576,
+          "hhi": 0.067713
+        },
+        "fees_paid": 24699.28,
+        "fee_ratio": 0.024699,
+        "distinct_symbols_bought": 115,
+        "desired_reductions": 1881,
+        "unexecutable_reductions": 87,
+        "unexecutable_ratio": 0.046252,
+        "actual_limit_violations": 7,
+        "actual_limit_violations_by_constraint": {
+          "equity_cap": 2,
+          "minimum_available_cash": 2,
+          "security_cap": 3
+        },
+        "negative_cash_sessions": 0,
+        "execution_statuses": {
+          "filled": 3855,
+          "rejected": 31
+        },
+        "cash_difference": 2e-09,
+        "holdings_match": true,
+        "commission_rate": 0.00015,
+        "minimum_commission": 5.0
+      },
+      "1x": {
+        "sessions": 485,
+        "orders": 3837,
+        "fills": 3805,
+        "final_nav": 1183718.88,
+        "total_return": 0.183719,
+        "max_drawdown": 0.109577,
+        "annualized_volatility": 0.110983,
+        "annualized_return_net_of_fees": 0.091786,
+        "sharpe_zero_rf": 0.84696,
+        "calmar_zero_rf": 0.837643,
+        "turnover": {
+          "status": "reported",
+          "buy_notional": 22218526.91,
+          "sell_notional": 21421388.45,
+          "gross_turnover": 39.458915,
+          "one_way_turnover": 19.369074,
+          "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+        },
+        "drawdown_recovery": {
+          "max_drawdown": 0.109577,
+          "peak_session_index": 205,
+          "trough_session_index": 370,
+          "status": "not_recovered_within_window",
+          "sessions": null,
+          "unrecovered_sessions": 114
+        },
+        "concentration": {
+          "basis": "engine final-session valuation prices over final NAV",
+          "position_count": 28,
+          "valued_positions": 28,
+          "unvalued_positions": 0,
+          "gross_exposure": 0.853121,
+          "top1_weight": 0.144307,
+          "top3_weight": 0.386334,
+          "hhi": 0.067909
+        },
+        "fees_paid": 28998.15,
+        "fee_ratio": 0.028998,
+        "distinct_symbols_bought": 115,
+        "desired_reductions": 1875,
+        "unexecutable_reductions": 89,
+        "unexecutable_ratio": 0.047467,
+        "actual_limit_violations": 8,
+        "actual_limit_violations_by_constraint": {
+          "equity_cap": 2,
+          "minimum_available_cash": 2,
+          "security_cap": 4
+        },
+        "negative_cash_sessions": 0,
+        "execution_statuses": {
+          "filled": 3805,
+          "rejected": 32
+        },
+        "cash_difference": 2e-09,
+        "holdings_match": true,
+        "commission_rate": 0.0003,
+        "minimum_commission": 5.0
+      },
+      "2x": {
+        "sessions": 485,
+        "orders": 3831,
+        "fills": 3799,
+        "final_nav": 1170926.39,
+        "total_return": 0.170926,
+        "max_drawdown": 0.11237,
+        "annualized_volatility": 0.110978,
+        "annualized_return_net_of_fees": 0.085627,
+        "sharpe_zero_rf": 0.796,
+        "calmar_zero_rf": 0.76201,
+        "turnover": {
+          "status": "reported",
+          "buy_notional": 22050070.83,
+          "sell_notional": 21259266.85,
+          "gross_turnover": 39.373455,
+          "one_way_turnover": 19.327259,
+          "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+        },
+        "drawdown_recovery": {
+          "max_drawdown": 0.11237,
+          "peak_session_index": 205,
+          "trough_session_index": 370,
+          "status": "not_recovered_within_window",
+          "sessions": null,
+          "unrecovered_sessions": 114
+        },
+        "concentration": {
+          "basis": "engine final-session valuation prices over final NAV",
+          "position_count": 28,
+          "valued_positions": 28,
+          "unvalued_positions": 0,
+          "gross_exposure": 0.85558,
+          "top1_weight": 0.145884,
+          "top3_weight": 0.387845,
+          "hhi": 0.068372
+        },
+        "fees_paid": 40091.23,
+        "fee_ratio": 0.040091,
+        "distinct_symbols_bought": 115,
+        "desired_reductions": 1868,
+        "unexecutable_reductions": 90,
+        "unexecutable_ratio": 0.04818,
+        "actual_limit_violations": 7,
+        "actual_limit_violations_by_constraint": {
+          "equity_cap": 2,
+          "minimum_available_cash": 1,
+          "security_cap": 4
+        },
+        "negative_cash_sessions": 0,
+        "execution_statuses": {
+          "filled": 3799,
+          "rejected": 32
+        },
+        "cash_difference": 0.0,
+        "holdings_match": true,
+        "commission_rate": 0.0006,
+        "minimum_commission": 5.0
+      }
+    },
+    "parameter_neighborhood": {
+      "budgets": {
+        "35_40_25": {
+          "sessions": 485,
+          "orders": 3527,
+          "fills": 3500,
+          "final_nav": 1119898.84,
+          "total_return": 0.119899,
+          "max_drawdown": 0.124359,
+          "annualized_volatility": 0.108825,
+          "annualized_return_net_of_fees": 0.060732,
+          "sharpe_zero_rf": 0.59676,
+          "calmar_zero_rf": 0.488356,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 21646718.65,
+            "sell_notional": 20997894.7,
+            "gross_turnover": 39.228441,
+            "one_way_turnover": 19.315797,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.124359,
+            "peak_session_index": 205,
+            "trough_session_index": 370,
+            "status": "not_recovered_within_window",
+            "sessions": null,
+            "unrecovered_sessions": 114
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 28,
+            "valued_positions": 28,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.710753,
+            "top1_weight": 0.143559,
+            "top3_weight": 0.364798,
+            "hhi": 0.05803
+          },
+          "fees_paid": 27248.51,
+          "fee_ratio": 0.027249,
+          "distinct_symbols_bought": 114,
+          "desired_reductions": 1691,
+          "unexecutable_reductions": 89,
+          "unexecutable_ratio": 0.052632,
+          "actual_limit_violations": 12,
+          "actual_limit_violations_by_constraint": {
+            "equity_cap": 4,
+            "minimum_available_cash": 4,
+            "security_cap": 4
+          },
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 3500,
+            "rejected": 27
+          },
+          "cash_difference": 1e-09,
+          "holdings_match": true,
+          "budgets": {
+            "stock": 0.35,
+            "etf_rotation": 0.4,
+            "defensive": 0.25
+          }
+        },
+        "40_35_25": {
+          "sessions": 485,
+          "orders": 3837,
+          "fills": 3805,
+          "final_nav": 1183718.88,
+          "total_return": 0.183719,
+          "max_drawdown": 0.109577,
+          "annualized_volatility": 0.110983,
+          "annualized_return_net_of_fees": 0.091786,
+          "sharpe_zero_rf": 0.84696,
+          "calmar_zero_rf": 0.837643,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 22218526.91,
+            "sell_notional": 21421388.45,
+            "gross_turnover": 39.458915,
+            "one_way_turnover": 19.369074,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.109577,
+            "peak_session_index": 205,
+            "trough_session_index": 370,
+            "status": "not_recovered_within_window",
+            "sessions": null,
+            "unrecovered_sessions": 114
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 28,
+            "valued_positions": 28,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.853121,
+            "top1_weight": 0.144307,
+            "top3_weight": 0.386334,
+            "hhi": 0.067909
+          },
+          "fees_paid": 28998.15,
+          "fee_ratio": 0.028998,
+          "distinct_symbols_bought": 115,
+          "desired_reductions": 1875,
+          "unexecutable_reductions": 89,
+          "unexecutable_ratio": 0.047467,
+          "actual_limit_violations": 8,
+          "actual_limit_violations_by_constraint": {
+            "equity_cap": 2,
+            "minimum_available_cash": 2,
+            "security_cap": 4
+          },
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 3805,
+            "rejected": 32
+          },
+          "cash_difference": 2e-09,
+          "holdings_match": true,
+          "budgets": {
+            "stock": 0.4,
+            "etf_rotation": 0.35,
+            "defensive": 0.25
+          }
+        },
+        "45_30_25": {
+          "sessions": 485,
+          "orders": 4083,
+          "fills": 4050,
+          "final_nav": 1218395.68,
+          "total_return": 0.218396,
+          "max_drawdown": 0.093148,
+          "annualized_volatility": 0.107678,
+          "annualized_return_net_of_fees": 0.108324,
+          "sharpe_zero_rf": 1.008975,
+          "calmar_zero_rf": 1.162923,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 21199649.33,
+            "sell_notional": 20426837.27,
+            "gross_turnover": 37.232367,
+            "one_way_turnover": 18.270567,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.093148,
+            "peak_session_index": 205,
+            "trough_session_index": 369,
+            "status": "recovered",
+            "sessions": 56,
+            "unrecovered_sessions": 0
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 28,
+            "valued_positions": 28,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.838028,
+            "top1_weight": 0.1402,
+            "top3_weight": 0.347669,
+            "hhi": 0.056957
+          },
+          "fees_paid": 29841.87,
+          "fee_ratio": 0.029842,
+          "distinct_symbols_bought": 115,
+          "desired_reductions": 1978,
+          "unexecutable_reductions": 83,
+          "unexecutable_ratio": 0.041962,
+          "actual_limit_violations": 5,
+          "actual_limit_violations_by_constraint": {
+            "equity_cap": 1,
+            "security_cap": 4
+          },
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 4050,
+            "rejected": 33
+          },
+          "cash_difference": 0.0,
+          "holdings_match": true,
+          "budgets": {
+            "stock": 0.45,
+            "etf_rotation": 0.3,
+            "defensive": 0.25
+          }
+        }
+      },
+      "target_annual_vol": {
+        "0.1": {
+          "sessions": 485,
+          "orders": 4032,
+          "fills": 4003,
+          "final_nav": 1175495.92,
+          "total_return": 0.175496,
+          "max_drawdown": 0.090224,
+          "annualized_volatility": 0.098831,
+          "annualized_return_net_of_fees": 0.087831,
+          "sharpe_zero_rf": 0.901332,
+          "calmar_zero_rf": 0.973479,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 20983054.68,
+            "sell_notional": 20183256.72,
+            "gross_turnover": 37.563867,
+            "one_way_turnover": 18.417029,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.090224,
+            "peak_session_index": 205,
+            "trough_session_index": 370,
+            "status": "recovered",
+            "sessions": 55,
+            "unrecovered_sessions": 0
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 28,
+            "valued_positions": 28,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.854648,
+            "top1_weight": 0.145317,
+            "top3_weight": 0.387276,
+            "hhi": 0.068187
+          },
+          "fees_paid": 29341.32,
+          "fee_ratio": 0.029341,
+          "distinct_symbols_bought": 114,
+          "desired_reductions": 2025,
+          "unexecutable_reductions": 96,
+          "unexecutable_ratio": 0.047407,
+          "actual_limit_violations": 4,
+          "actual_limit_violations_by_constraint": {
+            "security_cap": 4
+          },
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 4003,
+            "rejected": 29
+          },
+          "cash_difference": 0.0,
+          "holdings_match": true,
+          "target_annual_vol": 0.1
+        },
+        "0.12": {
+          "sessions": 485,
+          "orders": 3837,
+          "fills": 3805,
+          "final_nav": 1183718.88,
+          "total_return": 0.183719,
+          "max_drawdown": 0.109577,
+          "annualized_volatility": 0.110983,
+          "annualized_return_net_of_fees": 0.091786,
+          "sharpe_zero_rf": 0.84696,
+          "calmar_zero_rf": 0.837643,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 22218526.91,
+            "sell_notional": 21421388.45,
+            "gross_turnover": 39.458915,
+            "one_way_turnover": 19.369074,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.109577,
+            "peak_session_index": 205,
+            "trough_session_index": 370,
+            "status": "not_recovered_within_window",
+            "sessions": null,
+            "unrecovered_sessions": 114
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 28,
+            "valued_positions": 28,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.853121,
+            "top1_weight": 0.144307,
+            "top3_weight": 0.386334,
+            "hhi": 0.067909
+          },
+          "fees_paid": 28998.15,
+          "fee_ratio": 0.028998,
+          "distinct_symbols_bought": 115,
+          "desired_reductions": 1875,
+          "unexecutable_reductions": 89,
+          "unexecutable_ratio": 0.047467,
+          "actual_limit_violations": 8,
+          "actual_limit_violations_by_constraint": {
+            "equity_cap": 2,
+            "minimum_available_cash": 2,
+            "security_cap": 4
+          },
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 3805,
+            "rejected": 32
+          },
+          "cash_difference": 2e-09,
+          "holdings_match": true,
+          "target_annual_vol": 0.12
+        },
+        "0.14": {
+          "sessions": 485,
+          "orders": 3431,
+          "fills": 3402,
+          "final_nav": 1150898.29,
+          "total_return": 0.150898,
+          "max_drawdown": 0.122656,
+          "annualized_volatility": 0.110861,
+          "annualized_return_net_of_fees": 0.075919,
+          "sharpe_zero_rf": 0.715623,
+          "calmar_zero_rf": 0.61896,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 21394614.06,
+            "sell_notional": 20766903.45,
+            "gross_turnover": 38.19303,
+            "one_way_turnover": 18.812201,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.122656,
+            "peak_session_index": 205,
+            "trough_session_index": 370,
+            "status": "not_recovered_within_window",
+            "sessions": null,
+            "unrecovered_sessions": 114
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 28,
+            "valued_positions": 28,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.699691,
+            "top1_weight": 0.139692,
+            "top3_weight": 0.333392,
+            "hhi": 0.049536
+          },
+          "fees_paid": 26664.4,
+          "fee_ratio": 0.026664,
+          "distinct_symbols_bought": 115,
+          "desired_reductions": 1648,
+          "unexecutable_reductions": 84,
+          "unexecutable_ratio": 0.050971,
+          "actual_limit_violations": 11,
+          "actual_limit_violations_by_constraint": {
+            "equity_cap": 4,
+            "minimum_available_cash": 3,
+            "security_cap": 4
+          },
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 3402,
+            "rejected": 29
+          },
+          "cash_difference": 2e-09,
+          "holdings_match": true,
+          "target_annual_vol": 0.14
+        }
+      }
+    },
+    "vol_target_assessment": {
+      "status": "differentiated",
+      "comparison_keys": [
+        "total_return",
+        "max_drawdown",
+        "annualized_volatility",
+        "orders",
+        "fills"
+      ],
+      "interpretation": "Identical cells mean the volatility cap never changed a decision in this window (or the run held all cash); they are not proof of parameter robustness."
+    },
+    "market_phases": {
+      "segments": 3,
+      "detail": {
+        "phase_1": {
+          "from": "2024-01-02",
+          "to": "2024-08-29",
+          "sessions": 161,
+          "orders": 1276,
+          "fills": 1263,
+          "final_nav": 1005455.42,
+          "total_return": 0.005455,
+          "max_drawdown": 0.060065,
+          "annualized_volatility": 0.078421,
+          "annualized_return_net_of_fees": 0.008606,
+          "sharpe_zero_rf": 0.148202,
+          "calmar_zero_rf": 0.143274,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 7249312.84,
+            "sell_notional": 6420168.21,
+            "gross_turnover": 13.30065,
+            "one_way_turnover": 6.246939,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.060065,
+            "peak_session_index": 88,
+            "trough_session_index": 160,
+            "status": "not_recovered_within_window",
+            "sessions": null,
+            "unrecovered_sessions": 0
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 29,
+            "valued_positions": 29,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.839432,
+            "top1_weight": 0.190874,
+            "top3_weight": 0.442431,
+            "hhi": 0.074906
+          },
+          "fees_paid": 9411.44,
+          "fee_ratio": 0.009411,
+          "distinct_symbols_bought": 65,
+          "desired_reductions": 605,
+          "unexecutable_reductions": 36,
+          "unexecutable_ratio": 0.059504,
+          "actual_limit_violations": 2,
+          "actual_limit_violations_by_constraint": {
+            "equity_cap": 1,
+            "minimum_available_cash": 1
+          },
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 1263,
+            "rejected": 13
+          },
+          "cash_difference": 2e-09,
+          "holdings_match": true
+        },
+        "phase_2": {
+          "from": "2024-08-30",
+          "to": "2025-05-07",
+          "sessions": 161,
+          "orders": 822,
+          "fills": 807,
+          "final_nav": 975389.06,
+          "total_return": -0.024611,
+          "max_drawdown": 0.064907,
+          "annualized_volatility": 0.052427,
+          "annualized_return_net_of_fees": -0.038487,
+          "sharpe_zero_rf": -0.722491,
+          "calmar_zero_rf": -0.592952,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 5539538.59,
+            "sell_notional": 4759929.54,
+            "gross_turnover": 10.385459,
+            "one_way_turnover": 4.79967,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.064907,
+            "peak_session_index": 44,
+            "trough_session_index": 88,
+            "status": "not_recovered_within_window",
+            "sessions": null,
+            "unrecovered_sessions": 72
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 29,
+            "valued_positions": 29,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.780558,
+            "top1_weight": 0.165427,
+            "top3_weight": 0.4376,
+            "hhi": 0.069031
+          },
+          "fees_paid": 6349.2,
+          "fee_ratio": 0.006349,
+          "distinct_symbols_bought": 72,
+          "desired_reductions": 360,
+          "unexecutable_reductions": 16,
+          "unexecutable_ratio": 0.044444,
+          "actual_limit_violations": 0,
+          "actual_limit_violations_by_constraint": {},
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 807,
+            "rejected": 15
+          },
+          "cash_difference": 0.0,
+          "holdings_match": true
+        },
+        "phase_3": {
+          "from": "2025-05-08",
+          "to": "2025-12-31",
+          "sessions": 163,
+          "orders": 1501,
+          "fills": 1495,
+          "final_nav": 1015604.22,
+          "total_return": 0.015604,
+          "max_drawdown": 0.083189,
+          "annualized_volatility": 0.140124,
+          "annualized_return_net_of_fees": 0.024378,
+          "sharpe_zero_rf": 0.242964,
+          "calmar_zero_rf": 0.293046,
+          "turnover": {
+            "status": "reported",
+            "buy_notional": 8062410.09,
+            "sell_notional": 7235527.33,
+            "gross_turnover": 15.503691,
+            "one_way_turnover": 7.332843,
+            "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+          },
+          "drawdown_recovery": {
+            "max_drawdown": 0.083189,
+            "peak_session_index": 24,
+            "trough_session_index": 48,
+            "status": "recovered",
+            "sessions": 54,
+            "unrecovered_sessions": 0
+          },
+          "concentration": {
+            "basis": "engine final-session valuation prices over final NAV",
+            "position_count": 28,
+            "valued_positions": 28,
+            "unvalued_positions": 0,
+            "gross_exposure": 0.840082,
+            "top1_weight": 0.138513,
+            "top3_weight": 0.380434,
+            "hhi": 0.066062
+          },
+          "fees_paid": 10703.62,
+          "fee_ratio": 0.010704,
+          "distinct_symbols_bought": 65,
+          "desired_reductions": 724,
+          "unexecutable_reductions": 43,
+          "unexecutable_ratio": 0.059392,
+          "actual_limit_violations": 4,
+          "actual_limit_violations_by_constraint": {
+            "equity_cap": 2,
+            "minimum_available_cash": 2
+          },
+          "negative_cash_sessions": 0,
+          "execution_statuses": {
+            "filled": 1495,
+            "rejected": 6
+          },
+          "cash_difference": 1e-09,
+          "holdings_match": true
+        }
+      },
+      "note": "Equal-length chronological slices of the same short written series, with no externally verified regime labels; diagnostics, not independent market regimes."
+    },
+    "execution_delay": {
+      "extra_delay_0": {
+        "sessions": 485,
+        "orders": 3837,
+        "fills": 3805,
+        "final_nav": 1183718.88,
+        "total_return": 0.183719,
+        "max_drawdown": 0.109577,
+        "annualized_volatility": 0.110983,
+        "annualized_return_net_of_fees": 0.091786,
+        "sharpe_zero_rf": 0.84696,
+        "calmar_zero_rf": 0.837643,
+        "turnover": {
+          "status": "reported",
+          "buy_notional": 22218526.91,
+          "sell_notional": 21421388.45,
+          "gross_turnover": 39.458915,
+          "one_way_turnover": 19.369074,
+          "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+        },
+        "drawdown_recovery": {
+          "max_drawdown": 0.109577,
+          "peak_session_index": 205,
+          "trough_session_index": 370,
+          "status": "not_recovered_within_window",
+          "sessions": null,
+          "unrecovered_sessions": 114
+        },
+        "concentration": {
+          "basis": "engine final-session valuation prices over final NAV",
+          "position_count": 28,
+          "valued_positions": 28,
+          "unvalued_positions": 0,
+          "gross_exposure": 0.853121,
+          "top1_weight": 0.144307,
+          "top3_weight": 0.386334,
+          "hhi": 0.067909
+        },
+        "fees_paid": 28998.15,
+        "fee_ratio": 0.028998,
+        "distinct_symbols_bought": 115,
+        "desired_reductions": 1875,
+        "unexecutable_reductions": 89,
+        "unexecutable_ratio": 0.047467,
+        "actual_limit_violations": 8,
+        "actual_limit_violations_by_constraint": {
+          "equity_cap": 2,
+          "minimum_available_cash": 2,
+          "security_cap": 4
+        },
+        "negative_cash_sessions": 0,
+        "execution_statuses": {
+          "filled": 3805,
+          "rejected": 32
+        },
+        "cash_difference": 2e-09,
+        "holdings_match": true,
+        "extra_execution_delay_sessions": 0,
+        "first_fill_trade_date": "2024-01-03",
+        "last_fill_trade_date": "2025-12-31",
+        "rejection_reasons": {
+          "missing_execution_bar": 1,
+          "not_buyable": 23,
+          "not_sellable": 8
+        },
+        "note": "orders are attempted at the next session's open, the engine's plain T+1 replay"
+      },
+      "extra_delay_1": {
+        "sessions": 485,
+        "orders": 9173,
+        "fills": 8273,
+        "final_nav": 1098452.52,
+        "total_return": 0.098453,
+        "max_drawdown": 0.12136,
+        "annualized_volatility": 0.116264,
+        "annualized_return_net_of_fees": 0.050106,
+        "sharpe_zero_rf": 0.478718,
+        "calmar_zero_rf": 0.412873,
+        "turnover": {
+          "status": "reported",
+          "buy_notional": 54524888.02,
+          "sell_notional": 53823289.59,
+          "gross_turnover": 100.658622,
+          "one_way_turnover": 50.003408,
+          "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+        },
+        "drawdown_recovery": {
+          "max_drawdown": 0.12136,
+          "peak_session_index": 205,
+          "trough_session_index": 391,
+          "status": "not_recovered_within_window",
+          "sessions": null,
+          "unrecovered_sessions": 93
+        },
+        "concentration": {
+          "basis": "engine final-session valuation prices over final NAV",
+          "position_count": 28,
+          "valued_positions": 28,
+          "unvalued_positions": 0,
+          "gross_exposure": 0.789159,
+          "top1_weight": 0.177681,
+          "top3_weight": 0.415248,
+          "hhi": 0.070367
+        },
+        "fees_paid": 66802.65,
+        "fee_ratio": 0.066803,
+        "distinct_symbols_bought": 120,
+        "desired_reductions": 4692,
+        "unexecutable_reductions": 122,
+        "unexecutable_ratio": 0.026002,
+        "actual_limit_violations": 402,
+        "actual_limit_violations_by_constraint": {
+          "equity_cap": 53,
+          "minimum_available_cash": 69,
+          "security_cap": 280
+        },
+        "negative_cash_sessions": 0,
+        "execution_statuses": {
+          "filled": 8209,
+          "partially_filled_and_expired": 64,
+          "rejected": 900
+        },
+        "cash_difference": 0.0,
+        "holdings_match": true,
+        "extra_execution_delay_sessions": 1,
+        "first_fill_trade_date": "2024-01-04",
+        "last_fill_trade_date": "2025-12-31",
+        "rejection_reasons": {
+          "insufficient_cash_for_one_lot_and_fees": 149,
+          "insufficient_settled_quantity": 697,
+          "missing_execution_bar": 4,
+          "not_buyable": 34,
+          "not_sellable": 16
+        },
+        "note": "orders keep decision-date quantities but are attempted one session later; settled quantities and tradability may have changed by then, so rejections and actual limit violations are reported rather than netted out; orders planned in the final sessions may never be attempted"
+      }
+    },
+    "execution_delay_timing_check": "shifted_later",
+    "note": "§10.3 asks for commission sensitivity, 5/10/20bp slippage, one extra execution session, parameter neighbourhood and different market phases to be reported together."
+  },
+  "time_split": {
+    "full": {
+      "sessions": 485,
+      "orders": 3837,
+      "fills": 3805,
+      "final_nav": 1183718.88,
+      "total_return": 0.183719,
+      "max_drawdown": 0.109577,
+      "annualized_volatility": 0.110983,
+      "annualized_return_net_of_fees": 0.091786,
+      "sharpe_zero_rf": 0.84696,
+      "calmar_zero_rf": 0.837643,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 22218526.91,
+        "sell_notional": 21421388.45,
+        "gross_turnover": 39.458915,
+        "one_way_turnover": 19.369074,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.109577,
+        "peak_session_index": 205,
+        "trough_session_index": 370,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 114
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 28,
+        "valued_positions": 28,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.853121,
+        "top1_weight": 0.144307,
+        "top3_weight": 0.386334,
+        "hhi": 0.067909
+      },
+      "fees_paid": 28998.15,
+      "fee_ratio": 0.028998,
+      "distinct_symbols_bought": 115,
+      "desired_reductions": 1875,
+      "unexecutable_reductions": 89,
+      "unexecutable_ratio": 0.047467,
+      "actual_limit_violations": 8,
+      "actual_limit_violations_by_constraint": {
+        "equity_cap": 2,
+        "minimum_available_cash": 2,
+        "security_cap": 4
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 3805,
+        "rejected": 32
+      },
+      "cash_difference": 2e-09,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.4,
+        "etf_rotation": 0.35,
+        "defensive": 0.25
+      }
+    },
+    "train_60": {
+      "sessions": 291,
+      "orders": 2213,
+      "fills": 2188,
+      "final_nav": 1145554.53,
+      "total_return": 0.145555,
+      "max_drawdown": 0.087583,
+      "annualized_volatility": 0.101912,
+      "annualized_return_net_of_fees": 0.125337,
+      "sharpe_zero_rf": 1.209076,
+      "calmar_zero_rf": 1.431073,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 12255312.19,
+        "sell_notional": 12250980.25,
+        "gross_turnover": 22.702902,
+        "one_way_turnover": 11.349445,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.087583,
+        "peak_session_index": 88,
+        "trough_session_index": 169,
+        "status": "recovered",
+        "sessions": 10,
+        "unrecovered_sessions": 0
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 1,
+        "valued_positions": 1,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.145442,
+        "top1_weight": 0.145442,
+        "top3_weight": 0.145442,
+        "hhi": 0.021153
+      },
+      "fees_paid": 16724.73,
+      "fee_ratio": 0.016725,
+      "distinct_symbols_bought": 86,
+      "desired_reductions": 1080,
+      "unexecutable_reductions": 40,
+      "unexecutable_ratio": 0.037037,
+      "actual_limit_violations": 5,
+      "actual_limit_violations_by_constraint": {
+        "equity_cap": 1,
+        "minimum_available_cash": 1,
+        "security_cap": 3
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 2188,
+        "rejected": 25
+      },
+      "cash_difference": 1e-09,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.4,
+        "etf_rotation": 0.35,
+        "defensive": 0.25
+      }
+    },
+    "sealed_oos_20": {
+      "sessions": 97,
+      "orders": 1053,
+      "fills": 1042,
+      "final_nav": 1097862.06,
+      "total_return": 0.097862,
+      "max_drawdown": 0.051014,
+      "annualized_volatility": 0.140797,
+      "annualized_return_net_of_fees": 0.277727,
+      "sharpe_zero_rf": 1.811139,
+      "calmar_zero_rf": 5.444176,
+      "turnover": {
+        "status": "reported",
+        "buy_notional": 5248977.38,
+        "sell_notional": 4425021.58,
+        "gross_turnover": 9.029538,
+        "one_way_turnover": 4.130236,
+        "basis": "absolute fill notionals over mean NAV in the replay window; gross, not annualised"
+      },
+      "drawdown_recovery": {
+        "max_drawdown": 0.051014,
+        "peak_session_index": 62,
+        "trough_session_index": 85,
+        "status": "not_recovered_within_window",
+        "sessions": null,
+        "unrecovered_sessions": 11
+      },
+      "concentration": {
+        "basis": "engine final-session valuation prices over final NAV",
+        "position_count": 28,
+        "valued_positions": 28,
+        "unvalued_positions": 0,
+        "gross_exposure": 0.846319,
+        "top1_weight": 0.137288,
+        "top3_weight": 0.379306,
+        "hhi": 0.065926
+      },
+      "fees_paid": 7324.05,
+      "fee_ratio": 0.007324,
+      "distinct_symbols_bought": 50,
+      "desired_reductions": 542,
+      "unexecutable_reductions": 19,
+      "unexecutable_ratio": 0.035055,
+      "actual_limit_violations": 2,
+      "actual_limit_violations_by_constraint": {
+        "equity_cap": 1,
+        "minimum_available_cash": 1
+      },
+      "negative_cash_sessions": 0,
+      "execution_statuses": {
+        "filled": 1042,
+        "rejected": 11
+      },
+      "cash_difference": 0.0,
+      "holdings_match": true,
+      "budgets": {
+        "stock": 0.4,
+        "etf_rotation": 0.35,
+        "defensive": 0.25
+      }
+    }
+  },
+  "time_split_methodology": {
+    "status": "time_slice_of_one_written_series",
+    "sealed_oos_is_independent_dataset": false,
+    "parameter_selection_window_used": false,
+    "carry_in_holdings_at_split": false,
+    "note": "Each segment replays a slice of the same written series from a fresh initial cash balance; it is a diagnostic, not a sealed independent dataset, and no parameter was selected on the development slice. The split boundary carries no holdings into the test segment.",
+    "drawdown_research_target": {
+      "lower": 0.15,
+      "upper": 0.2,
+      "observed_sealed_oos_max_drawdown": 0.051014,
+      "status": "below_target",
+      "note": "A short replay cannot substantiate a 15-20% drawdown target; the verdict is recorded, not claimed."
+    }
+  },
+  "module_attribution": {
+    "status": "diagnostic_only",
+    "method": "daily NAV returns of each independent run against the shared-risk hybrid run",
+    "per_module": {
+      "stock_only": {
+        "full_sample_correlation_with_hybrid": 0.727715,
+        "rolling_window_sessions": 10,
+        "last_window_correlation_with_hybrid": 0.586433,
+        "drawdown_overlap_ratio": 0.824742
+      },
+      "etf_only": {
+        "full_sample_correlation_with_hybrid": 0.814015,
+        "rolling_window_sessions": 10,
+        "last_window_correlation_with_hybrid": 0.858667,
+        "drawdown_overlap_ratio": 0.917526
+      },
+      "defensive_only": {
+        "full_sample_correlation_with_hybrid": -0.042152,
+        "rolling_window_sessions": 10,
+        "last_window_correlation_with_hybrid": 0.146575,
+        "drawdown_overlap_ratio": 0.868041
+      },
+      "no_stock": {
+        "full_sample_correlation_with_hybrid": 0.808666,
+        "rolling_window_sessions": 10,
+        "last_window_correlation_with_hybrid": 0.876571,
+        "drawdown_overlap_ratio": 0.917526
+      }
+    },
+    "note": "Independent-run returns must not be weighted and summed into a shared-account result; per-strategy virtual-account contribution attribution is not implemented."
+  },
+  "benchmark": {
+    "sessions": 485,
+    "final_nav": 1390558.37,
+    "total_return": 0.393548,
+    "max_drawdown": 0.104893,
+    "annualized_volatility": 0.164046,
+    "annualized_return_entry_costs_only": 0.188608,
+    "sharpe_zero_rf": 1.133697,
+    "symbols_held": 346,
+    "note": "equal-weight buy-and-hold of the same candidate universe per sleeve; entry costs once"
+  },
+  "risk_matched_static": {
+    "method": "one exposure scale applied to the same-candidate buy-and-hold path",
+    "risk_measure": "annualised standard deviation of daily NAV returns, 252 sessions",
+    "risk_free_rate": "zero (explicitly declared, §10.3)",
+    "financing_assumption": "cash residual and leverage are costless; no margin interest modelled",
+    "symbols_held": 346,
+    "hybrid_annualized_volatility": 0.110983,
+    "static_annualized_volatility": 0.164046,
+    "hybrid_total_return": 0.183719,
+    "status": "matched",
+    "exposure_scale": 0.676534,
+    "exposure_interpretation": "costless cash residual",
+    "matched_annualized_volatility": 0.110983,
+    "matched_total_return": 0.25857,
+    "matched_max_drawdown": 0.071891,
+    "matched_sharpe_zero_rf": 1.133697,
+    "note": "both legs carry the same realised volatility, so a return difference is not explained by holding less equity"
+  }
+}
