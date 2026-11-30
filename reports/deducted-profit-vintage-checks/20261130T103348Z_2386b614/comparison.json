@@ -1,0 +1,1097 @@
+{
+  "run_id": "20261130T103348Z_2386b614",
+  "generated_at": "2026-11-30T10:33:48.022501+00:00",
+  "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+  "tolerance": 0.5,
+  "source_manifest": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261130T103129Z_f21fbdbe\\manifest.json",
+  "source_manifest_sha256": "8c4b0d572eecc1cfa06697385bc6182f221d101eed25996b2fc19a36e116dccf",
+  "financials_manifest": "data/external/financials/20261008T235336Z_a4fbe81c/manifest.json",
+  "selection_rule": "updated_version_first (user decision 2026-11-20): when a period has a correction re-issue titled 更新后, compare against that version instead of the largest original_report_candidate, which can be a cancelled issue the issuer superseded; a bare correction notice is not a full report and never becomes the basis; with no updated version the largest-original rule is unchanged",
+  "outcome_counts": {
+    "match": 53,
+    "differs_review_required": 14,
+    "not_extracted": 3
+  },
+  "readiness_gaps": [
+    "sse_report_formats_print_no_deducted_profit_row_in_the_main_data_table",
+    "torn_label_locator_covers_observed_forms_not_a_proven_complete_set",
+    "line_above_rule_relies_on_the_lossy_gain_distinct_prefix_segment",
+    "wan_scale_matches_are_unit_inferences_recorded_for_manual_review_not_compared",
+    "non_headline_figures_other_than_eps_and_the_roe_pair_not_reviewed"
+  ],
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "financial_values_verified": 0,
+  "comparisons": [
+    {
+      "symbol": "000062",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        132599226.02,
+        76038767.86,
+        74.38
+      ],
+      "deducted_profit_stored": 132599226.02,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000062",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        322791253.96,
+        195294453.93,
+        65.28
+      ],
+      "deducted_profit_stored": 322791253.96,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000062",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        159247829.27,
+        27.25,
+        518968326.85,
+        61.77
+      ],
+      "deducted_profit_stored": 477427159.79,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000062",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        638690866.43,
+        395430426.55,
+        395430426.55,
+        61.52,
+        413534681.52,
+        413534681.52
+      ],
+      "deducted_profit_stored": 638690866.43,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 8,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000062",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        111083799.02,
+        132599226.02,
+        132599226.02,
+        -16.23
+      ],
+      "deducted_profit_stored": 111083799.02,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000062",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        332212938.8,
+        322791253.96,
+        322791253.96,
+        2.92
+      ],
+      "deducted_profit_stored": 332212938.8,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000062",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        140527934.49,
+        -9.12,
+        472740873.29,
+        -0.98
+      ],
+      "deducted_profit_stored": 472740873.29,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000063",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "deducted_profit_values_on_label_row": [
+        28146.0,
+        1069337.0,
+        102.63
+      ],
+      "deducted_profit_stored": -28146000,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 5,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000063",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": null,
+      "deducted_profit_stored": -2379203000,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000063",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        120448.0,
+        130.95,
+        2258756.0,
+        244.58
+      ],
+      "deducted_profit_stored": -2258756000,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 4,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000063",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        3395.5,
+        903.4,
+        475.86,
+        2130.8
+      ],
+      "deducted_profit_stored": -3395500000,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 17,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000063",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        132898.0,
+        28146.0,
+        572.17
+      ],
+      "deducted_profit_stored": 132898000,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 4,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000063",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": null,
+      "deducted_profit_stored": 612138000,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000063",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": null,
+      "deducted_profit_stored": 710170000,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": null,
+      "outcome": "not_extracted"
+    },
+    {
+      "symbol": "000065",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        51726941.71,
+        69210152.7,
+        -25.26
+      ],
+      "deducted_profit_stored": 51726941.72,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000065",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        324965483.76,
+        195556551.42,
+        66.17
+      ],
+      "deducted_profit_stored": 324965483.76,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000065",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        98220165.82,
+        -33.94,
+        423185649.58,
+        22.93
+      ],
+      "deducted_profit_stored": 423185649.58,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000065",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        538955300.04,
+        491833033.5,
+        9.58,
+        354378989.06
+      ],
+      "deducted_profit_stored": 538955300.04,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000065",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "deducted_profit_values_on_label_row": [
+        37008759.42,
+        51726941.72,
+        -28.45
+      ],
+      "deducted_profit_stored": 37060310.86,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000065",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        358873188.27,
+        324965483.76,
+        10.43
+      ],
+      "deducted_profit_stored": 358873188.27,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000065",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        134069262.99,
+        36.5,
+        492934886.59,
+        16.48
+      ],
+      "deducted_profit_stored": 492934886.59,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000066",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告正文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        11329392.56,
+        116320591.66,
+        117182818.52,
+        -90.33
+      ],
+      "deducted_profit_stored": 11329392.56,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 1,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000066",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -9702870.94,
+        218786825.82,
+        220451719.98,
+        -104.4
+      ],
+      "deducted_profit_stored": -9702870.94,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000066",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告正文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -59473508.52,
+        -458.05,
+        -69176379.46,
+        -129.18
+      ],
+      "deducted_profit_stored": -69176379.46,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 1,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000066",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        327372794.51,
+        259999748.93,
+        25.91,
+        38155424.99
+      ],
+      "deducted_profit_stored": 349626370.31,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000066",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告正文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -40729330.45,
+        11329392.56,
+        -459.5
+      ],
+      "deducted_profit_stored": -34799574.36,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 1,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000066",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        74634759.22,
+        -9702870.94
+      ],
+      "deducted_profit_stored": 84013760.24,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000066",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告正文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        25436491.88,
+        100071251.1
+      ],
+      "deducted_profit_stored": 116297951.08,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 1,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000068",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -15927487.94,
+        -15880033.23,
+        0.3
+      ],
+      "deducted_profit_stored": -15927487.94,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000068",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -32999760.51,
+        -18768784.52,
+        75.82
+      ],
+      "deducted_profit_stored": -32999760.51,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000068",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -18975870.76,
+        -314.75,
+        -51975631.27,
+        423.28
+      ],
+      "deducted_profit_stored": -51975631.27,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000068",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -140902548.05,
+        30325235.64,
+        -564.64,
+        1858522.94
+      ],
+      "deducted_profit_stored": -140902548.05,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000068",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -29933729.78,
+        -15927487.94,
+        87.94
+      ],
+      "deducted_profit_stored": -29933729.78,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000068",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -49576136.07,
+        -32999760.51,
+        -50.23
+      ],
+      "deducted_profit_stored": -49576136.07,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000068",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        -27658264.11,
+        45.75,
+        -77234400.18,
+        48.6
+      ],
+      "deducted_profit_stored": -77234400.18,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000069",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        1122343592.65,
+        751466627.73,
+        49.35
+      ],
+      "deducted_profit_stored": 1122343592.65,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000069",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        1828714110.62,
+        1724000845.53,
+        6.07
+      ],
+      "deducted_profit_stored": 1828714110.62,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 12,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000069",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        3019793527.04,
+        28.1,
+        4848507637.66,
+        18.79
+      ],
+      "deducted_profit_stored": 4848507637.66,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000069",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        1122343592.65,
+        706370517.97,
+        3019793527.04,
+        4663574599.76
+      ],
+      "deducted_profit_stored": 9498283023.12,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 17,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000069",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        1143256742.06,
+        1122343592.65,
+        1.86
+      ],
+      "deducted_profit_stored": 1143256742.06,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000069",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        2657079062.03,
+        1828714110.62,
+        45.3
+      ],
+      "deducted_profit_stored": 2657079062.03,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 14,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000069",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        2305755887.89,
+        -23.65,
+        4962834949.92,
+        2.36
+      ],
+      "deducted_profit_stored": 4962834949.92,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000070",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        44268893.35,
+        42650625.44,
+        3.79
+      ],
+      "deducted_profit_stored": 44268893.35,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000070",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        88931820.98,
+        100305753.37,
+        -11.34
+      ],
+      "deducted_profit_stored": 88931820.98,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000070",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        61152590.16,
+        -3.15,
+        150084411.14,
+        -8.17
+      ],
+      "deducted_profit_stored": 150084411.14,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000070",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "deducted_profit_values_on_label_row": [
+        248510007.68,
+        245587464.04,
+        1.19,
+        180808290.75
+      ],
+      "deducted_profit_stored": 236880844.36,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000070",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        27010139.28,
+        44268893.35,
+        -38.99
+      ],
+      "deducted_profit_stored": 27010139.28,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000070",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        44505102.2,
+        88931820.98,
+        -49.96
+      ],
+      "deducted_profit_stored": 44505102.2,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000070",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        28520968.13,
+        -53.36,
+        73026070.33,
+        -51.34
+      ],
+      "deducted_profit_stored": 73026070.33,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000078",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        153417268.73,
+        92178829.76,
+        66.43
+      ],
+      "deducted_profit_stored": 153417268.73,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000078",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        290277567.4,
+        238155669.05,
+        21.89
+      ],
+      "deducted_profit_stored": 290277567.4,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000078",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        105353514.33,
+        -40.55,
+        395631081.73,
+        -4.75
+      ],
+      "deducted_profit_stored": 395631081.73,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000078",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        89258644.24,
+        695110159.38,
+        -87.16,
+        404211885.55
+      ],
+      "deducted_profit_stored": 89258644.24,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 7,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000078",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        124447740.38,
+        153417268.73,
+        -18.88
+      ],
+      "deducted_profit_stored": 124447740.4,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000078",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        218655282.81,
+        290277567.4,
+        -24.67
+      ],
+      "deducted_profit_stored": 218655282.81,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000078",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        163938826.18,
+        55.61,
+        382594108.99,
+        -3.3
+      ],
+      "deducted_profit_stored": 382594108.99,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000088",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        56582951.0,
+        79141387.13,
+        -28.5
+      ],
+      "deducted_profit_stored": 56582951.0,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000088",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        169143104.38,
+        150109525.73,
+        12.68
+      ],
+      "deducted_profit_stored": 169143104.38,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000088",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        126764053.09,
+        -2.59,
+        295907157.47,
+        5.59
+      ],
+      "deducted_profit_stored": 295907157.47,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000088",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "deducted_profit_values_on_label_row": [
+        412326179.18,
+        393007764.17,
+        4.92,
+        343971444.15
+      ],
+      "deducted_profit_stored": 412326179.18,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000088",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "deducted_profit_values_on_label_row": [
+        54515410.53,
+        56582951.0,
+        -3.65
+      ],
+      "deducted_profit_stored": 54515410.53,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000088",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "deducted_profit_values_on_label_row": [
+        146331781.75,
+        169143104.38,
+        -13.49
+      ],
+      "deducted_profit_stored": 146331781.75,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000088",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文（更新后）",
+      "document_kind": "correction_or_supplement_candidate",
+      "deducted_profit_values_on_label_row": [
+        118765004.18,
+        -6.31,
+        265096785.93,
+        -10.41
+      ],
+      "deducted_profit_stored": 265096785.93,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000089",
+      "report_period": "2018-03-31",
+      "title": "2018年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        157629330.38,
+        144052306.69,
+        9.43
+      ],
+      "deducted_profit_stored": 154991806.78,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000089",
+      "report_period": "2018-06-30",
+      "title": "2018年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        337254532.52,
+        306871285.36,
+        9.9
+      ],
+      "deducted_profit_stored": 337254532.52,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000089",
+      "report_period": "2018-09-30",
+      "title": "2018年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        196719168.59,
+        10.57,
+        533973701.11,
+        10.15
+      ],
+      "deducted_profit_stored": 533973701.11,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000089",
+      "report_period": "2018-12-31",
+      "title": "2018年年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        154991806.78,
+        182262725.74,
+        196719168.59,
+        90731333.53
+      ],
+      "deducted_profit_stored": 624705034.64,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 8,
+      "outcome": "differs_review_required"
+    },
+    {
+      "symbol": "000089",
+      "report_period": "2019-03-31",
+      "title": "2019年第一季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        169881515.18,
+        154991806.78,
+        9.61
+      ],
+      "deducted_profit_stored": 169881515.18,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000089",
+      "report_period": "2019-06-30",
+      "title": "2019年半年度报告",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        369861545.89,
+        337254532.52,
+        9.67
+      ],
+      "deducted_profit_stored": 369861545.89,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 6,
+      "outcome": "match"
+    },
+    {
+      "symbol": "000089",
+      "report_period": "2019-09-30",
+      "title": "2019年第三季度报告全文",
+      "document_kind": "original_report_candidate",
+      "deducted_profit_values_on_label_row": [
+        170142978.84,
+        -13.51,
+        540004524.73,
+        1.13
+      ],
+      "deducted_profit_stored": 540004524.73,
+      "unit_mismatch_flag": false,
+      "pdf_page_1based": 3,
+      "outcome": "match"
+    }
+  ]
+}

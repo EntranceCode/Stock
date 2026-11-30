@@ -1,0 +1,470 @@
+{
+ "run_id": "20261130T103416Z_b0992aef",
+ "generated_at": "2026-11-30T10:34:16.213803+00:00",
+ "kind": "regime_label_descriptive_diagnostics",
+ "disclaimer": "describes the self-made label and index-level returns only; NOT strategy performance; no strategy ledger exists in this repository",
+ "source_label_run": "reports\\regime-labels\\20261129T114224Z_c47f50d5\\regime_labels.json",
+ "gate_action": "unchanged",
+ "backtest_ready": false,
+ "episodes": [
+  {
+   "regime": "bull",
+   "sessions": 22,
+   "start": "2018-01-09"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 6,
+   "start": "2018-02-08"
+  },
+  {
+   "regime": "bull",
+   "sessions": 3,
+   "start": "2018-02-23"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 4,
+   "start": "2018-02-28"
+  },
+  {
+   "regime": "bull",
+   "sessions": 1,
+   "start": "2018-03-06"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 7,
+   "start": "2018-03-07"
+  },
+  {
+   "regime": "bear",
+   "sessions": 2,
+   "start": "2018-03-16"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 3,
+   "start": "2018-03-20"
+  },
+  {
+   "regime": "bear",
+   "sessions": 223,
+   "start": "2018-03-23"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 8,
+   "start": "2019-02-25"
+  },
+  {
+   "regime": "bull",
+   "sessions": 103,
+   "start": "2019-03-07"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 4,
+   "start": "2019-08-06"
+  },
+  {
+   "regime": "bull",
+   "sessions": 1,
+   "start": "2019-08-12"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2019-08-13"
+  },
+  {
+   "regime": "bull",
+   "sessions": 71,
+   "start": "2019-08-14"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 2,
+   "start": "2019-11-29"
+  },
+  {
+   "regime": "bull",
+   "sessions": 1,
+   "start": "2019-12-03"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2019-12-04"
+  },
+  {
+   "regime": "bull",
+   "sessions": 35,
+   "start": "2019-12-05"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 10,
+   "start": "2020-02-03"
+  },
+  {
+   "regime": "bull",
+   "sessions": 1,
+   "start": "2020-02-17"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 8,
+   "start": "2020-02-18"
+  },
+  {
+   "regime": "bear",
+   "sessions": 1,
+   "start": "2020-02-28"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 4,
+   "start": "2020-03-02"
+  },
+  {
+   "regime": "bull",
+   "sessions": 1,
+   "start": "2020-03-06"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2020-03-09"
+  },
+  {
+   "regime": "bull",
+   "sessions": 1,
+   "start": "2020-03-10"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 4,
+   "start": "2020-03-11"
+  },
+  {
+   "regime": "bear",
+   "sessions": 51,
+   "start": "2020-03-17"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 2,
+   "start": "2020-06-02"
+  },
+  {
+   "regime": "bear",
+   "sessions": 1,
+   "start": "2020-06-04"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 5,
+   "start": "2020-06-05"
+  },
+  {
+   "regime": "bear",
+   "sessions": 2,
+   "start": "2020-06-12"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 6,
+   "start": "2020-06-16"
+  },
+  {
+   "regime": "bull",
+   "sessions": 265,
+   "start": "2020-06-24"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 4,
+   "start": "2021-07-27"
+  },
+  {
+   "regime": "bull",
+   "sessions": 11,
+   "start": "2021-08-02"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2021-08-17"
+  },
+  {
+   "regime": "bull",
+   "sessions": 2,
+   "start": "2021-08-18"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2021-08-20"
+  },
+  {
+   "regime": "bull",
+   "sessions": 47,
+   "start": "2021-08-23"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 2,
+   "start": "2021-11-05"
+  },
+  {
+   "regime": "bull",
+   "sessions": 1,
+   "start": "2021-11-09"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2021-11-10"
+  },
+  {
+   "regime": "bull",
+   "sessions": 45,
+   "start": "2021-11-11"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2022-01-14"
+  },
+  {
+   "regime": "bull",
+   "sessions": 4,
+   "start": "2022-01-17"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 6,
+   "start": "2022-01-21"
+  },
+  {
+   "regime": "bear",
+   "sessions": 232,
+   "start": "2022-02-07"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 10,
+   "start": "2023-01-16"
+  },
+  {
+   "regime": "bull",
+   "sessions": 73,
+   "start": "2023-02-06"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 3,
+   "start": "2023-05-24"
+  },
+  {
+   "regime": "bull",
+   "sessions": 2,
+   "start": "2023-05-29"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 2,
+   "start": "2023-05-31"
+  },
+  {
+   "regime": "bull",
+   "sessions": 2,
+   "start": "2023-06-02"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 3,
+   "start": "2023-06-06"
+  },
+  {
+   "regime": "bull",
+   "sessions": 8,
+   "start": "2023-06-09"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 6,
+   "start": "2023-06-21"
+  },
+  {
+   "regime": "bull",
+   "sessions": 3,
+   "start": "2023-07-03"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 3,
+   "start": "2023-07-06"
+  },
+  {
+   "regime": "bull",
+   "sessions": 1,
+   "start": "2023-07-11"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2023-07-12"
+  },
+  {
+   "regime": "bull",
+   "sessions": 3,
+   "start": "2023-07-13"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 3,
+   "start": "2023-07-18"
+  },
+  {
+   "regime": "bear",
+   "sessions": 1,
+   "start": "2023-07-21"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2023-07-24"
+  },
+  {
+   "regime": "bull",
+   "sessions": 13,
+   "start": "2023-07-25"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 10,
+   "start": "2023-08-11"
+  },
+  {
+   "regime": "bear",
+   "sessions": 161,
+   "start": "2023-08-25"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 8,
+   "start": "2024-04-29"
+  },
+  {
+   "regime": "bull",
+   "sessions": 16,
+   "start": "2024-05-14"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 10,
+   "start": "2024-06-05"
+  },
+  {
+   "regime": "bear",
+   "sessions": 68,
+   "start": "2024-06-20"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 9,
+   "start": "2024-09-26"
+  },
+  {
+   "regime": "bull",
+   "sessions": 115,
+   "start": "2024-10-16"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 2,
+   "start": "2025-04-07"
+  },
+  {
+   "regime": "bull",
+   "sessions": 305,
+   "start": "2025-04-09"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2026-07-13"
+  },
+  {
+   "regime": "bull",
+   "sessions": 2,
+   "start": "2026-07-14"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 7,
+   "start": "2026-07-16"
+  },
+  {
+   "regime": "bear",
+   "sessions": 15,
+   "start": "2026-07-27"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 2,
+   "start": "2026-08-17"
+  },
+  {
+   "regime": "bear",
+   "sessions": 8,
+   "start": "2026-08-19"
+  },
+  {
+   "regime": "sideways",
+   "sessions": 1,
+   "start": "2026-08-31"
+  },
+  {
+   "regime": "bear",
+   "sessions": 58,
+   "start": "2026-09-01"
+  }
+ ],
+ "transitions": {
+  "bull->bull": 0,
+  "bull->bear": 0,
+  "bull->sideways": 30,
+  "bear->bull": 0,
+  "bear->bear": 0,
+  "bear->sideways": 12,
+  "sideways->bull": 29,
+  "sideways->bear": 13,
+  "sideways->sideways": 0
+ },
+ "state_summary": {
+  "bull": {
+   "episodes": 30,
+   "total_sessions": 1158,
+   "max_episode_sessions": 305,
+   "index_daily_return_count": 1158,
+   "index_daily_return_mean": 0.000556050549742824
+  },
+  "bear": {
+   "episodes": 13,
+   "total_sessions": 823,
+   "max_episode_sessions": 232,
+   "index_daily_return_count": 823,
+   "index_daily_return_mean": -0.0003443266108858491
+  },
+  "sideways": {
+   "episodes": 42,
+   "total_sessions": 174,
+   "max_episode_sessions": 10,
+   "index_daily_return_count": 174,
+   "index_daily_return_mean": -0.0010278089182228546
+  }
+ }
+}

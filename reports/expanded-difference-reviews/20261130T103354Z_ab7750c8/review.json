@@ -1,0 +1,668 @@
+{
+  "run_id": "20261130T103354Z_ab7750c8",
+  "generated_at": "2026-11-30T10:33:54.749390+00:00",
+  "source_manifest": "D:\\vscode\\Stock\\data\\external\\financial_originals\\20261130T103129Z_f21fbdbe\\manifest.json",
+  "source_manifest_sha256": "8c4b0d572eecc1cfa06697385bc6182f221d101eed25996b2fc19a36e116dccf",
+  "outcome_counts": {
+    "stored_value_not_printed_on_page": 39,
+    "same_page_prints_stored_value": 2
+  },
+  "resolution": "evidence_recorded_only; candidates for annualized/basic-vs-diluted/column-attribution mismatches stay unreconciled; maintain_differs_review_required",
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "financial_values_verified": 0,
+  "snapshot_changed": false,
+  "reviews": [
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000062",
+      "report_period": "2018-06-30",
+      "stored": 0.3437,
+      "stored_field": "eps_stored",
+      "page_1based": 7,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.4987,
+        0.2713
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000062",
+      "report_period": "2018-09-30",
+      "stored": 0.4951,
+      "stored_field": "eps_stored",
+      "page_1based": 3,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.2208,
+        0.7195
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000062",
+      "report_period": "2018-12-31",
+      "stored": 0.6555,
+      "stored_field": "eps_stored",
+      "page_1based": 8,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.9504,
+        0.5716,
+        0.5819,
+        0.5904,
+        0.5923
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000062",
+      "report_period": "2019-03-31",
+      "stored": 0.1128,
+      "stored_field": "eps_stored",
+      "page_1based": 3,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.1635,
+        0.1873,
+        0.186
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-06-30",
+      "stored": -1.87,
+      "stored_field": "eps_stored",
+      "page_1based": 11,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.55
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-09-30",
+      "stored": -1.73,
+      "stored_field": "eps_stored",
+      "page_1based": 28,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.14,
+        0.38
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-12-31",
+      "stored": -1.67,
+      "stored_field": "eps_stored",
+      "page_1based": 17,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        1.0,
+        1.09
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000065",
+      "report_period": "2018-03-31",
+      "stored": 0.09,
+      "stored_field": "eps_stored",
+      "page_1based": 3,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.14,
+        0.14
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2018-12-31",
+      "stored": 0.381,
+      "stored_field": "eps_stored",
+      "page_1based": 7,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.336,
+        0.204,
+        0.019
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2019-06-30",
+      "stored": 0.064,
+      "stored_field": "eps_stored",
+      "page_1based": 6,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.049,
+        0.085
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2019-09-30",
+      "stored": 0.077,
+      "stored_field": "eps_stored",
+      "page_1based": 1,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.011,
+        0.06
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000070",
+      "report_period": "2018-12-31",
+      "stored": 0.3664,
+      "stored_field": "eps_stored",
+      "page_1based": 6,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.4396,
+        0.4236,
+        0.3123
+      ]
+    },
+    {
+      "figure": "basic earnings per share (yuan per share)",
+      "source_report": "data\\external\\financial_vintage_checks\\20261130T103308Z_f89f0878\\comparison.json",
+      "symbol": "000078",
+      "report_period": "2018-12-31",
+      "stored": 0.1694,
+      "stored_field": "eps_stored",
+      "page_1based": 7,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "mismatch",
+      "prior_values_on_label_row": [
+        0.156,
+        0.2427,
+        0.1884
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000062",
+      "report_period": "2018-03-31",
+      "stored": 3.08,
+      "stored_field": "roe_stored",
+      "page_1based": 3,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        3.18,
+        1.95,
+        1.23
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000062",
+      "report_period": "2018-06-30",
+      "stored": 8.16,
+      "stored_field": "roe_stored",
+      "page_1based": 7,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        8.37,
+        4.89,
+        3.48
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-03-31",
+      "stored": -19.14,
+      "stored_field": "roe_stored",
+      "page_1based": 5,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        4.5,
+        23.64
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-06-30",
+      "stored": -29.71,
+      "stored_field": "roe_stored",
+      "page_1based": 11,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        8.28,
+        37.99
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-09-30",
+      "stored": -27.22,
+      "stored_field": "roe_stored",
+      "page_1based": 4,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        2.49
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-12-31",
+      "stored": -26.1,
+      "stored_field": "roe_stored",
+      "page_1based": 18,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        15.74
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000065",
+      "report_period": "2019-03-31",
+      "stored": 0.91,
+      "stored_field": "roe_stored",
+      "page_1based": 3,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        1.02,
+        1.9,
+        -0.88
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2018-12-31",
+      "stored": 15.53,
+      "stored_field": "roe_stored",
+      "page_1based": 7,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        15.08,
+        9.12,
+        5.96,
+        1.25
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2019-03-31",
+      "stored": 0.78,
+      "stored_field": "roe_stored",
+      "page_1based": 1,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        0.83,
+        2.3,
+        -1.47
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2019-06-30",
+      "stored": 2.62,
+      "stored_field": "roe_stored",
+      "page_1based": 6,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        2.27,
+        3.88,
+        -1.61
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2019-09-30",
+      "stored": 3.18,
+      "stored_field": "roe_stored",
+      "page_1based": 1,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        0.53,
+        1.23,
+        2.8,
+        -0.45
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000070",
+      "report_period": "2018-12-31",
+      "stored": 13.53,
+      "stored_field": "roe_stored",
+      "page_1based": 7,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        13.04,
+        14.29,
+        -1.25,
+        11.9
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000078",
+      "report_period": "2018-12-31",
+      "stored": 7.81,
+      "stored_field": "roe_stored",
+      "page_1based": 7,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        7.25,
+        11.55,
+        -4.3,
+        11.87
+      ]
+    },
+    {
+      "figure": "weighted-average ROE (percent, snapshot ROEJQ)",
+      "source_report": "reports\\roe-vintage-checks\\20261130T103320Z_1c184e46\\comparison.json",
+      "symbol": "000078",
+      "report_period": "2019-06-30",
+      "stored": 3.2,
+      "stored_field": "roe_stored",
+      "page_1based": 6,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        3.24,
+        5.76
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000062",
+      "report_period": "2018-09-30",
+      "stored": 477427159.79,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 3,
+      "page_evidence": "same_page_prints_stored_value",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        159247829.27,
+        27.25,
+        518968326.85,
+        61.77
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-03-31",
+      "stored": -28146000,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 5,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        28146.0,
+        1069337.0,
+        102.63
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-09-30",
+      "stored": -2258756000,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 4,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        120448.0,
+        130.95,
+        2258756.0,
+        244.58
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2018-12-31",
+      "stored": -3395500000,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 17,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        3395.5,
+        903.4,
+        475.86,
+        2130.8
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000063",
+      "report_period": "2019-03-31",
+      "stored": 132898000,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 4,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        132898.0,
+        28146.0,
+        572.17
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000065",
+      "report_period": "2019-03-31",
+      "stored": 37060310.86,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 3,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        37008759.42,
+        51726941.72,
+        -28.45
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2018-12-31",
+      "stored": 349626370.31,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 6,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        327372794.51,
+        259999748.93,
+        25.91,
+        38155424.99
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2019-03-31",
+      "stored": -34799574.36,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 1,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        -40729330.45,
+        11329392.56,
+        -459.5
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2019-06-30",
+      "stored": 84013760.24,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 6,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        74634759.22,
+        -9702870.94
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000066",
+      "report_period": "2019-09-30",
+      "stored": 116297951.08,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 1,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        25436491.88,
+        100071251.1
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000069",
+      "report_period": "2018-12-31",
+      "stored": 9498283023.12,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 17,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        1122343592.65,
+        706370517.97,
+        3019793527.04,
+        4663574599.76
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000070",
+      "report_period": "2018-12-31",
+      "stored": 236880844.36,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 6,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        248510007.68,
+        245587464.04,
+        1.19,
+        180808290.75
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000089",
+      "report_period": "2018-03-31",
+      "stored": 154991806.78,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 3,
+      "page_evidence": "same_page_prints_stored_value",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        157629330.38,
+        144052306.69,
+        9.43
+      ]
+    },
+    {
+      "figure": "deducted net profit attributable to shareholders (yuan, snapshot KCFJCXSYJLR)",
+      "source_report": "reports\\deducted-profit-vintage-checks\\20261130T103348Z_2386b614\\comparison.json",
+      "symbol": "000089",
+      "report_period": "2018-12-31",
+      "stored": 624705034.64,
+      "stored_field": "deducted_profit_stored",
+      "page_1based": 8,
+      "page_evidence": "stored_value_not_printed_on_page",
+      "prior_outcome": "differs_review_required",
+      "prior_values_on_label_row": [
+        154991806.78,
+        182262725.74,
+        196719168.59,
+        90731333.53
+      ]
+    }
+  ]
+}
