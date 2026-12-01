@@ -1,0 +1,111 @@
+{
+  "run_id": "20261201T115110Z_1acb5f66",
+  "generated_at": "2026-12-01T11:51:10.419022+00:00",
+  "kind": "material_breach_manual_review",
+  "source_diagnosis": "D:\\vscode\\Stock\\reports\\limit-violation-diagnostics\\20261130T130156Z_9afcc14d\\diagnosis.json",
+  "source_sha256": "fa5393c16f1739d49fd8303e770e4c42f7d15195ee90e54f3985fc3db8047409",
+  "incidents": [
+    {
+      "decision_date": "2024-09-24",
+      "symbol": "512070",
+      "actual_weight": 0.20739152677034087,
+      "limit": 0.2,
+      "approved_weight": 0.2,
+      "orders": [
+        {
+          "order_id": "39185b0dbc54c68d584a5648",
+          "symbol": "512070",
+          "side": "buy",
+          "quantity": 100,
+          "decision_at": "2024-09-23T16:30:00+08:00",
+          "execute_on": "2024-09-24",
+          "reference_price": 0.599
+        }
+      ],
+      "fills": [
+        {
+          "order_id": "39185b0dbc54c68d584a5648",
+          "symbol": "512070",
+          "side": "buy",
+          "trade_date": "2024-09-24",
+          "quantity": 100,
+          "price": 0.6053025,
+          "notional": 60.530249999999995,
+          "commission": 5.0,
+          "tax": 0.0
+        }
+      ],
+      "unexecutable_reductions": []
+    },
+    {
+      "decision_date": "2024-09-26",
+      "symbol": "512070",
+      "actual_weight": 0.20712399860838362,
+      "limit": 0.2,
+      "approved_weight": 0.2,
+      "orders": [
+        {
+          "order_id": "e5cef79aea126a1be2079fd0",
+          "symbol": "512070",
+          "side": "sell",
+          "quantity": 2300,
+          "decision_at": "2024-09-25T16:30:00+08:00",
+          "execute_on": "2024-09-26",
+          "reference_price": 0.645
+        }
+      ],
+      "fills": [
+        {
+          "order_id": "e5cef79aea126a1be2079fd0",
+          "symbol": "512070",
+          "side": "sell",
+          "trade_date": "2024-09-26",
+          "quantity": 2300,
+          "price": 0.63968,
+          "notional": 1471.2640000000001,
+          "commission": 5.0,
+          "tax": 0.0
+        }
+      ],
+      "unexecutable_reductions": []
+    },
+    {
+      "decision_date": "2024-09-27",
+      "symbol": "512070",
+      "actual_weight": 0.21150457208674353,
+      "limit": 0.2,
+      "approved_weight": 0.1164874933126347,
+      "orders": [
+        {
+          "order_id": "d165d4afc592397faac63478",
+          "symbol": "512070",
+          "side": "sell",
+          "quantity": 10900,
+          "decision_at": "2024-09-26T16:30:00+08:00",
+          "execute_on": "2024-09-27",
+          "reference_price": 0.684
+        }
+      ],
+      "fills": [
+        {
+          "order_id": "d165d4afc592397faac63478",
+          "symbol": "512070",
+          "side": "sell",
+          "trade_date": "2024-09-27",
+          "quantity": 10900,
+          "price": 0.709645,
+          "notional": 7735.130499999999,
+          "commission": 5.0,
+          "tax": 0.0
+        }
+      ],
+      "unexecutable_reductions": []
+    }
+  ],
+  "review": "all three are 512070 during the 2024-09-24/27 market rally: order quantities were fixed at the decision close (0.599 / 0.645 / 0.684) but execution prices rose next session (0.6053 / 0.6397 / 0.7096). The final sell of 10,900 shares still left weight 0.2115 > 0.20 because the price rose faster than the reduction. Engine freezes additions and submits successive sells; no fabricated fill, no data error, no unexecuted reduction recorded.",
+  "classification": "price_drift_during_extreme_rally_not_engine_bug",
+  "limitation": "daily-open-plus-slippage execution cannot reconstruct intraday liquidity/queues; fast markets can keep actual weights above cap for several sessions",
+  "resolution": "registered as known model limitation; no engine change",
+  "gate_action": "unchanged",
+  "backtest_ready": false
+}
