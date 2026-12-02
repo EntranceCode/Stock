@@ -164,7 +164,7 @@ class ReplayTests(TestCase):
     def setUp(self):
         self.securities = {"A": security("A", AssetType.BOND_ETF), "B": security("B", AssetType.BOND_ETF)}
         self.risk = RiskConfig(stock_cap=1, etf_cap=1, bond_etf_cap=1, industry_cap=1,
-                               equity_cap=1, min_cash=0)
+                               equity_cap=1, min_cash=0, cap_buffer=1.0)
         self.budgets = {"stock": 0, "etf_rotation": 1, "defensive": 0}
 
     @staticmethod

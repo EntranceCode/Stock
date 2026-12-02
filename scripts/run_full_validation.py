@@ -563,8 +563,8 @@ def main(argv=None):
                         help="逗号分隔的证券代码，只回放该序列声明的这些符号（子集，报告登记）")
     parser.add_argument("--symbol-limit", type=int, default=None,
                         help="按代码排序只回放该序列声明的前 N 只（子集，报告登记）")
-    parser.add_argument("--cap-buffer", type=float, default=1.0,
-                        help="目标权重占 cap 的比例 (0,1]；0.98 给 T+1 价格漂移留 2%% headroom，默认 1.0 为历史行为")
+    parser.add_argument("--cap-buffer", type=float, default=0.98,
+                        help="目标权重占 cap 的比例 (0,1]；正式默认 0.98 给 T+1 价格漂移留 2%% headroom，显式 1.0 复现历史行为")
     args = parser.parse_args(argv)
     if not 0 < args.cap_buffer <= 1:
         parser.error("--cap-buffer must be in (0, 1]")

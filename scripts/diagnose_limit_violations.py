@@ -104,8 +104,8 @@ def classify_violations(decisions, cap_by_asset, equity_cap, min_cash, tolerance
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--series", type=Path, required=True)
-    parser.add_argument("--cap-buffer", type=float, default=1.0,
-                        help="目标权重占 cap 的比例 (0,1]；默认 1.0 为历史行为")
+    parser.add_argument("--cap-buffer", type=float, default=0.98,
+                        help="目标权重占 cap 的比例 (0,1]；正式默认 0.98，显式 1.0 为历史行为")
     parser.add_argument("--out", type=Path,
                         default=PROJECT / "reports/limit-violation-diagnostics")
     args = parser.parse_args()

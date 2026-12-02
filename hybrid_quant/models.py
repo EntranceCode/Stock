@@ -387,9 +387,10 @@ class RiskConfig:
     min_cash: float = 0.05
     # Fraction of each cap used as the *target* weight, leaving headroom for the
     # T+1 price drift between the decision close (where targets are computed)
-    # and the execution open. 1.0 keeps the historical behaviour; <1.0 pins the
-    # target below the cap so small drifts do not constitute a limit breach.
-    cap_buffer: float = 1.0
+    # and the execution open. User-approved formal default 0.98 (2026-12-01):
+    # a 2% headroom reduces actual limit breaches from 39 to 8 in the strict
+    # two-year replay. 1.0 remains available explicitly for historical parity.
+    cap_buffer: float = 0.98
     target_annual_vol: float = 0.12
     annualization: int = 252
     vol_window: int = 60

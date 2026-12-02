@@ -151,7 +151,7 @@ class PortfolioRiskTests(unittest.TestCase):
         s, e, b = security("s", AssetType.STOCK), security("e"), security("b", AssetType.BOND_ETF)
         decision = apply_risk(
             {"s": 0.15, "e": 0.20, "b": 0.25}, snapshot(s, e, b), RiskState(),
-            RiskConfig(stock_cap=1, target_annual_vol=1),
+            RiskConfig(stock_cap=1, target_annual_vol=1, cap_buffer=1.0),
         )
         self.assertAlmostEqual(decision.approved_weights["s"] + decision.approved_weights["e"], 0.25)
         self.assertAlmostEqual(decision.approved_weights["b"], 0.15)
@@ -203,23 +203,25 @@ class PortfolioRiskTests(unittest.TestCase):
         self.assertGreaterEqual(clipped.cash_weight, 0.5 - 1e-12)
         self.assertLessEqual(sum(weight for symbol, weight in clipped.approved_weights.items() if symbol != "b"), 0.4 + 1e-12)
 
-    def test_cap_buffer_pins_target_below_cap_and_default_unchanged(self):
+    def test_cap_buffer_formal_default_and_historical_parity(self):
         b = security("b", AssetType.BOND_ETF)
         proposal = {"b": 0.5}
-        # default buffer 1.0: target equals the cap exactly (historical behaviour)
-        base = apply_risk(proposal, snapshot(b), RiskState(),
-                          RiskConfig(target_annual_vol=1))
-        self.assertAlmostEqual(base.approved_weights["b"], 0.15)
-        # buffer 0.98: target capped at 0.98 * cap = 0.147
-        buffered = apply_risk(proposal, snapshot(b), RiskState(),
-                              RiskConfig(target_annual_vol=1, cap_buffer=0.98))
-        self.assertAlmostEqual(buffered.approved_weights["b"], 0.147)
-        self.assertLess(buffered.approved_weights["b"], base.approved_weights["b"])
+        # Formal default 0.98: target is capped at 0.98 * 0.15 = 0.147.
+        default = apply_risk(proposal, snapshot(b), RiskState(),
+                             RiskConfig(target_annual_vol=1))
+        self.assertAlmostEqual(default.approved_weights["b"], 0.147)
+        # Explicit 1.0 reproduces the historical target-at-cap behaviour.
+        historical = apply_risk(proposal, snapshot(b), RiskState(),
+                                RiskConfig(target_annual_vol=1, cap_buffer=1.0))
+        self.assertAlmostEqual(historical.approved_weights["b"], 0.15)
+        self.assertLess(default.approved_weights["b"],
+                        historical.approved_weights["b"])
 
     def test_cap_buffer_validation(self):
         for bad in (0.0, -0.1, 1.01):
             with self.assertRaises(ValueError):
                 RiskConfig(cap_buffer=bad)
+        self.assertEqual(RiskConfig().cap_buffer, 0.98)
         self.assertEqual(RiskConfig(cap_buffer=1.0).cap_buffer, 1.0)
 
     def test_unverified_and_incomplete_lookthrough_reject_new_equity(self):
