@@ -88,7 +88,9 @@ def main():
         time.sleep(args.delay)
         # Eastmoney push2 quote f189
         try:
-            market = "1" if symbol.startswith(("6", "5")) else "0"
+            # SSE securities: 6xxxxx A shares, 5xxxxx funds, 900xxx B shares.
+            # Everything else (000/002/200xxx) is SZSE.
+            market = "1" if symbol.startswith(("6", "5", "9")) else "0"
             resp = session.get(EM_URL, params={"secid": f"{market}.{symbol}",
                                                "fields": "f57,f58,f189"}, timeout=15)
             raw_path = output / "raw" / "eastmoney" / f"{symbol}.json"
