@@ -1,0 +1,271 @@
+{
+  "run_id": "20261202T044807Z_e531e4cb",
+  "generated_at": "2026-12-02T04:48:07.235525+00:00",
+  "kind": "alternative_second_source_listing_verification",
+  "purpose": "verify B-share listing dates excluded from the primary BaoStock cross-check; explicit alternative provider",
+  "primary_report": "reports\\stock-listing-verification\\full\\20261117T103904Z_cb6ddb62\\verification.json",
+  "primary_sha256": "fe364e81a92d4bde5ead5650dcf446bde934e14a548e2b923b43fc904b77e8e8",
+  "third_source_manifest": "data\\external\\stock_listing_third_source\\20261202T041523Z_2f5b649a\\manifest.json",
+  "third_source_sha256": "16a4803a422f60824647ce2bd354038daba09afb419847c1205f6631088ca80a",
+  "caution": "Eastmoney and BaoStock share the same listing-date definition; this is an alternative independent provider, NOT an official exchange record and NOT a change to the primary report or any gate",
+  "gate_action": "unchanged",
+  "backtest_ready": false,
+  "outcome_counts": {
+    "match": 16,
+    "missing_alternative_second_source": 12
+  },
+  "checks": [
+    {
+      "symbol": "200002",
+      "official_listing_date": "1993-05-28",
+      "alternative_second_source_date": "1993-05-28",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "c41a94f79e473154832a5deb4e0b73f993bdd58f70a60948168239336476a81d"
+    },
+    {
+      "symbol": "200003",
+      "official_listing_date": "1993-06-29",
+      "alternative_second_source_date": "1993-06-29",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "dccfbb7524002880ed65034906354f38582244cf16e14fa44a82af7d71ef528a"
+    },
+    {
+      "symbol": "200013",
+      "official_listing_date": "1992-05-06",
+      "alternative_second_source_date": "1992-05-06",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "7a7ca8a43acb8a62e81a36fec2b00dd858e74da267ea4bfb2078607a747d2781"
+    },
+    {
+      "symbol": "200015",
+      "official_listing_date": "1992-06-25",
+      "alternative_second_source_date": "1992-06-25",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "e93c812d41b3216614676da8ee7b103263a674fecfe146f1a58d8d0c361dc0c1"
+    },
+    {
+      "symbol": "200018",
+      "official_listing_date": "1992-06-16",
+      "alternative_second_source_date": "1992-06-16",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "c5398f50b675090c6bcf1d59ad1b51ca14debd337eff885b64662ba1b77bba52"
+    },
+    {
+      "symbol": "200024",
+      "official_listing_date": "1993-06-07",
+      "alternative_second_source_date": "1993-06-07",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "48255f456d2fc8905b49af8f4541214bd215ecbb228b8c3bff034a015bd1b8c1"
+    },
+    {
+      "symbol": "200039",
+      "official_listing_date": "1994-03-23",
+      "alternative_second_source_date": "1994-03-23",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "114a9a9bddab46d089f753dcff78a959a2421740957ab85c706a63d8f5da9394"
+    },
+    {
+      "symbol": "200041",
+      "official_listing_date": "1994-05-30",
+      "alternative_second_source_date": "1994-05-30",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "59f1c32d110d93f953657caa9de846a93c347540c257fc25c907f09c360c600f"
+    },
+    {
+      "symbol": "200053",
+      "official_listing_date": "1995-07-28",
+      "alternative_second_source_date": "1995-07-28",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "5a24a9a2893672569ed1ce2ff1862d94acfdc784de69ad3a7c2159f65742eb0c"
+    },
+    {
+      "symbol": "200054",
+      "official_listing_date": "1995-07-25",
+      "alternative_second_source_date": "1995-07-25",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "b91cfd82cab8f5d17ca3a3fb1b21fa9407b7e7b6d03dc55fbab65dea29a9e7a8"
+    },
+    {
+      "symbol": "200057",
+      "official_listing_date": "1995-12-21",
+      "alternative_second_source_date": "1995-12-21",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "7c18a29c3cb322c64ae382310c713dbcb486409dea32be7fcdd9b71ac89a5c79"
+    },
+    {
+      "symbol": "200152",
+      "official_listing_date": "2000-09-12",
+      "alternative_second_source_date": "2000-09-12",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "4e6da63a2862c4877881258e80ed64265d2a2f18fe07b245775e6e138ecac99e"
+    },
+    {
+      "symbol": "200160",
+      "official_listing_date": "2000-09-29",
+      "alternative_second_source_date": "2000-09-29",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "66375a5360c538a9034ca53321e7be03910d7b987fc4fad119ed246ca85d7b3d"
+    },
+    {
+      "symbol": "200168",
+      "official_listing_date": "2000-10-27",
+      "alternative_second_source_date": "2000-10-27",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "1c322c07624b590c2b6cd21e16f1262d59adb8b19fced7c3c24ce65fda9fed29"
+    },
+    {
+      "symbol": "200413",
+      "official_listing_date": "1996-07-08",
+      "alternative_second_source_date": "1996-07-08",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "a172bda11fae433248bb46eeaa57a5e9140b6bf3c6527b9d970a67bfc27e0db3"
+    },
+    {
+      "symbol": "200418",
+      "official_listing_date": "1996-07-18",
+      "alternative_second_source_date": "1996-07-18",
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "match",
+      "verified": true,
+      "evidence_sha256": "cd87b150ee06f13376ba671628e2223d0ac0ba38334781681128818643e7e58b"
+    },
+    {
+      "symbol": "200513",
+      "official_listing_date": "1993-07-20",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "200613",
+      "official_listing_date": "1996-10-08",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "200770",
+      "official_listing_date": "1998-04-15",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "200771",
+      "official_listing_date": "1998-04-28",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "200986",
+      "official_listing_date": "2000-07-06",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "900935",
+      "official_listing_date": "1995-07-27",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "900949",
+      "official_listing_date": "1997-09-23",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "900950",
+      "official_listing_date": "1997-10-16",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "900951",
+      "official_listing_date": "1997-10-21",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "900953",
+      "official_listing_date": "1998-06-24",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "900956",
+      "official_listing_date": "1999-07-15",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    },
+    {
+      "symbol": "900957",
+      "official_listing_date": "2000-07-28",
+      "alternative_second_source_date": null,
+      "second_source_provider": "Eastmoney push2 f189 (alternative second source; same definition as BaoStock ipoDate)",
+      "outcome": "missing_alternative_second_source",
+      "verified": false,
+      "evidence_sha256": null
+    }
+  ]
+}
