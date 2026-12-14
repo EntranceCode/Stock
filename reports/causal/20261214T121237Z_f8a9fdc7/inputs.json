@@ -1,0 +1,1055 @@
+{
+  "files": [
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00000.parquet",
+      "sha256": "8228dcec6c17a3db35cee8495d1455a1657f4b2f084116d8b63a8f2a2d915653",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00001.parquet",
+      "sha256": "6910b6776a822afce6c0e8f3b065fc97599c664e55b5ee7e2f9b1f5a5b58e52d",
+      "rows": 11801
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00002.parquet",
+      "sha256": "cc2e7ef706ed90e7f78f0227d6fb986806d200fd220b8464a46c22f29e1740fb",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00003.parquet",
+      "sha256": "e3eb09511b763bd79d1b9e218e113034076b9057abb01186d5008e5b324dec13",
+      "rows": 11926
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00004.parquet",
+      "sha256": "b3b1797033a12496108a8dc8e348f89ade28e4e39d5abbe41224476c55276a2f",
+      "rows": 7518
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00005.parquet",
+      "sha256": "79aae9d8d18b491e33dd771ca74dd5b3b0313093e79119af81abef472f8241c0",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00006.parquet",
+      "sha256": "c3e4d1d7e0e4dab39a0e5e458a06645f2e27036fbe56dfa67ecd4030e1f8e056",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00007.parquet",
+      "sha256": "32553ec7acbad746c1b3a9cd70550d72a779598711a45e6e0326ded529251535",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00008.parquet",
+      "sha256": "989101d728851a081185f03c2b3ee5e4df2eb2dbd72505a5e697de0c4fd961dc",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00009.parquet",
+      "sha256": "30c33e577a40e1466becdf8bf6c7cbb3bcab1201be39e9c337cb41c051d4a4c4",
+      "rows": 12187
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00010.parquet",
+      "sha256": "9a8036fc584ae474a12f7ba2bc8b998c90ccf54747ba12b31ef2b222c9450e4a",
+      "rows": 11094
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00011.parquet",
+      "sha256": "7aba5afdebd798a4033b37f94fc24221e915ac859476ab477103b2946004a6a0",
+      "rows": 10799
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00012.parquet",
+      "sha256": "fca3ceb7467bce12db7ce8f1cecce86ccab6b73e40fa4ada74738d2a8de3d62b",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00013.parquet",
+      "sha256": "17a0fec993123ed654d4f08155688290943958514a535a12f8b4c6198616c1c4",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00014.parquet",
+      "sha256": "f41464152369484f9dfc0ce8fe0cfb5a6c7f9335160d070c168498bebb014ec4",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00015.parquet",
+      "sha256": "ec2e09f7d585ab11620f7f7afca051afdc178287fed6ea9fe03e3bca1c9fc16c",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00016.parquet",
+      "sha256": "782b05db2ed42a516a50c18455737d68836ed5902e7af2dd2ecc668744d5a5ef",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00017.parquet",
+      "sha256": "8c6b3a884b7e9770ac38bffaabb98912778903479def8be95e3f65b6ab544bdd",
+      "rows": 11822
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00018.parquet",
+      "sha256": "f0d7e2288098439f24a23c3d30a467422e6a54747485968262c842e8500bd269",
+      "rows": 11195
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00019.parquet",
+      "sha256": "759455beca3059278877b03105251a8fe1721ba0cc8d8c3121ce82fe6947ff20",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2015\\part-00020.parquet",
+      "sha256": "7df876dada227556f26f97e3c0f0c200ff35f728d2d90c2acac07187a7fd79e0",
+      "rows": 8104
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00000.parquet",
+      "sha256": "212e91fdbdce7844f0801a99397970dc3fa954f219d626667fca5429a196f0c0",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00001.parquet",
+      "sha256": "aecdb71a98f63cf5dbb572fc873f731e93a91600738e57668d78196f3780b3a2",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00002.parquet",
+      "sha256": "2ef972f16efd9b85b853f0b18756ac4793c7634b1781de8667ec610ca60444f8",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00003.parquet",
+      "sha256": "bd5799a54aa74a60e6212a6d91f0c2da0d11a1d59317db7d78277afa2f7788a5",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00004.parquet",
+      "sha256": "9e67f6437aada6d1db818350e2eee8c6ed996ae681e82617453ae1b52839cba0",
+      "rows": 8784
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00005.parquet",
+      "sha256": "2e888e0e346864df4a22805af9590a05d1dcce5c7987d8fae2679b84bd00df56",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00006.parquet",
+      "sha256": "382dd37a248d055deb58194522c91b78255ef57ddebae73c9301052540437801",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00007.parquet",
+      "sha256": "1ee8d57e0e42a349e92a0aadf31fbfe6780d2c3e7f424a996f9601a98693e47e",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00008.parquet",
+      "sha256": "f0925a5e32214ef39a5858e4eef52103e6892f2766fda6720bacf03b3b752b23",
+      "rows": 12044
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00009.parquet",
+      "sha256": "f96701c5942279b7abc37cc86218838bc9f4ca2184940177c9b6d6ae07bb58d0",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00010.parquet",
+      "sha256": "35faa119f51be687b1f026ddc49928886d55ae67943d8f740100882accd6bb5d",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00011.parquet",
+      "sha256": "b507af8c92ed2de60df145eb57b926dc3c538e1a91a66f3838b4135ddc8ef68e",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00012.parquet",
+      "sha256": "932af45e4c88b4c7cba72370e2b4b65b884f17b9ccf0332364d615358a946b27",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00013.parquet",
+      "sha256": "c6b918c3a472af65e211afefc8e81c83b9aea05169c1b7aefb18ce8f59d6619c",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00014.parquet",
+      "sha256": "56984d04602220ea912016a0fbe8d107078766f13ce04e9561e3b7bd7723aaa1",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00015.parquet",
+      "sha256": "67c5736eff5a1e67a693a1071bc527b2842d9b40029d7af3c492c88ea7836756",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00016.parquet",
+      "sha256": "4ec747eacc60730af25de98c0f51395f249a2bc2db3e5b541b55b2c7653a5b9c",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00017.parquet",
+      "sha256": "eb68d13bdfacecf82b0c6c32fc7e7f2ad172090526d1515cbe2cc4a887c8eafd",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00018.parquet",
+      "sha256": "cf6f717a7986adc0bfcb83472a2f3060fb55931b1aa765334873c947bb2dcaf1",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00019.parquet",
+      "sha256": "3929bf7676e597d8727d90e1117de2ec8b7294831bf52d1c1d8a78d7c3bb7735",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2016\\part-00020.parquet",
+      "sha256": "dc74c6c0f1173cd9a1e23cc5115790d75a7cd2017f9d077aef55e15ead204070",
+      "rows": 10248
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00000.parquet",
+      "sha256": "aaea133edb3db8abcd90ca4c224af494856d61bde19bb4cf4ebfe5e85c82345d",
+      "rows": 11982
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00001.parquet",
+      "sha256": "95272ccf02d273dc968aabc81f275f413001004c5e6712cb87646ac2afb8e96c",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00002.parquet",
+      "sha256": "3a68960889e90e1882ac3d3e3d6286fba7d8ab46bd884091ba13e6918bec90a1",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00003.parquet",
+      "sha256": "856fbb579f6e62fc5e7fb87b205a27d4c02557e26f059302c7838abe88322e10",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00004.parquet",
+      "sha256": "89426fb0f7d3a94648bee8d0bef245ac5a36ca34230a5445f6b8cc509d07e760",
+      "rows": 8784
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00005.parquet",
+      "sha256": "7c2ff6acb5b51bc860dd02aaa25fac928854563ecc34497e5b697fd7e3102643",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00006.parquet",
+      "sha256": "349cec095abd827f13a55c9e5e79b1bd87bd2d999c7d474f77d6dc7c7dfe450f",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00007.parquet",
+      "sha256": "a438902412b83f70d6248f06528a0cf264becb8274e68ceca70dc3dc668dad78",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00008.parquet",
+      "sha256": "a464ce8ab7d4beb7687bcfa2876a0f5a7a77d0092f09cd30186f470cd43f2e66",
+      "rows": 11956
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00009.parquet",
+      "sha256": "26fe2a1d01f2e1a5f38c86ed8b6776990158b12b3d6d588849ab7040ceaf0ecd",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00010.parquet",
+      "sha256": "c4c20e7a5eaf1786a478274371bf3ef1400966aca295e98c792c5d69fc6da7ea",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00011.parquet",
+      "sha256": "c58c98e28450e360cbf787537ff638318f858eeb22a35bfdabfa767b4f02d486",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00012.parquet",
+      "sha256": "b254e0c8acd33df119824a0a4c86c2f73a6a17d60c44ece50c618f0b5d1c1bdc",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00013.parquet",
+      "sha256": "910410ecfafe4f9cf818dd2e72c03c5d59d39dca7be2920533c1c81497dea2a3",
+      "rows": 12196
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00014.parquet",
+      "sha256": "0c0ea2007eb67cdfa935aa4a43a5dc1cb159191cd9074655b56b9aee33ea28b9",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00015.parquet",
+      "sha256": "82c565e3ad9bf4418e33bf32b57e886088dbfe97da301feae9a01bc572fb6f5c",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00016.parquet",
+      "sha256": "59d2416d33674e65025dd5903198c08f2ecf02caa059d716c63f2f5d1d885534",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00017.parquet",
+      "sha256": "ae4bd42c5e5d7119bd667356c0d545fad2121a09507bbddd31e0a0c86bc3f13a",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00018.parquet",
+      "sha256": "24ca6e1061223c98e228cd071535249d6c82e221933d727f9e62356719f71a06",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00019.parquet",
+      "sha256": "373b3fd52c0ad6f1c87890fda0cd941a4d1b2d3500eeb6729444bc537fee7af7",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2017\\part-00020.parquet",
+      "sha256": "6ea187ec925437b8f62b9a5a3e84e606580b4db6cab83c12d39a4f309ad56373",
+      "rows": 10248
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00000.parquet",
+      "sha256": "e57e43e5f80afd9945ad2475a9a036f5938600d37a0776e7818ca343d6c1b719",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00001.parquet",
+      "sha256": "4d2962280cc84ca6ae7b896b7a5920066d05e869b184e526978cd6e62af07557",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00002.parquet",
+      "sha256": "2ff55d6c3f88e88f9838d4e3a02c823c60eaa6b1554b5752eef52704556a3e76",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00003.parquet",
+      "sha256": "46164e94fbc0195f2d37af687b68dba180eca2557d368c08f46aa20065526673",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00004.parquet",
+      "sha256": "74a8590b4908a205ffa5f5536256e3b0f6ea19e2aa014f9a5ac62009440c6966",
+      "rows": 8748
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00005.parquet",
+      "sha256": "1dadee252abb1c1642b158461602e98ef7865d650b758da57f7d48557fbc5343",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00006.parquet",
+      "sha256": "53b6b79517d842e9c18d95905d66b87e93a7ee6606b9856b1c885f95136b36df",
+      "rows": 12036
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00007.parquet",
+      "sha256": "4cc86d56e63e2a22af46ded12dbcb284a529e090e9a16b945a4412bd8b0b26d4",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00008.parquet",
+      "sha256": "b080e64092c6f053e0d052415b6f0264fbb5d434213b0e3d5522a8511ba9c51d",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00009.parquet",
+      "sha256": "0c345db870a05231b6d2d9713216edef50f7660e06c91b58828e443713e2cf82",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00010.parquet",
+      "sha256": "2d42f5b9186e6c6ea8315cbee8e1ec453a0fbef2d918b32cb92a25879234d2cb",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00011.parquet",
+      "sha256": "f375507bea6231580fa947df45f7d77c54d974f1b89baee30efa4e404fd3243b",
+      "rows": 12148
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00012.parquet",
+      "sha256": "0c435b5348dba0724b78dec763d2b9e3981a7cc7b38ab6670cdd62f23ed5bbe2",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00013.parquet",
+      "sha256": "147e69aafe9d0c0afea173db4821eed5d07f80879ab50ce8f0fc5e6762a241bd",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00014.parquet",
+      "sha256": "3cc9f558d9854372883e4d1e962ea6007dc71d44fbc66d337fb35c4d3c22ec06",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00015.parquet",
+      "sha256": "34d768d1a42d320d8550f3d90e06828f414bacd071c8f30a4e3d42d3bb9343b5",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00016.parquet",
+      "sha256": "6e6e8343eef19c8fd9dd8559a558155dc45abfb76883e111e149f3e4c2d8cf2f",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00017.parquet",
+      "sha256": "e3bbe84cc7cbe5336925175996bad2506a49ebae65163404dd2caf0e9c166c04",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00018.parquet",
+      "sha256": "7500283e724c98c1dcf95012f7ce01a0c7a0496606bb92e845e59b88d4e93b8b",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00019.parquet",
+      "sha256": "e808c1d2d919bad879190ad75e42ab65b2073fea612ec7690c88dc0b5f40fd90",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2018\\part-00020.parquet",
+      "sha256": "d1e018439a475cbb1c2d2a2c1961f2a70640084727c495b0e6f1df6d283dfa97",
+      "rows": 10206
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00000.parquet",
+      "sha256": "2f437ec960f7ac92436026d3007afd4b968db430f590cc5af141d81b5ee34099",
+      "rows": 11956
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00001.parquet",
+      "sha256": "2bc2e2216f6fd1f309f2c000dff56460f31c9fd0ebe0e6035bc76db2073a4de7",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00002.parquet",
+      "sha256": "3f548d8d313f9f7c45031fc02ef2a60e76f781333188b7bfcbb76dcc2f640841",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00003.parquet",
+      "sha256": "c285497aefc7884d44f4cef6dea6ad69effbad1bd57c28e2877e69b1483178c4",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00004.parquet",
+      "sha256": "73611b7b75ee0ad67c61f37f7fad7dc4928dbce4fc830e5e71238afb428f3808",
+      "rows": 7880
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00005.parquet",
+      "sha256": "c8f51a759f968b322d5712c5a9e70012b4b4251f2a299f1d76e9af3fe65e7d39",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00006.parquet",
+      "sha256": "c2c5b8e534c1d42838ed4d00a276d7434dd82a2b4b54af76ef5688a297560402",
+      "rows": 11956
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00007.parquet",
+      "sha256": "2783f5568acb1c1e5d290ba31b2f923cd088053ad1480b7ff16a00b8e03a7b43",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00008.parquet",
+      "sha256": "506d674abbeb58f4f729c986226275d7108978d3fde898f8564183ac934373b1",
+      "rows": 11943
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00009.parquet",
+      "sha256": "3514e051460eae221f92b31e4beb07862e699005199acf9954566c27d341bbf1",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00010.parquet",
+      "sha256": "23adc7533c02bcc03dc9b970cea00199d27989c1373290cb6edfc8c3be988302",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00011.parquet",
+      "sha256": "6fdfd4d8e899aef06e007b9bc87dea02642c765c57f37dd9b9f08c344145f219",
+      "rows": 11956
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00012.parquet",
+      "sha256": "06b3246302d4a3ae54b8789785ea9a7e5d1976c57e1975dce9e29751907f0a4c",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00013.parquet",
+      "sha256": "dfff3d84ce1ee959295ac82ea982c4788cf9ec7d62f70e88d6066f7359b029e2",
+      "rows": 11712
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00014.parquet",
+      "sha256": "c02e1bf2d347ffce65ef59ba47636df263753af69d1d3fcd42d756e12e69c324",
+      "rows": 12081
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00015.parquet",
+      "sha256": "82a726449d9b0d68643f5cafddd306f96328e4811a84b243664c65acf625b4b2",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00016.parquet",
+      "sha256": "abf5af3fe939a458cc04b66ecee40fe83e851c906ad9d8128bd11d1ab6927808",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00017.parquet",
+      "sha256": "c7fda40a2df2f435021a344ef8dc6f000e84a8985a1de2b28220dae27bcae97d",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00018.parquet",
+      "sha256": "22e5e33d6ad86df4c65584ec52aa8f9bfea4ea55386ede868da7eb49ea507e81",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00019.parquet",
+      "sha256": "fa9357627b9445ea838899eb2a3cf11dfcd1af6090117b89645f0b1153c9802c",
+      "rows": 12200
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2019\\part-00020.parquet",
+      "sha256": "60852f6e1267b4910ca37bedb5bbaebde35aaedd4846a1b8cdb93143813289e2",
+      "rows": 10248
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00000.parquet",
+      "sha256": "5da7df015df0b0132a4fbebf388e545a96edbc44cfc54e168b6a24256d7ff0ef",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00001.parquet",
+      "sha256": "61000e4064cd23ea500d3b30163631c042aa58a9bd595b4db71904ecc9bcc58e",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00002.parquet",
+      "sha256": "01637afd3ef7a03f721f4a25a5a47037b082b81748b4c6f9972be17e6221bca4",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00003.parquet",
+      "sha256": "977de3a8f0fd528cfee93f2f190c59b22acb92437942719216965a6cd5ce8f82",
+      "rows": 12064
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00004.parquet",
+      "sha256": "5036ba97f364f29afccff03488a9c614985da93606fc3d1dc0331a838fd0c0d9",
+      "rows": 7739
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00005.parquet",
+      "sha256": "6725f5ac74831afe56dfa0df833859f8d14050af8791453795557f3ff45c86fb",
+      "rows": 11913
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00006.parquet",
+      "sha256": "4525000856e6e61ea3f37ae7522a4616978aabe8f2fab6999fd63a4258c5acfc",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00007.parquet",
+      "sha256": "de9434c458ecc8a644e5d3603db3f3b239a3072512070b8dca339679feed3ec3",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00008.parquet",
+      "sha256": "dcb9f0b87151de354893ce00ebe1c7ada253aafbc671ecbab98629edfe6c989c",
+      "rows": 11664
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00009.parquet",
+      "sha256": "c7be7723bb4ba0c4695218ae81d40eab7372086f086104e0f8b21e42c68c617d",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00010.parquet",
+      "sha256": "59edf470048a1c031adfd788f65c3faaec8021f9bccc162364285f5d0da92455",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00011.parquet",
+      "sha256": "3a47c07bab3c9123f50e188fb6b74601b22e60c980885f9b3dc0951ab6077bdc",
+      "rows": 11668
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00012.parquet",
+      "sha256": "22177a349e9c5e978de0d003d71ccc4b65fe3f23d7f867bbe03601941a23a731",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00013.parquet",
+      "sha256": "8701bb374e5ba434e95d1f2b7a273c65942d4b4df4abac89576a20927a088093",
+      "rows": 11664
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00014.parquet",
+      "sha256": "06610d2f70e7c7787a2716e12a026c8c1b8ad0e98a3220e8179d73849c8f91be",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00015.parquet",
+      "sha256": "1c4501aeeabe00f99cbd6649674b9f15f4d028e29c316663593e9b6a919be9cb",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00016.parquet",
+      "sha256": "76e569ec25269913a14700406efd2ec40a948bb29799acd1c31bbdde65bf40f5",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00017.parquet",
+      "sha256": "8f01b460ab0a062156521773dd3c252c299ff23dd83e3793b1299e24870ceb5c",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00018.parquet",
+      "sha256": "6ec47279d2f2bca2d30d0ee5d6efa9330250ec4b9751c47c302fdc2a657a3faa",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00019.parquet",
+      "sha256": "ecc36a065bcc4a5e641a26b2d71966a69df6126ecdd386649c39e1e0215f5122",
+      "rows": 12080
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2020\\part-00020.parquet",
+      "sha256": "d17ff4dd1e4efb4cd7f5778d210ae7e7cee436e862eb8026d51d9b8b1b45e9f9",
+      "rows": 10206
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00000.parquet",
+      "sha256": "f781bd28dc2c72ddfbb5c2e4850a09bc770d316c501a7247c40a2f06f592995c",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00001.parquet",
+      "sha256": "d00821474cb96511f37a48be29d5a09bb062af133f18304da31c33ff3db2bdc1",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00002.parquet",
+      "sha256": "bcd3c56e24cf5bc42c04d42f6eb259a880636bede22c489cd3a964aebd5225e6",
+      "rows": 12004
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00003.parquet",
+      "sha256": "943f90cbb6faf3062ac3e2b0518ce160dceec3fe61b67052347102c2c5bab55c",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00004.parquet",
+      "sha256": "970bc5cda5d6bb2be67f4db06cabc871d03ee82492b5fb1d87e006d01424af85",
+      "rows": 7533
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00005.parquet",
+      "sha256": "7e482b5e74a82d9afd3e5b5ddabc5c159254a7943c3eb8a47a41c91bca1d9dc5",
+      "rows": 11664
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00006.parquet",
+      "sha256": "ddec9ebd88d290e915b4be2101ce49a7f1739f434c08a0c7030a4bd72ee16dbd",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00007.parquet",
+      "sha256": "8f892c8f45e903826264276bbfb1b321e870aaf460a9158a7886b5bc74d53b8a",
+      "rows": 12005
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00008.parquet",
+      "sha256": "75299f9c5623fd06f7b50b2bbe05efeb08790a800293890424bc342845a36210",
+      "rows": 11295
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00009.parquet",
+      "sha256": "916854a937ff470cd187463315309d41cb6c54cfd697251fcb06a5756edb1b55",
+      "rows": 11958
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00010.parquet",
+      "sha256": "e13c6b41f3ead657d15dac685bb08b157db89e5263fd981955cbbc4917d635d3",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00011.parquet",
+      "sha256": "a901a57e1dcc28a144d9edbe5530bc78b48c02cd2c2fba7b046605364344adea",
+      "rows": 11664
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00012.parquet",
+      "sha256": "b7c7522a1f68d4d235ac5b1bf2cf5f201f2ad9fd3580e037c6ff86ee3e3e08ea",
+      "rows": 11864
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00013.parquet",
+      "sha256": "b9766a0e9fe2039ea1a91fb0456dee644f4c86c0c0b87cb5cabcf891abb3c0fa",
+      "rows": 11664
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00014.parquet",
+      "sha256": "144a29566088bc42557a2a4f619cba1e78c0fb883a3818b3a3706dfb5a5a8e26",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00015.parquet",
+      "sha256": "f777ca8dd21b9e5c442e942510fe64b4d8bf0b193dd7d6027c146a2c34322703",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00016.parquet",
+      "sha256": "dae2751ac48575a3a3588874dd1e6583069d6517a2b6373e86caccbfdb682246",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00017.parquet",
+      "sha256": "f3711ee1954134c1320855c67d2ee5315065506280efeee6ecfc34ff66a1e324",
+      "rows": 12036
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00018.parquet",
+      "sha256": "82c7abd4ced7d8f755e26ec14e3086ab43e2b1e425fc58a23e9ec0acf805ef5b",
+      "rows": 12150
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00019.parquet",
+      "sha256": "7bb0e47fceb1d61579e4f92681382f68faa36b850b8ab17374e15a8dd21e0296",
+      "rows": 11907
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2021\\part-00020.parquet",
+      "sha256": "2b68bb97f59226b81a3997a77533f67f32b4252ab40305f70440f95a783c1c5b",
+      "rows": 10124
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00000.parquet",
+      "sha256": "e60b66ba23e67d0838a97f9ac1c154a4d27a992d69cc9bf2109c532a5a27e906",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00001.parquet",
+      "sha256": "eaa7441c3701a4d27614b853195fe5982055f762d35737dc5506db167e1c8ff9",
+      "rows": 12100
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00002.parquet",
+      "sha256": "fd92dd5cf18c7c9bc3997c4310cda5080b8ebbc77c1c560242817627e21b9189",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00003.parquet",
+      "sha256": "9fd43dcaacad981db71bb8340b34b839d087fee850e899cb789fad02909de007",
+      "rows": 11727
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00004.parquet",
+      "sha256": "f6c75c82a410914aad66dcdf5aaa3f956fd1a6e32e0ebb45695fd640d12c7c57",
+      "rows": 7502
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00005.parquet",
+      "sha256": "7a5f77cafddffd7686c77c6e290c0bcf942905cd6e48df12058bdbdabbf27374",
+      "rows": 11616
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00006.parquet",
+      "sha256": "fc343105717f240fb343599d258a0c0265eea5dce6af5fe531c7bf7c50bdea73",
+      "rows": 11470
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00007.parquet",
+      "sha256": "53a23336e0e78c44341294f449cc60abfa2cc64e39ac2019928901dd56faf571",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00008.parquet",
+      "sha256": "da1f041485d28fdba7ce469dbd3070c4df903ce19eeaeb0a1bf8f8c5b7aeed22",
+      "rows": 10995
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00009.parquet",
+      "sha256": "45d7d552bf9baf5392b64d82d816d9931f3369a018ca466f8b1aa2386afa4287",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00010.parquet",
+      "sha256": "8e315d069dfed3cc0f6ffa831ec28af294432d4ed19e391e923c1620652e4a52",
+      "rows": 12100
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00011.parquet",
+      "sha256": "6a73180f9ee6cf3b4a169e923e6bea8447e32485acc4ab6f48f5e6842a44de43",
+      "rows": 11465
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00012.parquet",
+      "sha256": "b4398422c9064cfa7ca77a4180f9914dd8425527c461a0b35256d945306a57c7",
+      "rows": 11363
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00013.parquet",
+      "sha256": "55e26fcf4570e6285cabfb090d4e7c306e7fff0fd21a6f292e5a08d2237e058e",
+      "rows": 11464
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00014.parquet",
+      "sha256": "5dafd5b2565ebdbf7426f8ea4b69587988ade246aa283b188a407d9e1f390c23",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00015.parquet",
+      "sha256": "c23e77f496e537d6d6e12e4a955e10f6a7bf722b6712cacd61b2176b254c9c10",
+      "rows": 12100
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00016.parquet",
+      "sha256": "09c092060cc0b251443864f659db5e99df727279a40ae2eadb7e9793df165775",
+      "rows": 11972
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00017.parquet",
+      "sha256": "50f40fdb20d4b51d623525bb9f67930f9473df536b6f6c1034f3b645798cea80",
+      "rows": 11564
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00018.parquet",
+      "sha256": "1e8cda86afc7362d09f1250005f8e1fe90a1c6b3008edbc3a4fbb8e4f6d7e022",
+      "rows": 11970
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00019.parquet",
+      "sha256": "193d891fb1ecd3cb85b49107ed7bc5ae53ffbb340821e9fb4f1a8b20604fb274",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2022\\part-00020.parquet",
+      "sha256": "6122f16d87a958ebc66689aeb262a5b00df1d91842aac55e82f100bfeb3e502a",
+      "rows": 9922
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00000.parquet",
+      "sha256": "1f5ba56c866ab3cf967de8a9d68e9b7b160cced2486a322d0ac4cb54d502eba1",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00001.parquet",
+      "sha256": "ea64d0b5e48014a66c6ed831f48c71f6867ba5c9ae109245ab68f83f5194fe9e",
+      "rows": 11976
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00002.parquet",
+      "sha256": "76d584829d66009e81cef8dfcf31684d2b0b3ec0488a911b33d94b47f97b8ca5",
+      "rows": 11577
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00003.parquet",
+      "sha256": "ac21bc4e70cc1da07cbd9c5c6dfee71b5498ec61e973d534e64ebf74539e82c1",
+      "rows": 11616
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00004.parquet",
+      "sha256": "da834c5e6165b5454fbecc372472dc587b684aee334a3df7ffa85e75bef37d56",
+      "rows": 7502
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00005.parquet",
+      "sha256": "762219a2e98882cb15ea50ab0c04f2122f11327ba6b79f0d970e646afd02cf1e",
+      "rows": 11429
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00006.parquet",
+      "sha256": "ef8fd5209b4bc3bbcf702f4a9091e16f536749cf57eaf71766f07d31c7afa6a2",
+      "rows": 10917
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00007.parquet",
+      "sha256": "f747fb0de106019fdac7d36a6f06225f567a70bbf81dbc45de0d43164d4bac9a",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00008.parquet",
+      "sha256": "bfa6df2ff9ebed2515d88725a43ec59e7980e3b7f3aacc3995266fec50752422",
+      "rows": 10890
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00009.parquet",
+      "sha256": "b39200c698c43f1d34cfbf4d8c19f84c8d5c4d7b35be05a99c0558dc102ee2a7",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00010.parquet",
+      "sha256": "93e97d61e3fb2c689478347cebb16c4933ca26ffdaa186a1b8f52b95c301a70f",
+      "rows": 12100
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00011.parquet",
+      "sha256": "baecb02f0225a0a165f15d9866af0abd775af7e88d0f1573410612c109787d86",
+      "rows": 11250
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00012.parquet",
+      "sha256": "097c2c5e3ddd82785d2921509c823023e0b54f09e50ba1ffa6dc226e6e9b57f3",
+      "rows": 10710
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00013.parquet",
+      "sha256": "6aa9ec64dae343b8e2f1ffa541442d0a28afd653cda7ade4aaa12a5738a00c32",
+      "rows": 11374
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00014.parquet",
+      "sha256": "5a5d8214078d18604e33f4dfe9fa8647601459ce250c402444a77e673cbb2992",
+      "rows": 11764
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00015.parquet",
+      "sha256": "d8390b0de071d80dd91b39828930445540b6fe2e2e5cfeecab5625e1a06fc5fa",
+      "rows": 12100
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00016.parquet",
+      "sha256": "dedaad65d36a86c51138f89f7999c616b4159b57888fe447ec61dd18d7efba1b",
+      "rows": 11568
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00017.parquet",
+      "sha256": "653a73d544ad05b965b37db9f9e882d73aaa9dfdad9cd0c3b0f5d754d0eb6a10",
+      "rows": 11259
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00018.parquet",
+      "sha256": "9497fc779f1d57a1295fdd243a8931c6e5bec878668d5225820a06271883cebb",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00019.parquet",
+      "sha256": "f77469a0bd2adc68b94f1df7c43b0fd463cbd49e33dfe0c519fbc09255114742",
+      "rows": 11617
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2023\\part-00020.parquet",
+      "sha256": "829069219d17445e8e2557c1db33ea1bfcc8a0335de2fbf2a33f63d7dcd34ba2",
+      "rows": 9922
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00000.parquet",
+      "sha256": "c4995512013cd23b220d25c9914c0a83a1dfecf99b60551cd29d66253f196ba6",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00001.parquet",
+      "sha256": "3e4c4a868577e638349d4d43a3443dda4243c4d93cb38778c18da0900ef12db6",
+      "rows": 11613
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00002.parquet",
+      "sha256": "57883a4fbc85c4b2e8cb5021c3dcaaa23dced0d68204bd549262d608d02136b1",
+      "rows": 11289
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00003.parquet",
+      "sha256": "cc44fd37e00503e381a7c7a69607a270f7961d549a15a326a6dacfa1243aa9d5",
+      "rows": 11616
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00004.parquet",
+      "sha256": "28ee0449da21598f1387f1f0a7f9b6ff33d77e8826fcf87b440a7fb0680b3a10",
+      "rows": 7502
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+      "sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33",
+      "rows": 11374
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00006.parquet",
+      "sha256": "2473ab5be62ab6fb3cca9bef5082e4822b4bc04f83d082dc408352349e612b18",
+      "rows": 10808
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00007.parquet",
+      "sha256": "8d5f28e4fd653cea3db674c3c6b2563cca67f62f4753a5fb00668ec55e00d910",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00008.parquet",
+      "sha256": "910091c2a70b2e19b51aae62343ac3b393006d3541bf9f30894b7b8ca870201a",
+      "rows": 10646
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00009.parquet",
+      "sha256": "58cf2844da34381d72f44e8cad5d1a0b08228a8aa9d2aabc38f1ffa2b2ce3781",
+      "rows": 11858
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00010.parquet",
+      "sha256": "74e7e3540cf8ff1f6328d4e345c85ad009912ab425a4ca053e6591cb6c7836c2",
+      "rows": 12100
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00011.parquet",
+      "sha256": "7a1d8ad7a5ecb0a66d2cecb98e98a5631ec845e0b622df13f3ddab66c475970f",
+      "rows": 11132
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00012.parquet",
+      "sha256": "bf8889dc3129604b07ebf9a006c37e931fb34b74276e7062e1c2fe6d31942855",
+      "rows": 10406
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00013.parquet",
+      "sha256": "38ad40ae06636fc6f4697e132cadcf9994a0f91cd9d7cb14c654e6ad08cd9c47",
+      "rows": 11057
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00014.parquet",
+      "sha256": "877a5b9f5561f3ffd018dc434b45c7f52e4a45b084710711b3676be991be9b04",
+      "rows": 11444
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00015.parquet",
+      "sha256": "b9249cc98f94866b83f01ed51bfb63884239f290c85701a6213dd0c0dd50344d",
+      "rows": 12009
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00016.parquet",
+      "sha256": "83da927f38b1b5a392805bf8b88e65e189e9f9fa9adaf2f6b2f81aaa48e8085b",
+      "rows": 11298
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00017.parquet",
+      "sha256": "e8852d889f015b4f00e98bc8d2e4a606646fad96522da47cdb9ab6490ee0310c",
+      "rows": 11048
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00018.parquet",
+      "sha256": "e1f74a7aa1f08daa67722c6b81470163f531d074a09a6e739426cc1c9b0d2516",
+      "rows": 11634
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00019.parquet",
+      "sha256": "c8a6132d9a1fb780a72a0e2f789640ed36bb35bcc37f3bd93b52eea5e9d22fae",
+      "rows": 11285
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00020.parquet",
+      "sha256": "79d8abf55537715f820d33e453e44e759956bf6708b73f57c551a0051ec1720a",
+      "rows": 9922
+    }
+  ],
+  "exact_repeats_coalesced": 0
+}

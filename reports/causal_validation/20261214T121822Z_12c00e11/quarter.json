@@ -1,0 +1,20 @@
+{
+  "evaluated_at": "2026-12-14T12:18:22.604961+00:00",
+  "run_manifest": "D:\\vscode\\A股量化系统设计\\reports\\causal\\20261214T121129Z_b8922229\\manifest.json",
+  "run_manifest_sha256": "aedcefbb69204b26bfed29d763fd7b70777405cc2f0d5708c3aa6af5f9ddcb9c",
+  "audit_code_sha256": "15948bc5adabd3f1a4b38056d43cef4fb796f33e6ee801f0b463258fbd6890a9",
+  "hashes_and_input_rows_verified": true,
+  "account_checks_pass": true,
+  "backtest_ready": false,
+  "investment_evidence_verified": false,
+  "factors": {
+    "size": {
+      "sessions_reconciled": 58,
+      "orders": 10,
+      "fills": 10,
+      "closing_cash": "3971.00",
+      "cash_shares_receivables_NAV_exact": true,
+      "fresh_marks_match_source_closes": true
+    }
+  }
+}

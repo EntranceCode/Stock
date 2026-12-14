@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-14T12:11:29.346343+00:00",
+  "backtest_ready": false,
+  "code": [
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\run_causal.py",
+      "snapshot": "code\\run_causal.py",
+      "sha256": "a0b7da799643f9f6a482300ed8731ff4b380d2566679b0aa4f1f2f6841580c8a"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\causal_engine.py",
+      "snapshot": "code\\causal_engine.py",
+      "sha256": "a2cbc51c787fb1df16383db11793aa0cc55f6f85d6b117983c331f4643f43d4f"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\causal_research.py",
+      "snapshot": "code\\causal_research.py",
+      "sha256": "63afe1c50ad2e707691cb1b434f2c7bd1f499ac01749b81e056b19954bdc416a"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\ic.py",
+      "snapshot": "code\\ic.py",
+      "sha256": "7af16e5dd9329e8b73ef0d880ac3eaee2bc5e9135256dc35bdffa209386e3703"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "code\\causal_engine.py",
+      "sha256": "a2cbc51c787fb1df16383db11793aa0cc55f6f85d6b117983c331f4643f43d4f"
+    },
+    {
+      "path": "code\\causal_research.py",
+      "sha256": "63afe1c50ad2e707691cb1b434f2c7bd1f499ac01749b81e056b19954bdc416a"
+    },
+    {
+      "path": "code\\ic.py",
+      "sha256": "7af16e5dd9329e8b73ef0d880ac3eaee2bc5e9135256dc35bdffa209386e3703"
+    },
+    {
+      "path": "code\\run_causal.py",
+      "sha256": "a0b7da799643f9f6a482300ed8731ff4b380d2566679b0aa4f1f2f6841580c8a"
+    },
+    {
+      "path": "config.json",
+      "sha256": "ed8d695e28956640efc6debd777c5688d581dac5c6deab29bf390f7d3e6e8446"
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "2d8995233e2aa4fd5de5320d3d3325a020d562bb95a49eb266fd4c64ba826b9a"
+    },
+    {
+      "path": "size_decisions.json",
+      "sha256": "6c69f2522b0dba7fbb2f06734228b129f9ab6d9495a0c697cd11bff12221ee31"
+    },
+    {
+      "path": "size_equity.json",
+      "sha256": "0cc35438876eb1c52ee2f305bd5eb604b21c77a704a00ce07c65dadf0fffebbf"
+    },
+    {
+      "path": "size_events.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "size_fills.json",
+      "sha256": "2cec5cd22c0089b7b37c25aaa51f2241a5b2de7eb3aac744c785d046bf568195"
+    },
+    {
+      "path": "size_orders.json",
+      "sha256": "8aa573416504cb646ea988dfff6e4d97cb8cd3e1595dc9d5ab7dfb8f08b8bd9a"
+    },
+    {
+      "path": "size_pending.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "size_selections.json",
+      "sha256": "7553331943df723d1ba84d88d8f4f7b1ece18047901a54a940c05b38b834df76"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "499da54fefcee4b74b12a393e2d0251c138b4baae25e3e09eaba0ed708c7f509"
+    }
+  ]
+}

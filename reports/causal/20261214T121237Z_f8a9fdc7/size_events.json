@@ -1,0 +1,6852 @@
+[
+  {
+    "date": "2024-05-20",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-20",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-21",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-21",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-22",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-22",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-23",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-23",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-23",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-23",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-24",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-24",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-24",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-24",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-27",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-27",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-27",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-27",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-28",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-28",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-28",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-28",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-29",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-29",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-29",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-29",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-30",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-30",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-30",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-30",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-31",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-31",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-05-31",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-05-31",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-03",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-03",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-03",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-03",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-04",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-04",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-04",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-04",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-05",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-05",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-05",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-05",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-06",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-06",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-06",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-06",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-07",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-07",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-07",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-07",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-11",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-11",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-11",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-11",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-12",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-12",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-12",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-12",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-13",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-13",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-13",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-13",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-14",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-14",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-14",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-14",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-17",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-17",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-17",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-17",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-17",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-17",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-18",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-18",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-18",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-18",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-18",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-18",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-19",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-19",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-19",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-19",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-19",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-19",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-20",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-20",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-20",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-20",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-20",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-20",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-21",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-21",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-21",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-21",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-21",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-21",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-24",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-24",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-24",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-24",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-24",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-24",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-25",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-25",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-25",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-25",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-25",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-25",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-26",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-26",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-26",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-26",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-26",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-26",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-28",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-28",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-28",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-28",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-06-28",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-28",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-28",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-06-28",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-01",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-01",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-01",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-01",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-01",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-01",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-01",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-01",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-02",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-02",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-02",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-02",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-02",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-02",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-02",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-02",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-03",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-03",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-03",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-03",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-03",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-03",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-03",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-03",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-04",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-04",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-04",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-04",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-04",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-04",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-04",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-04",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-05",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-05",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-05",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-05",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-05",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-05",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-05",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-05",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-08",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-08",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-08",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-08",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-08",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-08",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-08",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-08",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-09",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-09",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-09",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-09",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-09",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-09",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-09",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-09",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-11",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-12",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-15",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-16",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-17",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-18",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-19",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-22",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-23",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-24",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-25",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-26",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-29",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-30",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-07-31",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-01",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-02",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-05",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-06",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-07",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-08",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-09",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-12",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-13",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-14",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-15",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-16",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-19",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-20",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-21",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-22",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-23",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-26",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-27",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-28",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-29",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-08-30",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-02",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-03",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-04",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-05",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-06",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-09",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-10",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-11",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-12",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-13",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-18",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-19",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-20",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-23",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-24",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-25",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-26",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-27",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-09-30",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-08",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-09",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-10",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-11",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-14",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-15",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-16",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-17",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-18",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-21",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-22",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-23",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-24",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-25",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-28",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-29",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-30",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-10-31",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-01",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-04",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-05",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-06",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-07",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-08",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-11",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-12",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-13",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-14",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-15",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-18",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-19",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-20",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-21",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-22",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-25",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-26",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-27",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-28",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-11-29",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-02",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-03",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-04",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-05",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-06",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-09",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-11",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-12",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-13",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-16",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-17",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-18",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-19",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-20",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-23",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-24",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-25",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-26",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-27",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-30",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sh.600308",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sh.600866",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sh.603508",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sz.002752",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sz.300259",
+    "reason": "unresolved_corporate_action_mark_frozen"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sh.600308",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sh.600866",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sh.603508",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sz.002752",
+    "reason": "stale_held_valuation"
+  },
+  {
+    "date": "2024-12-31",
+    "code": "sz.300259",
+    "reason": "stale_held_valuation"
+  }
+]

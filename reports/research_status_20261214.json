@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-14",
+  "phase": "causal_account_repair",
+  "backtest_ready": false,
+  "investment_verdict": "not_evaluated",
+  "legacy_reports": [
+    {
+      "path": "reports\\adj_ratio_audit.json",
+      "sha256": "034a6c5dea60673e9a5369aa128431274cec6e23456c16e4fbc2018317c7045b",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\attrib_2026.json",
+      "sha256": "f040741cd0ab86b9c58ac3c8da69f4cb75df6c500e0c3d559d5714458feed74c",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\attrib_2026.md",
+      "sha256": "98c329d81ea0acc93fa35615febdd052cdaa56379db095fe27467e7576e909b3",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\attrib_2026_step2.json",
+      "sha256": "f8a47abf3d4be9fded779a4cb91a2b2582471b387ce65e497a3b1eb7f1cda369",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\backtest.json",
+      "sha256": "f04274e0577e6d73dab827e4b9ff03c81011592df9926f74dd9a3fd15933e1bf",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\backtest.md",
+      "sha256": "8a7b1e05adc51606bcb3e93b3dcbc0aa49a11e4086d2057d5e54ccc3a7d10d55",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\capital_check.json",
+      "sha256": "9278907813256ceee8d2513b78105e1357455fb9574d02e25c8931db5c2b1ac1",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\capital_check.md",
+      "sha256": "fc3a25196bc4ca1fe2b76c488d6a071b941bc5bb979b9fa58e75cd12e4e3c671",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\derisk_gate.json",
+      "sha256": "1fb295b9cc19118abdd1419d1bb019f0f320219c6e10aebdaf3f153ee3eaf725",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\derisk_size10.json",
+      "sha256": "660497cdf7e35ae0b9cfc461bbd2dbbe074676e08bc541791c4b2bd23489f28d",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\derisk_size10.md",
+      "sha256": "57f0517bb0c2e1b508b7da13b5e1af2fd8262b8323b47fae5df574cefb35f07b",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\derisk_size10_v1.json",
+      "sha256": "18a4f22fc99ec0a491398095fd9e05cfbaf2d5a3090eaa6da847eab9384d779b",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ext_compare.json",
+      "sha256": "b77a18ff60783ad446b364694bfe31ba8699fd3c9597075c6c8e50592dfd489b",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ext_compare.md",
+      "sha256": "686a46b6b96604255bf712823fe980fd10f4096cdb3e7934f8b7805091026e8b",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ext_stop_decision.md",
+      "sha256": "d36d484da93a82d41579e77177575f1179f7558eabb5dbac0943b1e58e34b37b",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ext_width.md",
+      "sha256": "cb7b6f3db2663212d226ef4b8f81f64797ea380d64642fd6a286d4037eeccf40",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\factor_corr.json",
+      "sha256": "42f5054546e480c4049a15b13df3030c071e0934c52076772c9ab36dccf3a6eb",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\factor_corr.md",
+      "sha256": "ef83e923b5f0ab5177b804b7fd8b6afcecdf683f5123156f13dd4020cf963572",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ic_compare.json",
+      "sha256": "2089b8b97fdb00f3ab62d007f945c21dc0f985271bc038d8b9a13cecbd457386",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ic_compare.md",
+      "sha256": "253c4cfc1e62246508c2f3b90410d58510c3a25f794b48968faa3622494f4637",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ic_probe.json",
+      "sha256": "60d005404e2e3bdb5b1a9d123a6bd7421c7937b2a7630a910087077ed54521c5",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ic_probe.md",
+      "sha256": "125b156268f28af6c6e02828444b90feeaa9dd75963880c6fb34d68e94011746",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ind_neutral.json",
+      "sha256": "45764f9f6df2ee0369f7c418a9ac72a1045432f0a99878c6c7c4745bc64e8d79",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\ind_neutral.md",
+      "sha256": "e68b83877ac71283b4c6ee0231f5eed5f2c8bfb0970cc761d7f95efeca89d316",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\lookahead_audit.json",
+      "sha256": "37d72fb0a5ae75ad3799e6d26df245b9a28c55a8d4e86e9212d13f6f08ed64b8",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\lookahead_audit.md",
+      "sha256": "e64d5cdc77878f0b338fd772484b471f6319ce847d1953a209aaa3592d42fa34",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\recent3.json",
+      "sha256": "b60e1516430c54560ffe9fa5ee32ad484e517b6c54c0f52df5da599afcb5c0ed",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\recent3.md",
+      "sha256": "8a950ff0cac06f0142eefdd2d3ff5412d86d5e86ef70304a2de0844753b1f87a",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\rev5_weekly.json",
+      "sha256": "c2753aa32e737e9f10002840031e814f9f022d454752af74f9b7c6170f5da891",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\rev5_weekly.md",
+      "sha256": "5e5cd2344965b7c8815eac8e7d49a797cb181d02d537468565409518c7e8ad20",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\sample_stats.json",
+      "sha256": "95b0cf22c994bf8ec3ecd9f35e24b9a1cf65dfe0c2efd97c7ffb79413bc4d90a",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\size10_oos.json",
+      "sha256": "6f7dc367444daaf957bd63345d108517b37066bc377d6b919d459ffdeea7bbe8",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\size10_oos.md",
+      "sha256": "81d2221ff95f3e7f376a8c5d342136f5fdf61d68604d6c0701b9a645eed20190",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\size_decomp.json",
+      "sha256": "2b791f1f3f1dfd10ab4aef1d307c09c9e016cdbdaa8855aa961d541b8038f540",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\size_decomp.md",
+      "sha256": "31e2322a3925693a2eda23ee9e0e7f5703e11c0ded685be2cbe09573366b37d0",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\small_capital_cost.json",
+      "sha256": "9d7ca47aa6551231d39f541986d9bd42385cca774d4a2460cf8c3261b4bcc933",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\sub_portfolio.json",
+      "sha256": "f62ace4b1538d418bb8746ff0d72196adb0deda211a6240a9095bcfa570c75d9",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\xs_width_ext.json",
+      "sha256": "c107c98a56fd1fe93261a6d117a336dd93e63d9e8e82bf0bd5e0b4af68d0ceeb",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\执行记录_2026是否失效判定.md",
+      "sha256": "8277daa92bc06e02b5495cce8312d3e8ea717c8cf58523e77c4e064648fe57ea",
+      "status": "withdrawn_pending_reproduction"
+    },
+    {
+      "path": "reports\\执行记录_行业中性化与近3年复核.md",
+      "sha256": "da338596de9699a5fc43fb81e1e697d425ae541e01922dee9537af7389e13654",
+      "status": "withdrawn_pending_reproduction"
+    }
+  ],
+  "backup": "D:\\vscode\\A股量化系统设计\\reports\\repair_backups\\20261214T121016Z_0e037c29",
+  "entry": "eval/run_causal.py",
+  "notes": "Industry constraint excluded pending historical classification; old performance verdicts withdrawn.",
+  "latest_validation": "D:\\vscode\\A股量化系统设计\\reports\\causal_validation\\20261214T121822Z_12c00e11\\validation.json",
+  "regression_checks_passed": 38
+}

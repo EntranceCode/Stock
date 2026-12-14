@@ -26,3 +26,13 @@ desktop.ini
 # 忽略：临时文件
 *.tmp
 ~$*
+
+# 修复备份含本地旧看板，不提交
+reports/repair_backups/
+
+# 本地凭据、个人持仓与生成页面
+.env
+.env.*
+!.env.example
+dashboard/holdings.json
+/dashboard.html

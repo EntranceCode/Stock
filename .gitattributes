@@ -1,0 +1,2 @@
+# Preserve archived evidence bytes and their recorded hashes.
+reports/** -text whitespace=cr-at-eol

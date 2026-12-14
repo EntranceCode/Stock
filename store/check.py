@@ -1,126 +1,81 @@
-# -*- coding: utf-8 -*-
-r"""adj_ratio 完整性闸门 + 涨跌停越界闸门。必须产出机器可读结果，不能只看日志。
-
-输出：
-  reports/adj_ratio_audit.json    逐票跳变数、跳变日期、NaN 计数
-  data/quality/bad_returns.parquet 需要把当日收益置 NaN 的 (code, date)
-用法：
-  & $py "$root\store\check.py"
-"""
+"""Versioned cache-consistency checks; failing gates return a nonzero exit."""
 from __future__ import annotations
 
+import argparse
+from datetime import datetime, timezone
+import hashlib
 import json
-import os
-import sys
+from pathlib import Path
+from uuid import uuid4
 
-sys.stdout.reconfigure(encoding="utf-8")
-
-import glob
+import numpy as np
 import pandas as pd
 import pyarrow as pa
 import pyarrow.parquet as pq
 
 
-def load_raw(raw_dir: str) -> pd.DataFrame:
-    files = sorted(glob.glob(os.path.join(raw_dir, "year=*", "part-*.parquet")))
-    if not files:
-        return pd.DataFrame()
-    frames = [pq.read_table(f).to_pandas() for f in files]
-    df = pd.concat(frames, ignore_index=True)
-    return df.sort_values(["code", "date"]).reset_index(drop=True)
+def assess(frame):
+    required = {"code", "date", "open", "high", "low", "close", "volume", "amount", "tradestatus", "adj_ratio", "limit_up", "limit_down"}
+    if required - set(frame):
+        raise ValueError(f"Missing quality-check columns: {sorted(required - set(frame))}")
+    stock = frame["code"].str.match(r"^(sh\.(60|68)|sz\.(00|30))\d{4}$").fillna(False)
+    data = frame.loc[stock].sort_values(["code", "date"]).reset_index(drop=True).copy()
+    duplicate = data.duplicated(["code", "date"], keep=False)
+    for column in required - {"code", "date"}:
+        data[column] = pd.to_numeric(data[column], errors="coerce")
+    ratio = data["adj_ratio"]
+    invalid_ratio = ~np.isfinite(ratio) | (ratio <= 0)
+    neg = data.groupby("code")["adj_ratio"].diff() < -1e-6
+    prices = data[["open", "high", "low", "close"]]
+    invalid_price = (~np.isfinite(prices).all(axis=1) | (prices <= 0).any(axis=1)
+                     | (data["high"] < prices.max(axis=1)) | (data["low"] > prices.min(axis=1)))
+    volume = data[["volume", "amount"]]
+    invalid_volume = ~np.isfinite(volume).all(axis=1) | (volume < 0).any(axis=1)
+    active_bad = (data["tradestatus"] == 1) & (invalid_price | invalid_volume)
+    missing_status = ~data["tradestatus"].isin([0, 1])
+    missing_band = (data["tradestatus"] == 1) & (~np.isfinite(data[["limit_up", "limit_down"]]).all(axis=1))
+    violation = ((data["high"] > data["limit_up"] + .011) | (data["low"] < data["limit_down"] - .011))
+    bad = []
+    for reason, mask in (("invalid_adjustment", invalid_ratio), ("adj_ratio_neg_jump", neg),
+                         ("invalid_active_bar", active_bad), ("unknown_status", missing_status),
+                         ("duplicate_observation", duplicate), ("missing_cached_band", missing_band), ("limit_band_violation", violation)):
+        rows = data.loc[mask, ["code", "date"]].copy()
+        rows["reason"] = reason
+        bad.append(rows)
+    report = {"input_rows": len(frame), "input_codes": int(frame["code"].nunique()),
+              "excluded_non_stock_rows": int((~stock).sum()), "rows": len(data), "codes": int(data["code"].nunique()), "backtest_ready": False,
+              "scope": "cached_field_consistency_not_exchange_rule_or_vintage_verification",
+              "invalid_adjustment_rows": int(invalid_ratio.sum()), "negative_ratio_rows": int(neg.sum()),
+              "invalid_active_rows": int(active_bad.sum()), "unknown_status_rows": int(missing_status.sum()),
+              "duplicate_rows": int(duplicate.sum()), "missing_band_rows": int(missing_band.sum()),
+              "cached_band_violation_rows": int(violation.sum())}
+    report["checks_pass"] = bool(len(data) and not (invalid_ratio.any() or active_bad.any() or missing_status.any() or duplicate.any() or missing_band.any())
+                                and data.loc[neg, "code"].nunique() / max(data["code"].nunique(), 1) <= .05
+                                and violation.sum() / len(data) <= .005)
+    return report, pd.concat(bad, ignore_index=True)
 
 
-def main() -> int:
-    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    raw_dir = os.path.join(root, "data", "raw")
-    rep_dir = os.path.join(root, "reports")
-    q_dir = os.path.join(root, "data", "quality")
-    os.makedirs(rep_dir, exist_ok=True)
-    os.makedirs(q_dir, exist_ok=True)
-
-    df = load_raw(raw_dir)
-    if df.empty:
-        print("没有 raw 数据，先跑 collect.py")
-        return 2
-    print(f"载入 {len(df):,} 行 / {df['code'].nunique()} 只 / {df['date'].min()} ~ {df['date'].max()}")
-
-    # ---- 闸门 1：adj_ratio 负向跳变 ----
-    bad_rows = []
-    per_code = []
-    for code, g in df.groupby("code", sort=False):
-        r = g["adj_ratio"]
-        d = r.diff()
-        neg = d < -1e-6
-        n_neg = int(neg.sum())
-        nan_ratio = int(r.isna().sum())
-        ratio_change_days = int((d.abs() > 1e-9).sum())
-        per_code.append({
-            "code": code,
-            "rows": int(len(g)),
-            "neg_jumps": n_neg,
-            "nan_ratio": nan_ratio,
-            "ratio_change_days": ratio_change_days,
-            "first_date": str(g["date"].iloc[0]),
-            "last_date": str(g["date"].iloc[-1]),
-        })
-        if n_neg:
-            bad = g.loc[neg, ["code", "date"]].copy()
-            bad["reason"] = "adj_ratio_neg_jump"
-            bad_rows.append(bad)
-
-    aud = pd.DataFrame(per_code)
-    n_bad_stocks = int((aud["neg_jumps"] > 0).sum())
-    print(f"\n[闸门1 adj_ratio] 检查 {len(aud)} 只：有负向跳变的 {n_bad_stocks} 只")
-
-    # ---- 闸门 2：涨跌停越界 ----
-    viol = ((df["high"] > df["limit_up"] + 0.011) | (df["low"] < df["limit_down"] - 0.011))
-    n_viol = int(viol.sum())
-    viol_rate = n_viol / max(len(df), 1)
-    print(f"[闸门2 涨跌停] 越界 {n_viol:,} 行 / {len(df):,} = {viol_rate:.4%}")
-    if n_viol:
-        v = df.loc[viol, ["code", "date", "high", "low", "limit_up", "limit_down", "is_st"]].copy()
-        v["reason"] = "limit_band_violation"
-        bad_rows.append(v[["code", "date", "reason"]])
-
-    # ---- 落盘 ----
-    if bad_rows:
-        bad = pd.concat(bad_rows, ignore_index=True)
-    else:
-        bad = pd.DataFrame({"code": pd.Series(dtype=str), "date": pd.Series(dtype="object"),
-                            "reason": pd.Series(dtype=str)})
-    if len(bad):
-        bad["date"] = pd.to_datetime(bad["date"]).dt.date
-    pq.write_table(pa.Table.from_pandas(bad, preserve_index=False),
-                   os.path.join(q_dir, "bad_returns.parquet"), compression="zstd")
-
-    report = {
-        "generated_at": pd.Timestamp.now().isoformat(timespec="seconds"),
-        "raw_rows": int(len(df)),
-        "codes": int(df["code"].nunique()),
-        "date_min": str(df["date"].min()),
-        "date_max": str(df["date"].max()),
-        "gate1_adj_ratio": {
-            "codes_checked": int(len(aud)),
-            "codes_with_neg_jump": n_bad_stocks,
-            "neg_jump_rows": int(aud["neg_jumps"].sum()),
-            "nan_ratio_rows": int(aud["nan_ratio"].sum()),
-            "pass": bool(n_bad_stocks / max(len(aud), 1) <= 0.05),
-            "codes": aud.to_dict("records"),
-        },
-        "gate2_limit_band": {
-            "violation_rows": n_viol,
-            "violation_rate": round(viol_rate, 6),
-            "pass": bool(viol_rate <= 0.005),
-        },
-        "bad_returns_rows": int(len(bad)),
-    }
-    with open(os.path.join(rep_dir, "adj_ratio_audit.json"), "w", encoding="utf-8") as fh:
-        json.dump(report, fh, ensure_ascii=False, indent=1)
-
-    print(f"\n闸门1 {'PASS' if report['gate1_adj_ratio']['pass'] else 'FAIL'}  "
-          f"闸门2 {'PASS' if report['gate2_limit_band']['pass'] else 'FAIL'}  "
-          f"→ reports/adj_ratio_audit.json，bad_returns {len(bad)} 行")
-    return 0
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    args = parser.parse_args(argv)
+    root = args.root.resolve()
+    paths = sorted((root / "data/raw").glob("year=*/part-*.parquet"))
+    if not paths:
+        raise ValueError("No raw partitions")
+    frame = pd.concat([pq.ParquetFile(path).read().to_pandas() for path in paths], ignore_index=True)
+    report, bad = assess(frame)
+    output = root / "reports/quality" / (datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
+    output.mkdir(parents=True, exist_ok=False)
+    bad["date"] = pd.to_datetime(bad["date"]).dt.date
+    pq.write_table(pa.Table.from_pandas(bad, preserve_index=False), output / "bad_returns.parquet", compression="zstd")
+    digest = hashlib.sha256((output / "bad_returns.parquet").read_bytes()).hexdigest()
+    report.update(evaluated_at=datetime.now(timezone.utc).isoformat(), bad_returns={"path": str(output / "bad_returns.parquet"), "sha256": digest},
+                  source_files=[{"path": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()} for path in paths])
+    (output / "audit.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    (output.parent / "latest.json").write_text(json.dumps(report["bad_returns"], indent=2), encoding="utf-8")
+    print(json.dumps({"report": str(output / "audit.json"), "checks_pass": report["checks_pass"], "backtest_ready": False}))
+    return 0 if report["checks_pass"] else 1
 
 
 if __name__ == "__main__":

@@ -11,8 +11,10 @@ from __future__ import annotations
 
 import argparse
 import glob
+import hashlib
 import json
 import os
+from pathlib import Path
 import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -34,7 +36,9 @@ def load(raw_dir: str, codes: list[str] | None = None) -> pd.DataFrame:
     if not files:
         raise SystemExit("没有 raw 数据，先跑 collect.py")
     df = pd.concat([pq.read_table(f).to_pandas() for f in files], ignore_index=True)
-    df = df.drop_duplicates(["code", "date"], keep="last")
+    df = df.drop_duplicates()
+    if df.duplicated(["code", "date"]).any():
+        raise ValueError("Conflicting duplicate code/date records require source review")
     # 只保留个股：sh.60/68、sz.00/002/300；剔除 sz.399xxx 等板块指数
     keep = df["code"].str.match(r"^(sh\.(60|68)|sz\.(00|30))\d{4}$")
     df = df[keep].copy()
@@ -47,11 +51,18 @@ def load(raw_dir: str, codes: list[str] | None = None) -> pd.DataFrame:
 
 def load_bad_returns(root: str) -> pd.DataFrame:
     p = os.path.join(root, "data", "quality", "bad_returns.parquet")
+    pointer = Path(root) / "reports/quality/latest.json"
+    if pointer.exists():
+        evidence = json.loads(pointer.read_text(encoding="utf-8"))
+        candidate = Path(evidence["path"]).resolve()
+        if not candidate.is_relative_to(Path(root).resolve()) or hashlib.sha256(candidate.read_bytes()).hexdigest() != evidence["sha256"]:
+            raise ValueError("Invalid quality evidence path or SHA-256")
+        p = str(candidate)
     if not os.path.exists(p):
         return pd.DataFrame(columns=["code", "date"])
     b = pq.read_table(p).to_pandas()
     b["date"] = pd.to_datetime(b["date"]).dt.date
-    return b[b["reason"] == "adj_ratio_neg_jump"][["code", "date"]]
+    return b[["code", "date"]].drop_duplicates()
 
 
 # ---------------- 因子 ----------------
@@ -70,8 +81,8 @@ def build_features(df: pd.DataFrame, bad: pd.DataFrame,
                    recipe: dict | None = None, filter_tradable: bool = True) -> pd.DataFrame:
     """在每只票的时序上算因子与前瞻收益；返回带 factor_* 与 fwd5 的表。
 
-    filter_tradable=False 只用于前视审计：可成交过滤本身要用 t+1 的涨停/停牌信息，
-    属于"剔除"而不是"打分"，留在审计里会掩盖公式自身的因果性。
+    筛选只使用当日已知状态；前瞻收益是评价标签，不参与候选资格。
+    filter_tradable=False 用于独立的公式前视审计。
     """
     recipe = recipe or FACTOR_RECIPE
     out = []
@@ -102,19 +113,22 @@ def build_features(df: pd.DataFrame, bad: pd.DataFrame,
     f = pd.concat(out, ignore_index=True)
 
     if len(bad):
-        key = pd.MultiIndex.from_frame(bad.astype({"date": "object"}))
-        fkey = pd.MultiIndex.from_arrays([f["code"], f["date"].astype("object")])
-        hit = fkey.isin(key)
-        f.loc[hit, "fwd5"] = np.nan          # 跳变日收益置 NaN（闸门要求）
+        bad_keys = {(str(r.code), pd.Timestamp(r.date).date()) for r in bad.itertuples()}
+        for _, group in f.groupby("code", sort=False):
+            hit = pd.Series([(str(r.code), pd.Timestamp(r.date).date()) in bad_keys
+                             for r in group.itertuples()], index=group.index)
+            crossing = hit.copy()
+            for offset in range(1, 6):
+                crossing |= hit.shift(-offset, fill_value=False)
+            f.loc[crossing.index[crossing], "fwd5"] = np.nan
+            for name in recipe:
+                f.loc[hit.index[hit], "f_" + name] = np.nan
 
     if not filter_tradable:
         return f
 
     # 可交易过滤
     f = f[(f["tradestatus"] == 1) & (f["is_st"] == 0) & (f["n_obs"] >= MIN_HIST)]
-    # 次日涨停买不进 -> 该观测不计入 IC
-    can_buy = ~((f["next_close"] >= f["next_limit_up"] - 1e-9) & f["next_limit_up"].notna())
-    f = f[can_buy]
     return f
 
 
@@ -223,6 +237,9 @@ def test_metric_selfcheck(verbose: bool = True) -> bool:
 
 # ---------------- 报告 ----------------
 def run(root: str, factors: list[str], out_dir: str, codes_file: str | None = None) -> dict:
+    from datetime import datetime, timezone
+    from uuid import uuid4
+    out_dir = str(Path(out_dir) / "causal_ic" / (datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8]))
     codes = None
     if codes_file:
         codes = json.load(open(codes_file, encoding="utf-8"))
@@ -248,6 +265,9 @@ def run(root: str, factors: list[str], out_dir: str, codes_file: str | None = No
     n_sel = sum(1 for v in res.values() if v["selected"])
     passed = n_sel >= 2
     report = {
+        "interpretation": "exploratory_historical_association_not_strategy_admission",
+        "investment_verdict": "not_evaluated",
+        "limitations": ["fixed_historical_sample", "overlapping_forward_labels", "price_adjustment_and_availability_unverified"],
         "generated_at": pd.Timestamp.now().isoformat(timespec="seconds"),
         "rows": int(len(feat)),
         "codes": int(feat["code"].nunique()),
@@ -277,7 +297,7 @@ def run(root: str, factors: list[str], out_dir: str, codes_file: str | None = No
                      f"{v['same_sign']}/{v['years']} | {'入选' if v['selected'] else '未入选'} |")
     md = "\n".join(lines)
     with open(os.path.join(out_dir, "ic_probe.md"), "w", encoding="utf-8") as fh:
-        fh.write("# 环0 IC 探针\n\n" + md + "\n\n"
+        fh.write("# 环0 IC 探针（探索性历史关联，不是策略准入）\n\n" + md + "\n\n"
                  f"入选 {n_sel}/5 → 环0 {'通过' if passed else '未通过'}"
                  f"（判据：|IC|≥0.02、12 年同号≥10、t≥2.58）\n")
     print(f"\n入选 {n_sel}/{len(factors)} → 环0 {'通过' if passed else '未通过'}")

@@ -1,0 +1,26 @@
+{
+  "requested_window": [
+    "2024-01-02",
+    "2024-03-29"
+  ],
+  "observed_window": [
+    "2024-01-02",
+    "2024-03-29"
+  ],
+  "factors": [
+    "size"
+  ],
+  "n_hold": 10,
+  "capital": "20000",
+  "min_xs": 100,
+  "rebalance": "annual",
+  "seed": 7,
+  "fees": {
+    "commission": "0.0003",
+    "minimum": "5",
+    "sell_tax": "0.0005"
+  },
+  "industry_policy": "excluded_unverified_current_snapshot",
+  "action_file": null,
+  "action_file_sha256": null
+}

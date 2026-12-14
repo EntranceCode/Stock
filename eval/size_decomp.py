@@ -75,17 +75,7 @@ def build(raw_dir: str) -> pd.DataFrame:
 
 
 def eligible(panel: pd.DataFrame) -> pd.DataFrame:
-    m = (
-        (panel["tradestatus"] == 1) & (panel["is_st"] == 0) & (panel["n_obs"] >= M.MIN_HIST)
-        & (panel["next_tradestatus"] == 1) & (panel["next_is_st"] == 0)
-        & panel["next_adj_open"].notna() & panel["next2_adj_open"].notna()
-        & (panel["next2_tradestatus"] == 1)
-        & ~((panel["next_open"] >= panel["next_limit_up"] - 1e-9)
-            & panel["next_limit_up"].notna())
-    )
-    out = panel[m].copy()
-    out["r_hold"] = out["next2_adj_open"] / out["next_adj_open"] - 1.0
-    return out[out["r_hold"].notna()]
+    return B.eligible(panel)
 
 
 def q5_daily(elig: pd.DataFrame, col: str, cost_bp: float = 20.0) -> pd.DataFrame:

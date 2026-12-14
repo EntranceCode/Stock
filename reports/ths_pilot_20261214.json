@@ -1,0 +1,203 @@
+{
+  "evaluated_at": "2026-12-14T11:44:27.078518+00:00",
+  "backtest_ready": false,
+  "source_reports": [
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\provider_pilots\\ths\\20261214T114157Z_1ae9da99\\report.json",
+      "sha256": "06fe62ea4046c602b032bd91e02a9c3429868ca7fedb9616782631ee11551c93"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\data\\provider_pilots\\ths\\20261214T114335Z_1d0013e8\\report.json",
+      "sha256": "1ba1e43ed6e7e081eb35f9d5c2d91db6dbb1f9b81505e8b65e3bfd547d2fad5e"
+    }
+  ],
+  "saved_http_response_hashes_verified": true,
+  "offline_checks_passed": 7,
+  "samples": [
+    {
+      "case": "normal",
+      "symbol": "600000.SH",
+      "start": "2024-06-01",
+      "end": "2024-08-01",
+      "business_code": 0,
+      "raw_rows": 43,
+      "adjusted_rows": 43,
+      "state": "price_sample_acquired_not_engine_ready",
+      "shared_dates": 0,
+      "mismatched_cells": 0,
+      "cross_source_verified": false
+    },
+    {
+      "case": "halt_candidate",
+      "symbol": "600027.SH",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "business_code": 0,
+      "raw_rows": 232,
+      "adjusted_rows": 232,
+      "state": "price_sample_acquired_not_engine_ready",
+      "shared_dates": 232,
+      "mismatched_cells": 0,
+      "cross_source_verified": true
+    },
+    {
+      "case": "dividend_candidate",
+      "symbol": "600519.SH",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "business_code": 0,
+      "raw_rows": 242,
+      "adjusted_rows": 242,
+      "state": "price_sample_acquired_not_engine_ready",
+      "shared_dates": 0,
+      "mismatched_cells": 0,
+      "cross_source_verified": false
+    },
+    {
+      "case": "rule_transition",
+      "symbol": "300750.SZ",
+      "start": "2020-08-01",
+      "end": "2020-09-15",
+      "business_code": 0,
+      "raw_rows": 32,
+      "adjusted_rows": 32,
+      "state": "price_sample_acquired_not_engine_ready",
+      "shared_dates": 0,
+      "mismatched_cells": 0,
+      "cross_source_verified": false
+    },
+    {
+      "case": "delisted",
+      "symbol": "600001.SH",
+      "start": "2009-01-01",
+      "end": "2010-01-01",
+      "business_code": 1002,
+      "raw_rows": null,
+      "adjusted_rows": null,
+      "state": "unresolved",
+      "shared_dates": null,
+      "mismatched_cells": null,
+      "cross_source_verified": false,
+      "failure_message": "Unknown thscode: 600001.SH"
+    },
+    {
+      "case": "delisted_recent",
+      "symbol": "600068.SH",
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "business_code": 1002,
+      "raw_rows": null,
+      "adjusted_rows": null,
+      "state": "unresolved",
+      "shared_dates": null,
+      "mismatched_cells": null,
+      "cross_source_verified": false,
+      "failure_message": "Unknown thscode: 600068.SH"
+    }
+  ],
+  "halt_date_comparison": {
+    "local_dates_absent_from_ths": [
+      "2024-07-19",
+      "2024-07-22",
+      "2024-07-23",
+      "2024-07-24",
+      "2024-07-25",
+      "2024-07-26",
+      "2024-07-29",
+      "2024-07-30",
+      "2024-07-31",
+      "2024-08-01"
+    ],
+    "local_provider_observations": [
+      {
+        "code": "sh.600027",
+        "date": "2024-07-19",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-07-22",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-07-23",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-07-24",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-07-25",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-07-26",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-07-29",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-07-30",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-07-31",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      },
+      {
+        "code": "sh.600027",
+        "date": "2024-08-01",
+        "tradestatus": 0,
+        "volume": 0,
+        "source_file": "D:\\vscode\\A股量化系统设计\\data\\raw\\year=2024\\part-00005.parquet",
+        "source_sha256": "3e88092a08d760918ad8c79188b43e2227151047eb837b57e90b4098d5093e33"
+      }
+    ],
+    "all_missing_dates_explicitly_flagged_halted_locally": true
+  },
+  "research_database_modified": false,
+  "limits": [
+    "Four successful price samples do not establish full-universe coverage",
+    "No shared local dates means no independent agreement claim",
+    "Two retired samples unresolved; do not claim no historical trading",
+    "Adjusted-price checks cover dates and positive ratios only",
+    "No ETF, original financial vintage, historical industry, or dividend-payment coverage test"
+  ]
+}
