@@ -1,0 +1,44 @@
+{
+  "source_kind": "real_data_engineering_research",
+  "backtest_ready": false,
+  "investment_verdict": "not_evaluated",
+  "limitations": [
+    "fixed_sample_is_not_a_dynamic_historical_universe",
+    "calendar_is_observed_session_union_not_exchange_verified",
+    "price_bands_reconstructed_with_unverified_IPO_relisting_and_ST_exceptions",
+    "fee_parameters_are_scenario_assumptions_not_historical_account_rates",
+    "historical_industry_unavailable_industry_constraint_not_applied",
+    "original_corporate_action_coverage_unverified",
+    "adjusted_price_vintages_and_correction_availability_unverified",
+    "gross_dividends_settled_at_close_deferred_dividend_tax_not_modeled"
+  ],
+  "requested_window": [
+    "2024-01-01",
+    "2024-12-31"
+  ],
+  "observed_window": [
+    "2024-01-02",
+    "2024-12-31"
+  ],
+  "archived_band_rows_changed": 17158,
+  "factors": {
+    "size": {
+      "decision_count": 1,
+      "orders": 10,
+      "fills": 10,
+      "event_count": 692,
+      "unresolved_issues": [
+        "stale_held_valuation",
+        "unresolved_corporate_action"
+      ],
+      "gross_dividends_paid": "0",
+      "metrics": {
+        "withheld": true,
+        "reasons": [
+          "stale_held_valuation",
+          "unresolved_corporate_action"
+        ]
+      }
+    }
+  }
+}

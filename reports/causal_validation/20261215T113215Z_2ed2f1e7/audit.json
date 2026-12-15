@@ -1,0 +1,22 @@
+{
+  "evaluated_at": "2026-12-15T11:32:15.657518+00:00",
+  "run_manifest": "D:\\vscode\\A股量化系统设计\\reports\\causal\\20261215T113203Z_a2635e0e\\manifest.json",
+  "run_manifest_sha256": "91f3f1f640a16be17e271d68a9122f44730dbae6a78f7be481b47cc594fc0948",
+  "audit_code_sha256": "55fe201d256d295ef77cbdfa1c1e9f54864a98f123570430480118c79ecbf1c3",
+  "hashes_and_input_rows_verified": true,
+  "account_checks_pass": true,
+  "backtest_ready": false,
+  "investment_evidence_verified": false,
+  "factors": {
+    "size": {
+      "sessions_reconciled": 242,
+      "orders": 10,
+      "fills": 10,
+      "gross_dividends_paid": "351.56",
+      "dividend_payments_reconciled": 7,
+      "closing_cash": "4322.56",
+      "cash_shares_receivables_NAV_exact": true,
+      "fresh_marks_match_source_closes": true
+    }
+  }
+}

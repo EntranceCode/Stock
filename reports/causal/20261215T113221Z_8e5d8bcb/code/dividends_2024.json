@@ -1,0 +1,114 @@
+[
+  {
+    "code": "sh.603508",
+    "published": "2024-05-14",
+    "available_on": "2024-05-15",
+    "record_date": "2024-05-17",
+    "ex_date": "2024-05-20",
+    "pay_date": "2024-05-20",
+    "cash_per_share": "0.75655",
+    "reference_deduction": "0.75655",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220043563.PDF",
+    "sha256": "05b8c358541a2d06a5e0580479b0cf56524072035e00820e0cf6a46bf98976d2",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "code": "sz.300259",
+    "published": "2024-05-16",
+    "available_on": "2024-05-17",
+    "record_date": "2024-05-22",
+    "ex_date": "2024-05-23",
+    "pay_date": "2024-05-23",
+    "cash_per_share": "0.07",
+    "reference_deduction": "0.0680179",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-05-16/1220077457.PDF",
+    "sha256": "2fe982df0aa654c1a3ee1b7afc685df8ec0503bed13b15f2157e3145d5c365c6",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "code": "sh.600866",
+    "published": "2024-06-07",
+    "available_on": "2024-06-08",
+    "record_date": "2024-06-14",
+    "ex_date": "2024-06-17",
+    "pay_date": "2024-06-17",
+    "cash_per_share": "0.38",
+    "reference_deduction": "0.38",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-06-07/1220288811.PDF",
+    "sha256": "5a0abb8f47cc379ae0c425d14a98fe9206f4dee49bafeef7584ac1c44b288a04",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sh.600308",
+    "published": "2024-06-21",
+    "available_on": "2024-06-22",
+    "record_date": "2024-06-26",
+    "ex_date": "2024-06-27",
+    "pay_date": "2024-06-27",
+    "cash_per_share": "0.0478",
+    "reference_deduction": "0.047",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-06-21/1220417014.PDF",
+    "sha256": "2f63e886ac002fd0f7530e84c47196a9d42d21fcbe5ef2b3f80099349536ef03",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sz.002752",
+    "published": "2024-07-03",
+    "available_on": "2024-07-04",
+    "record_date": "2024-07-09",
+    "ex_date": "2024-07-10",
+    "pay_date": "2024-07-10",
+    "cash_per_share": "0.10",
+    "reference_deduction": "0.10",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-07-03/1220521104.PDF",
+    "sha256": "bf47ffde1247107aa5c709ed6a2ab9e9f09b61bffb35693acecb8cbf1a3621b6",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sh.603508",
+    "published": "2024-11-29",
+    "available_on": "2024-11-30",
+    "record_date": "2024-12-04",
+    "ex_date": "2024-12-05",
+    "pay_date": "2024-12-05",
+    "cash_per_share": "0.25",
+    "reference_deduction": "0.25",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-11-29/1221878754.PDF",
+    "sha256": "1870c53fb54797f38e9ca8d0e9427d44f080b653265cf3686aa01761ee0a683a",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "code": "sz.300259",
+    "published": "2024-12-03",
+    "available_on": "2024-12-04",
+    "record_date": "2024-12-09",
+    "ex_date": "2024-12-10",
+    "pay_date": "2024-12-10",
+    "cash_per_share": "0.02",
+    "reference_deduction": "0.0194336",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-12-03/1221918021.PDF",
+    "sha256": "bf0d55cb7e9ca3eb35c494f3507f3a7ffaf2fa019145cb812a500bf45981faae",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  }
+]

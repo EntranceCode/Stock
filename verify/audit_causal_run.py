@@ -8,7 +8,11 @@ from decimal import Decimal, ROUND_HALF_UP
 import hashlib
 import json
 from pathlib import Path
+import sys
 from uuid import uuid4
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "eval"))
+from dividends import reviewed_rows, verify_pdf
 
 D = lambda value: Decimal(str(value))
 money = lambda value: value.quantize(D("0.01"), rounding=ROUND_HALF_UP)
@@ -43,6 +47,14 @@ def audit(root, folder):
         if not path.is_relative_to(root) or sha(path) != entry["sha256"] or pq.ParquetFile(path).metadata.num_rows != entry["rows"]:
             raise ValueError("Source file hash/path/row mismatch")
     config = read(folder / "config.json")
+    notices = defaultdict(list)
+    if config.get("action_file"):
+        raw = (folder / "dividends.json").read_bytes()
+        if hashlib.sha256(raw).hexdigest() != config["action_file_sha256"]:
+            raise ValueError("Dividend input hash mismatch")
+        for item in reviewed_rows(raw):
+            verify_pdf(item, (root / "data/cninfo" / (item["sha256"] + ".pdf")).read_bytes())
+            notices[item["ex_date"]].append(item)
     # Compare fresh saved marks to independently read source closes, as well
     # as reconstructing journal arithmetic. No generated mark is self-proof.
     needed, source_closes = set(), {}
@@ -68,19 +80,31 @@ def audit(root, folder):
             events_by_day[row["date"]].append(row)
         cash, receivables, peak, quantities, filled = D(config["capital"]), D(0), D(config["capital"]), {}, defaultdict(int)
         equity = read(folder / f"{factor}_equity.json")
+        days = {row["date"] for row in equity}
+        if (set(fills_by_day) | set(events_by_day)) - days:
+            raise ValueError("Journal outside equity dates")
+        due, paid, count_paid = [], D(0), 0
         last = None
         for row in equity:
             day = row["date"]
             if last is not None and day <= last:
                 raise ValueError("Equity dates are not strictly ascending")
+            expected = []
+            for notice in notices[day]:
+                code = notice["code"]
+                if last is not None and last != notice["record_date"]:
+                    raise ValueError("Record date mismatch")
+                shares = quantities.get(code, 0)
+                if shares:
+                    amount = money(shares * D(notice["cash_per_share"]))
+                    expected.append((code, shares, amount))
+                    due.append((notice["pay_date"], code, amount))
+                    receivables += amount
+            actual_actions = [(e["code"], e["shares"], D(e["receivable"])) for e in events_by_day[day]
+                              if e["reason"] == "explicit_action"]
+            if sorted(actual_actions) != sorted(expected):
+                raise ValueError("Dividend entitlement disagrees with record-date shares and notice")
             last = day
-            for event in events_by_day[day]:
-                if event["reason"] == "explicit_action":
-                    quantities[event["code"]] = event["shares"]
-                    receivables += D(event["receivable"])
-                elif event["reason"] == "dividend_paid":
-                    receivables -= D(event["amount"])
-                    cash += D(event["amount"])
             for fill in fills_by_day[day]:
                 order = orders[fill["order_id"]]
                 if not order["decision_date"] < day or fill["side"] != order["side"] or fill["code"] != order["code"]:
@@ -103,6 +127,16 @@ def audit(root, folder):
                 cash -= direction * notional + charge
                 if cash < 0 or quantities[code] < 0 or cash != D(fill["cash_after"]):
                     raise ValueError("Cash/quantity reconstruction failed")
+            payments = [(code, amount) for date, code, amount in due if date <= day]
+            due = [item for item in due if item[0] > day]
+            journal = [(e["code"], D(e["amount"])) for e in events_by_day[day] if e["reason"] == "dividend_paid"]
+            if sorted(journal) != sorted(payments):
+                raise ValueError("Dividend payments disagree with notice dates or amounts")
+            for _, amount in payments:
+                cash += amount
+                paid += amount
+                count_paid += 1
+                receivables -= amount
             actual = {code: count for code, count in quantities.items() if count}
             if actual != {code: p["shares"] for code, p in row["holdings"].items()}:
                 raise ValueError("Saved closing quantities disagree with the fill journal")
@@ -117,6 +151,7 @@ def audit(root, folder):
             if abs(float(nav / peak - 1) - row["drawdown"]) > 1e-12:
                 raise ValueError("Drawdown does not use the reconciled NAV and initial capital")
         results[factor] = {"sessions_reconciled": len(equity), "orders": len(orders), "fills": sum(len(rows) for rows in fills_by_day.values()),
+                           "gross_dividends_paid": str(paid), "dividend_payments_reconciled": count_paid,
                            "closing_cash": str(cash), "cash_shares_receivables_NAV_exact": True, "fresh_marks_match_source_closes": True}
     return {"evaluated_at": datetime.now(timezone.utc).isoformat(), "run_manifest": str(folder / "manifest.json"),
             "run_manifest_sha256": sha(folder / "manifest.json"), "audit_code_sha256": sha(Path(__file__)), "hashes_and_input_rows_verified": True,

@@ -1,0 +1,42 @@
+{
+  "source_kind": "real_data_engineering_research",
+  "backtest_ready": false,
+  "investment_verdict": "not_evaluated",
+  "limitations": [
+    "fixed_sample_is_not_a_dynamic_historical_universe",
+    "calendar_is_observed_session_union_not_exchange_verified",
+    "price_bands_reconstructed_with_unverified_IPO_relisting_and_ST_exceptions",
+    "fee_parameters_are_scenario_assumptions_not_historical_account_rates",
+    "historical_industry_unavailable_industry_constraint_not_applied",
+    "original_corporate_action_coverage_unverified",
+    "adjusted_price_vintages_and_correction_availability_unverified",
+    "gross_dividends_settled_at_close_deferred_dividend_tax_not_modeled"
+  ],
+  "requested_window": [
+    "2024-01-01",
+    "2024-12-31"
+  ],
+  "observed_window": [
+    "2024-01-02",
+    "2024-12-31"
+  ],
+  "archived_band_rows_changed": 17158,
+  "factors": {
+    "size": {
+      "decision_count": 1,
+      "orders": 10,
+      "fills": 10,
+      "event_count": 14,
+      "unresolved_issues": [],
+      "gross_dividends_paid": "351.56",
+      "metrics": {
+        "withheld": false,
+        "interpretation": "conditional_price_account_scenario_not_investment_evidence",
+        "net_change": 0.05527800000000016,
+        "annualized": 0.05527800000000016,
+        "sharpe": 0.3283715812978113,
+        "max_drawdown": -0.26655
+      }
+    }
+  }
+}

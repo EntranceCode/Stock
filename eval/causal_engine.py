@@ -112,6 +112,10 @@ class Ledger:
             if action.code in declared:
                 raise ValueError("Multiple same-day actions must be explicitly consolidated")
             declared.add(action.code)
+            for order in self.pending:
+                if order["code"] == action.code:
+                    self.event(day, action.code, "order_cancelled_for_action", order_id=order["id"])
+            self.pending = [order for order in self.pending if order["code"] != action.code]
             position = self.positions.get(action.code)
             if position is None:
                 continue
@@ -123,13 +127,10 @@ class Ledger:
                 self.receivables.append({"code": action.code, "amount": entitlement, "pay_date": action.pay_date})
             position.shares = int(quantity)
             self.event(day, action.code, "explicit_action", shares=position.shares, receivable=str(entitlement))
-            retained = []
-            for order in self.pending:
-                if order["code"] == action.code:
-                    self.event(day, action.code, "order_cancelled_for_action", order_id=order["id"])
-                else:
-                    retained.append(order)
-            self.pending = retained
+        self._opening_ratios = {code: p.ratio for code, p in self.positions.items() if code not in declared}
+
+    def _settle_close(self, day):
+        # A payment date alone does not establish availability at the open.
         remaining = []
         for receivable in self.receivables:
             if receivable["pay_date"] <= day:
@@ -138,7 +139,6 @@ class Ledger:
             else:
                 remaining.append(receivable)
         self.receivables = remaining
-        self._opening_ratios = {code: p.ratio for code, p in self.positions.items() if code not in declared}
 
     @staticmethod
     def execution_reason(bar, side, blocked):
@@ -221,6 +221,7 @@ class Ledger:
             raise AssertionError("Ledger cannot borrow cash")
 
     def mark_close(self, day, bars):
+        self._settle_close(day)
         stale = []
         # Inferred ratio changes use the completed close and cannot gate opens.
         # Even an ex-day full sale may have an unrecorded dividend entitlement.
@@ -230,11 +231,14 @@ class Ledger:
             if previous is not None and finite(ratio, True) and abs(float(ratio) / previous - 1) > 0.0001:
                 if code in self.positions:
                     self.positions[code].blocked_action = True
+                    # Track successive jumps even while the price stays frozen.
+                    self.positions[code].ratio = float(ratio)
                 self.issues.add("unresolved_corporate_action")
                 self.event(day, code, "unresolved_corporate_action_mark_frozen")
         for code, position in self.positions.items():
             bar = bars.get(code)
-            if position.blocked_action or bar is None or not finite(bar.get("close"), True) or not finite(bar.get("adj_ratio"), True):
+            if (position.blocked_action or bar is None or not bar.get("valid_observation", True)
+                    or not finite(bar.get("close"), True) or not finite(bar.get("adj_ratio"), True)):
                 stale.append(code)
                 self.issues.add("stale_held_valuation")
                 self.event(day, code, "stale_held_valuation")

@@ -28,7 +28,7 @@
 
 可选`--rebalance annual|monthly|daily`、`--n-hold`和`--capital`是显式实验设置，不用于自动搜索。默认研究基线年度换仓、10个预算槽位、2万元情景资金、随机种子7。手续费默认佣金0.03%、最低5元、卖出税0.05%，只是沿用的小资金费用情景，不声称复现全期实际账户税费。不能把不同规则的报告拼成同一实验。
 
-`--actions`可读取显式事件JSON数组：字段`code/ex_date/available_on/cash_per_share/multiplier/pay_date/original_event_verified`。公告可用日不能晚于除权日；现金事件必须有支付日。日期、金额与原公告核验由数据准备阶段承担，不能手写true就宣称来源已验证。
+2026-12-15 起，`--actions` 仅接受[已核验现金分红目录](../eval/dividends_2024.json)及其非空子集，读取时逐份核对本地 PDF 哈希。旧的 `original_event_verified` 布尔标记不再受理。账户内核的份额变动仍仅用于合成测试。详见[用法及对照验收](dividends-2024.md)。
 
 ## 本轮验收与限制
 

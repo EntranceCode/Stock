@@ -20,14 +20,16 @@ import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 
-from causal_engine import Action, D, Fees, replay
+from causal_engine import D, Fees, replay
+from dividends import CATALOG, load_actions
 from causal_research import features, select_targets, sessions_from_frame
 
 PROJECT = Path(__file__).resolve().parents[1]
 LIMITATIONS = ["fixed_sample_is_not_a_dynamic_historical_universe", "calendar_is_observed_session_union_not_exchange_verified",
                "price_bands_reconstructed_with_unverified_IPO_relisting_and_ST_exceptions", "fee_parameters_are_scenario_assumptions_not_historical_account_rates",
                "historical_industry_unavailable_industry_constraint_not_applied", "original_corporate_action_coverage_unverified",
-               "adjusted_price_vintages_and_correction_availability_unverified"]
+               "adjusted_price_vintages_and_correction_availability_unverified",
+               "gross_dividends_settled_at_close_deferred_dividend_tax_not_modeled"]
 
 
 def sha(path):
@@ -76,19 +78,6 @@ def load_raw(root, end):
     return raw, inventory, exact_repeats
 
 
-def load_actions(path):
-    if path is None:
-        return []
-    rows = json.loads(path.read_text(encoding="utf-8"))
-    actions = []
-    for row in rows:
-        if row.get("original_event_verified") is not True:
-            raise ValueError("Action input requires explicit original_event_verified=true")
-        actions.append(Action(row["code"], row["ex_date"], row["available_on"], D(row.get("cash_per_share", 0)),
-                              D(row.get("multiplier", 1)), row.get("pay_date")))
-    return actions
-
-
 def metrics(ledger):
     if not ledger.equity or ledger.issues:
         return {"withheld": True, "reasons": sorted(ledger.issues) or ["empty_account"]}
@@ -116,16 +105,22 @@ def run(root, output_root, *, start="2024-01-01", end="2024-12-31", factors=("si
     if not sessions:
         raise ValueError("No observations in requested interval")
     first, last = min(sessions), max(sessions)
-    actions = load_actions(action_path)
+    action_bytes = action_path.read_bytes() if action_path else None
+    actions = load_actions(action_bytes, root, sessions)
     output = output_root / (datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
     output.mkdir(parents=True, exist_ok=False)
     config = {"requested_window": [start, end], "observed_window": [first, last], "factors": list(factors),
               "n_hold": n_hold, "capital": str(capital), "min_xs": min_xs, "rebalance": rebalance, "seed": 7,
               "fees": asdict(fees or Fees()), "industry_policy": "excluded_unverified_current_snapshot",
-              "action_file": str(action_path.resolve()) if action_path else None,
-              "action_file_sha256": sha(action_path) if action_path else None}
+              "action_file": "dividends.json" if action_path else None,
+              "action_file_sha256": hashlib.sha256(action_bytes).hexdigest() if action_path else None}
+    if action_path:
+        (output / "dividends.json").write_bytes(action_bytes)
     save(output / "config.json", config)
-    save(output / "inputs.json", {"files": inventory, "exact_repeats_coalesced": exact_repeats})
+    invalid = frame.loc[~frame["valid_observation"], ["code", "date"]].copy()
+    invalid["date"] = invalid["date"].dt.strftime("%Y-%m-%d")
+    save(output / "inputs.json", {"files": inventory, "exact_repeats_coalesced": exact_repeats,
+                                  "excluded_from_warmup_and_selection": invalid.to_dict("records")})
     summary = {"source_kind": "real_data_engineering_research", "backtest_ready": False, "investment_verdict": "not_evaluated",
                "limitations": LIMITATIONS, "requested_window": [start, end], "observed_window": [first, last],
                "archived_band_rows_changed": corrected_bands, "factors": {}}
@@ -139,9 +134,12 @@ def run(root, output_root, *, start="2024-01-01", end="2024-12-31", factors=("si
             save(output / f"{factor}_{name}.json", value)
         summary["factors"][factor] = {"decision_count": len(ledger.decisions), "orders": len(ledger.orders), "fills": len(ledger.fills),
                                       "event_count": len(ledger.events), "unresolved_issues": sorted(ledger.issues),
+                                      "gross_dividends_paid": str(sum((D(e["amount"]) for e in ledger.events
+                                                                       if e["reason"] == "dividend_paid"), D(0))),
                                       "metrics": metrics(ledger)}
     save(output / "summary.json", summary)
     code_files = [Path(__file__), Path(__file__).with_name("causal_engine.py"), Path(__file__).with_name("causal_research.py"), Path(__file__).with_name("ic.py")]
+    code_files.extend([Path(__file__).with_name("dividends.py"), CATALOG])
     (output / "code").mkdir()
     code_inventory = []
     for path in code_files:
@@ -167,7 +165,7 @@ def main(argv=None):
     parser.add_argument("--capital", type=D, default=D(20000))
     parser.add_argument("--min-xs", type=int, default=100)
     parser.add_argument("--rebalance", choices=("annual", "monthly", "daily"), default="annual")
-    parser.add_argument("--actions", type=Path)
+    parser.add_argument("--actions", type=Path, help="Reviewed dividend JSON. Fetch notice PDFs with eval/dividends.py first.")
     args = parser.parse_args(argv)
     run(args.root, args.out or args.root / "reports/causal", start=args.start, end=args.end,
         factors=tuple(args.factors.split(",")), n_hold=args.n_hold, capital=args.capital, min_xs=args.min_xs,

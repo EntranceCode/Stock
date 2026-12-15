@@ -24,6 +24,13 @@ def features(raw):
             group[column] = pd.to_numeric(group[column], errors="coerce")
         adj = group["close"] * group["adj_ratio"]
         valid = np.isfinite(adj) & (adj > 0) & np.isfinite(group["close"]) & (group["close"] > 0)
+        prices = group[["open", "high", "low", "close"]]
+        activity = group[["volume", "amount"]]
+        active_ok = (np.isfinite(prices).all(axis=1) & prices.gt(0).all(axis=1)
+                     & group["high"].eq(prices.max(axis=1)) & group["low"].eq(prices.min(axis=1))
+                     & np.isfinite(activity).all(axis=1) & activity.ge(0).all(axis=1))
+        valid &= group["tradestatus"].eq(0) | (group["tradestatus"].eq(1) & active_ok)
+        group["valid_observation"] = valid
         gap = group["date"].map(session_index).diff().gt(1)
         group["research_segment"] = (gap | ~valid | ~valid.shift(1, fill_value=True)).cumsum()
         group["n_obs"] = group.groupby("research_segment").cumcount() + 1
@@ -36,11 +43,9 @@ def features(raw):
                 group.loc[segment.index, "f_" + name] = recipe(prices, returns, segment["turn"], segment["amount"])
         # Do not carry next_*, r_hold, or forward labels into a selector.
         group = group[[column for column in group if not column.startswith("next") and column not in ("r_hold", "fwd5")]]
-        group["decision_eligible"] = ((group["tradestatus"] == 1) & (group["is_st"] == 0)
+        group["decision_eligible"] = (valid & (group["tradestatus"] == 1) & (group["is_st"] == 0)
             & (group["n_obs"] >= M.MIN_HIST) & (group["close"] > 0)
-            & (group["adj_ratio"] > 0) & (group["volume"] > 0) & (group["amount"] > 0)
-            & (group["low"] > 0) & (group["low"] <= group[["open", "close"]].min(axis=1))
-            & (group["high"] >= group[["open", "close"]].max(axis=1)))
+            & (group["adj_ratio"] > 0) & (group["volume"] > 0) & (group["amount"] > 0))
         parts.append(group)
     return pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()
 
