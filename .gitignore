@@ -10,4 +10,5 @@ data/external/
 build/
 dist/
 *.egg-info/
-
+/data/research/
+/reports/research/

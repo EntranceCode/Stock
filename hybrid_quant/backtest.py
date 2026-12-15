@@ -103,7 +103,7 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
             if order.symbol not in snapshot.securities:
                 account.securities.pop(order.symbol, None)
         account.securities.update(snapshot.securities)
-        account.process_dividends(day, dividends)
+        account.accrue_dividends(day, dividends)
         current_bars = {}
         for symbol in snapshot.histories:
             history = snapshot.known_history(symbol)
@@ -114,6 +114,7 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
             if fill is not None:
                 fill_records.append(_fill_record(fill))
                 valuation_dates.setdefault(fill.symbol, day)
+        account.settle_dividends(day)
         prices = account.last_prices
         stale = []
         for symbol in account.holdings():
@@ -210,7 +211,7 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
                             "Published fixture dates determine rebalance boundaries; no next-session price or factor determines original order quantity.",
                             "Daily open plus configured slippage approximates execution; opening auctions, queues and intraday liquidity are not reconstructed.",
                             "Only verified supplied execution metadata and tradability flags are used; these cannot establish real historical tradeability.",
-                            "Cash dividend fixtures accrue before ex-date orders and become available on the first supplied session on/after pay-date.",
+                            "Cash dividend fixtures accrue before ex-date orders and become available at the close of the first supplied session on/after pay-date.",
                             "Splits, rights offerings, mergers, precise historical fees and dividend taxes are not implemented.",
                             "Per-strategy virtual-account contribution attribution is not implemented.",
                             "Stale holdings remain in NAV and desired limits may be unachievable; actual violations are recorded."]}

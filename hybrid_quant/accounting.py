@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import date
-from decimal import Decimal, ROUND_FLOOR
+from decimal import Decimal, ROUND_FLOOR, ROUND_HALF_UP
 import hashlib
 import math
 from typing import Mapping, Sequence
@@ -19,6 +19,15 @@ def _decimal(value: float | int) -> Decimal:
     if not math.isfinite(value):
         raise ValueError("Account values must be finite")
     return Decimal(str(value))
+
+
+def money(value: Decimal) -> Decimal:
+    return value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+
+def charges(notional: Decimal, side: Side, rate: Decimal, minimum: Decimal,
+            sell_tax: Decimal) -> tuple[Decimal, Decimal]:
+    return max(minimum, notional * rate), notional * sell_tax if side == Side.SELL else Decimal(0)
 
 
 def _session(value: int) -> None:
@@ -57,14 +66,19 @@ class Account:
         self.dividend_events: list[dict] = []
 
     @property
+    def cash_balance(self) -> Decimal:
+        return self._cash
+
+    @property
     def cash(self) -> float:
         return float(self._cash)
 
     @property
     def receivables(self) -> float:
-        return float(self._receivable_balance())
+        return float(self.receivable_balance)
 
-    def _receivable_balance(self) -> Decimal:
+    @property
+    def receivable_balance(self) -> Decimal:
         return sum((record["amount"] for record in self._dividends.values() if not record["paid"]), Decimal(0))
 
     @property
@@ -80,7 +94,10 @@ class Account:
 
     def nav(self, prices: Mapping[str, float]) -> float:
         """Require a mark for every holding; the runner explicitly supplies stale marks."""
-        value = self._cash + self._receivable_balance()
+        return float(self.exact_nav(prices))
+
+    def exact_nav(self, prices: Mapping[str, float | Decimal]) -> Decimal:
+        value = self._cash + self.receivable_balance
         for symbol, quantity in self.holdings().items():
             if symbol not in prices:
                 raise ValueError(f"Missing valuation price for held security {symbol}")
@@ -89,15 +106,15 @@ class Account:
                 raise ValueError("Valuation prices must be positive")
             self._last_prices[symbol] = float(price)
             value += price * quantity
-        return float(value)
+        return value
 
     def process_dividends(self, trade_date: date, events: Sequence[CashDividend]) -> None:
-        """Accrue on ex-date before orders, and release cash on/after pay-date.
+        """Compatibility helper for a complete session without intervening orders."""
+        self.accrue_dividends(trade_date, events)
+        self.settle_dividends(trade_date)
 
-        Only quantities actually held at this call are entitled. The caller must
-        process every ex-date in its explicit calendar. Identical fixture events
-        share an identity because the fixture contract has no provider event ID.
-        """
+    def accrue_dividends(self, trade_date: date, events: Sequence[CashDividend]) -> None:
+        """Record pre-open ownership. No increase to available cash here."""
         if self._last_dividend_date is not None and trade_date < self._last_dividend_date:
             raise ValueError("Dividend processing dates must not move backwards")
         self._last_dividend_date = trade_date
@@ -106,23 +123,32 @@ class Account:
             key = (event.symbol, event.ex_date, event.pay_date, _decimal(event.cash_per_share))
             if event.ex_date == trade_date and key not in self._dividends:
                 quantity = holdings.get(event.symbol, 0)
-                amount = _decimal(event.cash_per_share) * quantity
+                amount = money(_decimal(event.cash_per_share) * quantity)
                 self._dividends[key] = {"amount": amount, "paid": False}
                 self.dividend_events.append({"event": "accrued", "trade_date": trade_date.isoformat(),
                                              "symbol": event.symbol, "quantity": quantity, "amount": float(amount),
                                              "ex_date": event.ex_date.isoformat(), "pay_date": event.pay_date.isoformat()})
+
+    def settle_dividends(self, trade_date: date) -> list[tuple[str, Decimal]]:
+        """Release due payments after the open has executed, including on ex-date."""
+        if self._last_dividend_date is not None and trade_date < self._last_dividend_date:
+            raise ValueError("Dividend processing dates must not move backwards")
+        self._last_dividend_date = trade_date
+        paid = []
         for key, record in self._dividends.items():
             if not record["paid"] and key[2] <= trade_date:
                 self._cash += record["amount"]
+                paid.append((key[0], record["amount"]))
                 record["paid"] = True
                 self.dividend_events.append({"event": "paid", "trade_date": trade_date.isoformat(),
                                              "symbol": key[0], "amount": float(record["amount"]),
                                              "ex_date": key[1].isoformat(), "pay_date": key[2].isoformat()})
+        return paid
 
-    def _fees(self, notional: Decimal, security: Security, side: Side) -> tuple[Decimal, Decimal]:
-        commission = max(_decimal(self.fee_config.minimum_commission), notional * _decimal(self.fee_config.commission_rate))
-        tax = notional * _decimal(self.fee_config.stock_sell_tax_rate) if security.asset_type == AssetType.STOCK and side == Side.SELL else Decimal(0)
-        return commission, tax
+    def _rescale_settled(self, symbol: str, quantity: int, session: int) -> None:
+        if quantity <= 0 or not self.available_quantity(symbol, session) == self.holdings().get(symbol):
+            raise ValueError("Split requires a fully settled position")
+        self._lots[symbol] = [_PositionLot(quantity, session)]
 
     def _event(self, order: Order, session_index: int, status: str, reason: str, filled: int = 0) -> None:
         self.execution_events.append({"order_id": order.order_id, "symbol": order.symbol, "side": order.side.value,
@@ -188,20 +214,38 @@ class Account:
                 self._event(order, session_index, "rejected", "insufficient_cash_for_one_lot_and_fees")
                 return None
         notional = price * quantity
-        commission, tax = self._fees(notional, security, order.side)
-        if order.side == Side.BUY:
-            total_cost = notional + commission + tax
+        commission, tax = charges(notional, order.side, _decimal(self.fee_config.commission_rate),
+                                  _decimal(self.fee_config.minimum_commission),
+                                  _decimal(self.fee_config.stock_sell_tax_rate) if security.asset_type == AssetType.STOCK else Decimal(0))
+        if not self._post_fill(order.symbol, order.side, quantity, price, session_index,
+                               security.settlement_sessions, notional, commission + tax):
+            self._event(order, session_index, "rejected", "insufficient_cash_for_sale_fees")
+            return None
+        status = "filled" if quantity == order.quantity else "partially_filled_and_expired"
+        self._event(order, session_index, status, "executed" if quantity == order.quantity else "cash_limited", quantity)
+        return Fill(order.order_id, order.symbol, order.side, bar.trade_date, quantity, float(price), float(commission), float(tax))
+
+    def _post_fill(self, symbol: str, side: Side, quantity: int, price: Decimal, session_index: int,
+                   settlement_sessions: int, notional: Decimal, fee: Decimal) -> bool:
+        """Only mutation path for fills after the caller's eligibility and pricing checks."""
+        _session(session_index)
+        _session(settlement_sessions)
+        if type(quantity) is not int or quantity <= 0 or price <= 0 or notional <= 0 or fee < 0:
+            raise ValueError("Invalid fill")
+        if side == Side.SELL and quantity > self.available_quantity(symbol, session_index):
+            raise ValueError("Sale exceeds settled quantity")
+        if side == Side.BUY:
+            total_cost = notional + fee
             if total_cost > self._cash:
                 raise AssertionError("Affordability calculation violated cash accounting")
             self._cash -= total_cost
-            self._lots.setdefault(order.symbol, []).append(_PositionLot(quantity, session_index + security.settlement_sessions))
+            self._lots.setdefault(symbol, []).append(_PositionLot(quantity, session_index + settlement_sessions))
         else:
-            proceeds = notional - commission - tax
+            proceeds = notional - fee
             if self._cash + proceeds < 0:
-                self._event(order, session_index, "rejected", "insufficient_cash_for_sale_fees")
-                return None
+                return False
             remaining = quantity
-            for lot in self._lots.get(order.symbol, ()):
+            for lot in self._lots.get(symbol, ()):
                 if lot.unlock_session <= session_index:
                     removed = min(remaining, lot.quantity)
                     lot.quantity -= removed
@@ -210,12 +254,10 @@ class Account:
                     break
             if remaining:
                 raise AssertionError("Sale exceeded settled holdings")
-            self._lots[order.symbol] = [lot for lot in self._lots[order.symbol] if lot.quantity]
+            self._lots[symbol] = [lot for lot in self._lots[symbol] if lot.quantity]
             self._cash += proceeds
-        self._last_prices[order.symbol] = float(price)
-        status = "filled" if quantity == order.quantity else "partially_filled_and_expired"
-        self._event(order, session_index, status, "executed" if quantity == order.quantity else "cash_limited", quantity)
-        return Fill(order.order_id, order.symbol, order.side, bar.trade_date, quantity, float(price), float(commission), float(tax))
+        self._last_prices[symbol] = float(price)
+        return True
 
 
 def plan_orders(weights: Mapping[str, float], snapshot: DataSnapshot, account: Account,

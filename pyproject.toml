@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stock-hybrid-quant"
-version = "0.2.2"
+version = "0.3.1"
 description = "Independent daily stock and ETF quantitative research system"
 requires-python = ">=3.11"
 dependencies = []
@@ -30,6 +30,7 @@ data = [
 # Hypothesis searches the invariant space in tests/test_engine_properties.py.
 # Those checks skip cleanly when it is absent, so the core suite still runs in a
 # bare environment; CI installs it to prove the declared set is sufficient.
+research = ["numpy>=1.24", "pandas>=2", "pyarrow>=14"]
 test = ["hypothesis>=6"]
 
 [project.scripts]
@@ -39,4 +40,4 @@ hybrid-quant = "hybrid_quant.cli:main"
 include = ["hybrid_quant*"]
 
 [tool.setuptools.package-data]
-hybrid_quant = ["web/*.html", "web/*.css", "web/*.js"]
+hybrid_quant = ["web/*.html", "web/*.css", "web/*.js", "dividends_2024.json"]
