@@ -1,0 +1,117 @@
+{
+  "backtest_ready": false,
+  "investment_verdict": "not_evaluated",
+  "sessions": 242,
+  "roster_dates": [
+    "2024-01-02",
+    "2024-04-01",
+    "2024-07-01",
+    "2024-10-08",
+    "2024-12-31"
+  ],
+  "etf_ohlc_rows_cross_checked": 1288,
+  "limitations": [
+    "fixed_sample_is_not_a_dynamic_historical_universe",
+    "price_bands_reconstructed_with_unverified_IPO_relisting_and_ST_exceptions",
+    "fee_parameters_are_scenario_assumptions_not_historical_account_rates",
+    "historical_industry_unavailable_industry_constraint_not_applied",
+    "original_corporate_action_coverage_unverified",
+    "adjusted_price_vintages_and_correction_availability_unverified",
+    "gross_dividends_settled_at_close_deferred_dividend_tax_not_modeled",
+    "calendar_from_baostock",
+    "dated_rosters_for_diagnostics_only",
+    "fixed_four_funds_no_independent_halt_feed",
+    "ETF_bands_and_fees_are_scenarios",
+    "retrospective_one_year_comparison"
+  ],
+  "groups": {
+    "stocks": {
+      "metrics": {
+        "withheld": false,
+        "interpretation": "conditional_price_account_scenario_not_investment_evidence",
+        "net_change": 0.05527800000000016,
+        "annualized": 0.05527800000000016,
+        "sharpe": 0.3283715812978113,
+        "max_drawdown": -0.26655
+      },
+      "fills": 10,
+      "mean_exposure": {
+        "stocks": 0.7727899034182696,
+        "etf": 0.0,
+        "cash": 0.2272100965817304,
+        "receivables": 0.0
+      },
+      "issues": [],
+      "fees": "50.00",
+      "closing_nav": "21105.56",
+      "closing_cash": "4322.56",
+      "idle_fund_months": null
+    },
+    "etf": {
+      "metrics": {
+        "withheld": false,
+        "interpretation": "conditional_price_account_scenario_not_investment_evidence",
+        "net_change": -0.03838549999999996,
+        "annualized": -0.03838549999999996,
+        "sharpe": -0.15835819323882458,
+        "max_drawdown": -0.15426604743339675
+      },
+      "fills": 8,
+      "mean_exposure": {
+        "stocks": 0.0,
+        "etf": 0.6642836685443778,
+        "cash": 0.33552786986616734,
+        "receivables": 0.0001884615894548276
+      },
+      "issues": [],
+      "fees": "46.11",
+      "closing_nav": "19232.290",
+      "closing_cash": "114.29",
+      "idle_fund_months": 4
+    },
+    "mixed": {
+      "metrics": {
+        "withheld": false,
+        "interpretation": "conditional_price_account_scenario_not_investment_evidence",
+        "net_change": -0.005881999999999943,
+        "annualized": -0.005881999999999943,
+        "sharpe": 0.041690641112136245,
+        "max_drawdown": -0.09717948211499339
+      },
+      "fills": 17,
+      "mean_exposure": {
+        "stocks": 0.2361083338855883,
+        "etf": 0.3290263023110943,
+        "cash": 0.4347738798405546,
+        "receivables": 9.148396276283548e-05
+      },
+      "issues": [],
+      "fees": "85.00",
+      "closing_nav": "19882.360",
+      "closing_cash": "4888.36",
+      "idle_fund_months": 4
+    },
+    "stocks_cash": {
+      "metrics": {
+        "withheld": false,
+        "interpretation": "conditional_price_account_scenario_not_investment_evidence",
+        "net_change": 0.012878000000000167,
+        "annualized": 0.012878000000000167,
+        "sharpe": 0.17701308577652788,
+        "max_drawdown": -0.08855
+      },
+      "fills": 7,
+      "mean_exposure": {
+        "stocks": 0.2348490830231943,
+        "etf": 0.0,
+        "cash": 0.7651509169768057,
+        "receivables": 0.0
+      },
+      "issues": [],
+      "fees": "35.00",
+      "closing_nav": "20257.56",
+      "closing_cash": "14943.56",
+      "idle_fund_months": null
+    }
+  }
+}

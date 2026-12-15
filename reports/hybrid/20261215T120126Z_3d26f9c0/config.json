@@ -1,0 +1,99 @@
+{
+  "stock_baseline": "20261215T113203Z_a2635e0e",
+  "stock_manifest_sha256": "91f3f1f640a16be17e271d68a9122f44730dbae6a78f7be481b47cc594fc0948",
+  "history_sha256": "50c9b933c381240b11fb39aec4c63dbd622911e57143d3d2ea3bb572a097d15c",
+  "sources": {
+    "510050.qq": {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510050,day,2023-09-01,2024-12-31,500,",
+      "sha256": "6aba0a6575eff4ae5bce66f750c990c23acfb218e09ed7f132068af57efdd6ba",
+      "retrieved": "2026-12-15T11:53:24.444718+00:00"
+    },
+    "510050.sina": {
+      "url": "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh510050&scale=240&ma=no&datalen=1023",
+      "sha256": "de42a4d224c4cc59b831eb0643f25cc092798734b498be7e561fc6b91980f061",
+      "retrieved": "2026-12-15T11:53:24.654634+00:00"
+    },
+    "510300.qq": {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510300,day,2023-09-01,2024-12-31,500,",
+      "sha256": "85c2bd2f64456150f147583bd55a44ede744d5cf7ddffe7f2fd7cb22b3ae6c63",
+      "retrieved": "2026-12-15T11:53:24.906239+00:00"
+    },
+    "510300.sina": {
+      "url": "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh510300&scale=240&ma=no&datalen=1023",
+      "sha256": "8e98de4b5840922ee4a910ca6d1d132887f6fa0805935006ed830889b1116382",
+      "retrieved": "2026-12-15T11:53:25.126130+00:00"
+    },
+    "510500.qq": {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510500,day,2023-09-01,2024-12-31,500,",
+      "sha256": "a12eb7a0c7a36fcaefe51d8fcbcc2b83358f95649d939c2ce8516b4a710207d2",
+      "retrieved": "2026-12-15T11:53:25.353736+00:00"
+    },
+    "510500.sina": {
+      "url": "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh510500&scale=240&ma=no&datalen=1023",
+      "sha256": "e1915cf5b3aff3d9e432243ecc7d73b2b1727c8018fc7f9acc29032d1ee3c2cb",
+      "retrieved": "2026-12-15T11:53:25.547460+00:00"
+    },
+    "512100.qq": {
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512100,day,2023-09-01,2024-12-31,500,",
+      "sha256": "f8e086e3215d84f92417e399ddb82ebf4ecb30f3d08970766863a664a851aea4",
+      "retrieved": "2026-12-15T11:53:25.772373+00:00"
+    },
+    "512100.sina": {
+      "url": "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh512100&scale=240&ma=no&datalen=1023",
+      "sha256": "414a44de51c37485df5d024a0bb759748a846ac8e11d5f82892b281b76e634d5",
+      "retrieved": "2026-12-15T11:53:25.944760+00:00"
+    },
+    "510050_20231120_P91K.pdf": {
+      "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2023-11-20/510050_20231120_P91K.pdf",
+      "sha256": "5ef40140eea8a962f2b0cae163f8662686a4efe33c2a10e2a4d103eb3106eb7b",
+      "retrieved": "2026-12-15T11:53:26.285165+00:00"
+    },
+    "510300_20240111_QQFV.pdf": {
+      "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-01-11/510300_20240111_QQFV.pdf",
+      "sha256": "165ddaec9b36480ff4cbc738227043db7b7acc4f80ac31bedaa0e4f5c4001f4b",
+      "retrieved": "2026-12-15T11:53:26.568798+00:00"
+    },
+    "510500_20240510_LM77.pdf": {
+      "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-05-10/510500_20240510_LM77.pdf",
+      "sha256": "fd5097c1f298d22c5605a4116f57ff8d747392d51c6e0ff85da36102eeb67e45",
+      "retrieved": "2026-12-15T11:53:26.908460+00:00"
+    },
+    "510050_20241125_J74G.pdf": {
+      "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-11-25/510050_20241125_J74G.pdf",
+      "sha256": "f25798dfe763fb53821983b5e31f7152271949cbaa85d5d793f956bf6ef7e528",
+      "retrieved": "2026-12-15T11:53:27.214656+00:00"
+    }
+  },
+  "snapshots_sha256": "5418b411c9731590ccdd630472de1ecfa22c97b18eaace9caef5e095e1a20300",
+  "local_dates_sha256": "ace43dc0dc7de12163a4f7a62863ecfe7f3ecb5051cbed085e13ad5c916cb443",
+  "stock_fees": {
+    "commission": "0.0003",
+    "minimum": "5",
+    "sell_tax": "0.0005"
+  },
+  "etf_fees": {
+    "commission": "0.0003",
+    "minimum": "5",
+    "sell_tax": "0"
+  },
+  "groups": {
+    "stocks": [
+      1,
+      0
+    ],
+    "etf": [
+      0,
+      1
+    ],
+    "mixed": [
+      0.5,
+      0.5
+    ],
+    "stocks_cash": [
+      0.5,
+      0
+    ]
+  },
+  "lookback": 60,
+  "capital": 20000
+}

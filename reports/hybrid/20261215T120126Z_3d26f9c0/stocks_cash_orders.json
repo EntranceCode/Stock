@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "decision_date": "2024-01-02",
+    "code": "sh.600308",
+    "side": "buy",
+    "shares": 200
+  },
+  {
+    "id": 2,
+    "decision_date": "2024-01-02",
+    "code": "sh.600866",
+    "side": "buy",
+    "shares": 200
+  },
+  {
+    "id": 3,
+    "decision_date": "2024-01-02",
+    "code": "sz.002418",
+    "side": "buy",
+    "shares": 300
+  },
+  {
+    "id": 4,
+    "decision_date": "2024-01-02",
+    "code": "sz.002752",
+    "side": "buy",
+    "shares": 100
+  },
+  {
+    "id": 5,
+    "decision_date": "2024-01-02",
+    "code": "sz.300120",
+    "side": "buy",
+    "shares": 100
+  },
+  {
+    "id": 6,
+    "decision_date": "2024-01-02",
+    "code": "sz.300208",
+    "side": "buy",
+    "shares": 100
+  },
+  {
+    "id": 7,
+    "decision_date": "2024-01-02",
+    "code": "sz.300259",
+    "side": "buy",
+    "shares": 200
+  }
+]

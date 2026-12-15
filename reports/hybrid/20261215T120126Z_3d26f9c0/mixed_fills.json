@@ -1,0 +1,189 @@
+[
+  {
+    "date": "2024-01-03",
+    "order_id": 1,
+    "code": "sh.600308",
+    "side": "buy",
+    "shares": 200,
+    "price": "3.5",
+    "notional": "700.00",
+    "fee": "5.00",
+    "cash_after": "19295.00"
+  },
+  {
+    "date": "2024-01-03",
+    "order_id": 2,
+    "code": "sh.600866",
+    "side": "buy",
+    "shares": 200,
+    "price": "4.69",
+    "notional": "938.00",
+    "fee": "5.00",
+    "cash_after": "18352.00"
+  },
+  {
+    "date": "2024-01-03",
+    "order_id": 3,
+    "code": "sz.002418",
+    "side": "buy",
+    "shares": 300,
+    "price": "2.81",
+    "notional": "843.00",
+    "fee": "5.00",
+    "cash_after": "17504.00"
+  },
+  {
+    "date": "2024-01-03",
+    "order_id": 4,
+    "code": "sz.002752",
+    "side": "buy",
+    "shares": 100,
+    "price": "5.17",
+    "notional": "517.00",
+    "fee": "5.00",
+    "cash_after": "16982.00"
+  },
+  {
+    "date": "2024-01-03",
+    "order_id": 5,
+    "code": "sz.300120",
+    "side": "buy",
+    "shares": 100,
+    "price": "7.25",
+    "notional": "725.00",
+    "fee": "5.00",
+    "cash_after": "16252.00"
+  },
+  {
+    "date": "2024-01-03",
+    "order_id": 6,
+    "code": "sz.300208",
+    "side": "buy",
+    "shares": 100,
+    "price": "6.76",
+    "notional": "676.00",
+    "fee": "5.00",
+    "cash_after": "15571.00"
+  },
+  {
+    "date": "2024-01-03",
+    "order_id": 7,
+    "code": "sz.300259",
+    "side": "buy",
+    "shares": 200,
+    "price": "3.68",
+    "notional": "736.00",
+    "fee": "5.00",
+    "cash_after": "14830.00"
+  },
+  {
+    "date": "2024-03-04",
+    "order_id": 8,
+    "code": "sh.510050",
+    "side": "buy",
+    "shares": 3900,
+    "price": "2.444",
+    "notional": "9531.60",
+    "fee": "5.00",
+    "cash_after": "5293.40"
+  },
+  {
+    "date": "2024-05-07",
+    "order_id": 9,
+    "code": "sh.510050",
+    "side": "sell",
+    "shares": 3900,
+    "price": "2.529",
+    "notional": "9863.10",
+    "fee": "5.00",
+    "cash_after": "15151.50"
+  },
+  {
+    "date": "2024-05-07",
+    "order_id": 10,
+    "code": "sh.510500",
+    "side": "buy",
+    "shares": 1700,
+    "price": "5.610",
+    "notional": "9537.00",
+    "fee": "5.00",
+    "cash_after": "5609.50"
+  },
+  {
+    "date": "2024-06-04",
+    "order_id": 12,
+    "code": "sh.510500",
+    "side": "sell",
+    "shares": 1700,
+    "price": "5.289",
+    "notional": "8991.30",
+    "fee": "5.00",
+    "cash_after": "14757.70"
+  },
+  {
+    "date": "2024-06-04",
+    "order_id": 11,
+    "code": "sh.510050",
+    "side": "buy",
+    "shares": 3800,
+    "price": "2.500",
+    "notional": "9500.00",
+    "fee": "5.00",
+    "cash_after": "5252.70"
+  },
+  {
+    "date": "2024-07-02",
+    "order_id": 13,
+    "code": "sh.510050",
+    "side": "sell",
+    "shares": 100,
+    "price": "2.447",
+    "notional": "244.70",
+    "fee": "5.00",
+    "cash_after": "5577.96"
+  },
+  {
+    "date": "2024-08-02",
+    "order_id": 14,
+    "code": "sh.510050",
+    "side": "sell",
+    "shares": 3700,
+    "price": "2.437",
+    "notional": "9016.90",
+    "fee": "5.00",
+    "cash_after": "14599.86"
+  },
+  {
+    "date": "2024-10-09",
+    "order_id": 15,
+    "code": "sh.512100",
+    "side": "buy",
+    "shares": 3900,
+    "price": "2.430",
+    "notional": "9477.00",
+    "fee": "5.00",
+    "cash_after": "5117.86"
+  },
+  {
+    "date": "2024-11-04",
+    "order_id": 16,
+    "code": "sh.512100",
+    "side": "buy",
+    "shares": 200,
+    "price": "2.400",
+    "notional": "480.00",
+    "fee": "5.00",
+    "cash_after": "4632.86"
+  },
+  {
+    "date": "2024-12-03",
+    "order_id": 17,
+    "code": "sh.512100",
+    "side": "sell",
+    "shares": 100,
+    "price": "2.565",
+    "notional": "256.50",
+    "fee": "5.00",
+    "cash_after": "4884.36"
+  }
+]

@@ -1,0 +1,3158 @@
+[
+  {
+    "date": "2024-01-02",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-03",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-04",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-05",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-08",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-09",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-10",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-11",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-12",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-15",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-16",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-17",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-18",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-19",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-22",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-23",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-24",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-25",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-26",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-29",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-30",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-01-31",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-01",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-02",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-05",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-06",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-07",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-08",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-19",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-20",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-21",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-22",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-23",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-26",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-27",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-28",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-02-29",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-03-01",
+    "cash": "20000",
+    "receivables": "0",
+    "nav": "20000",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-03-04",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20050.760",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.451",
+        "value": "19853.100"
+      }
+    }
+  },
+  {
+    "date": "2024-03-05",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20293.760",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.481",
+        "value": "20096.100"
+      }
+    }
+  },
+  {
+    "date": "2024-03-06",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20188.460",
+    "drawdown": -0.005188787095146488,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.468",
+        "value": "19990.800"
+      }
+    }
+  },
+  {
+    "date": "2024-03-07",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20123.660",
+    "drawdown": -0.008381886846005866,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.460",
+        "value": "19926.000"
+      }
+    }
+  },
+  {
+    "date": "2024-03-08",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20123.660",
+    "drawdown": -0.008381886846005866,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.460",
+        "value": "19926.000"
+      }
+    }
+  },
+  {
+    "date": "2024-03-11",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20277.560",
+    "drawdown": -0.0007982749377148443,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.479",
+        "value": "20079.900"
+      }
+    }
+  },
+  {
+    "date": "2024-03-12",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20326.160",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.485",
+        "value": "20128.500"
+      }
+    }
+  },
+  {
+    "date": "2024-03-13",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20164.160",
+    "drawdown": -0.007970024834990968,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.465",
+        "value": "19966.500"
+      }
+    }
+  },
+  {
+    "date": "2024-03-14",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20115.560",
+    "drawdown": -0.010361032285488257,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.459",
+        "value": "19917.900"
+      }
+    }
+  },
+  {
+    "date": "2024-03-15",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20131.760",
+    "drawdown": -0.00956402980198916,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.461",
+        "value": "19934.100"
+      }
+    }
+  },
+  {
+    "date": "2024-03-18",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20212.760",
+    "drawdown": -0.005579017384493677,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.471",
+        "value": "20015.100"
+      }
+    }
+  },
+  {
+    "date": "2024-03-19",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20075.060",
+    "drawdown": -0.012353538494236,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.454",
+        "value": "19877.400"
+      }
+    }
+  },
+  {
+    "date": "2024-03-20",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20123.660",
+    "drawdown": -0.009962531043738709,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.460",
+        "value": "19926.000"
+      }
+    }
+  },
+  {
+    "date": "2024-03-21",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20123.660",
+    "drawdown": -0.009962531043738709,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.460",
+        "value": "19926.000"
+      }
+    }
+  },
+  {
+    "date": "2024-03-22",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "19945.460",
+    "drawdown": -0.01872955836222877,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.438",
+        "value": "19747.800"
+      }
+    }
+  },
+  {
+    "date": "2024-03-25",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "19937.360",
+    "drawdown": -0.01912805960397832,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.437",
+        "value": "19739.700"
+      }
+    }
+  },
+  {
+    "date": "2024-03-26",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20010.260",
+    "drawdown": -0.015541548428232386,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.446",
+        "value": "19812.600"
+      }
+    }
+  },
+  {
+    "date": "2024-03-27",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "19904.960",
+    "drawdown": -0.020722064570976514,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.433",
+        "value": "19707.300"
+      }
+    }
+  },
+  {
+    "date": "2024-03-28",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "19945.460",
+    "drawdown": -0.01872955836222877,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.438",
+        "value": "19747.800"
+      }
+    }
+  },
+  {
+    "date": "2024-03-29",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20034.560",
+    "drawdown": -0.014346044702983741,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.449",
+        "value": "19836.900"
+      }
+    }
+  },
+  {
+    "date": "2024-04-01",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20245.160",
+    "drawdown": -0.003985012417495484,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.475",
+        "value": "20047.500"
+      }
+    }
+  },
+  {
+    "date": "2024-04-02",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20212.760",
+    "drawdown": -0.005579017384493677,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.471",
+        "value": "20015.100"
+      }
+    }
+  },
+  {
+    "date": "2024-04-03",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20147.960",
+    "drawdown": -0.008767027318490064,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.463",
+        "value": "19950.300"
+      }
+    }
+  },
+  {
+    "date": "2024-04-08",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20042.660",
+    "drawdown": -0.013947543461234193,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.450",
+        "value": "19845.000"
+      }
+    }
+  },
+  {
+    "date": "2024-04-09",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "19937.360",
+    "drawdown": -0.01912805960397832,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.437",
+        "value": "19739.700"
+      }
+    }
+  },
+  {
+    "date": "2024-04-10",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "19888.760",
+    "drawdown": -0.02151906705447561,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.431",
+        "value": "19691.100"
+      }
+    }
+  },
+  {
+    "date": "2024-04-11",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "19872.560",
+    "drawdown": -0.022316069537974707,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.429",
+        "value": "19674.900"
+      }
+    }
+  },
+  {
+    "date": "2024-04-12",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "19702.460",
+    "drawdown": -0.030684595614715225,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.408",
+        "value": "19504.800"
+      }
+    }
+  },
+  {
+    "date": "2024-04-15",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20107.460",
+    "drawdown": -0.010759533527237805,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.458",
+        "value": "19909.800"
+      }
+    }
+  },
+  {
+    "date": "2024-04-16",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20026.460",
+    "drawdown": -0.01474454594473329,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.448",
+        "value": "19828.800"
+      }
+    }
+  },
+  {
+    "date": "2024-04-17",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20228.960",
+    "drawdown": -0.00478201490099458,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.473",
+        "value": "20031.300"
+      }
+    }
+  },
+  {
+    "date": "2024-04-18",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20285.660",
+    "drawdown": -0.001992506208747742,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.480",
+        "value": "20088.000"
+      }
+    }
+  },
+  {
+    "date": "2024-04-19",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20156.060",
+    "drawdown": -0.008368526076740516,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.464",
+        "value": "19958.400"
+      }
+    }
+  },
+  {
+    "date": "2024-04-22",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20123.660",
+    "drawdown": -0.009962531043738709,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.460",
+        "value": "19926.000"
+      }
+    }
+  },
+  {
+    "date": "2024-04-23",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20018.360",
+    "drawdown": -0.015143047186482838,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.447",
+        "value": "19820.700"
+      }
+    }
+  },
+  {
+    "date": "2024-04-24",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20099.360",
+    "drawdown": -0.011158034768987354,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.457",
+        "value": "19901.700"
+      }
+    }
+  },
+  {
+    "date": "2024-04-25",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20172.260",
+    "drawdown": -0.007571523593241419,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.466",
+        "value": "19974.600"
+      }
+    }
+  },
+  {
+    "date": "2024-04-26",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20415.260",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.496",
+        "value": "20217.600"
+      }
+    }
+  },
+  {
+    "date": "2024-04-29",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20536.760",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.511",
+        "value": "20339.100"
+      }
+    }
+  },
+  {
+    "date": "2024-04-30",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20447.660",
+    "drawdown": -0.004338561681589501,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.500",
+        "value": "20250.000"
+      }
+    }
+  },
+  {
+    "date": "2024-05-06",
+    "cash": "197.66",
+    "receivables": "0",
+    "nav": "20690.660",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 8100,
+        "mark": "2.530",
+        "value": "20493.000"
+      }
+    }
+  },
+  {
+    "date": "2024-05-07",
+    "cash": "474.35",
+    "receivables": "0",
+    "nav": "20681.150",
+    "drawdown": -0.00045962767741580015,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.613",
+        "value": "20206.800"
+      }
+    }
+  },
+  {
+    "date": "2024-05-08",
+    "cash": "474.35",
+    "receivables": "0",
+    "nav": "20425.550",
+    "drawdown": -0.012813027713954026,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.542",
+        "value": "19951.200"
+      }
+    }
+  },
+  {
+    "date": "2024-05-09",
+    "cash": "474.35",
+    "receivables": "0",
+    "nav": "20789.150",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.643",
+        "value": "20314.800"
+      }
+    }
+  },
+  {
+    "date": "2024-05-10",
+    "cash": "474.35",
+    "receivables": "0",
+    "nav": "20717.150",
+    "drawdown": -0.0034633450622079307,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.623",
+        "value": "20242.800"
+      }
+    }
+  },
+  {
+    "date": "2024-05-13",
+    "cash": "474.35",
+    "receivables": "0",
+    "nav": "20612.750",
+    "drawdown": -0.00848519540240943,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.594",
+        "value": "20138.400"
+      }
+    }
+  },
+  {
+    "date": "2024-05-14",
+    "cash": "474.35",
+    "receivables": "0",
+    "nav": "20591.150",
+    "drawdown": -0.009524198921071808,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.588",
+        "value": "20116.800"
+      }
+    }
+  },
+  {
+    "date": "2024-05-15",
+    "cash": "474.35",
+    "receivables": "0",
+    "nav": "20414.750",
+    "drawdown": -0.01800939432348124,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.539",
+        "value": "19940.400"
+      }
+    }
+  },
+  {
+    "date": "2024-05-16",
+    "cash": "474.35",
+    "receivables": "0",
+    "nav": "20321.150",
+    "drawdown": -0.02251174290435155,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.513",
+        "value": "19846.800"
+      }
+    }
+  },
+  {
+    "date": "2024-05-17",
+    "cash": "474.35",
+    "receivables": "313.20",
+    "nav": "20601.950",
+    "drawdown": -0.00900469716174062,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.504",
+        "value": "19814.400"
+      }
+    }
+  },
+  {
+    "date": "2024-05-20",
+    "cash": "474.35",
+    "receivables": "313.20",
+    "nav": "20673.950",
+    "drawdown": -0.005541352099532689,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.524",
+        "value": "19886.400"
+      }
+    }
+  },
+  {
+    "date": "2024-05-21",
+    "cash": "474.35",
+    "receivables": "313.20",
+    "nav": "20529.950",
+    "drawdown": -0.01246804222394855,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.484",
+        "value": "19742.400"
+      }
+    }
+  },
+  {
+    "date": "2024-05-22",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "20508.350",
+    "drawdown": -0.01350704574261093,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.478",
+        "value": "19720.800"
+      }
+    }
+  },
+  {
+    "date": "2024-05-23",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "20166.350",
+    "drawdown": -0.0299579347880986,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.383",
+        "value": "19378.800"
+      }
+    }
+  },
+  {
+    "date": "2024-05-24",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "19979.150",
+    "drawdown": -0.03896263194983922,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.331",
+        "value": "19191.600"
+      }
+    }
+  },
+  {
+    "date": "2024-05-27",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "20166.350",
+    "drawdown": -0.0299579347880986,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.383",
+        "value": "19378.800"
+      }
+    }
+  },
+  {
+    "date": "2024-05-28",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "19997.150",
+    "drawdown": -0.038096795684287234,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.336",
+        "value": "19209.600"
+      }
+    }
+  },
+  {
+    "date": "2024-05-29",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "20036.750",
+    "drawdown": -0.036191955900072875,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.347",
+        "value": "19249.200"
+      }
+    }
+  },
+  {
+    "date": "2024-05-30",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "19997.150",
+    "drawdown": -0.038096795684287234,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.336",
+        "value": "19209.600"
+      }
+    }
+  },
+  {
+    "date": "2024-05-31",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "19993.550",
+    "drawdown": -0.038269962937397636,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.335",
+        "value": "19206.000"
+      }
+    }
+  },
+  {
+    "date": "2024-06-03",
+    "cash": "787.55",
+    "receivables": "0",
+    "nav": "19845.950",
+    "drawdown": -0.04536982031492389,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510500": {
+        "shares": 3600,
+        "mark": "5.294",
+        "value": "19058.400"
+      }
+    }
+  },
+  {
+    "date": "2024-06-04",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19942.710",
+    "drawdown": -0.040715469367434455,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.516",
+        "value": "19876.400"
+      }
+    }
+  },
+  {
+    "date": "2024-06-05",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19855.810",
+    "drawdown": -0.044895534449460414,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.505",
+        "value": "19789.500"
+      }
+    }
+  },
+  {
+    "date": "2024-06-06",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19863.710",
+    "drawdown": -0.0445155285329126,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.506",
+        "value": "19797.400"
+      }
+    }
+  },
+  {
+    "date": "2024-06-07",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19776.810",
+    "drawdown": -0.04869559361493856,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.495",
+        "value": "19710.500"
+      }
+    }
+  },
+  {
+    "date": "2024-06-11",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19539.810",
+    "drawdown": -0.060095771111373,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.465",
+        "value": "19473.500"
+      }
+    }
+  },
+  {
+    "date": "2024-06-12",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19516.110",
+    "drawdown": -0.061235788861016445,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.462",
+        "value": "19449.800"
+      }
+    }
+  },
+  {
+    "date": "2024-06-13",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19437.110",
+    "drawdown": -0.06503584802649459,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.452",
+        "value": "19370.800"
+      }
+    }
+  },
+  {
+    "date": "2024-06-14",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19571.410",
+    "drawdown": -0.05857574744518174,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.469",
+        "value": "19505.100"
+      }
+    }
+  },
+  {
+    "date": "2024-06-17",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19452.910",
+    "drawdown": -0.06427583619339897,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.454",
+        "value": "19386.600"
+      }
+    }
+  },
+  {
+    "date": "2024-06-18",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19452.910",
+    "drawdown": -0.06427583619339897,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.454",
+        "value": "19386.600"
+      }
+    }
+  },
+  {
+    "date": "2024-06-19",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19484.510",
+    "drawdown": -0.0627558125272077,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.458",
+        "value": "19418.200"
+      }
+    }
+  },
+  {
+    "date": "2024-06-20",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19429.210",
+    "drawdown": -0.0654158539430424,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.451",
+        "value": "19362.900"
+      }
+    }
+  },
+  {
+    "date": "2024-06-21",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19389.710",
+    "drawdown": -0.06731588352578148,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.446",
+        "value": "19323.400"
+      }
+    }
+  },
+  {
+    "date": "2024-06-24",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19389.710",
+    "drawdown": -0.06731588352578148,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.446",
+        "value": "19323.400"
+      }
+    }
+  },
+  {
+    "date": "2024-06-25",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19318.610",
+    "drawdown": -0.07073593677471181,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.437",
+        "value": "19252.300"
+      }
+    }
+  },
+  {
+    "date": "2024-06-26",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19350.210",
+    "drawdown": -0.06921591310852054,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.441",
+        "value": "19283.900"
+      }
+    }
+  },
+  {
+    "date": "2024-06-27",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19294.910",
+    "drawdown": -0.07187595452435526,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.434",
+        "value": "19228.600"
+      }
+    }
+  },
+  {
+    "date": "2024-06-28",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19350.210",
+    "drawdown": -0.06921591310852054,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.441",
+        "value": "19283.900"
+      }
+    }
+  },
+  {
+    "date": "2024-07-01",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19421.310",
+    "drawdown": -0.06579585985959022,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.450",
+        "value": "19355.000"
+      }
+    }
+  },
+  {
+    "date": "2024-07-02",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19516.110",
+    "drawdown": -0.061235788861016445,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.462",
+        "value": "19449.800"
+      }
+    }
+  },
+  {
+    "date": "2024-07-03",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19516.110",
+    "drawdown": -0.061235788861016445,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.462",
+        "value": "19449.800"
+      }
+    }
+  },
+  {
+    "date": "2024-07-04",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19452.910",
+    "drawdown": -0.06427583619339897,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.454",
+        "value": "19386.600"
+      }
+    }
+  },
+  {
+    "date": "2024-07-05",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19294.910",
+    "drawdown": -0.07187595452435526,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.434",
+        "value": "19228.600"
+      }
+    }
+  },
+  {
+    "date": "2024-07-08",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19200.110",
+    "drawdown": -0.07643602552292902,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.422",
+        "value": "19133.800"
+      }
+    }
+  },
+  {
+    "date": "2024-07-09",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19373.910",
+    "drawdown": -0.0680758953588771,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.444",
+        "value": "19307.600"
+      }
+    }
+  },
+  {
+    "date": "2024-07-10",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19342.310",
+    "drawdown": -0.06959591902506837,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.440",
+        "value": "19276.000"
+      }
+    }
+  },
+  {
+    "date": "2024-07-11",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19547.710",
+    "drawdown": -0.05971576519482519,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.466",
+        "value": "19481.400"
+      }
+    }
+  },
+  {
+    "date": "2024-07-12",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19666.210",
+    "drawdown": -0.054015676446607964,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.481",
+        "value": "19599.900"
+      }
+    }
+  },
+  {
+    "date": "2024-07-15",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19745.210",
+    "drawdown": -0.05021561728112982,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.491",
+        "value": "19678.900"
+      }
+    }
+  },
+  {
+    "date": "2024-07-16",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19816.310",
+    "drawdown": -0.04679556403219949,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.500",
+        "value": "19750.000"
+      }
+    }
+  },
+  {
+    "date": "2024-07-17",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19895.310",
+    "drawdown": -0.042995504866721344,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.510",
+        "value": "19829.000"
+      }
+    }
+  },
+  {
+    "date": "2024-07-18",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19990.110",
+    "drawdown": -0.038435433868147566,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.522",
+        "value": "19923.800"
+      }
+    }
+  },
+  {
+    "date": "2024-07-19",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "20124.410",
+    "drawdown": -0.03197533328683472,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.539",
+        "value": "20058.100"
+      }
+    }
+  },
+  {
+    "date": "2024-07-22",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19934.810",
+    "drawdown": -0.04109547528398227,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.515",
+        "value": "19868.500"
+      }
+    }
+  },
+  {
+    "date": "2024-07-23",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19682.010",
+    "drawdown": -0.05325566461351234,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.483",
+        "value": "19615.700"
+      }
+    }
+  },
+  {
+    "date": "2024-07-24",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19610.910",
+    "drawdown": -0.056675717862442666,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.474",
+        "value": "19544.600"
+      }
+    }
+  },
+  {
+    "date": "2024-07-25",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19421.310",
+    "drawdown": -0.06579585985959022,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.450",
+        "value": "19355.000"
+      }
+    }
+  },
+  {
+    "date": "2024-07-26",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19373.910",
+    "drawdown": -0.0680758953588771,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.444",
+        "value": "19307.600"
+      }
+    }
+  },
+  {
+    "date": "2024-07-29",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19302.810",
+    "drawdown": -0.07149594860780743,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.435",
+        "value": "19236.500"
+      }
+    }
+  },
+  {
+    "date": "2024-07-30",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19200.110",
+    "drawdown": -0.07643602552292902,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.422",
+        "value": "19133.800"
+      }
+    }
+  },
+  {
+    "date": "2024-07-31",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19524.010",
+    "drawdown": -0.06085578294446863,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.463",
+        "value": "19457.700"
+      }
+    }
+  },
+  {
+    "date": "2024-08-01",
+    "cash": "66.31",
+    "receivables": "0",
+    "nav": "19405.510",
+    "drawdown": -0.06655587169268584,
+    "stale_codes": [],
+    "holdings": {
+      "sh.510050": {
+        "shares": 7900,
+        "mark": "2.448",
+        "value": "19339.200"
+      }
+    }
+  },
+  {
+    "date": "2024-08-02",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-05",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-06",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-07",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-08",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-09",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-12",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-13",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-14",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-15",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-16",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-19",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-20",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-21",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-22",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-23",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-26",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-27",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-28",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-29",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-08-30",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-02",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-03",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-04",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-05",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-06",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-09",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-10",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-11",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-12",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-13",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-18",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-19",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-20",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-23",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-24",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-25",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-26",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-27",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-09-30",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-10-08",
+    "cash": "19312.83",
+    "receivables": "0",
+    "nav": "19312.83",
+    "drawdown": -0.0710139664199835,
+    "stale_codes": [],
+    "holdings": {}
+  },
+  {
+    "date": "2024-10-09",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "18501.690",
+    "drawdown": -0.11003143466664102,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.324",
+        "value": "17662.400"
+      }
+    }
+  },
+  {
+    "date": "2024-10-10",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "18281.290",
+    "drawdown": -0.12063311871817751,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.295",
+        "value": "17442.000"
+      }
+    }
+  },
+  {
+    "date": "2024-10-11",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "17582.090",
+    "drawdown": -0.15426604743339675,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.203",
+        "value": "16742.800"
+      }
+    }
+  },
+  {
+    "date": "2024-10-14",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "18190.090",
+    "drawdown": -0.12502002246364088,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.283",
+        "value": "17350.800"
+      }
+    }
+  },
+  {
+    "date": "2024-10-15",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "17832.890",
+    "drawdown": -0.14220206213337247,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.236",
+        "value": "16993.600"
+      }
+    }
+  },
+  {
+    "date": "2024-10-16",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "17893.690",
+    "drawdown": -0.13927745963639687,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.244",
+        "value": "17054.400"
+      }
+    }
+  },
+  {
+    "date": "2024-10-17",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "17825.290",
+    "drawdown": -0.14256763744549442,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.235",
+        "value": "16986.000"
+      }
+    }
+  },
+  {
+    "date": "2024-10-18",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "18600.490",
+    "drawdown": -0.10527895560905569,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.337",
+        "value": "17761.200"
+      }
+    }
+  },
+  {
+    "date": "2024-10-21",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "18919.690",
+    "drawdown": -0.08992479249993386,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.379",
+        "value": "18080.400"
+      }
+    }
+  },
+  {
+    "date": "2024-10-22",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "19018.490",
+    "drawdown": -0.08517231344234853,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.392",
+        "value": "18179.200"
+      }
+    }
+  },
+  {
+    "date": "2024-10-23",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "19064.090",
+    "drawdown": -0.08297886156961684,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.398",
+        "value": "18224.800"
+      }
+    }
+  },
+  {
+    "date": "2024-10-24",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "18942.490",
+    "drawdown": -0.08882806656356801,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.382",
+        "value": "18103.200"
+      }
+    }
+  },
+  {
+    "date": "2024-10-25",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "19360.490",
+    "drawdown": -0.06872142439686087,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.437",
+        "value": "18521.200"
+      }
+    }
+  },
+  {
+    "date": "2024-10-28",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "19611.290",
+    "drawdown": -0.05665743909683657,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.470",
+        "value": "18772.000"
+      }
+    }
+  },
+  {
+    "date": "2024-10-29",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "19330.090",
+    "drawdown": -0.07018372564534865,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.433",
+        "value": "18490.800"
+      }
+    }
+  },
+  {
+    "date": "2024-10-30",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "19436.490",
+    "drawdown": -0.06506567127564138,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.447",
+        "value": "18597.200"
+      }
+    }
+  },
+  {
+    "date": "2024-10-31",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "19710.090",
+    "drawdown": -0.05190496003925124,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.483",
+        "value": "18870.800"
+      }
+    }
+  },
+  {
+    "date": "2024-11-01",
+    "cash": "839.29",
+    "receivables": "0",
+    "nav": "19162.890",
+    "drawdown": -0.07822638251203151,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7600,
+        "mark": "2.411",
+        "value": "18323.600"
+      }
+    }
+  },
+  {
+    "date": "2024-11-04",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19595.690",
+    "drawdown": -0.057407830526981625,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.466",
+        "value": "19481.400"
+      }
+    }
+  },
+  {
+    "date": "2024-11-05",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20251.390",
+    "drawdown": -0.02586733945351301,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.549",
+        "value": "20137.100"
+      }
+    }
+  },
+  {
+    "date": "2024-11-06",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20314.590",
+    "drawdown": -0.022827292121130494,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.557",
+        "value": "20200.300"
+      }
+    }
+  },
+  {
+    "date": "2024-11-07",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20693.790",
+    "drawdown": -0.004587008126835392,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.605",
+        "value": "20579.500"
+      }
+    }
+  },
+  {
+    "date": "2024-11-08",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20709.590",
+    "drawdown": -0.0038269962937397635,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.607",
+        "value": "20595.300"
+      }
+    }
+  },
+  {
+    "date": "2024-11-11",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "21191.490",
+    "drawdown": 0.0,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.668",
+        "value": "21077.200"
+      }
+    }
+  },
+  {
+    "date": "2024-11-12",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20978.190",
+    "drawdown": -0.010065361142609605,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.641",
+        "value": "20863.900"
+      }
+    }
+  },
+  {
+    "date": "2024-11-13",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20859.690",
+    "drawdown": -0.015657228444059385,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.626",
+        "value": "20745.400"
+      }
+    }
+  },
+  {
+    "date": "2024-11-14",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20251.390",
+    "drawdown": -0.044362147258168255,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.549",
+        "value": "20137.100"
+      }
+    }
+  },
+  {
+    "date": "2024-11-15",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19777.390",
+    "drawdown": -0.06672961646396737,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.489",
+        "value": "19663.100"
+      }
+    }
+  },
+  {
+    "date": "2024-11-18",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19311.290",
+    "drawdown": -0.08872429451633651,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.430",
+        "value": "19197.000"
+      }
+    }
+  },
+  {
+    "date": "2024-11-19",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19793.190",
+    "drawdown": -0.06598403415710741,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.491",
+        "value": "19678.900"
+      }
+    }
+  },
+  {
+    "date": "2024-11-20",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20156.590",
+    "drawdown": -0.04883564109932808,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.537",
+        "value": "20042.300"
+      }
+    }
+  },
+  {
+    "date": "2024-11-21",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20203.990",
+    "drawdown": -0.046598894178748164,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.543",
+        "value": "20089.700"
+      }
+    }
+  },
+  {
+    "date": "2024-11-22",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19445.590",
+    "drawdown": -0.08238684490802677,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.447",
+        "value": "19331.300"
+      }
+    }
+  },
+  {
+    "date": "2024-11-25",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19532.490",
+    "drawdown": -0.07828614222029692,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.458",
+        "value": "19418.200"
+      }
+    }
+  },
+  {
+    "date": "2024-11-26",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19279.690",
+    "drawdown": -0.09021545913005645,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.426",
+        "value": "19165.400"
+      }
+    }
+  },
+  {
+    "date": "2024-11-27",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19753.690",
+    "drawdown": -0.06784798992425733,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.486",
+        "value": "19639.400"
+      }
+    }
+  },
+  {
+    "date": "2024-11-28",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19643.090",
+    "drawdown": -0.07306706607227713,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.472",
+        "value": "19528.800"
+      }
+    }
+  },
+  {
+    "date": "2024-11-29",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19966.990",
+    "drawdown": -0.05778262878164773,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.513",
+        "value": "19852.700"
+      }
+    }
+  },
+  {
+    "date": "2024-12-02",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20369.890",
+    "drawdown": -0.03877027995671847,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.564",
+        "value": "20255.600"
+      }
+    }
+  },
+  {
+    "date": "2024-12-03",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20314.590",
+    "drawdown": -0.04137981803072837,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.557",
+        "value": "20200.300"
+      }
+    }
+  },
+  {
+    "date": "2024-12-04",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20045.990",
+    "drawdown": -0.054054717247347873,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.523",
+        "value": "19931.700"
+      }
+    }
+  },
+  {
+    "date": "2024-12-05",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20275.090",
+    "drawdown": -0.0432437737978783,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.552",
+        "value": "20160.800"
+      }
+    }
+  },
+  {
+    "date": "2024-12-06",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20496.290",
+    "drawdown": -0.03280562150183871,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.580",
+        "value": "20382.000"
+      }
+    }
+  },
+  {
+    "date": "2024-12-09",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20314.590",
+    "drawdown": -0.04137981803072837,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.557",
+        "value": "20200.300"
+      }
+    }
+  },
+  {
+    "date": "2024-12-10",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20527.890",
+    "drawdown": -0.03131445688811877,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.584",
+        "value": "20413.600"
+      }
+    }
+  },
+  {
+    "date": "2024-12-11",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20788.590",
+    "drawdown": -0.019012348824929252,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.617",
+        "value": "20674.300"
+      }
+    }
+  },
+  {
+    "date": "2024-12-12",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20946.590",
+    "drawdown": -0.011556525756329546,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.637",
+        "value": "20832.300"
+      }
+    }
+  },
+  {
+    "date": "2024-12-13",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20535.790",
+    "drawdown": -0.030941665734688782,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.585",
+        "value": "20421.500"
+      }
+    }
+  },
+  {
+    "date": "2024-12-16",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20275.090",
+    "drawdown": -0.0432437737978783,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.552",
+        "value": "20160.800"
+      }
+    }
+  },
+  {
+    "date": "2024-12-17",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19840.590",
+    "drawdown": -0.06374728723652749,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.497",
+        "value": "19726.300"
+      }
+    }
+  },
+  {
+    "date": "2024-12-18",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19998.590",
+    "drawdown": -0.05629146416792779,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.517",
+        "value": "19884.300"
+      }
+    }
+  },
+  {
+    "date": "2024-12-19",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20053.890",
+    "drawdown": -0.05368192609391789,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.524",
+        "value": "19939.600"
+      }
+    }
+  },
+  {
+    "date": "2024-12-20",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "20251.390",
+    "drawdown": -0.044362147258168255,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.549",
+        "value": "20137.100"
+      }
+    }
+  },
+  {
+    "date": "2024-12-23",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19682.590",
+    "drawdown": -0.0712031103051272,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.477",
+        "value": "19568.300"
+      }
+    }
+  },
+  {
+    "date": "2024-12-24",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19895.890",
+    "drawdown": -0.061137749162517595,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.504",
+        "value": "19781.600"
+      }
+    }
+  },
+  {
+    "date": "2024-12-25",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19698.390",
+    "drawdown": -0.07045752799826722,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.479",
+        "value": "19584.100"
+      }
+    }
+  },
+  {
+    "date": "2024-12-26",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19887.990",
+    "drawdown": -0.06151054031594758,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.503",
+        "value": "19773.700"
+      }
+    }
+  },
+  {
+    "date": "2024-12-27",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19919.590",
+    "drawdown": -0.06001937570222764,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.507",
+        "value": "19805.300"
+      }
+    }
+  },
+  {
+    "date": "2024-12-30",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19864.290",
+    "drawdown": -0.06262891377623754,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.500",
+        "value": "19750.000"
+      }
+    }
+  },
+  {
+    "date": "2024-12-31",
+    "cash": "114.29",
+    "receivables": "0",
+    "nav": "19232.290",
+    "drawdown": -0.09245220605063637,
+    "stale_codes": [],
+    "holdings": {
+      "sh.512100": {
+        "shares": 7900,
+        "mark": "2.420",
+        "value": "19118.000"
+      }
+    }
+  }
+]

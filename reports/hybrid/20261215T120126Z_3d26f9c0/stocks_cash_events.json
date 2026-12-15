@@ -1,0 +1,67 @@
+[
+  {
+    "date": "2024-05-23",
+    "code": "sz.300259",
+    "reason": "explicit_action",
+    "shares": 200,
+    "receivable": "14.00"
+  },
+  {
+    "date": "2024-05-23",
+    "code": "sz.300259",
+    "reason": "dividend_paid",
+    "amount": "14.00"
+  },
+  {
+    "date": "2024-06-17",
+    "code": "sh.600866",
+    "reason": "explicit_action",
+    "shares": 200,
+    "receivable": "76.00"
+  },
+  {
+    "date": "2024-06-17",
+    "code": "sh.600866",
+    "reason": "dividend_paid",
+    "amount": "76.00"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sh.600308",
+    "reason": "explicit_action",
+    "shares": 200,
+    "receivable": "9.56"
+  },
+  {
+    "date": "2024-06-27",
+    "code": "sh.600308",
+    "reason": "dividend_paid",
+    "amount": "9.56"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sz.002752",
+    "reason": "explicit_action",
+    "shares": 100,
+    "receivable": "10.00"
+  },
+  {
+    "date": "2024-07-10",
+    "code": "sz.002752",
+    "reason": "dividend_paid",
+    "amount": "10.00"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sz.300259",
+    "reason": "explicit_action",
+    "shares": 200,
+    "receivable": "4.00"
+  },
+  {
+    "date": "2024-12-10",
+    "code": "sz.300259",
+    "reason": "dividend_paid",
+    "amount": "4.00"
+  }
+]

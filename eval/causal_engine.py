@@ -72,6 +72,7 @@ class Ledger:
     initial_cash: Decimal = D(20000)
     fees: Fees = field(default_factory=Fees)
     lot: int = 100
+    fee_overrides: dict = field(default_factory=dict)
     cash_balance: Decimal = field(init=False)
     positions: dict = field(default_factory=dict, init=False)
     receivables: list = field(default_factory=list, init=False)
@@ -179,12 +180,13 @@ class Ledger:
                     retained.append(order)
                 continue
             price, shares = D(bar["open"]), order["shares"]
+            schedule = self.fee_overrides.get(code, self.fees)
             if side == "sell":
                 shares = min(shares, position.shares - position.bought_today if position else 0)
             else:
                 while shares > 0:
                     notional = cash(price * shares)
-                    if notional + self.fees.charge(notional, side) <= self.cash_balance:
+                    if notional + schedule.charge(notional, side) <= self.cash_balance:
                         break
                     shares -= self.lot
             if shares <= 0:
@@ -193,7 +195,7 @@ class Ledger:
                     retained.append(order)
                 continue
             notional = cash(price * shares)
-            fee = self.fees.charge(notional, side)
+            fee = schedule.charge(notional, side)
             if side == "sell":
                 if self.cash_balance + notional - fee < 0:
                     self.event(day, code, "insufficient_cash_for_sale_fee", order_id=order["id"])
@@ -254,18 +256,28 @@ class Ledger:
                             "nav": str(nav), "drawdown": float(nav / self._peak - 1), "stale_codes": stale,
                             "holdings": {code: {"shares": p.shares, "mark": str(p.mark), "value": str(p.mark * p.shares)} for code, p in sorted(self.positions.items())}})
 
-    def plan_close(self, day, bars, targets):
+    def plan_close(self, day, bars, targets, *, scope=None):
+        if scope is not None and not set(targets).issubset(scope):
+            raise ValueError("Target outside rebalance scope")
         if any(not finite(weight) or weight > 1 for weight in targets.values()) or sum(targets.values()) > 1 + 1e-10:
             raise ValueError("Long-only target weights must sum to at most one")
         if not self.equity or self.equity[-1]["date"] != day:
             raise ValueError("Mark the decision close before planning")
         # New decisions supersede outstanding intentions, never actual holdings.
+        retained = []
         for order in self.pending:
-            self.event(day, order["code"], "superseded_order", order_id=order["id"])
-        self.pending = []
+            if scope is None or order["code"] in scope:
+                self.event(day, order["code"], "superseded_order", order_id=order["id"])
+            else:
+                retained.append(order)
+        self.pending = retained
         nav = self.nav()
         decision = {"date": day, "targets": dict(sorted(targets.items())), "nav": str(nav), "orders": []}
+        if scope is not None:
+            decision["scope"] = sorted(scope)
         for code in sorted(set(self.positions) | set(targets)):
+            if scope is not None and code not in scope:
+                continue
             position, bar = self.positions.get(code), bars.get(code)
             current = position.shares if position else 0
             weight = targets.get(code, 0)

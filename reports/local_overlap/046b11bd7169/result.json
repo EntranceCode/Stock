@@ -1,0 +1,41 @@
+{
+  "year": 2024,
+  "tolerance": 0.0001,
+  "counts": {
+    "common_active": 217971
+  },
+  "examples": [],
+  "snapshot_coverage": {
+    "2024-01-02": {
+      "roster": 5097,
+      "cache": 949,
+      "local_only": 3211,
+      "absent_from_both": 937
+    },
+    "2024-04-01": {
+      "roster": 5113,
+      "cache": 948,
+      "local_only": 3230,
+      "absent_from_both": 935
+    },
+    "2024-07-01": {
+      "roster": 5115,
+      "cache": 946,
+      "local_only": 3239,
+      "absent_from_both": 930
+    },
+    "2024-10-08": {
+      "roster": 5102,
+      "cache": 934,
+      "local_only": 3248,
+      "absent_from_both": 920
+    },
+    "2024-12-31": {
+      "roster": 5122,
+      "cache": 934,
+      "local_only": 3269,
+      "absent_from_both": 919
+    }
+  },
+  "imported_rows": 0
+}
