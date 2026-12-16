@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import csv
 from datetime import date, datetime, timezone
+from decimal import Decimal
 import hashlib
 import io
 import json
@@ -15,11 +16,14 @@ import math
 from pathlib import Path
 import re
 
-from . import __version__, research
+from . import __version__, annual, research
 from .data_registry import DataNotReady, DatasetRegistry
 
 
 RUN_ID = re.compile(r"[0-9]{8}T[0-9]{6}Z_[0-9a-f]{8}\Z")
+ANNUAL_SCHEMA = annual.SCHEMA
+ANNUAL_SESSIONS = {str(y): count for y, count in annual.COUNTS.items()}
+ANNUAL_GROUPS = annual.GROUPS
 RECORD_KINDS = ("orders", "fills", "execution_events", "decisions", "dividend_events")
 RUN_FILES = frozenset(("config.json", "equity.csv", "report.md", *(f"{kind}.jsonl" for kind in RECORD_KINDS)))
 EQUITY_FIELDS = ("trade_date", "cash", "receivables", "nav", "holdings", "stale_symbols", "drawdown", "actual_limit_violations")
@@ -245,11 +249,14 @@ class DashboardStore:
                 "datasets": datasets, "warnings": warnings, "history_gaps": history_gaps, "stock_date_range": stock_range,
                 "retired_prices": retired_summary, "security_coverage": coverage, "reports": reports,
                 "latest_run": valid_runs[0] if valid_runs else None,
-                "research_2024": self._latest_research()}
+                "research_2024": self._latest_research(),
+                "annual_research": self._latest_research(annual=True)}
 
-    def _latest_research(self) -> dict | None:
+    def _latest_research(self, *, annual=False) -> dict | None:
         """A damaged or still-being-written comparison cannot affect admission or demos."""
         root = self.project_root / "reports/research"
+        if annual:
+            root = root / "annual"
         try:
             if self._inside(root) != root or not root.is_dir():
                 return None
@@ -259,18 +266,80 @@ class DashboardStore:
         for folder in candidates:
             try:
                 datetime.strptime(folder.name[:16], "%Y%m%dT%H%M%SZ")
-                return self._research_summary(folder)
-            except (OSError, ValueError, KeyError, TypeError, OverflowError, RuntimeError):
+                return self._annual_summary(folder) if annual else self._research_summary(folder)
+            except (OSError, ValueError, KeyError, TypeError, ArithmeticError, RuntimeError):
                 continue
         return None
 
-    def _research_summary(self, folder: Path) -> dict:
-        def evidence(path):
-            if self._inside(path) != path:
-                raise ValueError("Research files must stay at their declared paths")
-            return path.read_bytes()
+    def _evidence(self, path: Path) -> bytes:
+        if self._inside(path) != path:
+            raise ValueError("Research files must stay at their declared paths")
+        return path.read_bytes()
 
-        manifest = _json(evidence(folder / "manifest.json"))
+    def _annual_summary(self, folder: Path) -> dict:
+        manifest = _json(self._evidence(folder / "manifest.json"))
+        if manifest["schema"] != ANNUAL_SCHEMA or manifest["backtest_ready"] is not False:
+            raise ValueError("Unsupported annual archive")
+        outputs = manifest["outputs"]
+        required = {"summary.json", "config.json", "inputs.json"}
+        required.update(f"{year}/{kind}.json" for year in ANNUAL_SESSIONS for kind in ("signals", "risk", "actions"))
+        required.update(f"{year}/{group}_{kind}.json" for year in ANNUAL_SESSIONS for group in ANNUAL_GROUPS
+                        for kind in ("equity", "orders", "fills", "decisions", "events", "pending"))
+        if not isinstance(outputs, dict) or set(outputs) != required:
+            raise ValueError("Unexpected annual comparison inventory")
+        results = {}
+        for name, expected in outputs.items():
+            body = self._evidence(folder / name)
+            if hashlib.sha256(body).hexdigest() != expected:
+                raise ValueError("Annual output checksum mismatch")
+            if name.endswith(("_equity.json", "_fills.json")) or name == "summary.json":
+                results[name] = _json(body)
+        summary = results["summary.json"]
+        if (summary["schema"] != ANNUAL_SCHEMA or summary["backtest_ready"] is not False
+                or summary["investment_verdict"] != "not_evaluated" or summary["capital"] != 20000
+                or summary["reinitialize_each_year"] is not True or _count(summary["sealed_sessions"], "sealed") != 0
+                or set(summary["years"]) != set(ANNUAL_SESSIONS)):
+            raise ValueError("Invalid annual study scope")
+        years = {}
+        for year, count in ANNUAL_SESSIONS.items():
+            data = summary["years"][year]
+            if data["sessions"] != count or set(data["groups"]) != set(ANNUAL_GROUPS):
+                raise ValueError("Mismatched annual groups or calendar")
+            dates = [_date(item["date"]) for item in results[f"{year}/mixed_equity.json"]]
+            if len(dates) != count or dates != sorted(set(dates)) or any(d[:4] != year for d in dates):
+                raise ValueError("Unexpected annual trading dates")
+            execution_dates = set(dates[1:])
+            groups = {}
+            for name in ANNUAL_GROUPS:
+                stats = data["groups"][name]
+                equity = results[f"{year}/{name}_equity.json"]
+                fills = results[f"{year}/{name}_fills.json"]
+                if (not isinstance(equity, list) or [row["date"] for row in equity] != dates
+                        or not isinstance(fills, list) or len(fills) != _count(stats["fills"], "fills")
+                        or any(f["date"] not in execution_dates or Decimal(str(f["fee"])) < 0 for f in fills)
+                        or sum((Decimal(str(f["fee"])) for f in fills), Decimal(0)) != Decimal(str(stats["fees"]))):
+                    raise ValueError("Annual journals disagree with summary")
+                peak, worst = Decimal(summary["capital"]), 0.0
+                if Decimal(str(equity[0]["nav"])) != peak:
+                    raise ValueError("Annual book must start with the same capital every year")
+                for row in equity:
+                    nav = Decimal(str(row["nav"]))
+                    if not math.isfinite(nav) or nav <= 0 or row.get("stale_codes"):
+                        raise ValueError("Invalid annual account value")
+                    peak = max(peak, nav)
+                    drawdown = float(nav / peak - 1)
+                    if not math.isclose(drawdown, row["drawdown"], rel_tol=0, abs_tol=1e-12):
+                        raise ValueError("Annual drawdown disagrees with account values")
+                    worst = min(worst, drawdown)
+                if (nav != Decimal(str(stats["closing_nav"]))
+                        or not math.isclose(worst, stats["max_drawdown"], rel_tol=0, abs_tol=1e-12)):
+                    raise ValueError("Annual summary disagrees with account values")
+                groups[name] = {"closing_nav": float(nav), "max_drawdown": worst, "fills": len(fills)}
+            years[year] = {"sessions": count, "groups": groups}
+        return {"run_id": folder.name, "capital": summary["capital"], "backtest_ready": False, "years": years}
+
+    def _research_summary(self, folder: Path) -> dict:
+        manifest = _json(self._evidence(folder / "manifest.json"))
         if manifest["schema"] != research.SCHEMA or manifest["backtest_ready"] is not False:
             raise ValueError("Unsupported research archive")
         outputs = manifest["outputs"]
@@ -281,7 +350,7 @@ class DashboardStore:
             raise ValueError("Unexpected research inventory")
         results = {}
         for name, digest in outputs.items():
-            body = evidence(folder / name)
+            body = self._evidence(folder / name)
             if hashlib.sha256(body).hexdigest() != digest:
                 raise ValueError("Research output checksum mismatch")
             if name.endswith(("_equity.json", "_fills.json")) or name in ("summary.json", "config.json"):
@@ -293,7 +362,7 @@ class DashboardStore:
                 or config["groups"] != {key: list(weights) for key, weights in research.GROUPS.items()}
                 or config["capital"] != 20000 or not re.fullmatch(r"[0-9a-f]{64}", fingerprint)):
             raise ValueError("Unexpected research parameters")
-        content = evidence(self.project_root / "data/research" / f"{fingerprint}.json")
+        content = self._evidence(self.project_root / "data/research" / f"{fingerprint}.json")
         if hashlib.sha256(content).hexdigest() != fingerprint:
             raise ValueError("Research snapshot checksum mismatch")
         snapshot = _json(content)

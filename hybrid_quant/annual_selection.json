@@ -1,0 +1,105 @@
+{
+  "stock_partitions": "fa3cd7a1ce057f549c818286aaeace996c8552dad4e15f6dbc8469bb58bd647c",
+  "years": {
+    "2023": {
+      "selection": {
+        "date": "2023-01-03",
+        "eligible_count": 912,
+        "pool_count": 142,
+        "picked": [
+          "sh.600269",
+          "sh.600635",
+          "sh.601188",
+          "sz.002428",
+          "sz.002540",
+          "sz.002743",
+          "sz.300157",
+          "sz.300238",
+          "sz.300302",
+          "sz.300310"
+        ],
+        "empty_slots": 0,
+        "industry_constraint": "not_applied_current_snapshot_is_not_history"
+      },
+      "targets": {
+        "sh.600269": 0.1,
+        "sh.600635": 0.1,
+        "sh.601188": 0.1,
+        "sz.002428": 0.1,
+        "sz.002540": 0.1,
+        "sz.002743": 0.1,
+        "sz.300157": 0.1,
+        "sz.300238": 0.1,
+        "sz.300302": 0.1,
+        "sz.300310": 0.1
+      }
+    },
+    "2024": {
+      "selection": {
+        "date": "2024-01-02",
+        "eligible_count": 912,
+        "pool_count": 144,
+        "picked": [
+          "sh.600308",
+          "sh.600866",
+          "sh.603508",
+          "sz.002213",
+          "sz.002258",
+          "sz.002418",
+          "sz.002752",
+          "sz.300120",
+          "sz.300208",
+          "sz.300259"
+        ],
+        "empty_slots": 0,
+        "industry_constraint": "not_applied_current_snapshot_is_not_history"
+      },
+      "targets": {
+        "sh.600308": 0.1,
+        "sh.600866": 0.1,
+        "sh.603508": 0.1,
+        "sz.002213": 0.1,
+        "sz.002258": 0.1,
+        "sz.002418": 0.1,
+        "sz.002752": 0.1,
+        "sz.300120": 0.1,
+        "sz.300208": 0.1,
+        "sz.300259": 0.1
+      }
+    },
+    "2025": {
+      "selection": {
+        "date": "2025-01-02",
+        "eligible_count": 892,
+        "pool_count": 139,
+        "picked": [
+          "sh.600182",
+          "sh.600774",
+          "sh.601996",
+          "sz.000900",
+          "sz.000931",
+          "sz.002111",
+          "sz.002440",
+          "sz.002620",
+          "sz.002686",
+          "sz.300055"
+        ],
+        "empty_slots": 0,
+        "industry_constraint": "not_applied_current_snapshot_is_not_history"
+      },
+      "targets": {
+        "sh.600182": 0.1,
+        "sh.600774": 0.1,
+        "sh.601996": 0.1,
+        "sz.000900": 0.1,
+        "sz.000931": 0.1,
+        "sz.002111": 0.1,
+        "sz.002440": 0.1,
+        "sz.002620": 0.1,
+        "sz.002686": 0.1,
+        "sz.300055": 0.1
+      }
+    }
+  },
+  "schema": "stock.selection.v1"
+}

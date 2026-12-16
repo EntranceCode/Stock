@@ -1,0 +1,482 @@
+[
+  {
+    "code": "sh.510050",
+    "published": "2022-11-24",
+    "available_on": "2022-11-25",
+    "record_date": "2022-11-30",
+    "ex_date": "2022-12-01",
+    "pay_date": "2022-12-06",
+    "cash_per_share": "0.037",
+    "sha256": "3cbb583c7e97f97c63ddc0ce1423895f60aa7b990425eb0e8cf0a4720e51dbd9",
+    "pages": [
+      1
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2022-11-24/510050_20221124_ERVQ.pdf"
+  },
+  {
+    "code": "sh.510300",
+    "published": "2023-01-09",
+    "available_on": "2023-01-10",
+    "record_date": "2023-01-13",
+    "ex_date": "2023-01-16",
+    "pay_date": "2023-01-19",
+    "cash_per_share": "0.064",
+    "sha256": "68f2227ae25acec3b831d50d042b87f12696dc0df1514ef9dacb36e018d571d7",
+    "pages": [
+      2
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2023-01-09/510300_20230109_0ED5.pdf"
+  },
+  {
+    "code": "sz.002540",
+    "published": "2023-05-22",
+    "available_on": "2023-05-23",
+    "record_date": "2023-05-25",
+    "ex_date": "2023-05-26",
+    "pay_date": "2023-05-26",
+    "cash_per_share": "0.25",
+    "reference_deduction": "0.244393",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-05-22/1216865601.PDF",
+    "sha256": "176e0c0b5fba3c252a6e53a97af3929632b8138b21a04b52d0f8441a83b5b04f",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "code": "sh.601188",
+    "published": "2023-07-11",
+    "available_on": "2023-07-12",
+    "record_date": "2023-07-14",
+    "ex_date": "2023-07-17",
+    "pay_date": "2023-07-17",
+    "cash_per_share": "0.057",
+    "reference_deduction": "0.0565",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-07-11/1217264260.PDF",
+    "sha256": "f11613031544fa374345ccdca0d4cc26808f06371917285a7f1d63a05b5319e1",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sh.600635",
+    "published": "2023-08-11",
+    "available_on": "2023-08-12",
+    "record_date": "2023-08-17",
+    "ex_date": "2023-08-18",
+    "pay_date": "2023-08-18",
+    "cash_per_share": "0.03",
+    "reference_deduction": "0.03",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-11/1217510130.PDF",
+    "sha256": "49780ae67cb631f0290e99a94361764613e608b9e2c1c7c34cf25bd2991bc9f9",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "code": "sz.002743",
+    "published": "2023-08-17",
+    "available_on": "2023-08-18",
+    "record_date": "2023-08-23",
+    "ex_date": "2023-08-24",
+    "pay_date": "2023-08-24",
+    "cash_per_share": "0.046",
+    "reference_deduction": "0.046",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-17/1217554006.PDF",
+    "sha256": "a30daad48638d037e2a6c0f45e7dd95c58b1337d6e4648a04f4ccc0a594f2b6d",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sh.600269",
+    "published": "2023-08-18",
+    "available_on": "2023-08-19",
+    "record_date": "2023-08-24",
+    "ex_date": "2023-08-25",
+    "pay_date": "2023-08-25",
+    "cash_per_share": "0.10",
+    "reference_deduction": "0.10",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-18/1217561446.PDF",
+    "sha256": "ec923da1aef39b0ae4d8c2fb1f3072d62fca8604ac35931e2fed20dd61d56180",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "code": "sz.002540",
+    "published": "2023-09-09",
+    "available_on": "2023-09-10",
+    "record_date": "2023-09-14",
+    "ex_date": "2023-09-15",
+    "pay_date": "2023-09-15",
+    "cash_per_share": "0.16",
+    "reference_deduction": "0.1564",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-09-09/1217814496.PDF",
+    "sha256": "49cfadc864b8bbcfc4fcb976affc3de500aebf1be0c3fc8195d99b7408c4eb5b",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "code": "sh.510050",
+    "published": "2023-11-20",
+    "available_on": "2023-11-21",
+    "record_date": "2023-11-24",
+    "ex_date": "2023-11-27",
+    "pay_date": "2023-11-30",
+    "cash_per_share": "0.039",
+    "sha256": "5ef40140eea8a962f2b0cae163f8662686a4efe33c2a10e2a4d103eb3106eb7b",
+    "pages": [
+      1
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2023-11-20/510050_20231120_P91K.pdf"
+  },
+  {
+    "code": "sh.510300",
+    "published": "2024-01-11",
+    "available_on": "2024-01-12",
+    "record_date": "2024-01-17",
+    "ex_date": "2024-01-18",
+    "pay_date": "2024-01-23",
+    "cash_per_share": "0.069",
+    "sha256": "165ddaec9b36480ff4cbc738227043db7b7acc4f80ac31bedaa0e4f5c4001f4b",
+    "pages": [
+      2
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-01-11/510300_20240111_QQFV.pdf"
+  },
+  {
+    "code": "sh.510500",
+    "published": "2024-05-10",
+    "available_on": "2024-05-11",
+    "record_date": "2024-05-16",
+    "ex_date": "2024-05-17",
+    "pay_date": "2024-05-22",
+    "cash_per_share": "0.087",
+    "sha256": "fd5097c1f298d22c5605a4116f57ff8d747392d51c6e0ff85da36102eeb67e45",
+    "pages": [
+      2
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-05-10/510500_20240510_LM77.pdf"
+  },
+  {
+    "code": "sh.603508",
+    "published": "2024-05-14",
+    "available_on": "2024-05-15",
+    "record_date": "2024-05-17",
+    "ex_date": "2024-05-20",
+    "pay_date": "2024-05-20",
+    "cash_per_share": "0.75655",
+    "reference_deduction": "0.75655",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-05-14/1220043563.PDF",
+    "sha256": "05b8c358541a2d06a5e0580479b0cf56524072035e00820e0cf6a46bf98976d2",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "code": "sz.300259",
+    "published": "2024-05-16",
+    "available_on": "2024-05-17",
+    "record_date": "2024-05-22",
+    "ex_date": "2024-05-23",
+    "pay_date": "2024-05-23",
+    "cash_per_share": "0.07",
+    "reference_deduction": "0.0680179",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-05-16/1220077457.PDF",
+    "sha256": "2fe982df0aa654c1a3ee1b7afc685df8ec0503bed13b15f2157e3145d5c365c6",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "code": "sh.600866",
+    "published": "2024-06-07",
+    "available_on": "2024-06-08",
+    "record_date": "2024-06-14",
+    "ex_date": "2024-06-17",
+    "pay_date": "2024-06-17",
+    "cash_per_share": "0.38",
+    "reference_deduction": "0.38",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-06-07/1220288811.PDF",
+    "sha256": "5a0abb8f47cc379ae0c425d14a98fe9206f4dee49bafeef7584ac1c44b288a04",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sh.600308",
+    "published": "2024-06-21",
+    "available_on": "2024-06-22",
+    "record_date": "2024-06-26",
+    "ex_date": "2024-06-27",
+    "pay_date": "2024-06-27",
+    "cash_per_share": "0.0478",
+    "reference_deduction": "0.047",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-06-21/1220417014.PDF",
+    "sha256": "2f63e886ac002fd0f7530e84c47196a9d42d21fcbe5ef2b3f80099349536ef03",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sz.002752",
+    "published": "2024-07-03",
+    "available_on": "2024-07-04",
+    "record_date": "2024-07-09",
+    "ex_date": "2024-07-10",
+    "pay_date": "2024-07-10",
+    "cash_per_share": "0.10",
+    "reference_deduction": "0.10",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-07-03/1220521104.PDF",
+    "sha256": "bf47ffde1247107aa5c709ed6a2ab9e9f09b61bffb35693acecb8cbf1a3621b6",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sh.510050",
+    "published": "2024-11-25",
+    "available_on": "2024-11-26",
+    "record_date": "2024-11-29",
+    "ex_date": "2024-12-02",
+    "pay_date": "2024-12-05",
+    "cash_per_share": "0.055",
+    "sha256": "f25798dfe763fb53821983b5e31f7152271949cbaa85d5d793f956bf6ef7e528",
+    "pages": [
+      1
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-11-25/510050_20241125_J74G.pdf"
+  },
+  {
+    "code": "sh.603508",
+    "published": "2024-11-29",
+    "available_on": "2024-11-30",
+    "record_date": "2024-12-04",
+    "ex_date": "2024-12-05",
+    "pay_date": "2024-12-05",
+    "cash_per_share": "0.25",
+    "reference_deduction": "0.25",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-11-29/1221878754.PDF",
+    "sha256": "1870c53fb54797f38e9ca8d0e9427d44f080b653265cf3686aa01761ee0a683a",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "code": "sz.300259",
+    "published": "2024-12-03",
+    "available_on": "2024-12-04",
+    "record_date": "2024-12-09",
+    "ex_date": "2024-12-10",
+    "pay_date": "2024-12-10",
+    "cash_per_share": "0.02",
+    "reference_deduction": "0.0194336",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-12-03/1221918021.PDF",
+    "sha256": "bf0d55cb7e9ca3eb35c494f3507f3a7ffaf2fa019145cb812a500bf45981faae",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "code": "sh.512100",
+    "published": "2025-01-10",
+    "available_on": "2025-01-11",
+    "record_date": "2025-01-14",
+    "ex_date": "2025-01-15",
+    "pay_date": "2025-01-20",
+    "cash_per_share": "0.037",
+    "sha256": "2c3dcd3e644ce49ed1ced7926a2109d71e67743125a92d69a986095c6e221b7c",
+    "pages": [
+      2,
+      3
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-01-10/512100_20250110_TKLR.pdf"
+  },
+  {
+    "code": "sh.510500",
+    "published": "2025-01-09",
+    "available_on": "2025-01-10",
+    "record_date": "2025-01-15",
+    "ex_date": "2025-01-16",
+    "pay_date": "2025-01-21",
+    "cash_per_share": "0.091",
+    "sha256": "494b00d5f7a973d4dcb83c5414afc1cf1feed644bfdf31529712c94b0cf08488",
+    "pages": [
+      2
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-01-09/510500_20250109_GIJW.pdf"
+  },
+  {
+    "code": "sh.600182",
+    "published": "2025-01-18",
+    "available_on": "2025-01-19",
+    "record_date": "2025-01-23",
+    "ex_date": "2025-01-24",
+    "pay_date": "2025-01-24",
+    "cash_per_share": "0.32",
+    "reference_deduction": "0.32",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-01-18/1222363592.PDF",
+    "sha256": "366ce07e6d7d9dfdfcf42799965440ed98556c3759f3bab4c9d8ee991c035648",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sz.000900",
+    "published": "2025-05-21",
+    "available_on": "2025-05-22",
+    "record_date": "2025-05-28",
+    "ex_date": "2025-05-29",
+    "pay_date": "2025-05-29",
+    "cash_per_share": "0.15",
+    "reference_deduction": "0.15",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-05-21/1223607953.PDF",
+    "sha256": "9e513d2701efb5f0b2c9f707a1412c44b6cd3b9c7d235becc24a44cdce8f00e7",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sh.510300",
+    "published": "2025-06-11",
+    "available_on": "2025-06-12",
+    "record_date": "2025-06-17",
+    "ex_date": "2025-06-18",
+    "pay_date": "2025-06-27",
+    "cash_per_share": "0.088",
+    "sha256": "9a2f554b8ba5e340c79905171388f65225e9239027a36794522aa6bb4a82be67",
+    "pages": [
+      2
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-06-11/510300_20250611_ZAU4.pdf"
+  },
+  {
+    "code": "sz.002440",
+    "published": "2025-06-11",
+    "available_on": "2025-06-12",
+    "record_date": "2025-06-17",
+    "ex_date": "2025-06-18",
+    "pay_date": "2025-06-18",
+    "cash_per_share": "0.15",
+    "reference_deduction": "0.1459964",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-11/1223835811.PDF",
+    "sha256": "76c35fbbb162d7b4e274c592199b20c218a7e5eeb1cac3e6ed87002efe3c03d4",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "code": "sz.002111",
+    "published": "2025-06-20",
+    "available_on": "2025-06-21",
+    "record_date": "2025-06-26",
+    "ex_date": "2025-06-27",
+    "pay_date": "2025-06-27",
+    "cash_per_share": "0.10",
+    "reference_deduction": "0.0969257",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-20/1223935354.PDF",
+    "sha256": "eceb03fe64e246ef7ede5a39b0e250e408bfd1531770c5960c0705ddf2c8dfeb",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sz.002686",
+    "published": "2025-06-27",
+    "available_on": "2025-06-28",
+    "record_date": "2025-07-04",
+    "ex_date": "2025-07-07",
+    "pay_date": "2025-07-07",
+    "cash_per_share": "0.01",
+    "reference_deduction": "0.0099865",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-27/1223998672.PDF",
+    "sha256": "4f8d8167324c5314ef36c569d554824e3b92bcf093da6b82143ebe596dd6c09b",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "code": "sz.300055",
+    "published": "2025-07-01",
+    "available_on": "2025-07-02",
+    "record_date": "2025-07-07",
+    "ex_date": "2025-07-08",
+    "pay_date": "2025-07-08",
+    "cash_per_share": "0.015",
+    "reference_deduction": "0.015",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-01/1224037728.PDF",
+    "sha256": "e25f9f81eb0734458fce7c56d3cd5c1429612188252f6abf191524a613eba424",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sh.600182",
+    "published": "2025-07-19",
+    "available_on": "2025-07-20",
+    "record_date": "2025-07-24",
+    "ex_date": "2025-07-25",
+    "pay_date": "2025-07-25",
+    "cash_per_share": "0.59",
+    "reference_deduction": "0.59",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-19/1224214186.PDF",
+    "sha256": "8b9eccb3fd48d826ad9460804a4f89e046bf153650873d2563c758c44ccc88ee",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "code": "sz.002111",
+    "published": "2025-09-26",
+    "available_on": "2025-09-27",
+    "record_date": "2025-10-10",
+    "ex_date": "2025-10-13",
+    "pay_date": "2025-10-13",
+    "cash_per_share": "0.08",
+    "reference_deduction": "0.0767606",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-09-26/1224681191.PDF",
+    "sha256": "bc005f0c2eeeccae068c0d8f5aebdc49cdab1393c426c25328151d35d6772d7e",
+    "pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "code": "sh.510050",
+    "published": "2025-12-10",
+    "available_on": "2025-12-11",
+    "record_date": "2025-12-16",
+    "ex_date": "2025-12-17",
+    "pay_date": "2025-12-22",
+    "cash_per_share": "0.080",
+    "sha256": "fe7b2281f1727640d65e51fd333231d2c2c7ed71698f48b5d9b322d1432632ab",
+    "pages": [
+      1
+    ],
+    "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-12-10/510050_20251210_C3NC.pdf"
+  }
+]

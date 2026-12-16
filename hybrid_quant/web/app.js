@@ -219,6 +219,7 @@ function renderOverview(overview, config) {
   clean($("#admission-gaps"));
   (gaps.length ? gaps.slice(0, 3) : [overview.admission?.reason ? humanGap(overview.admission.reason) : "核验结果以归档来源为准"]).forEach((gap) => $("#admission-gaps").append(node("div", "gap-item", gap)));
   renderAllocation($("#overview-allocation"), config);
+  renderAnnual(overview.annual_research);
   renderResearch(overview.research_2024);
   table($("#overview-datasets"), [
     { label: "数据集", className: "table-primary", render: (item) => datasetNames[item.name] || item.name },
@@ -231,6 +232,35 @@ function renderOverview(overview, config) {
   $("#system-version").textContent = project.system_version || overview.system_version ? `系统 v${project.system_version || overview.system_version}` : "本地研究环境";
   const footer = $("#footer-status"); clean(footer); footer.append(node("i"), node("span", "", `真实历史回测准入：${admitted ? "已通过" : "待补全与核验"}`));
   audit($("#overview-audit"), { admission: overview.admission, warnings: overview.warnings, reports: overview.reports, datasets: overview.datasets }, collection(overview.warnings).map((warning) => `来源提示：${warning}`));
+}
+function renderAnnual(report, year = $('[data-annual-year][aria-pressed="true"]').dataset.annualYear) {
+  const names = {
+    dynamic: "动态仓位轮动", mixed: "固定预算轮动", stocks_cash: "留现金",
+    hold_510050: "持有 510050", hold_510300: "持有 510300",
+    hold_510500: "持有 510500", hold_512100: "持有 512100"
+  };
+  const data = report?.years?.[year];
+  const visible = report?.backtest_ready === false && Object.keys(names).every(key => data?.groups?.[key]);
+  $("#annual-panel").classList.toggle("hidden", !visible);
+  if (!visible) return;
+  $$("[data-annual-year]").forEach(button => {
+    const selected = button.dataset.annualYear === year;
+    button.setAttribute("aria-pressed", String(selected));
+    button.classList.toggle("selected", selected);
+  });
+  $("#annual-scope").textContent = `${year} 年 · ${data.sessions} 个交易日 · 每年独立重置为 ${number(report.capital)} 元`;
+  $("#annual-scope").title = report.run_id;
+  const reference = data.groups.dynamic.closing_nav;
+  table($("#annual-comparison"), [
+    { label: "剩余预算", key: "name", className: "table-primary" },
+    { label: "期末净值（元）", render: item => number(item.closing_nav, 2) },
+    { label: "最大回撤", render: item => pct(Math.abs(item.max_drawdown), 2) },
+    { label: "差额（元）", render: item => {
+      if (item.key === "dynamic") return "—";
+      const delta = reference - item.closing_nav;
+      return (delta > 0 ? "+" : "") + number(delta, 2);
+    }}
+  ], Object.entries(names).map(([key, name]) => ({ key, name, ...data.groups[key] })));
 }
 function renderResearch(report) {
   const names = { stocks: "个股选股", etf: "ETF 轮动", mixed: "个股 50% + ETF 50%", stocks_cash: "个股 50% + 现金 50%" };
@@ -456,6 +486,8 @@ function refreshPage() {
 }
 window.addEventListener("hashchange", activatePage);
 $("#refresh-button").addEventListener("click", refreshPage);
+$$("[data-annual-year]").forEach(button => button.addEventListener("click", () =>
+  renderAnnual(state.overview?.annual_research, button.dataset.annualYear)));
 $$(".demo-button").forEach((button) => button.addEventListener("click", runDemo));
 $$("[data-chart]").forEach((button) => button.addEventListener("click", () => { state.metric = button.dataset.chart; $$("[data-chart]").forEach((item) => { const selected = item.dataset.chart === state.metric; item.classList.toggle("selected", selected); item.setAttribute("aria-pressed", selected); }); renderOverviewChart(); }));
 $("#dataset-select").addEventListener("change", () => { state.symbol = ""; ++state.barsToken; loadCatalog(); });

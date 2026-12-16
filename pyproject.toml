@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stock-hybrid-quant"
-version = "0.3.2"
+version = "0.4.0"
 description = "Independent daily stock and ETF quantitative research system"
 requires-python = ">=3.11"
 dependencies = []
@@ -40,4 +40,4 @@ hybrid-quant = "hybrid_quant.cli:main"
 include = ["hybrid_quant*"]
 
 [tool.setuptools.package-data]
-hybrid_quant = ["web/*.html", "web/*.css", "web/*.js", "dividends_2024.json"]
+hybrid_quant = ["web/*.html", "web/*.css", "web/*.js", "dividends_2024.json", "annual_*.json"]

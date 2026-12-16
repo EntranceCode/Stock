@@ -105,6 +105,18 @@ def update_drawdown(state: RiskState, nav: float, config: RiskConfig) -> float:
     return drawdown
 
 
+def drawdown_budget(state: RiskState) -> tuple[int, float]:
+    """Shared drawdown-only budget for a completed account close."""
+    _check_state(state)
+    effective_level = max(
+        state.drawdown_level,
+        max(level for level, trigger in enumerate(_TRIGGERS)
+            if state.current_drawdown + _EPSILON >= trigger),
+    )
+    drawdown_scale = 0.0 if state.locked else _DRAWDOWN_SCALES[effective_level]
+    return effective_level, drawdown_scale
+
+
 def _estimate_annual_vol(
     weights: Mapping[str, float], snapshot: DataSnapshot, config: RiskConfig,
 ) -> tuple[float | None, str | None]:
@@ -204,12 +216,7 @@ def apply_risk(
             reasons.append(error)
         elif annual_vol > 0:
             vol_scale = min(1.0, config.target_annual_vol / annual_vol)
-    effective_level = max(
-        state.drawdown_level,
-        max(level for level, trigger in enumerate(_TRIGGERS)
-            if state.current_drawdown + _EPSILON >= trigger),
-    )
-    drawdown_scale = 0.0 if state.locked else _DRAWDOWN_SCALES[effective_level]
+    effective_level, drawdown_scale = drawdown_budget(state)
     risk_scale = min(vol_scale, drawdown_scale)
     if vol_scale < 1:
         reasons.append("volatility_target_reduction")

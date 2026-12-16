@@ -53,10 +53,10 @@ def fetch(root):
     return folder
 
 
-def checked_rows(qq, sina, days):
+def checked_rows(qq, sina, days, *, start=START, end=END):
     a = [(r[0], *r[1:6]) for r in qq]
     b = [(r["day"], r["open"], r["close"], r["high"], r["low"], r["volume"])
-         for r in sina if START <= r["day"] <= END]
+         for r in sina if start <= r["day"] <= end]
     if not days or [x[0] for x in a] != days or [x[0] for x in b] != days:
         raise ValueError("ETF history has missing, duplicate or unexpected sessions")
     for first, second in zip(a, b, strict=True):
@@ -86,13 +86,18 @@ def load_panel(folder, days):
         available = date.fromisoformat(name.split("_")[1]) + timedelta(days=1)
         distributions[code, ex] = D(amount)
         actions.append(Action(code, ex, str(available), D(amount), pay_date=pay))
+    return price_panel(bodies, days, distributions), actions, files
+
+
+def price_panel(bodies, days, distributions, *, start=START, end=END):
+    """Reconcile independent raw closes before deriving total returns and price bands."""
     panel = {day: {} for day in days}
     for digits in CODES:
         qq = json.loads(bodies[digits + ".qq"])["data"]["sh" + digits]["day"]
         sina = json.loads(bodies[digits + ".sina"])
         last, level = None, D(1)
         code = "sh." + digits
-        for day, (opening, close, high, low) in checked_rows(qq, sina, days):
+        for day, (opening, close, high, low) in checked_rows(qq, sina, days, start=start, end=end):
             dividend = distributions.get((code, day), D(0))
             up = down = None
             if last is not None:
@@ -104,4 +109,4 @@ def load_panel(folder, days):
             panel[day][code] = dict(open=opening, close=close, limit_up=up, limit_down=down,
                                     adj_ratio=1., tradestatus=1, is_st=0, total_return=level)
             last = close
-    return panel, actions, files
+    return panel

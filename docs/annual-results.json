@@ -1,0 +1,878 @@
+{
+  "schema": "stock.annual.v1",
+  "backtest_ready": false,
+  "investment_verdict": "not_evaluated",
+  "core_version": "0.4.0",
+  "capital": 20000,
+  "reinitialize_each_year": true,
+  "sealed_sessions": 0,
+  "years": {
+    "2023": {
+      "sessions": 242,
+      "groups": {
+        "stocks_cash": {
+          "closing_nav": "21779.70",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "0",
+          "etf_fees": "0",
+          "net_change": 0.088985,
+          "max_drawdown": -0.03917395436830066,
+          "fees": "45.00",
+          "fills": 9,
+          "pending": 0,
+          "mean_etf_weight": 0.0,
+          "peak_etf_weight": 0.0,
+          "mean_stock_weight": 0.3876701023899106
+        },
+        "mixed": {
+          "closing_nav": "20392.300",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "-776.10",
+              "dividends": "0",
+              "fees": "25.00",
+              "net": "-801.10"
+            },
+            "sh.510300": {
+              "price_pnl": "-531.30",
+              "dividends": "0",
+              "fees": "20.00",
+              "net": "-551.30"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "-10.000",
+              "dividends": "0",
+              "fees": "25.00",
+              "net": "-35.000"
+            }
+          },
+          "etf_net": "-1387.400",
+          "etf_fees": "70.00",
+          "net_change": 0.019615,
+          "max_drawdown": -0.10051792285675344,
+          "fees": "115.00",
+          "fills": 23,
+          "pending": 0,
+          "mean_etf_weight": 0.31994238302751293,
+          "peak_etf_weight": 0.507426900866914,
+          "mean_stock_weight": 0.3924691786972938
+        },
+        "dynamic": {
+          "closing_nav": "20335.300",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "-776.10",
+              "dividends": "0",
+              "fees": "25.00",
+              "net": "-801.10"
+            },
+            "sh.510300": {
+              "price_pnl": "-531.30",
+              "dividends": "0",
+              "fees": "20.00",
+              "net": "-551.30"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "-62.000",
+              "dividends": "0",
+              "fees": "30.00",
+              "net": "-92.000"
+            }
+          },
+          "etf_net": "-1444.400",
+          "etf_fees": "75.00",
+          "net_change": 0.016765,
+          "max_drawdown": -0.09969106355912953,
+          "fees": "120.00",
+          "fills": 24,
+          "pending": 0,
+          "mean_etf_weight": 0.31727656689688744,
+          "peak_etf_weight": 0.507426900866914,
+          "mean_stock_weight": 0.3924779282058454
+        },
+        "hold_510050": {
+          "closing_nav": "20820.100",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "-1098.900",
+              "dividends": "144.30",
+              "fees": "5.00",
+              "net": "-959.600"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "-959.600",
+          "etf_fees": "5.00",
+          "net_change": 0.041005,
+          "max_drawdown": -0.08238937734865238,
+          "fees": "50.00",
+          "fills": 10,
+          "pending": 0,
+          "mean_etf_weight": 0.4530073549503677,
+          "peak_etf_weight": 0.5081787912811181,
+          "mean_stock_weight": 0.39130523932417716
+        },
+        "hold_510300": {
+          "closing_nav": "20812.200",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "-1122.500",
+              "dividends": "160.00",
+              "fees": "5.00",
+              "net": "-967.500"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "-967.500",
+          "etf_fees": "5.00",
+          "net_change": 0.04061,
+          "max_drawdown": -0.09295827372755591,
+          "fees": "50.00",
+          "fills": 10,
+          "pending": 0,
+          "mean_etf_weight": 0.45281410327376026,
+          "peak_etf_weight": 0.5076191876133078,
+          "mean_stock_weight": 0.3886968857166762
+        },
+        "hold_510500": {
+          "closing_nav": "21041.900",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "-732.800",
+              "dividends": "0",
+              "fees": "5.00",
+              "net": "-737.800"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "-737.800",
+          "etf_fees": "5.00",
+          "net_change": 0.052095,
+          "max_drawdown": -0.07879154078549849,
+          "fees": "50.00",
+          "fills": 10,
+          "pending": 0,
+          "mean_etf_weight": 0.4479220943912363,
+          "peak_etf_weight": 0.48592335114104296,
+          "mean_stock_weight": 0.38709848105012756
+        },
+        "hold_512100": {
+          "closing_nav": "21033.700",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "-741.000",
+              "dividends": "0",
+              "fees": "5.00",
+              "net": "-746.000"
+            }
+          },
+          "etf_net": "-746.000",
+          "etf_fees": "5.00",
+          "net_change": 0.051685,
+          "max_drawdown": -0.08241800341643042,
+          "fees": "50.00",
+          "fills": 10,
+          "pending": 0,
+          "mean_etf_weight": 0.4684704877727708,
+          "peak_etf_weight": 0.5078435897315142,
+          "mean_stock_weight": 0.38695472280383986
+        }
+      },
+      "stocks_held": 9,
+      "peak_level": 1,
+      "reduction_days": 1,
+      "idle_signal_months": 4,
+      "rotation_minus_cash": "-1387.400",
+      "dynamic_minus_rotation": "-57.000"
+    },
+    "2024": {
+      "sessions": 242,
+      "groups": {
+        "stocks_cash": {
+          "closing_nav": "20257.56",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "0",
+          "etf_fees": "0",
+          "net_change": 0.012878,
+          "max_drawdown": -0.08855,
+          "fees": "35.00",
+          "fills": 7,
+          "pending": 0,
+          "mean_etf_weight": 0.0,
+          "peak_etf_weight": 0.0,
+          "mean_stock_weight": 0.2348490830231943
+        },
+        "mixed": {
+          "closing_nav": "19882.360",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "93.10",
+              "dividends": "0",
+              "fees": "25.00",
+              "net": "68.10"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "-545.70",
+              "dividends": "147.90",
+              "fees": "10.00",
+              "net": "-407.80"
+            },
+            "sh.512100": {
+              "price_pnl": "-20.500",
+              "dividends": "0",
+              "fees": "15.00",
+              "net": "-35.500"
+            }
+          },
+          "etf_net": "-375.200",
+          "etf_fees": "50.00",
+          "net_change": -0.005882,
+          "max_drawdown": -0.09717948211499339,
+          "fees": "85.00",
+          "fills": 17,
+          "pending": 0,
+          "mean_etf_weight": 0.3290263023110943,
+          "peak_etf_weight": 0.5090048302997345,
+          "mean_stock_weight": 0.2361083338855883
+        },
+        "dynamic": {
+          "closing_nav": "19881.960",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "73.70",
+              "dividends": "0",
+              "fees": "30.00",
+              "net": "43.70"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "-545.70",
+              "dividends": "147.90",
+              "fees": "10.00",
+              "net": "-407.80"
+            },
+            "sh.512100": {
+              "price_pnl": "3.500",
+              "dividends": "0",
+              "fees": "15.00",
+              "net": "-11.500"
+            }
+          },
+          "etf_net": "-375.600",
+          "etf_fees": "55.00",
+          "net_change": -0.005902,
+          "max_drawdown": -0.09384006725681222,
+          "fees": "90.00",
+          "fills": 18,
+          "pending": 1,
+          "mean_etf_weight": 0.30236525079544113,
+          "peak_etf_weight": 0.5098365908362704,
+          "mean_stock_weight": 0.23627197567228098
+        },
+        "hold_510050": {
+          "closing_nav": "22222.360",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "1738.800",
+              "dividends": "231.00",
+              "fees": "5.00",
+              "net": "1964.800"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "1964.800",
+          "etf_fees": "5.00",
+          "net_change": 0.111118,
+          "max_drawdown": -0.1061638701493398,
+          "fees": "40.00",
+          "fills": 8,
+          "pending": 0,
+          "mean_etf_weight": 0.5179350098691173,
+          "peak_etf_weight": 0.5495700706563103,
+          "mean_stock_weight": 0.22510782164833193
+        },
+        "hold_510300": {
+          "closing_nav": "22058.560",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "1612.800",
+              "dividends": "193.20",
+              "fees": "5.00",
+              "net": "1801.000"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "1801.000",
+          "etf_fees": "5.00",
+          "net_change": 0.102928,
+          "max_drawdown": -0.1143545997656787,
+          "fees": "40.00",
+          "fills": 8,
+          "pending": 0,
+          "mean_etf_weight": 0.5001253813122684,
+          "peak_etf_weight": 0.5345815502522173,
+          "mean_stock_weight": 0.22693217180508418
+        },
+        "hold_510500": {
+          "closing_nav": "20986.960",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "577.800",
+              "dividends": "156.60",
+              "fees": "5.00",
+              "net": "729.400"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "729.400",
+          "etf_fees": "5.00",
+          "net_change": 0.049348,
+          "max_drawdown": -0.17475,
+          "fees": "40.00",
+          "fills": 8,
+          "pending": 0,
+          "mean_etf_weight": 0.4949750238443166,
+          "peak_etf_weight": 0.528133423180593,
+          "mean_stock_weight": 0.23660628004632103
+        },
+        "hold_512100": {
+          "closing_nav": "20550.760",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "298.200",
+              "dividends": "0",
+              "fees": "5.00",
+              "net": "293.200"
+            }
+          },
+          "etf_net": "293.200",
+          "etf_fees": "5.00",
+          "net_change": 0.027538,
+          "max_drawdown": -0.21732,
+          "fees": "40.00",
+          "fills": 8,
+          "pending": 0,
+          "mean_etf_weight": 0.4825819385599837,
+          "peak_etf_weight": 0.5057142693905223,
+          "mean_stock_weight": 0.24439023182251127
+        }
+      },
+      "stocks_held": 7,
+      "peak_level": 1,
+      "reduction_days": 2,
+      "idle_signal_months": 4,
+      "rotation_minus_cash": "-375.200",
+      "dynamic_minus_rotation": "-0.400"
+    },
+    "2025": {
+      "sessions": 243,
+      "groups": {
+        "stocks_cash": {
+          "closing_nav": "21296.00",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "0",
+          "etf_fees": "0",
+          "net_change": 0.0648,
+          "max_drawdown": -0.05393478793822015,
+          "fees": "40.00",
+          "fills": 8,
+          "pending": 0,
+          "mean_etf_weight": 0.0,
+          "peak_etf_weight": 0.0,
+          "mean_stock_weight": 0.34107980811835786
+        },
+        "mixed": {
+          "closing_nav": "23075.100",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "432.90",
+              "dividends": "0",
+              "fees": "10.00",
+              "net": "422.90"
+            },
+            "sh.510300": {
+              "price_pnl": "167.500",
+              "dividends": "0",
+              "fees": "5.00",
+              "net": "162.500"
+            },
+            "sh.510500": {
+              "price_pnl": "-31.50",
+              "dividends": "0",
+              "fees": "10.00",
+              "net": "-41.50"
+            },
+            "sh.512100": {
+              "price_pnl": "1114.80",
+              "dividends": "155.40",
+              "fees": "35.00",
+              "net": "1235.20"
+            }
+          },
+          "etf_net": "1779.100",
+          "etf_fees": "60.00",
+          "net_change": 0.153755,
+          "max_drawdown": -0.12792404628905876,
+          "fees": "100.00",
+          "fills": 20,
+          "pending": 0,
+          "mean_etf_weight": 0.45360918510408205,
+          "peak_etf_weight": 0.5280377320375388,
+          "mean_stock_weight": 0.33006004908720543
+        },
+        "dynamic": {
+          "closing_nav": "22429.600",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "373.20",
+              "dividends": "0",
+              "fees": "15.00",
+              "net": "358.20"
+            },
+            "sh.510300": {
+              "price_pnl": "160.800",
+              "dividends": "0",
+              "fees": "5.00",
+              "net": "155.800"
+            },
+            "sh.510500": {
+              "price_pnl": "-12.40",
+              "dividends": "0",
+              "fees": "20.00",
+              "net": "-32.40"
+            },
+            "sh.512100": {
+              "price_pnl": "536.60",
+              "dividends": "155.40",
+              "fees": "40.00",
+              "net": "652.00"
+            }
+          },
+          "etf_net": "1133.600",
+          "etf_fees": "80.00",
+          "net_change": 0.12148,
+          "max_drawdown": -0.13006882351819724,
+          "fees": "120.00",
+          "fills": 24,
+          "pending": 0,
+          "mean_etf_weight": 0.41838902310952086,
+          "peak_etf_weight": 0.5162240821417596,
+          "mean_stock_weight": 0.336796152224737
+        },
+        "hold_510050": {
+          "closing_nav": "23222.400",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "1635.400",
+              "dividends": "296.00",
+              "fees": "5.00",
+              "net": "1926.400"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "1926.400",
+          "etf_fees": "5.00",
+          "net_change": 0.16112,
+          "max_drawdown": -0.08437463954784882,
+          "fees": "45.00",
+          "fills": 9,
+          "pending": 0,
+          "mean_etf_weight": 0.49327737714932524,
+          "peak_etf_weight": 0.5089158283148257,
+          "mean_stock_weight": 0.3275355528292073
+        },
+        "hold_510300": {
+          "closing_nav": "23621.000",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "2110.000",
+              "dividends": "220.00",
+              "fees": "5.00",
+              "net": "2325.000"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "2325.000",
+          "etf_fees": "5.00",
+          "net_change": 0.18105,
+          "max_drawdown": -0.09391454882065832,
+          "fees": "45.00",
+          "fills": 9,
+          "pending": 0,
+          "mean_etf_weight": 0.4869729970053384,
+          "peak_etf_weight": 0.5095972742471377,
+          "mean_stock_weight": 0.32604350499435203
+        },
+        "hold_510500": {
+          "closing_nav": "24770.900",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "3325.200",
+              "dividends": "154.70",
+              "fees": "5.00",
+              "net": "3474.900"
+            },
+            "sh.512100": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            }
+          },
+          "etf_net": "3474.900",
+          "etf_fees": "5.00",
+          "net_change": 0.238545,
+          "max_drawdown": -0.11108185003174305,
+          "fees": "45.00",
+          "fills": 9,
+          "pending": 0,
+          "mean_etf_weight": 0.48696487252714,
+          "peak_etf_weight": 0.525968142509283,
+          "mean_stock_weight": 0.31928393937614924
+        },
+        "hold_512100": {
+          "closing_nav": "24474.600",
+          "etf_pnl": {
+            "sh.510050": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510300": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.510500": {
+              "price_pnl": "0",
+              "dividends": "0",
+              "fees": "0",
+              "net": "0"
+            },
+            "sh.512100": {
+              "price_pnl": "3028.200",
+              "dividends": "155.40",
+              "fees": "5.00",
+              "net": "3178.600"
+            }
+          },
+          "etf_net": "3178.600",
+          "etf_fees": "5.00",
+          "net_change": 0.22373,
+          "max_drawdown": -0.12802115501969413,
+          "fees": "45.00",
+          "fills": 9,
+          "pending": 0,
+          "mean_etf_weight": 0.5040337023895421,
+          "peak_etf_weight": 0.5324856554181066,
+          "mean_stock_weight": 0.3178487769276673
+        }
+      },
+      "stocks_held": 8,
+      "peak_level": 2,
+      "reduction_days": 1,
+      "idle_signal_months": 1,
+      "rotation_minus_cash": "1779.100",
+      "dynamic_minus_rotation": "-645.500"
+    }
+  },
+  "limitations": [
+    "fixed_sample_is_not_a_dynamic_historical_universe",
+    "price_bands_reconstructed_with_unverified_IPO_relisting_and_ST_exceptions",
+    "fee_parameters_are_scenario_assumptions_not_historical_account_rates",
+    "historical_industry_unavailable_industry_constraint_not_applied",
+    "original_corporate_action_coverage_unverified",
+    "adjusted_price_vintages_and_correction_availability_unverified",
+    "gross_dividends_settled_at_close_deferred_dividend_tax_not_modeled",
+    "calendar_baostock",
+    "previously_used_development_data",
+    "ETF_halts_and_depth_unverified",
+    "no_slippage_scenario",
+    "drawdown_overlay_only_on_ETF",
+    "independent_annual_accounts"
+  ]
+}

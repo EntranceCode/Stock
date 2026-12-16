@@ -44,6 +44,21 @@
           <section class="panel admission-panel"><div class="panel-heading"><h2>真实数据准入</h2><span id="admission-tag" class="tag amber">读取中</span></div><div class="admission-illustration" aria-hidden="true"><span></span><span></span><span></span><i></i></div><h3 id="admission-title">正在核验研究基础</h3><p id="admission-description" class="muted">读取数据覆盖与研究缺口。</p><div id="admission-gaps" class="gap-list"></div><a class="text-link" href="#data">查看真实数据 <span aria-hidden="true">↗</span></a></section>
         </div>
         <section class="panel allocation-panel"><div class="panel-heading"><div><h2>三策略，统一组合</h2><p>研究预算 · 共享现金与风险约束</p></div><a href="#strategy" class="text-link">查看规则 <span aria-hidden="true">→</span></a></div><div id="overview-allocation" class="allocation-grid"></div></section>
+        <section class="panel hidden" id="annual-panel" aria-labelledby="annual-title">
+          <div class="panel-heading">
+            <div><h2 id="annual-title">跨年研究 · ETF 仓位对照</h2><p id="annual-scope"></p></div>
+            <div class="segmented" role="group" aria-label="选择研究年度">
+              <button type="button" data-annual-year="2023" aria-pressed="false">2023</button>
+              <button type="button" data-annual-year="2024" aria-pressed="false">2024</button>
+              <button type="button" data-annual-year="2025" aria-pressed="true" class="selected">2025</button>
+            </div>
+          </div>
+          <div id="annual-comparison" class="table-wrap" aria-live="polite"></div>
+          <div class="chart-caption">
+            <span>各组个股预算均为 50%，动态组仅调整 ETF 仓位。差额为动态组期末净值减去各组期末净值。三年均用于研究，未做独立样本外验证。</span>
+            <span class="tag amber">仅供研究</span>
+          </div>
+        </section>
         <section class="panel hidden" id="research-panel">
           <div class="panel-heading"><div><h2>2024 年个股与 ETF 对照</h2><p id="research-scope"></p></div><span class="tag amber">仅供研究</span></div>
           <div id="research-comparison" class="table-wrap"></div>

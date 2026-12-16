@@ -27,12 +27,12 @@ BASELINE = "20261215T113203Z_a2635e0e"
 GROUPS = {"stocks": (1, 0), "etf": (0, 1), "mixed": (.5, .5), "stocks_cash": (.5, 0)}
 
 
-def rotation(panel, lookback=60):
+def rotation(panel, lookback=60, *, year=2024):
     days = sorted(panel)
     signals = {}
     month = None
     for i, day in enumerate(days):
-        if not day.startswith("2024-") or day[:7] == month:
+        if not day.startswith(f"{year}-") or day[:7] == month:
             continue
         if i < lookback:
             raise ValueError("Insufficient ETF warm-up")
