@@ -39,6 +39,32 @@ class StockBoundaryTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(Path(research.__file__).with_name(name).read_bytes()).hexdigest(),
                              expected, name)
 
+    def test_annual_package_matches_reviewed_selection_and_account(self):
+        from hybrid_quant import annual
+
+        receipt = json.loads((ROOT / "docs/annual-audit.json").read_bytes())
+        base = json.loads((ROOT / "docs/stock-parity.json").read_bytes())
+        self.assertEqual(receipt["stock_commit"], base["stock_commit"])
+        self.assertEqual(receipt["core_version"], annual.__version__)
+        self.assertEqual(receipt["schema"], annual.SCHEMA)
+        self.assertFalse(receipt["backtest_ready"])
+        self.assertTrue(receipt["reinitialize_each_year"])
+        self.assertEqual(receipt["sealed_sessions"], 0)
+        self.assertEqual(receipt["selection_sha256"], annual.SELECTION)
+        self.assertEqual(receipt["notices_sha256"], receipt["code"]["annual_notices.json"])
+        for name, expected in receipt["code"].items():
+            self.assertEqual(hashlib.sha256(annual.PACKAGE.joinpath(name).read_bytes()).hexdigest(), expected, name)
+        for name, expected in receipt["checks"].items():
+            body = (ROOT / name).read_bytes().replace(b"\r\n", b"\n")
+            self.assertEqual(hashlib.sha256(body).hexdigest(), expected, name)
+        self.assertEqual(set(receipt["years"]), {str(y) for y in annual.COUNTS})
+        for year, groups in receipt["years"].items():
+            self.assertEqual(set(groups), set(annual.GROUPS))
+            self.assertTrue(all(v["sessions"] == annual.COUNTS[int(year)] for v in groups.values()))
+        rows = [v for groups in receipt["years"].values() for v in groups.values()]
+        self.assertEqual(receipt["account_days"], sum(v["sessions"] for v in rows))
+        self.assertEqual(receipt["fills"], sum(v["fills"] for v in rows))
+
     def test_against_frozen_run_even_if_checksum_is_recomputed(self):
         with tempfile.TemporaryDirectory() as tmp:
             run = Path(tmp) / "run"

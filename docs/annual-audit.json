@@ -1,0 +1,189 @@
+{
+  "backtest_ready": false,
+  "notices_sha256": "b67f277ab67470e34f0fc529f71d5cea2a05d2ce621020c40a55303ea25fd1d5",
+  "years": {
+    "2023": {
+      "stocks_cash": {
+        "sessions": 242,
+        "fills": 9,
+        "closing_nav": "21779.70",
+        "fees": "45.00",
+        "dividends": "91.70"
+      },
+      "mixed": {
+        "sessions": 242,
+        "fills": 23,
+        "closing_nav": "20392.300",
+        "fees": "115.00",
+        "dividends": "91.70"
+      },
+      "dynamic": {
+        "sessions": 242,
+        "fills": 24,
+        "closing_nav": "20335.300",
+        "fees": "120.00",
+        "dividends": "91.70"
+      },
+      "hold_510050": {
+        "sessions": 242,
+        "fills": 10,
+        "closing_nav": "20820.100",
+        "fees": "50.00",
+        "dividends": "236.00"
+      },
+      "hold_510300": {
+        "sessions": 242,
+        "fills": 10,
+        "closing_nav": "20812.200",
+        "fees": "50.00",
+        "dividends": "251.70"
+      },
+      "hold_510500": {
+        "sessions": 242,
+        "fills": 10,
+        "closing_nav": "21041.900",
+        "fees": "50.00",
+        "dividends": "91.70"
+      },
+      "hold_512100": {
+        "sessions": 242,
+        "fills": 10,
+        "closing_nav": "21033.700",
+        "fees": "50.00",
+        "dividends": "91.70"
+      }
+    },
+    "2024": {
+      "stocks_cash": {
+        "sessions": 242,
+        "fills": 7,
+        "closing_nav": "20257.56",
+        "fees": "35.00",
+        "dividends": "113.56"
+      },
+      "mixed": {
+        "sessions": 242,
+        "fills": 17,
+        "closing_nav": "19882.360",
+        "fees": "85.00",
+        "dividends": "261.46"
+      },
+      "dynamic": {
+        "sessions": 242,
+        "fills": 18,
+        "closing_nav": "19881.960",
+        "fees": "90.00",
+        "dividends": "261.46"
+      },
+      "hold_510050": {
+        "sessions": 242,
+        "fills": 8,
+        "closing_nav": "22222.360",
+        "fees": "40.00",
+        "dividends": "344.56"
+      },
+      "hold_510300": {
+        "sessions": 242,
+        "fills": 8,
+        "closing_nav": "22058.560",
+        "fees": "40.00",
+        "dividends": "306.76"
+      },
+      "hold_510500": {
+        "sessions": 242,
+        "fills": 8,
+        "closing_nav": "20986.960",
+        "fees": "40.00",
+        "dividends": "270.16"
+      },
+      "hold_512100": {
+        "sessions": 242,
+        "fills": 8,
+        "closing_nav": "20550.760",
+        "fees": "40.00",
+        "dividends": "113.56"
+      }
+    },
+    "2025": {
+      "stocks_cash": {
+        "sessions": 243,
+        "fills": 8,
+        "closing_nav": "21296.00",
+        "fees": "40.00",
+        "dividends": "49.00"
+      },
+      "mixed": {
+        "sessions": 243,
+        "fills": 20,
+        "closing_nav": "23075.100",
+        "fees": "100.00",
+        "dividends": "204.40"
+      },
+      "dynamic": {
+        "sessions": 243,
+        "fills": 24,
+        "closing_nav": "22429.600",
+        "fees": "120.00",
+        "dividends": "204.40"
+      },
+      "hold_510050": {
+        "sessions": 243,
+        "fills": 9,
+        "closing_nav": "23222.400",
+        "fees": "45.00",
+        "dividends": "345.00"
+      },
+      "hold_510300": {
+        "sessions": 243,
+        "fills": 9,
+        "closing_nav": "23621.000",
+        "fees": "45.00",
+        "dividends": "269.00"
+      },
+      "hold_510500": {
+        "sessions": 243,
+        "fills": 9,
+        "closing_nav": "24770.900",
+        "fees": "45.00",
+        "dividends": "203.70"
+      },
+      "hold_512100": {
+        "sessions": 243,
+        "fills": 9,
+        "closing_nav": "24474.600",
+        "fees": "45.00",
+        "dividends": "204.40"
+      }
+    }
+  },
+  "signals": 36,
+  "scores": 144,
+  "account_days": 5089,
+  "fills": 258,
+  "stock_commit": "9de135fc0e0cea756e1e1de794a870777b1c9f99",
+  "core_version": "0.4.0",
+  "schema": "stock.annual.v1",
+  "reinitialize_each_year": true,
+  "sealed_sessions": 0,
+  "code": {
+    "__init__.py": "0bb057f6f74c4fa4b7319a9d298f8fac95bf8f2ab73493312efc71219aaea655",
+    "annual.py": "6512efc221db47c06405723b85a0afb3670278da993425568a2b793aace5d8e7",
+    "annual_selection.json": "bd4501c6ae1997f503b7bbb30db44c74202dad3f8c3b60e724d838423fc4a620",
+    "annual_notices.json": "b67f277ab67470e34f0fc529f71d5cea2a05d2ce621020c40a55303ea25fd1d5",
+    "accounting.py": "271c9f0b22950e435914f8aba572e689ab12fc0171eaf44b5d34ed56779a9658",
+    "research.py": "2f0f942b3b5f0e13c3b41f6ee2a2d9eac43dc74ec6e202d2e5a36bec0e26f796",
+    "replay.py": "9deec3edf61ee6bf220c08b6d989c520ea0782507cd537ea4b757880ebd76945",
+    "market_inputs.py": "e08e6ff5988421ac2a61895beebefbef51a39dd21ef2d5386003b36bd3ce3467",
+    "models.py": "8d7ae94d7b3da3decb89e60905e19900e44107870fc0582076d7ae5b1b8c4347",
+    "etf_data.py": "04c249b5e8c05c1e947907406d2a97e705b8762879c177e9d8fbc233e3b42c43",
+    "dividends.py": "4642ea5b6d8ff00686e69b2a52be5f0dd14be66d913ca0ddbcdf0e22fa3971ac",
+    "portfolio.py": "d4dbc24d7853472ecb8a2b4466269ff0456a8142e5028a08cfc5ab015e5cb507"
+  },
+  "checks": {
+    "verify/audit_annual.py": "73b2b7812b1a0ea61a61e8973b610102ef1955b52cb5fb36b12cbb0b2ed31da5",
+    "eval/annual_selection.py": "b79c2c3ea526baa6f7e46d6358dd5be6f14838cd49faec53bdda9acb1c1f8d57"
+  },
+  "selection_sha256": "8fae232503cc8a9abfaf2e24b0f5288ec251f3b56f2901733c83da34618d8891",
+  "published_summary_sha256": "6f14c02c61d9acebee2ad5a1da95e6f384df69958dd0a3c3f98e1b6cdefc269f",
+  "output_count": 138
+}
