@@ -33,11 +33,18 @@ def audit(folder, funds, history):
         check(Path(filename).name == filename and hashlib.sha256((folder / filename).read_bytes()).hexdigest() == digest,
               "Archived output mismatch")
     cfg, summary = read(folder / "config.json"), read(folder / "summary.json")
+    check(summary.get("backtest_ready") is False and summary.get("investment_verdict") == "not_evaluated",
+          "Invalid research readiness flags")
     check(hashlib.sha256(history.read_bytes()).hexdigest() == cfg["history_sha256"], "Calendar mismatch")
     days = [d for d in read(history)["sessions"] if d.startswith("2024-")]
     base = ROOT / "reports/causal" / cfg["stock_baseline"]
+    check(base.resolve().parent == (ROOT / "reports/causal").resolve()
+          and hashlib.sha256((base / "manifest.json").read_bytes()).hexdigest() == cfg["stock_manifest_sha256"],
+          "Stock baseline mismatch")
     dividends = defaultdict(list)
     for row in read(base / "dividends.json"):
+        pdf = ROOT / "data/cninfo" / (row["sha256"] + ".pdf")
+        check(hashlib.sha256(pdf.read_bytes()).hexdigest() == row["sha256"], "Stock notice mismatch")
         dividends[row["ex_date"]].append((row["code"], row["record_date"], row["pay_date"], Decimal(row["cash_per_share"])))
     for name, record, ex, pay, gross, digest in TERMS:
         check(hashlib.sha256((funds / (name+".pdf")).read_bytes()).hexdigest() == digest, "Fund notice mismatch")
@@ -95,6 +102,10 @@ def audit(folder, funds, history):
             owed -= due[day]
             actual = {c: q for c, q in holdings.items() if q}
             check(actual == {c: p["shares"] for c, p in row["holdings"].items()}, "Quantity mismatch")
+            for c in actual:
+                item = row["holdings"][c]
+                check(Decimal(item["mark"]) == prices[day, c][1]
+                      and Decimal(item["value"]) == actual[c] * prices[day, c][1], "Closing mark mismatch")
             nav = cash + owed + sum(q * prices[day, c][1] for c, q in actual.items())
             peak = max(nav, peak)
             worst = min(worst, nav / peak - 1)

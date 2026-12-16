@@ -1,9 +1,10 @@
 """Decision-only features and selectors, separated from future return labels."""
 from __future__ import annotations
 
-from decimal import Decimal, ROUND_HALF_UP
 import numpy as np
 import pandas as pd
+
+from hybrid_quant.market_inputs import price_limits, sessions_from_frame
 
 import ic as M
 
@@ -81,38 +82,3 @@ def select_targets(frame, factor="size", n_hold=10, min_xs=100, illiq_tail=0.2, 
         records.append({"date": key, "eligible_count": len(eligible), "pool_count": len(pool), "picked": picked,
                         "empty_slots": n_hold - len(picked), "industry_constraint": "not_applied_current_snapshot_is_not_history"})
     return decisions, records
-
-
-def price_limits(code, day, preclose, is_st):
-    """Bounded research reconstruction; not verified exchange reference prices.
-
-    Historical ST/IPO/relisting exceptions are not silently called normal.
-    Correct the explicit GEM date error in the old collector; exclude ST bands.
-    """
-    if not np.isfinite(preclose) or preclose <= 0 or is_st != 0:
-        return None, None
-    digits = code.split(".")[-1]
-    if digits.startswith(("688", "689")):
-        rate = Decimal("0.20")
-    elif digits.startswith(("300", "301", "302")):
-        rate = Decimal("0.20") if day >= "2020-08-24" else Decimal("0.10")
-    elif digits.startswith(("60", "00")):
-        rate = Decimal("0.10")
-    else:
-        return None, None
-    price = Decimal(str(preclose))
-    return (float((price * (1 + rate)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)),
-            float((price * (1 - rate)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)))
-
-
-def sessions_from_frame(frame, start, end):
-    sessions, differences = {}, 0
-    for row in frame.loc[(frame["date"] >= start) & (frame["date"] <= end)].to_dict("records"):
-        day = row.pop("date").date().isoformat()
-        code = row["code"]
-        up, down = price_limits(code, day, row["preclose"], row["is_st"])
-        if up is not None and (row.get("limit_up") != up or row.get("limit_down") != down):
-            differences += 1
-        row["limit_up"], row["limit_down"] = up, down
-        sessions.setdefault(day, {})[code] = row
-    return sessions, differences

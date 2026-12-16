@@ -84,7 +84,7 @@ class DividendTests(unittest.TestCase):
             catalog = root / "fixture.json"
             catalog.write_text(json.dumps([dict(row, code=c) for c in data.code.unique()]))
             pin = hashlib.sha256(json.dumps(json.loads(catalog.read_bytes()), sort_keys=True).encode()).hexdigest()
-            with patch("dividends.CATALOG", catalog), patch("dividends.REVIEW_SHA256", pin):
+            with patch("hybrid_quant.dividends.CATALOG", catalog), patch("hybrid_quant.dividends.REVIEW_SHA256", pin):
                 out = run(root, root / "reports/test", start="2024-03-25", end="2024-04-05",
                           min_xs=20, n_hold=2, action_path=catalog)
                 self.assertGreater(audit(root, out)["factors"]["size"]["dividend_payments_reconciled"], 0)

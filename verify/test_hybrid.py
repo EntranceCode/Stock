@@ -52,6 +52,8 @@ class HybridTests(unittest.TestCase):
     def test_monthly_rotation_does_not_cancel_pending_stock_sale(self):
         book = Ledger()
         book.pending = [{"id": 1, "side": "sell", "code": "S", "shares": 100, "decision_date": "2024-01-02"}]
+        book.start_session("2024-02-01", {})
+        book.execute_open("2024-02-01", {})
         book.mark_close("2024-02-01", {})
         book.plan_close("2024-02-01", {}, {}, scope=FUND)
         self.assertEqual(book.pending[0]["code"], "S")

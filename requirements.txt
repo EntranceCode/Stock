@@ -3,3 +3,4 @@ pandas==2.3.3
 pyarrow==26.0.1
 requests==2.32.5
 baostock==0.9.4
+stock-hybrid-quant @ git+https://github.com/EntranceCode/Stock.git@93ecc26d17c77f8e14571aa95cbf689b42e023ab

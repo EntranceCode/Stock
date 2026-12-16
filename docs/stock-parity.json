@@ -1,0 +1,52 @@
+{
+  "baseline": "20261215T120126Z_3d26f9c0",
+  "reviewed_manifest": "49ccae1dca3878cbb5d0fcb7f72428409ddc1a7bd1c54a688eea7ee271f21cb3",
+  "snapshot": "45f14b456fe1275d6b7028c6058cc6a535d2349559e7c5985321d6f55ee95379",
+  "core_version": "0.3.2",
+  "matched_result_files": 33,
+  "account_days": 968,
+  "fills": 42,
+  "backtest_ready": false,
+  "source_reconciliation": {
+    "stocks": {
+      "days": 242,
+      "closing_nav": "21105.56",
+      "fees": "50.00",
+      "distributions": "351.56"
+    },
+    "mixed": {
+      "days": 242,
+      "closing_nav": "19882.360",
+      "fees": "85.00",
+      "distributions": "261.46"
+    },
+    "etf": {
+      "days": 242,
+      "closing_nav": "19232.290",
+      "fees": "46.11",
+      "distributions": "313.20"
+    },
+    "stocks_cash": {
+      "days": 242,
+      "closing_nav": "20257.56",
+      "fees": "35.00",
+      "distributions": "113.56"
+    }
+  },
+  "stock_commit": "93ecc26d17c77f8e14571aa95cbf689b42e023ab",
+  "code": {
+    "__init__.py": "f399bf8abfd7edcf2da44fe9f0769fb0065c784ff59fb57ae3bd7ff15a508bc1",
+    "research.py": "53307d3b99826bd41a81f738c23605fa14c0debe2d75883ab839d0dda1030746",
+    "market_inputs.py": "e08e6ff5988421ac2a61895beebefbef51a39dd21ef2d5386003b36bd3ce3467",
+    "etf_data.py": "1d17117a7b9fa52832aaf5151cdf3dd947d48333c893012e510184ad2d9b2b6d",
+    "replay.py": "9deec3edf61ee6bf220c08b6d989c520ea0782507cd537ea4b757880ebd76945",
+    "accounting.py": "271c9f0b22950e435914f8aba572e689ab12fc0171eaf44b5d34ed56779a9658",
+    "models.py": "8d7ae94d7b3da3decb89e60905e19900e44107870fc0582076d7ae5b1b8c4347",
+    "dividends.py": "4642ea5b6d8ff00686e69b2a52be5f0dd14be66d913ca0ddbcdf0e22fa3971ac",
+    "dividends_2024.json": "fad698efb6a8cf89c6564d8a150fca2213fd181d79f18825d71f8b9d3304fdef"
+  },
+  "checks": {
+    "verify/compare_stock.py": "2b04242f2f860e9ac0c1f01f1b63ad4004efd0531e4a812c54626542d2cea298",
+    "verify/audit_hybrid.py": "6f0ad8e44a997b63e315a85e01c9f25e0d80d2454cbcf44dd438e8e262c9ca4e"
+  }
+}

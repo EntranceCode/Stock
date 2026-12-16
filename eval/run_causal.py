@@ -9,87 +9,21 @@ from __future__ import annotations
 import argparse
 from dataclasses import asdict
 from datetime import datetime, timezone
-from decimal import Decimal
 import hashlib
 import json
 from pathlib import Path
-import sys
 from uuid import uuid4
 
-import numpy as np
 import pandas as pd
-import pyarrow.parquet as pq
 
-from causal_engine import D, Fees, replay
-from dividends import CATALOG, load_actions
+from hybrid_quant import __version__, accounting, dividends, market_inputs, models, replay as engine
+from hybrid_quant.dividends import CATALOG, load_actions
+from hybrid_quant.market_inputs import LIMITATIONS, load_raw, metrics, save, sha
+from hybrid_quant.replay import D, Fees, replay
+
 from causal_research import features, select_targets, sessions_from_frame
 
 PROJECT = Path(__file__).resolve().parents[1]
-LIMITATIONS = ["fixed_sample_is_not_a_dynamic_historical_universe", "calendar_is_observed_session_union_not_exchange_verified",
-               "price_bands_reconstructed_with_unverified_IPO_relisting_and_ST_exceptions", "fee_parameters_are_scenario_assumptions_not_historical_account_rates",
-               "historical_industry_unavailable_industry_constraint_not_applied", "original_corporate_action_coverage_unverified",
-               "adjusted_price_vintages_and_correction_availability_unverified",
-               "gross_dividends_settled_at_close_deferred_dividend_tax_not_modeled"]
-
-
-def sha(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def safe(value):
-    if isinstance(value, Decimal):
-        return str(value)
-    if isinstance(value, dict):
-        return {str(key): safe(item) for key, item in value.items()}
-    if isinstance(value, (list, tuple)):
-        return [safe(item) for item in value]
-    return value
-
-
-def save(path, value):
-    with path.open("x", encoding="utf-8") as handle:
-        json.dump(safe(value), handle, ensure_ascii=False, indent=2, allow_nan=False)
-
-
-def load_raw(root, end):
-    paths = sorted((root / "data/raw").glob("year=*/part-*.parquet"))
-    if not paths:
-        raise ValueError("No raw year partitions found")
-    tables, inventory = [], []
-    for path in paths:
-        if int(path.parent.name.split("=")[1]) > int(end[:4]):
-            continue
-        digest = sha(path)
-        table = pq.ParquetFile(path).read()
-        if sha(path) != digest:
-            raise ValueError("Source partition changed while being read")
-        inventory.append({"path": str(path.resolve()), "sha256": digest, "rows": table.num_rows})
-        tables.append(table.to_pandas())
-    raw = pd.concat(tables, ignore_index=True)
-    raw = raw.loc[raw["code"].str.match(r"^(sh\.(60|68)|sz\.(00|30))\d{4}$")].copy()
-    raw["date"] = pd.to_datetime(raw["date"])
-    raw = raw[raw["date"] <= end]
-    # Exact repeats can be coalesced with a count. Conflicts cannot keep-last.
-    before = len(raw)
-    raw = raw.drop_duplicates()
-    exact_repeats = before - len(raw)
-    if raw.duplicated(["date", "code"]).any():
-        raise ValueError("Conflicting duplicate code/date rows require source review")
-    return raw, inventory, exact_repeats
-
-
-def metrics(ledger):
-    if not ledger.equity or ledger.issues:
-        return {"withheld": True, "reasons": sorted(ledger.issues) or ["empty_account"]}
-    nav = np.array([float(row["nav"]) for row in ledger.equity])
-    previous = np.r_[float(ledger.initial_cash), nav[:-1]]
-    returns = nav / previous - 1
-    sd = returns.std(ddof=1) if len(returns) > 1 else 0
-    return {"withheld": False, "interpretation": "conditional_price_account_scenario_not_investment_evidence",
-            "net_change": float(nav[-1] / float(ledger.initial_cash) - 1),
-            "annualized": float((nav[-1] / float(ledger.initial_cash)) ** (242 / len(nav)) - 1),
-            "sharpe": float(returns.mean() / sd * np.sqrt(242)) if sd > 0 else None,
-            "max_drawdown": min(row["drawdown"] for row in ledger.equity)}
 
 
 def run(root, output_root, *, start="2024-01-01", end="2024-12-31", factors=("size",), n_hold=10,
@@ -109,7 +43,7 @@ def run(root, output_root, *, start="2024-01-01", end="2024-12-31", factors=("si
     actions = load_actions(action_bytes, root, sessions)
     output = output_root / (datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
     output.mkdir(parents=True, exist_ok=False)
-    config = {"requested_window": [start, end], "observed_window": [first, last], "factors": list(factors),
+    config = {"core_version": __version__, "requested_window": [start, end], "observed_window": [first, last], "factors": list(factors),
               "n_hold": n_hold, "capital": str(capital), "min_xs": min_xs, "rebalance": rebalance, "seed": 7,
               "fees": asdict(fees or Fees()), "industry_policy": "excluded_unverified_current_snapshot",
               "action_file": "dividends.json" if action_path else None,
@@ -138,12 +72,15 @@ def run(root, output_root, *, start="2024-01-01", end="2024-12-31", factors=("si
                                                                        if e["reason"] == "dividend_paid"), D(0))),
                                       "metrics": metrics(ledger)}
     save(output / "summary.json", summary)
-    code_files = [Path(__file__), Path(__file__).with_name("causal_engine.py"), Path(__file__).with_name("causal_research.py"), Path(__file__).with_name("ic.py")]
-    code_files.extend([Path(__file__).with_name("dividends.py"), CATALOG])
+    code_files = [Path(__file__), Path(__file__).with_name("causal_research.py"),
+                  Path(__file__).with_name("ic.py"), CATALOG, CATALOG.with_name("__init__.py")]
+    code_files.extend(Path(module.__file__) for module in (engine, accounting, models, dividends, market_inputs))
     (output / "code").mkdir()
     code_inventory = []
     for path in code_files:
-        snapshot = output / "code" / path.name
+        prefix = "hybrid_quant" if path.parent == CATALOG.parent else "eval"
+        snapshot = output / "code" / prefix / path.name
+        snapshot.parent.mkdir(exist_ok=True)
         with snapshot.open("xb") as handle:
             handle.write(path.read_bytes())
         code_inventory.append({"path": str(path), "snapshot": str(snapshot.relative_to(output)), "sha256": sha(snapshot)})

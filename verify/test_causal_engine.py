@@ -98,8 +98,10 @@ class LedgerTests(unittest.TestCase):
             book.mark_close(day, {"A": bar()})
             if day == "2024-01-02":
                 book.plan_close(day, {"A": bar()}, {"A": .5})
-        book.pending = [{"id": 99, "decision_date": "2024-01-02", "code": "A", "side": "sell", "shares": 100}]
-        book.execute_open("2024-01-03", {"A": bar()})
+        self.assertEqual(book.account.available_quantity("A", 1), 0)
+        with self.assertRaisesRegex(ValueError, "current session open"):
+            book.execute_open("2024-01-03", {"A": bar()})
+        book.plan_close("2024-01-03", {"A": bar()}, {})
         self.assertEqual(book.positions["A"].shares, 100)
         book.start_session("2024-01-04", {"A": bar()})
         book.execute_open("2024-01-04", {"A": bar()})
