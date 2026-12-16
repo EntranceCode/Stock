@@ -15,6 +15,12 @@ from .market_inputs import LIMITATIONS, load_raw, metrics, safe, save, sha, sess
 
 SCHEMA = "stock.research.2024.v1"
 BASE_MANIFEST = "91f3f1f640a16be17e271d68a9122f44730dbae6a78f7be481b47cc594fc0948"
+# Pin the reviewed decisions and economic inputs independently of a snapshot's filename.
+# Retrieval timestamps and optional coverage diagnostics do not affect trading.
+TRADING_DIGEST = "3f4bea9e2e33d27dbffd26882ebcf1fcbef012cb62eb8b4ddcce4c2525bcaae4"
+TRADING_FIELDS = ("stocks", "funds", "targets", "actions", "equity_hash")
+INPUT_FIELDS = {"stock_baseline", "stock_manifest_sha256", "history_sha256",
+                "snapshots_sha256", "sources", "local_dates_sha256"}
 FUND = {"sh." + c for c in CODES}
 ETF_FEES = Fees(sell_tax=D(0))
 BASELINE = "20261215T113203Z_a2635e0e"
@@ -108,6 +114,19 @@ def digest(value):
     return hashlib.sha256(encode(value)).hexdigest()
 
 
+def validate_contract(data):
+    if not isinstance(data, dict) or data.get("schema") != SCHEMA or data.get("backtest_ready") is not False:
+        raise ValueError("Unsupported research contract")
+    if set(data) != {*TRADING_FIELDS, "schema", "inputs", "coverage", "daily", "backtest_ready"}:
+        raise ValueError("Unexpected snapshot fields")
+    inputs = data["inputs"]
+    if (not isinstance(inputs, dict) or set(inputs) != INPUT_FIELDS
+            or inputs["stock_manifest_sha256"] != BASE_MANIFEST or inputs["stock_baseline"] != BASELINE):
+        raise ValueError("Wrong research baseline or provenance fields")
+    if digest({key: data[key] for key in TRADING_FIELDS}) != TRADING_DIGEST:
+        raise ValueError("Trading inputs differ from reviewed 2024 comparison")
+
+
 def build(root, history, funds, out, local_dates=None):
     """Import frozen evidence, never import executable code from the evidence directory."""
     root = root.resolve()
@@ -154,6 +173,7 @@ def build(root, history, funds, out, local_dates=None):
                    actions=[asdict(a) for a in actions], targets=stock_targets, coverage=gaps,
                    equity_hash=digest(read(base / "size_equity.json")),
                    daily=compare_dates(raw, json.loads(local_bytes), trading) if local_bytes else None)
+    validate_contract(payload)
     content = encode(payload)
     path = out / (hashlib.sha256(content).hexdigest() + ".json")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -171,10 +191,7 @@ def load_snapshot(path):
     if hashlib.sha256(content).hexdigest() != path.stem:
         raise ValueError("Snapshot checksum mismatch")
     data = json.loads(content)
-    if data.get("schema") != SCHEMA or data.get("backtest_ready") is not False:
-        raise ValueError("Unsupported research contract")
-    if data["inputs"]["stock_manifest_sha256"] != BASE_MANIFEST or data["inputs"]["stock_baseline"] != BASELINE:
-        raise ValueError("Wrong research baseline")
+    validate_contract(data)
     panel, sessions, targets = data["funds"], data["stocks"], data["targets"]
     days = sorted(panel)
     trading = [day for day in days if day.startswith("2024-")]
@@ -206,27 +223,18 @@ def run_snapshot(path, output_root):
         raise ValueError("Inconsistent rotation calendar")
     for day in sessions:
         sessions[day].update(panel[day])
-    output = output_root / (datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
-    output.mkdir(parents=True)
-    save(output / "signals.json", signals)
-    save(output / "coverage.json", gaps)
-    if data["daily"] is not None:
-        save(output / "daily_coverage.json", data["daily"])
-    save(output / "actions.json", [asdict(a) for a in actions])
     summary = dict(backtest_ready=False, investment_verdict="not_evaluated", sessions=len(sessions),
                    roster_dates=sorted(gaps), etf_ohlc_rows_cross_checked=len(panel) * len(FUND),
                    limitations=[s for s in LIMITATIONS if not s.startswith("calendar_")] + [
                        "calendar_from_baostock", "dated_rosters_for_diagnostics_only",
                        "fixed_four_funds_no_independent_halt_feed", "ETF_bands_and_fees_are_scenarios",
                        "retrospective_one_year_comparison"], groups={})
-    books = {}
+    books, allocations = {}, {}
     for name, weights in GROUPS.items():
         ledger = simulate(sessions, actions, stock_targets, signals, *weights)
         books[name] = ledger
         allocation = exposure(ledger.equity)
-        save(output / f"{name}_exposure.json", allocation)
-        for kind in ("equity", "orders", "fills", "decisions", "events", "pending"):
-            save(output / f"{name}_{kind}.json", getattr(ledger, kind))
+        allocations[name] = allocation
         summary["groups"][name] = dict(metrics=metrics(ledger), fills=len(ledger.fills),
                                        mean_exposure={k: sum(r[k] for r in allocation)/len(allocation)
                                                       for k in ("stocks","etf","cash","receivables")},
@@ -241,15 +249,26 @@ def run_snapshot(path, output_root):
             raise ValueError("Stock quantities diverge between matched groups")
     if any(book.issues for book in books.values()):
         raise ValueError("Unresolved account issues. Do not publish a comparison")
+    output = output_root / (datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
+    output.mkdir(parents=True)
+    save(output / "signals.json", signals)
+    save(output / "coverage.json", gaps)
+    if data["daily"] is not None:
+        save(output / "daily_coverage.json", data["daily"])
+    save(output / "actions.json", [asdict(a) for a in actions])
+    for name, ledger in books.items():
+        save(output / f"{name}_exposure.json", allocations[name])
+        for kind in ("equity", "orders", "fills", "decisions", "events", "pending"):
+            save(output / f"{name}_{kind}.json", getattr(ledger, kind))
     save(output / "summary.json", summary)
     save(output / "config.json", dict(**data["inputs"], schema=SCHEMA, snapshot_sha256=path.stem,
-         core_version=__version__,
+         core_version=__version__, trading_sha256=TRADING_DIGEST, backtest_ready=False,
          stock_fees=asdict(Fees()), etf_fees=asdict(ETF_FEES), groups=GROUPS, lookback=60, capital=20000))
     files = sorted(output.glob("*.json"))
     package = Path(__file__).parent
     dependencies = ("__init__.py", "research.py", "market_inputs.py", "etf_data.py", "replay.py",
                     "accounting.py", "models.py", "dividends.py", "dividends_2024.json")
-    save(output / "manifest.json", dict(outputs={p.name: sha(p) for p in files},
+    save(output / "manifest.json", dict(schema=SCHEMA, backtest_ready=False, outputs={p.name: sha(p) for p in files},
          code={name: sha(package / name) for name in dependencies}))
     return output
 

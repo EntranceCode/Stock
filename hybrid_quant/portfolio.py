@@ -226,8 +226,10 @@ def apply_risk(
             AssetType.EQUITY_ETF: config.etf_cap,
             AssetType.BOND_ETF: config.bond_etf_cap,
         }[security.asset_type]
-        if approved[symbol] > cap:
-            approved[symbol] = cap
+        # Allow for price drift before execution. Compliance still checks the hard cap.
+        target_cap = cap * config.cap_buffer
+        if approved[symbol] > target_cap:
+            approved[symbol] = target_cap
             reasons.append(f"security_cap:{symbol}")
 
     equity_weight = math.fsum(approved[symbol] for symbol in equities)

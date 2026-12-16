@@ -65,7 +65,7 @@ class DashboardApplication:
         """
         with self._overview_lock:
             if (self._overview_response is not None
-                    and time.monotonic() - self._overview_generated <= self._overview_ttl):
+                    and time.monotonic() - self._overview_generated < self._overview_ttl):
                 return self._overview_response
             self._overview_response = json_response(200, self.store.overview())
             self._overview_generated = time.monotonic()

@@ -131,6 +131,23 @@ class DrawdownTests(unittest.TestCase):
 
 
 class PortfolioRiskTests(unittest.TestCase):
+    def test_cap_buffer_only_reduces_targets_near_the_security_limit(self):
+        snap = snapshot(security("s", AssetType.STOCK), security("e"), security("b", AssetType.BOND_ETF))
+        proposed = {"s": 0.04, "e": 0.21, "b": 0.1}
+        cfg = RiskConfig(target_annual_vol=1)
+        self.assertEqual(cfg.cap_buffer, 1.0)
+        baseline = apply_risk(proposed, snap, RiskState(), cfg)
+        self.assertEqual(baseline.approved_weights, {"s": 0.03, "e": 0.2, "b": 0.1})
+        reduced = apply_risk(proposed, snap, RiskState(), replace(cfg, cap_buffer=0.98))
+        self.assertAlmostEqual(reduced.approved_weights["s"], 0.0294)
+        self.assertAlmostEqual(reduced.approved_weights["e"], 0.196)
+        self.assertEqual(reduced.approved_weights["b"], 0.1)
+
+    def test_cap_buffer_validation(self):
+        for bad in (0, -0.1, 1.01, math.nan, math.inf, True, "0.98"):
+            with self.subTest(value=bad), self.assertRaises(ValueError):
+                RiskConfig(cap_buffer=bad)
+
     def test_scales_use_min_and_account_weighted_volatility(self):
         sec = security("e")
         snap = snapshot(sec)

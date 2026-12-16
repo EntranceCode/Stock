@@ -1,8 +1,8 @@
 """Read-only, evidence-checked dashboard views for the independent system.
 
 Demo account values are engineering fixtures and are never investment results.
-The store reads only fixed project evidence paths and the eight declared demo
-outputs; it does not execute scripts or render saved HTML.
+The store reads project evidence, demo outputs and frozen research comparisons.
+It does not execute scripts or render saved HTML.
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ import math
 from pathlib import Path
 import re
 
-from . import __version__
+from . import __version__, research
 from .data_registry import DataNotReady, DatasetRegistry
 
 
@@ -244,7 +244,84 @@ class DashboardStore:
                 "system_version": __version__, "historical_data_admitted": admission["status"] == "admitted", "admission": admission,
                 "datasets": datasets, "warnings": warnings, "history_gaps": history_gaps, "stock_date_range": stock_range,
                 "retired_prices": retired_summary, "security_coverage": coverage, "reports": reports,
-                "latest_run": valid_runs[0] if valid_runs else None}
+                "latest_run": valid_runs[0] if valid_runs else None,
+                "research_2024": self._latest_research()}
+
+    def _latest_research(self) -> dict | None:
+        """A damaged or still-being-written comparison cannot affect admission or demos."""
+        root = self.project_root / "reports/research"
+        try:
+            if self._inside(root) != root or not root.is_dir():
+                return None
+            candidates = sorted((p for p in root.iterdir() if RUN_ID.fullmatch(p.name)), reverse=True)
+        except (OSError, ValueError, RuntimeError):
+            return None
+        for folder in candidates:
+            try:
+                datetime.strptime(folder.name[:16], "%Y%m%dT%H%M%SZ")
+                return self._research_summary(folder)
+            except (OSError, ValueError, KeyError, TypeError, OverflowError, RuntimeError):
+                continue
+        return None
+
+    def _research_summary(self, folder: Path) -> dict:
+        def evidence(path):
+            if self._inside(path) != path:
+                raise ValueError("Research files must stay at their declared paths")
+            return path.read_bytes()
+
+        manifest = _json(evidence(folder / "manifest.json"))
+        if manifest["schema"] != research.SCHEMA or manifest["backtest_ready"] is not False:
+            raise ValueError("Unsupported research archive")
+        outputs = manifest["outputs"]
+        required = {"summary.json", "config.json", "coverage.json", "actions.json", "signals.json"}
+        required.update(f"{name}_{kind}.json" for name in research.GROUPS
+                        for kind in ("equity", "orders", "fills", "events", "pending", "decisions", "exposure"))
+        if not isinstance(outputs, dict) or set(outputs) not in (required, required | {"daily_coverage.json"}):
+            raise ValueError("Unexpected research inventory")
+        results = {}
+        for name, digest in outputs.items():
+            body = evidence(folder / name)
+            if hashlib.sha256(body).hexdigest() != digest:
+                raise ValueError("Research output checksum mismatch")
+            if name.endswith(("_equity.json", "_fills.json")) or name in ("summary.json", "config.json"):
+                results[name] = _json(body)
+        config, summary = results["config.json"], results["summary.json"]
+        fingerprint = config["snapshot_sha256"]
+        if (config["schema"] != research.SCHEMA or config["backtest_ready"] is not False
+                or config["trading_sha256"] != research.TRADING_DIGEST
+                or config["groups"] != {key: list(weights) for key, weights in research.GROUPS.items()}
+                or config["capital"] != 20000 or not re.fullmatch(r"[0-9a-f]{64}", fingerprint)):
+            raise ValueError("Unexpected research parameters")
+        content = evidence(self.project_root / "data/research" / f"{fingerprint}.json")
+        if hashlib.sha256(content).hexdigest() != fingerprint:
+            raise ValueError("Research snapshot checksum mismatch")
+        snapshot = _json(content)
+        research.validate_contract(snapshot)
+        if any(config[key] != value for key, value in snapshot["inputs"].items()):
+            raise ValueError("Research snapshot provenance differs from run config")
+        days = sorted(snapshot["stocks"])
+        if (summary["backtest_ready"] is not False or summary["investment_verdict"] != "not_evaluated"
+                or summary["sessions"] != len(days) or len(days) != 242
+                or set(summary["groups"]) != set(research.GROUPS)):
+            raise ValueError("Expected the limited four-way 2024 comparison")
+        groups = {}
+        for name in research.GROUPS:
+            stats = summary["groups"][name]
+            equity = results[f"{name}_equity.json"]
+            fills = _count(stats["fills"], "fills")
+            nav, drawdown = float(stats["closing_nav"]), stats["metrics"]["max_drawdown"]
+            transactions = results[f"{name}_fills.json"]
+            if (stats["issues"] != [] or stats["metrics"]["withheld"] is not False
+                    or not isinstance(equity, list) or [item["date"] for item in equity] != days
+                    or not isinstance(transactions, list) or len(transactions) != fills
+                    or not math.isfinite(nav) or nav <= 0 or nav != float(equity[-1]["nav"])
+                    or type(drawdown) not in (float, int) or not -1 <= drawdown <= 0
+                    or drawdown != min(item["drawdown"] for item in equity)):
+                raise ValueError("Inconsistent research totals")
+            groups[name] = {"closing_nav": nav, "max_drawdown": drawdown, "fills": fills}
+        return {"run_id": folder.name, "snapshot_sha256": fingerprint, "backtest_ready": False,
+                "sessions": len(days), "capital": config["capital"], "groups": groups}
 
     def _run_dir(self, run_id: str) -> Path:
         if not isinstance(run_id, str) or not RUN_ID.fullmatch(run_id):

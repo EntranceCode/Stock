@@ -204,6 +204,24 @@ class ReplayTests(TestCase):
         self.assertEqual(result["equity"][-1]["holdings"], {"B": 1000})
         self.assertEqual(result["decisions"][1]["refreshed_strategies"], [])
         self.assertIn("etf_rotation", result["decisions"][2]["refreshed_strategies"])
+        self.assertEqual(result["decisions"][2]["desired_reductions"], 1)
+        self.assertEqual(result["decisions"][2]["unexecutable_reductions"], [])
+
+    def test_cap_buffer_keeps_actual_limit_checks_and_closing_marks(self):
+        self.risk = replace(self.risk, bond_etf_cap=0.5, cap_buffer=0.98)
+        first, last = date(2024, 1, 4), date(2024, 1, 5)
+        for close, breached in ((1.03, False), (1.1, True)):
+            with self.subTest(close=close):
+                snaps = [snapshot(first, self.securities, {"A": bar("A", first, price=1)}),
+                         snapshot(last, self.securities, {"A": bar("A", last, price=close, opening=1)})]
+                result = self.run_fixture(snaps, lambda snap: StrategyTarget("etf_rotation", snap.decision_at, {"A": 1}))
+                row = result["equity"][-1]
+                self.assertEqual(row["holdings"], {"A": 4900})
+                self.assertEqual(result["final_prices"]["A"], close)
+                self.assertAlmostEqual(row["nav"], row["cash"] + row["receivables"] + 4900 * close)
+                self.assertEqual([v["limit"] for v in row["actual_limit_violations"]], [0.5] if breached else [])
+                self.assertEqual([d["desired_reductions"] for d in result["decisions"]], [0, 1])
+                self.assertEqual(len(result["decisions"][-1]["unexecutable_reductions"]), 1)
 
     def test_missing_held_bar_is_stale_but_keeps_full_nav(self):
         days = [date(2024, 1, 3), date(2024, 1, 4), date(2024, 1, 5)]
@@ -215,6 +233,7 @@ class ReplayTests(TestCase):
         self.assertEqual(result["equity"][-1]["holdings"], {"A": 1000})
         self.assertEqual(result["equity"][-1]["nav"], 10000)
         self.assertEqual(result["equity"][-1]["stale_symbols"], ["A"])
+        self.assertEqual(result["final_prices"]["A"], 10)
         self.assertTrue(result["decisions"][-1]["unexecutable_reductions"])
 
     def test_unordered_or_duplicate_session_dates_are_rejected(self):

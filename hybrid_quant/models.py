@@ -377,6 +377,8 @@ class RiskConfig:
     annualization: int = 252
     vol_window: int = 60
     recovery_sessions: int = 10
+    # Fraction of each security's hard cap used when sizing a target.
+    cap_buffer: float = 1.0
 
     def __post_init__(self):
         for name in ("stock_cap", "etf_cap", "bond_etf_cap", "industry_cap", "equity_cap", "min_cash", "target_annual_vol"):
@@ -384,6 +386,9 @@ class RiskConfig:
             finite(value, name)
             if not 0 <= value <= 1:
                 raise ValueError(f"Invalid risk limit: {name}")
+        if (isinstance(self.cap_buffer, bool) or not isinstance(self.cap_buffer, (float, int))
+                or not 0 < self.cap_buffer <= 1):
+            raise ValueError("cap_buffer must be in (0, 1]")
         integer(self.annualization, "annualization", 1)
         integer(self.vol_window, "vol_window", 2)
         integer(self.recovery_sessions, "recovery_sessions", 1)

@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from hybrid_quant.server import DashboardApplication
 
@@ -37,7 +37,8 @@ class DashboardServerTests(unittest.TestCase):
         self.app.dispatch("GET", "/api/overview", HEADERS)
         self.assertEqual(self.store.overview.call_count, 2)
 
-    def test_overview_cache_can_be_disabled_for_fresh_reads(self):
+    @patch("hybrid_quant.server.time.monotonic", return_value=10.0)
+    def test_overview_cache_can_be_disabled_for_fresh_reads(self, clock):
         app = DashboardApplication(PROJECT, store=self.store, demo_runner=self.runner, overview_ttl=0)
         app.dispatch("GET", "/api/overview", HEADERS)
         app.dispatch("GET", "/api/overview", HEADERS)

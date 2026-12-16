@@ -8,10 +8,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import date
-from decimal import Decimal, ROUND_FLOOR
+from decimal import Decimal
 import math
 
-from .accounting import Account, charges, money as cash
+from .accounting import Account, charges, money as cash, target_quantity
 from .models import CashDividend, Side
 
 
@@ -74,6 +74,7 @@ class Ledger:
     fee_overrides: dict = field(default_factory=dict)
     account: Account = field(init=False)
     _session: int = field(default=-1, init=False)
+    _phase: str = field(default="closed", init=False)
     positions: dict = field(default_factory=dict, init=False)
     pending: list = field(default_factory=list, init=False)
     decisions: list = field(default_factory=list, init=False)
@@ -106,8 +107,13 @@ class Ledger:
         self.events.append({"date": day, "code": code, "reason": reason, **extra})
 
     def start_session(self, day, bars, actions=()):
+        if self._phase != "closed":
+            raise ValueError("Close the current session before starting the next")
+        if date.fromisoformat(day).isoformat() != day:
+            raise ValueError("Expected an ISO session date")
         if self._last_day is not None and day <= self._last_day:
             raise ValueError("Sessions must advance strictly; cannot process a day twice")
+        self._phase = "started"
         self._last_day = day
         self._session += 1
         declared = set()
@@ -168,6 +174,9 @@ class Ledger:
         return None
 
     def execute_open(self, day, bars):
+        if day != self._last_day or self._phase != "started":
+            raise ValueError("Execute only once at the current session open")
+        self._phase = "open"
         retained = []
         for order in sorted(self.pending, key=lambda value: (value["side"] == "buy", value["id"])):
             if day <= order["decision_date"]:
@@ -186,16 +195,8 @@ class Ledger:
             if side == "sell":
                 shares = min(shares, self.account.available_quantity(code, self._session))
             else:
-                # Monotone rounded fees permit a bounded search even on extreme price gaps.
-                low, high = 0, shares // self.lot
-                while low < high:
-                    mid = (low + high + 1) // 2
-                    notional = cash(price * mid * self.lot)
-                    if notional + schedule.charge(notional, side) <= self.cash_balance:
-                        low = mid
-                    else:
-                        high = mid - 1
-                shares = low * self.lot
+                shares = self.account.affordable_buy(shares, price, self.lot, schedule.commission,
+                                                     schedule.minimum, round_to_cents=True)
             if shares <= 0:
                 self.event(day, code, "insufficient_cash_or_settled_shares", order_id=order["id"])
                 if side == "sell":
@@ -225,6 +226,8 @@ class Ledger:
             raise AssertionError("Ledger cannot borrow cash")
 
     def mark_close(self, day, bars):
+        if day != self._last_day or self._phase != "open":
+            raise ValueError("Mark only the current session after its open")
         self._settle_close(day)
         stale = []
         # Inferred ratio changes use the completed close and cannot gate opens.
@@ -258,7 +261,11 @@ class Ledger:
                             "nav": str(nav), "drawdown": float(nav / self._peak - 1), "stale_codes": stale,
                             "holdings": {code: {"shares": p.shares, "mark": str(p.mark), "value": str(p.mark * p.shares)} for code, p in sorted(self.positions.items())}})
 
+        self._phase = "closed"
+
     def plan_close(self, day, bars, targets, *, scope=None):
+        if day != self._last_day or self._phase != "closed":
+            raise ValueError("Plan only at the latest completed session close")
         if scope is not None and not set(targets).issubset(scope):
             raise ValueError("Target outside rebalance scope")
         if any(not finite(weight) or weight > 1 for weight in targets.values()) or sum(targets.values()) > 1 + 1e-10:
@@ -288,7 +295,7 @@ class Ledger:
                 if bar is None or not finite(bar.get("close"), True) or bar.get("tradestatus") != 1 or bar.get("is_st") != 0:
                     self.event(day, code, "unknown_or_ineligible_decision_bar")
                     continue
-                desired = int((nav * D(weight) / D(bar["close"]) / self.lot).to_integral_value(rounding=ROUND_FLOOR)) * self.lot
+                desired = target_quantity(nav, D(weight), D(bar["close"]), self.lot)
             delta = desired - current
             if not delta:
                 continue

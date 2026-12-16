@@ -182,9 +182,12 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
         order_records.extend(_order_record(order) for order in pending)
         requested_exits = {order.symbol: order.quantity for order in pending if order.side.value == "sell"}
         unexecutable_reductions = []
+        desired_reductions = 0
         for symbol, weight in actual_weights.items():
             desired_reduction_value = max(0.0, weight - approved.get(symbol, 0.0)) * nav
             planned_reduction_value = requested_exits.get(symbol, 0) * prices[symbol]
+            if desired_reduction_value > 1e-7:
+                desired_reductions += 1
             if desired_reduction_value > planned_reduction_value + 1e-7:
                 unexecutable_reductions.append({"symbol": symbol, "actual_weight": weight,
                                                "approved_weight": approved.get(symbol, 0.0),
@@ -197,13 +200,17 @@ def run_backtest(snapshots: tuple[DataSnapshot, ...], initial_cash: float = 1e6,
                                  "proposed_weights": dict(risk.proposed_weights), "approved_weights": approved,
                                  "risk_scale": risk.risk_scale, "estimated_annual_vol": risk.estimated_annual_vol,
                                  "drawdown": drawdown, "locked": risk.locked, "reasons": list(risk.reasons) + extra_reasons,
-                                 "actual_limit_violations": violations, "unexecutable_reductions": unexecutable_reductions,
+                                 "actual_limit_violations": violations,
+                                 "desired_reductions": desired_reductions,
+                                 "unexecutable_reductions": unexecutable_reductions,
                                  "filtered_future_factor_observations": sum(item.available_at > snapshot.decision_at
                                                                             for observations in snapshot.stock_factors.values() for item in observations)})
         equity_records.append({"trade_date": day.isoformat(), "cash": account.cash, "receivables": account.receivables,
                                "nav": nav, "holdings": account.holdings(), "stale_symbols": sorted(stale),
                                "drawdown": drawdown, "actual_limit_violations": violations})
     return {"equity": equity_records, "orders": order_records, "fills": fill_records,
+            # Preserve the exact marks used for the closing NAV, including stale holdings.
+            "final_prices": dict(prices),
             "execution_events": account.execution_events, "dividend_events": account.dividend_events,
             "decisions": decision_records, "config": {"initial_cash": initial_cash, "budgets": selected_budgets,
                                                          "fees": asdict(fee_config), "risk": asdict(risk_config)},

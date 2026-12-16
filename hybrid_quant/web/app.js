@@ -219,6 +219,7 @@ function renderOverview(overview, config) {
   clean($("#admission-gaps"));
   (gaps.length ? gaps.slice(0, 3) : [overview.admission?.reason ? humanGap(overview.admission.reason) : "核验结果以归档来源为准"]).forEach((gap) => $("#admission-gaps").append(node("div", "gap-item", gap)));
   renderAllocation($("#overview-allocation"), config);
+  renderResearch(overview.research_2024);
   table($("#overview-datasets"), [
     { label: "数据集", className: "table-primary", render: (item) => datasetNames[item.name] || item.name },
     { label: "归档文件", render: (item) => number(item.file_count) },
@@ -230,6 +231,21 @@ function renderOverview(overview, config) {
   $("#system-version").textContent = project.system_version || overview.system_version ? `系统 v${project.system_version || overview.system_version}` : "本地研究环境";
   const footer = $("#footer-status"); clean(footer); footer.append(node("i"), node("span", "", `真实历史回测准入：${admitted ? "已通过" : "待补全与核验"}`));
   audit($("#overview-audit"), { admission: overview.admission, warnings: overview.warnings, reports: overview.reports, datasets: overview.datasets }, collection(overview.warnings).map((warning) => `来源提示：${warning}`));
+}
+function renderResearch(report) {
+  const names = { stocks: "个股选股", etf: "ETF 轮动", mixed: "个股 50% + ETF 50%", stocks_cash: "个股 50% + 现金 50%" };
+  const visible = report?.backtest_ready === false && Object.keys(names).every(key => report.groups?.[key]);
+  $("#research-panel").classList.toggle("hidden", !visible);
+  if (!visible) return;
+  $("#research-scope").textContent = `各组初始资金 ${number(report.capital)} 元 · ${number(report.sessions)} 个交易日`;
+  $("#research-source").textContent = `快照 ${report.snapshot_sha256.slice(0, 12)}`;
+  $("#research-source").title = report.run_id;
+  table($("#research-comparison"), [
+    { label: "组合", key: "name", className: "table-primary" },
+    { label: "期末净值（元）", render: item => number(item.closing_nav, 2) },
+    { label: "最大回撤", render: item => pct(Math.abs(item.max_drawdown), 2) },
+    { label: "成交笔数", render: item => number(item.fills) }
+  ], Object.entries(names).map(([key, name]) => ({ name, ...report.groups[key] })));
 }
 function renderOverviewChart() {
   const run = state.overviewRun;

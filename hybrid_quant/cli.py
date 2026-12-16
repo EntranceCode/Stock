@@ -123,6 +123,7 @@ def create_demo_report(config_path: Path, output_root: Path) -> dict:
         "config_source": str(source), "config_sha256": hashlib.sha256(config_bytes).hexdigest(),
         "code_hashes": {path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in sorted(package.glob("*.py"))},
         "evaluation_sessions": len(equity), "orders": len(result.get("orders", [])), "fills": len(result.get("fills", [])),
+        "final_prices": result.get("final_prices", {}),
         "assumptions": config["assumptions"], "limitations": result.get("limitations", []),
     }
     report = f"""# 独立混合量化系统：合成数据工程演示

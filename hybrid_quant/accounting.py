@@ -15,7 +15,7 @@ from typing import Mapping, Sequence
 from .models import AssetType, CashDividend, DailyBar, DataSnapshot, FeeConfig, Fill, Order, Security, Side
 
 
-def _decimal(value: float | int) -> Decimal:
+def _decimal(value: float | int | Decimal) -> Decimal:
     if not math.isfinite(value):
         raise ValueError("Account values must be finite")
     return Decimal(str(value))
@@ -23,6 +23,11 @@ def _decimal(value: float | int) -> Decimal:
 
 def money(value: Decimal) -> Decimal:
     return value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+
+def target_quantity(nav: Decimal, weight: Decimal, close: Decimal, lot: int) -> int:
+    """Size in whole buy lots using only information known at the decision close."""
+    return int((nav * weight / close / lot).to_integral_value(rounding=ROUND_FLOOR)) * lot
 
 
 def charges(notional: Decimal, side: Side, rate: Decimal, minimum: Decimal,
@@ -49,7 +54,7 @@ class Account:
     never carried into another session; a new close decision needs a new order.
     """
 
-    def __init__(self, initial_cash: float, securities: Mapping[str, Security], fee_config: FeeConfig = FeeConfig()):
+    def __init__(self, initial_cash: float | Decimal, securities: Mapping[str, Security], fee_config: FeeConfig = FeeConfig()):
         self._cash = _decimal(initial_cash)
         if self._cash <= 0:
             raise ValueError("initial_cash must be positive")
@@ -146,9 +151,27 @@ class Account:
         return paid
 
     def _rescale_settled(self, symbol: str, quantity: int, session: int) -> None:
-        if quantity <= 0 or not self.available_quantity(symbol, session) == self.holdings().get(symbol):
+        if quantity <= 0 or self.available_quantity(symbol, session) != self.holdings().get(symbol):
             raise ValueError("Split requires a fully settled position")
         self._lots[symbol] = [_PositionLot(quantity, session)]
+
+    def affordable_buy(self, requested: int, price: Decimal, lot: int, rate: Decimal,
+                       minimum: Decimal, *, round_to_cents: bool = False) -> int:
+        """Find the largest whole-lot fill, respecting the chosen fee precision."""
+        if not round_to_cents:
+            limit = min(self._cash / (1 + rate), max(Decimal(0), self._cash - minimum))
+            return min(requested, int((limit / price / lot).to_integral_value(rounding=ROUND_FLOOR)) * lot)
+        # Rounding can move a fill across the exact cash boundary by half a cent.
+        low, high = 0, requested // lot
+        while low < high:
+            mid = (low + high + 1) // 2
+            gross = money(price * mid * lot)
+            commission, _ = charges(gross, Side.BUY, rate, minimum, Decimal(0))
+            if gross + money(commission) <= self._cash:
+                low = mid
+            else:
+                high = mid - 1
+        return low * lot
 
     def _event(self, order: Order, session_index: int, status: str, reason: str, filled: int = 0) -> None:
         self.execution_events.append({"order_id": order.order_id, "symbol": order.symbol, "side": order.side.value,
@@ -203,13 +226,8 @@ class Account:
             return None
         quantity = order.quantity
         if order.side == Side.BUY:
-            # Both proportional costs and minimum commission have to fit. This
-            # bound avoids a potentially huge one-lot-at-a-time decrement loop.
-            rate = _decimal(self.fee_config.commission_rate)
-            minimum = _decimal(self.fee_config.minimum_commission)
-            notional_limit = min(self._cash / (1 + rate), max(Decimal(0), self._cash - minimum))
-            affordable_lots = int((notional_limit / price / lot_size).to_integral_value(rounding=ROUND_FLOOR))
-            quantity = min(quantity, affordable_lots * lot_size)
+            quantity = self.affordable_buy(quantity, price, lot_size, _decimal(self.fee_config.commission_rate),
+                                           _decimal(self.fee_config.minimum_commission))
             if quantity <= 0:
                 self._event(order, session_index, "rejected", "insufficient_cash_for_one_lot_and_fees")
                 return None
@@ -230,7 +248,10 @@ class Account:
         """Only mutation path for fills after the caller's eligibility and pricing checks."""
         _session(session_index)
         _session(settlement_sessions)
-        if type(quantity) is not int or quantity <= 0 or price <= 0 or notional <= 0 or fee < 0:
+        if (not isinstance(side, Side) or type(quantity) is not int or quantity <= 0
+                or not all(value.is_finite() for value in (price, notional, fee))
+                or price <= 0 or notional <= 0 or fee < 0
+                or (notional != price * quantity and notional != money(price * quantity))):
             raise ValueError("Invalid fill")
         if side == Side.SELL and quantity > self.available_quantity(symbol, session_index):
             raise ValueError("Sale exceeds settled quantity")
@@ -294,7 +315,7 @@ def plan_orders(weights: Mapping[str, float], snapshot: DataSnapshot, account: A
         lot = security.buy_lot_size
         held = holdings.get(symbol, 0)
         weight = weights.get(symbol, 0.0)
-        target = int((_decimal(net_assets) * _decimal(weight) / _decimal(bar.close) / lot).to_integral_value(rounding=ROUND_FLOOR)) * lot
+        target = target_quantity(_decimal(net_assets), _decimal(weight), _decimal(bar.close), lot)
         difference = target - held
         if difference == 0:
             continue
