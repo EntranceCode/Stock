@@ -344,9 +344,9 @@ class DelistingBoundaryTests(unittest.TestCase):
         recorded = json.loads((self.root / "config/datasets.json").read_text(encoding="utf-8"))
         self.assertIn("delisting_boundaries", recorded["datasets"])
 
-    def test_an_observed_last_bar_before_termination_decides_the_boundary(self):
+    def test_an_early_last_bar_does_not_prove_the_boundary(self):
         # 600000's series now ends a week before its registered termination
-        # date: the market's own record of the last tradable day.
+        # date. A truncated download would look exactly the same.
         rows = [{"trade_date": date(2020, 5, 5), "close": 1.0},
                 {"trade_date": date(2020, 5, 6), "close": 1.0}]
         path = write_parquet(self.root / "stock/600000_daily.parquet", rows)
@@ -360,7 +360,8 @@ class DelistingBoundaryTests(unittest.TestCase):
         record = [json.loads(line) for line in
                   (run / "delisting_boundaries.jsonl").read_text(encoding="utf-8").splitlines()]
         by_symbol = {item["symbol"]: item for item in record}
-        self.assertTrue(by_symbol["600000"]["boundary_decidable"])
+        self.assertFalse(by_symbol["600000"]["boundary_decidable"])
+        self.assertEqual(result["boundary_undecidable"], 2)
         self.assertEqual(by_symbol["600000"]["observed_last_bar_date"], "2020-05-06")
         self.assertEqual(by_symbol["600000"]["official_termination_date"], "2020-05-12")
 

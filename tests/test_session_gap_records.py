@@ -129,7 +129,8 @@ class SessionGapRecordTests(unittest.TestCase):
         by_cause = {record["cause"]: record for record in records}
         self.assertEqual(by_cause["provider_halt_observation"]["symbol"], "000001")
         self.assertEqual(by_cause["provider_halt_observation"]["dates"], [TUESDAY.isoformat()])
-        self.assertEqual(by_cause["no_provider_observation"]["dates"], [THURSDAY.isoformat()])
+        self.assertNotIn("no_provider_observation", by_cause)
+        self.assertEqual(self.run_builder()["summary"]["stock_daily"]["recorded"], 1)
 
     def test_a_security_without_staging_stays_undecidable(self):
         staging = self.root / "data/external/baostock_history/run1/observations/000001_observations.parquet"

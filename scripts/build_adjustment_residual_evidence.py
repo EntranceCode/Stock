@@ -74,7 +74,7 @@ def limit_ratio(code: str, day: date) -> float:
     """Price limit for the security's board and era."""
     if code.startswith("688"):
         return 0.2
-    if code.startswith(("300", "301")):
+    if code.startswith(("300", "301", "302132")):
         return 0.2 if day >= CHINEXT_CHANGE else 0.1
     return 0.1
 
@@ -155,7 +155,7 @@ def build(project_root: Path) -> tuple[dict, Path]:
     skipped, within_band = [], 0
     for symbol, ex_dates in sorted(ex_by_symbol.items()):
         path = adjusted_files.get(symbol)
-        if not path:
+        if not path or symbol not in stock_files:
             skipped.append({"symbol": symbol, "reason": "no adjusted series registered"})
             continue
         rows = pq.read_table(inside(Path(path), project_root),
@@ -240,6 +240,7 @@ def build(project_root: Path) -> tuple[dict, Path]:
     manifest = {
         "run_id": run_id,
         "evidence_kind": "adjustment_residuals",
+        "audited_datasets": ["stock_daily"],
         "as_of": datetime.now(timezone.utc).isoformat(),
         "purpose": "adjustment exactness audit: factor ratios versus event-implied "
                    "ex-references, with limit-band observations enumerated separately "
@@ -257,7 +258,7 @@ def build(project_root: Path) -> tuple[dict, Path]:
             "cash_unit": "per share (provider dividend field is per ten shares; the normalizer "
                          "divided it; verified against the raw IMPL_PLAN_PROFILE text)",
             "limit_band": {"main_board": 0.1, "star_688": 0.2,
-                           "chinext_300_301": {"before_2020_08_24": 0.1, "from": 0.2},
+                           "chinext_300_301_302132": {"before_2020_08_24": 0.1, "from": 0.2},
                            "limit_start_date": LIMIT_START.isoformat(),
                            "rounding": "limit price rounded to the cent around the ex-reference"},
             "previous_methodology": "replaced the nominal-limit comparison, which conflated "

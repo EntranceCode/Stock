@@ -77,11 +77,7 @@ def build(project_root: Path) -> tuple[dict, Path]:
                         if entry.get("start")), default=None)
     window_end = max((as_day(entry.get("end")) for entry in stock.get("files", [])
                       if entry.get("end")), default=None)
-    # The acquired staging is the market's own record of the sessions a
-    # security traded: for a terminated security its last active bar is the last
-    # tradable day, and the registered termination date is the administrative
-    # date that follows it. The two differing is exactly what the design says
-    # must be recorded, not assumed away.
+    # An observed last bar can also be the end of a partial acquisition.
     staged_last: dict[str, str] = {}
     staged_run: dict[str, str] = {}
     staging_root = project_root / "data/external/baostock_history"
@@ -153,17 +149,16 @@ def build(project_root: Path) -> tuple[dict, Path]:
             reason = "observed last bar equals the registered termination date"
         elif observed_last < term:
             state = "last_bar_precedes_termination"
-            reason = ("the last observed active bar is the last tradable day; the registered "
-                      "termination date is the administrative date that follows it")
+            reason = "Last observed bar only. Missing later observations do not prove the last tradable date."
         else:
             state = "last_bar_after_termination"
             reason = "observed trading continues past the registered termination date; contradiction"
         counts[state] = counts.get(state, 0) + 1
         records.append({**item, "observed_last_bar_date": observed_last,
                         "decision_state": state,
-                        "boundary_decidable": state != "no_price_series",
+                        "boundary_decidable": state == "last_bar_equals_termination",
                         "decidable_reason": reason})
-    undecidable = sum(count for state, count in counts.items() if state == "no_price_series")
+    undecidable = sum(not item["boundary_decidable"] for item in records)
 
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + hashlib.sha256(
         json.dumps(counts, sort_keys=True).encode()).hexdigest()[:8]

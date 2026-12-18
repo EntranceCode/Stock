@@ -1,74 +1,78 @@
 {
   "as_of": "2026-10-07",
-  "updated_on": "2026-10-23",
+  "updated_on": "2026-12-17",
   "datasets": {
     "stock_daily": {
-      "manifest": "data/normalized/20261007T082337Z_34eda55f/manifest.json",
-      "purpose": "normalized raw prices with recovered dates and retained provenance"
+      "manifest": "data/normalized/20261217T042039Z_eaf1ab86/manifest.json",
+      "purpose": "Local daily records, date restoration and source hashes. Share volume unit remains an estimate."
     },
     "etf_daily": {
-      "manifest": "data\\external\\etf_daily_enriched\\20261023T110643Z_aa9cc6b0\\manifest.json",
-      "purpose": "registered ETF daily bars enriched with provider turnover, volume, previous close and trade status"
+      "manifest": "data/external/etf_daily_enriched/20261217T105912Z_9c0483e1/manifest.json",
+      "purpose": "Six funds with matched Tencent/BaoStock sessions and prices, turnover and one confirmed provider halt observation."
     },
     "financials": {
-      "manifest": "data/external/financials/20261008T235336Z_a4fbe81c/manifest.json",
-      "purpose": "offline reprocessed 2026-10-07 current financial snapshot; source retrieval timestamps unknown, original historical vintages unverified"
+      "manifest": "data/external/financials/merged_20261217T105826Z_f5393be5/manifest.json",
+      "purpose": "Current performance report data plus ten non-overlapping F10 supplements. Data through 2026 H1 with notice cutoff 2026-10-07. No original vintage verification."
     },
     "action_samples": {
-      "manifest": "data/external/normalized_actions/20261008T235317Z_4b3baeb5/manifest.json",
-      "purpose": "local stock-pool dividend/bonus snapshot plus six ETF event sources; incomplete event types and five quarantined disagreements"
+      "manifest": "data/external/normalized_actions/20261217T104415Z_580138b2/manifest.json",
+      "purpose": "Public stock distributions and ETF event tables. Five stock disagreements quarantined, payment dates and split effective dates incomplete."
     },
     "sse_calendar": {
-      "manifest": "data/external/calendar/20261009T102739Z_8a620589/manifest.json",
-      "purpose": "SSE scheduled sessions from official annual notices and amendments; independently compared with five ETF samples, not security tradability"
+      "manifest": "data/external/calendar/20261217T103050Z_c441a7b3/manifest.json",
+      "purpose": "Official SSE annual notices and amendments with five ETF cross-checks through September 2026."
     },
     "security_metadata": {
-      "manifest": "data/external/security_metadata/20261014T115907Z_5c19f323/manifest.json",
-      "purpose": "official listing and termination candidates, SZSE name events, SSE current stock list, and separate current metadata; lifecycle and historical trading eligibility remain unverified"
+      "manifest": "data/external/security_metadata/20261217T104452Z_2f5b3b9c/manifest.json",
+      "purpose": "Exchange snapshots and candidate listing intervals with separate name events. Date exclusions and conflicts retained."
     },
     "financial_availability": {
-      "manifest": "data\\external\\financial_availability\\20261020T110738Z_5e1a0c0f\\manifest.json",
-      "purpose": "announcement-date sampling against retained raw provider captures"
+      "manifest": "data/external/financial_availability/20261217T105846Z_3df3c393/manifest.json",
+      "purpose": "240 sampled announcement dates compared with retained provider responses. Not original-vintage validation."
     },
     "szse_calendar": {
-      "manifest": "data\\external\\calendar_szse\\20261012T121628Z_5c189baf\\manifest.json",
-      "purpose": "SZSE scheduled sessions from official annual notices and amendments; complements the registered SSE calendar"
+      "manifest": "data/external/calendar_szse/20261217T103049Z_86a791b7/manifest.json",
+      "purpose": "Official SZSE notices and amendments. One scheduled day without a 159915 bar."
     },
     "daily_bar_enriched": {
-      "manifest": "data\\external\\daily_bar_enriched\\20261023T123208Z_ea5d3475\\manifest.json",
-      "purpose": "price-limit recheck over the acquired universe (ChiNext ETF 20% rule applied); zero breaches under derived limits"
+      "manifest": "data/external/daily_bar_enriched/20261217T105459Z_d00ebf09/manifest.json",
+      "purpose": "Modelled price limits and reported turnover for 1,074 stocks and six ETFs. No full-universe coverage."
     },
     "stock_status_reference": {
-      "manifest": "data\\external\\stock_status_reference\\20261011T040548Z_a714b1e6\\manifest.json",
-      "purpose": "provider-reported halt and ST observations for the 240-symbol sample; never execution eligibility"
+      "manifest": "data/external/baostock_history/20261217T105410Z_8ad575d8/manifest.json",
+      "purpose": "Daily provider trading and ST flags for 1,074 stocks, including non-overlapping extended sample. Not evidence of execution eligibility."
     },
     "adjusted_prices": {
-      "manifest": "data/external/adjusted_prices/20261020T124242Z_b40cda78/manifest.json",
-      "purpose": "backward-adjusted price series; same-ex-date plan components combined before applying the exchange ex-reference formula"
+      "manifest": "data/external/adjusted_prices/20261217T104452Z_d5efb935/manifest.json",
+      "purpose": "Event-based backward adjustment from the recovered stocks and distributions. Residuals require review."
     },
     "etf_universe": {
-      "manifest": "data\\external\\etf_universe\\20261015T113223Z_4b260249\\manifest.json",
-      "purpose": "baostock provider listing/termination dates for the ETF universe; provider dates not independently verified"
+      "manifest": "data/external/etf_universe/20261217T104039Z_bc7b8118/manifest.json",
+      "purpose": "Provider type 5 candidates and listing metadata. No inferred historical tradability."
     },
     "adjustment_residuals": {
-      "manifest": "data\\external\\adjustment_residuals\\20261020T125856Z_7b7616e9\\manifest.json",
-      "purpose": "item-by-item enumeration of residual adjustment jumps beyond price limits"
+      "manifest": "data/external/adjustment_residuals/20261217T110416Z_2d20c5b2/manifest.json",
+      "purpose": "Stock adjustment residuals and limit-band observations. ETF adjustments require their own audit."
     },
     "listing_supplement": {
-      "manifest": "data\\external\\listing_supplement\\20261020T115201Z_fe503e01\\manifest.json",
-      "purpose": "provider listing references for codes the official snapshots do not cover"
+      "manifest": "data/external/listing_supplement/20261217T104656Z_05a4b731/manifest.json",
+      "purpose": "BaoStock references for local codes missing from official snapshots. Conflicts retain official dates."
     },
     "delisting_boundaries": {
-      "manifest": "data\\external\\delisting_boundaries\\20261023T133459Z_634d4710\\manifest.json",
-      "purpose": "per-security delisting-boundary decision state from registered evidence"
+      "manifest": "data/external/delisting_boundaries/20261217T105508Z_21365298/manifest.json",
+      "purpose": "Termination dates and last observed bars. No inference of last tradable day from partial series."
     },
     "session_gaps": {
-      "manifest": "data\\external\\session_gaps\\20261026T123946Z_fb4edb9d\\manifest.json",
-      "purpose": "enumerated bar-missing sessions per security, so the gate verifies registered evidence instead of re-reading every series on each run"
+      "manifest": "data/external/session_gaps/20261217T105523Z_497fb781/manifest.json",
+      "purpose": "Individual missing stock sessions and supporting provider observations. Unresolved dates remain excluded."
     },
     "financial_availability_rows": {
-      "manifest": "data\\external\\financial_availability\\20261012T123130Z_55e42bd5\\manifest.json",
-      "purpose": "row-level point-in-time availability (report_date, announced_at, update classification); the evidence layer registered as financial_availability carries only the 240-row sample comparison"
+      "manifest": "data/external/financial_availability/20261217T105851Z_c37451ee/manifest.json",
+      "purpose": "Reported announcement dates, update classification and CNINFO index reconciliation. All current performance snapshot values remain unverified."
+    },
+    "etf_adjustment_residuals": {
+      "manifest": "data/external/etf_adjustment_residuals/20261217T111355Z_04ca2736/manifest.json",
+      "purpose": "ETF factors checked against provider preclose and issuer split evidence."
     }
   }
 }

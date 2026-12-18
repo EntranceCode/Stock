@@ -25,7 +25,7 @@ from uuid import uuid4
 PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT))
 from hybrid_quant.data_registry import DatasetRegistry  # noqa: E402
-from hybrid_quant import readiness  # noqa: E402
+from hybrid_quant import readiness, session_gaps  # noqa: E402
 
 
 def sha(path: Path) -> str:
@@ -42,9 +42,13 @@ def main() -> int:
         raise SystemExit("stock_daily is not registered")
     exchange_of = readiness._security_exchange_map(registry)
     open_days_by_exchange: dict = {}
-    recorded = {item.get("symbol"): set(item.get("dates") or [])
-                for item in (manifest.get("session_gap_records") or [])
-                if isinstance(item, dict) and item.get("symbol")}
+    recorded, invalid = session_gaps.recorded_dates(manifest.get("session_gap_records") or [])
+    if invalid:
+        raise ValueError("Incomplete gap records")
+    source_hashes = session_gaps.dependencies(registry)
+    status_path, status = readiness._manifest(registry, "stock_status_reference")
+    references = {e["symbol"]: e for e in (status or {}).get("files", [])}
+    halts = 0
     summaries, details = [], []
     for entry in readiness._file_entries(manifest):
         symbol = str(entry.get("symbol"))
@@ -65,12 +69,27 @@ def main() -> int:
         expected = [day for day in open_days if first <= day <= last]
         missing = [day for day in expected if day not in series]
         known = recorded.get(symbol, set())
+        observation = {}
+        if missing and symbol in references:
+            entry = references[symbol]
+            src = registry._inside(readiness._entry_path(status_path, entry))
+            if sha(src) != entry["sha256"]:
+                raise ValueError("Status data changed")
+            obs = readiness._rows(src, ("symbol", "trade_date", "provider_trade_status"))
+            observation = {r["trade_date"]: r["provider_trade_status"] for r in obs}
+            if len(observation) != len(obs) or any(r["symbol"] != symbol for r in obs):
+                raise ValueError("Invalid status dates or security")
         unexplained = 0
         for day in missing:
             if known and day.isoformat() in known:
                 continue
-            unexplained += 1
-            details.append({"symbol": symbol, "trade_date": day})
+            value = observation.get(day)
+            halted = value == 0
+            halts += int(halted)
+            unexplained += int(not halted)
+            cause = "provider_halt_observation" if halted else (
+                "active_provider_row_absent_from_series" if value == 1 else "unverified")
+            details.append({"symbol": symbol, "trade_date": day, "cause": cause, "unexplained": not halted})
         summaries.append({"symbol": symbol, "first_date": first, "last_date": last,
                           "expected_sessions": len(expected), "bar_rows": len(rows),
                           "missing_count": len(missing), "unexplained_count": unexplained})
@@ -81,7 +100,7 @@ def main() -> int:
     for name, rows, columns in (("symbols.parquet", summaries,
                                  ("symbol", "first_date", "last_date", "expected_sessions",
                                   "bar_rows", "missing_count", "unexplained_count")),
-                                ("gaps.parquet", details, ("symbol", "trade_date"))):
+                                ("gaps.parquet", details, ("symbol", "trade_date", "cause", "unexplained"))):
         table = pa.Table.from_pylist(rows)
         if rows:
             table = table.select(columns)
@@ -98,7 +117,10 @@ def main() -> int:
               "purpose": "Enumerated bar-missing sessions so the gate verifies evidence instead of re-reading every series each run.",
               "source_manifests": [str(path)],
               "symbols": len(summaries), "missing_sessions": sum(item["missing_count"] for item in summaries),
-              "unexplained_sessions": len(details), "files": files}
+              "source_hashes": source_hashes, "provider_halts": halts,
+              "unexplained_sessions": sum(r["unexplained_count"] for r in summaries), "files": files}
+    if source_hashes != session_gaps.dependencies(registry):
+        raise ValueError("Registered inputs changed during gap enumeration")
     (output / "manifest.json").write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({"output": str(output), "symbols": len(summaries),
                       "missing_sessions": record["missing_sessions"],

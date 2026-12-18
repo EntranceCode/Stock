@@ -6,6 +6,29 @@ const $$ = (selector) => Array.from(document.querySelectorAll(selector));
 const state = { page: "overview", overview: null, config: null, runs: [], overviewRun: null, run: null, runId: "", metric: "nav", dataset: "stock_daily", symbol: "", logKind: "orders", logOffset: 0, logTotal: 0, dataToken: 0, barsToken: 0, runToken: 0, logToken: 0, demoBusy: false };
 const pageNames = { overview: "系统概览", data: "真实数据", strategy: "策略配置", runs: "运行记录" };
 const datasetNames = { stock_daily: "A股日线", etf_daily: "ETF日线", financials: "财务快照", financial: "财务快照", financial_snapshots: "财务快照", financial_originals: "原始财报证据", corporate_actions: "公司行动", actions: "公司行动", action_samples: "公司行动", action_notice_evidence: "公司行动原公告", stock_actions: "公司行动", stock_status_reference: "历史状态来源观察", exchange_calendar: "交易日历", sse_calendar: "上交所交易日历", szse_calendar: "深交所交易日历", calendar: "交易日历", security_metadata: "证券元信息", securities: "证券元信息" };
+Object.assign(datasetNames, {
+  financial_availability: "财报公告日抽查", financial_availability_rows: "财报版本核验",
+  daily_bar_enriched: "日线成交额与涨跌停复验", adjusted_prices: "个股复权价格",
+  etf_universe: "ETF候选池", adjustment_residuals: "个股复权检查",
+  etf_adjustment_residuals: "ETF复权检查", listing_supplement: "上市日期补充",
+  delisting_boundaries: "退市交易边界", session_gaps: "缺失交易日明细"
+});
+const criterionNames = {
+  missing_days_zero_or_recorded: "缺失交易日仍需逐日核实",
+  price_limit_recheck_zero_breaches: "涨跌停复验未通过",
+  turnover_coverage: "成交额覆盖未达标",
+  adjustment_residual_jumps_logged: "复权结果待核实",
+  universe_rebuilt_from_listing: "产品上市日期待核实",
+  engine_usable_share: "可追溯至首次披露的财报占比不足",
+  delisting_boundary_decidable: "退市前最后可交易日待确认",
+  listing_coverage_complete: "上市日期覆盖不足",
+  announced_at_complete: "公告日期不完整",
+  announced_at_sample_verified: "公告日抽查未通过",
+  bar_reverse_check_zero_conflicts: "交易日历与行情待核对",
+  both_exchange_annual_notices_complete: "交易日历公告不完整",
+  quarantine_reasons_and_evidence_recorded: "隔离原因或证据待补",
+  quarantine_share_within_bound: "隔离比例超出上限"
+};
 const strategyNames = { stock: "个股多因子", etf_rotation: "ETF轮动", defensive: "防御配置" };
 const shortGaps = {
   historical_financial_vintages: "财务原始披露版本待补全",
@@ -43,6 +66,13 @@ function readable(value) {
   if (value === null || value === undefined || value === "") return "—";
   if (typeof value === "object") return JSON.stringify(value);
   return String(value);
+}
+function hasSourceIssue(item) {
+  // Fully documented, isolated corporate actions already have their own two checks.
+  const isolated = item.name === "action_samples" && item.ready === true
+    && collection(item.criteria).some((check) => check.criterion === "quarantine_reasons_and_evidence_recorded"
+      && check.passed === true);
+  return item.error || (item.error_count > 0 && !isolated);
 }
 function humanGap(value) {
   const source = typeof value === "object" && value ? value.message || value.reason || value.name || JSON.stringify(value) : String(value);
@@ -209,15 +239,29 @@ function renderOverview(overview, config) {
   $("#admission-tag").textContent = admitted ? "已准入" : overview.admission?.status === "unavailable" ? "信息不可用" : "等待补全";
   $("#admission-tag").className = `tag ${admitted ? "teal" : "amber"}`;
   $("#admission-title").textContent = admitted ? "研究数据已通过准入" : "先完善数据，再验证策略";
-  $("#admission-description").textContent = admitted ? "请按已核验的来源范围与交易条件开展研究。" : "当前真实数据仍有覆盖和历史状态缺口，完整历史回测准入保持关闭。";
-  // 准入由 §5.1/§5.2 的计算判据合取决定，计算判据优先于名词式缺口清单展示。
-  const failedCriteria = datasets.flatMap((item) => collection(item.criteria)
-    .filter((criterion) => criterion && criterion.passed === false)
-    .map((criterion) => `${datasetNames[item.name] || item.name}｜${criterion.criterion}：${criterion.detail}`));
-  const gaps = [...new Set([...failedCriteria, ...collection(overview.history_gaps), ...datasets.flatMap((item) => collection(item.gaps || item.readiness_gaps))].map(humanGap))];
-  if (missing > 0 && !gaps.some((item) => item.includes("退市"))) gaps.unshift("退市证券与历史股票池覆盖待补全");
-  clean($("#admission-gaps"));
-  (gaps.length ? gaps.slice(0, 3) : [overview.admission?.reason ? humanGap(overview.admission.reason) : "核验结果以归档来源为准"]).forEach((gap) => $("#admission-gaps").append(node("div", "gap-item", gap)));
+  const criteria = datasets.flatMap((item) => collection(item.criteria)).filter(Boolean);
+  const failed = criteria.filter((item) => item.passed === false);
+  const passed = criteria.filter((item) => item.passed === true).length;
+  const summary = criteria.length ? `已通过 ${passed} / ${criteria.length} 项检查。` : "";
+  $("#admission-description").textContent = summary + (admitted
+    ? "请在已核验的数据范围内开展研究。" : "正式历史回测仍关闭。");
+  const list = clean($("#admission-gaps"));
+  const issues = datasets.filter(hasSourceIssue);
+  for (const item of issues) {
+    const reason = item.error ? "清单无法读取" : `来源异常 ${number(item.error_count)} 条`;
+    list.append(node("div", "gap-item", `${datasetNames[item.name] || item.name} · ${reason}`));
+  }
+  for (const item of failed) {
+    const label = criterionNames[item.criterion] || item.criterion;
+    const entry = node("div", "gap-item", `${datasetNames[item.dataset] || item.dataset} · ${label}`);
+    entry.title = item.detail || "";
+    list.append(entry);
+  }
+  if (!admitted && !failed.length && !issues.length) {
+    const gaps = [...new Set(collection(overview.history_gaps).map(humanGap))];
+    if (!gaps.length) gaps.push(humanGap(overview.admission?.reason || "等待核验数据来源"));
+    gaps.slice(0, 3).forEach((gap) => list.append(node("div", "gap-item", gap)));
+  }
   renderAllocation($("#overview-allocation"), config);
   renderAnnual(overview.annual_research);
   renderResearch(overview.research_2024);
@@ -226,7 +270,14 @@ function renderOverview(overview, config) {
     { label: "归档文件", render: (item) => number(item.file_count) },
     { label: "记录数", render: (item) => number(item.rows) },
     { label: "快照截止", render: (item) => date(item.cutoff || item.as_of) },
-    { label: "研究状态", render: (item) => tag(item.error ? "来源异常" : item.ready === true ? "已准入" : "待核验", item.ready === true ? "teal" : "amber") }
+    { label: "检查结果", render: (item) => {
+      if (hasSourceIssue(item)) return tag("来源异常", "amber");
+      if (item.name === "action_samples" && item.error_count > 0) return tag(`已隔离 ${number(item.error_count)} 条`);
+      const checks = collection(item.criteria);
+      if (!checks.length) return tag("辅助证据");
+      const passed = checks.filter((check) => check.passed === true).length;
+      return tag(`${passed} / ${checks.length} 通过`, item.ready === true ? "teal" : "amber");
+    } }
   ], datasets, "没有已登记的数据集。请检查本地数据登记。");
   const project = typeof overview.project === "object" ? overview.project : {};
   $("#system-version").textContent = project.system_version || overview.system_version ? `系统 v${project.system_version || overview.system_version}` : "本地研究环境";

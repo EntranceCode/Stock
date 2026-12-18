@@ -108,7 +108,7 @@ def main(argv=None) -> int:
     exchange_of = _security_exchange_map(registry)
     observed = staging_observations()
 
-    summaries = {}
+    summaries, calendars_by_exchange = {}, {}
     for dataset in (STOCK_DATASET, ETF_DATASET):
         if dataset not in registry.config["datasets"]:
             continue
@@ -127,8 +127,11 @@ def main(argv=None) -> int:
             series_days = read_series_dates(Path(source))
             if not series_days:
                 continue
-            open_days = _open_days_for_exchange(registry, exchange_of.get(symbol))
-            expected = [day for day in open_days if min(series_days) <= day <= max(series_days)]
+            exchange = exchange_of.get(symbol)
+            if exchange not in calendars_by_exchange:
+                calendars_by_exchange[exchange] = _open_days_for_exchange(registry, exchange)
+            first, last = min(series_days), max(series_days)
+            expected = [day for day in calendars_by_exchange[exchange] if first <= day <= last]
             missing_days = [day for day in expected if day not in series_days]
             if not missing_days:
                 continue
@@ -138,17 +141,18 @@ def main(argv=None) -> int:
             if staging is None:
                 summary["undecidable_securities"] += 1
                 continue
-            halted = [day for day in missing_days if staging.get(day) not in (None, 1)]
+            halted = [day for day in missing_days if staging.get(day) == 0]
             absent = [day for day in missing_days if staging.get(day) is None]
             dropped = [day for day in missing_days if staging.get(day) == 1]
             for cause, days in (("provider_halt_observation", halted),
                                 ("no_provider_observation", absent),
                                 ("active_provider_row_absent_from_series", dropped)):
                 if days:
-                    records.append({"symbol": symbol, "dates": [day.isoformat() for day in days],
-                                    "cause": cause})
+                    if cause == "provider_halt_observation":
+                        records.append({"symbol": symbol, "dates": [day.isoformat() for day in days],
+                                        "cause": cause})
                     summary["by_cause"][cause] = summary["by_cause"].get(cause, 0) + len(days)
-            summary["recorded"] += len(halted) + len(absent) + len(dropped)
+            summary["recorded"] += len(halted)
         summaries[dataset] = {"summary": summary, "manifest_path": manifest_path,
                               "manifest": manifest, "records": records}
         if args.write and records:

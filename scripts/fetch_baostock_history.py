@@ -154,8 +154,8 @@ def requests_for(mode, start, end):
     registry = json.loads((PROJECT / "config/datasets.json").read_text(encoding="utf-8"))
     stock_path = PROJECT / registry["datasets"]["stock_daily"]["manifest"]
     requirements_path = PROJECT / "reports/missing-retired-prices.json"
-    requirements = json.loads(requirements_path.read_text(encoding="utf-8"))
-    sources = [stock_path, requirements_path]
+    requirements = json.loads(requirements_path.read_text(encoding="utf-8")) if mode != "etf" else None
+    sources = [] if mode == "etf" else [stock_path, requirements_path]
     items = {}
     if mode != "etf":
         for item in requirements["requirements"]:
@@ -203,6 +203,7 @@ def main(argv=None):
     parser.add_argument("--start", default="2018-01-01")
     parser.add_argument("--end", default="2026-07-07")
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--symbols", nargs="+", help="Only these provider codes from the selected universe")
     parser.add_argument("--offset", type=int, default=0)
     parser.add_argument("--pause", type=float, default=0.15)
     parser.add_argument("--max-consecutive-failures", type=int, default=5,
@@ -213,6 +214,11 @@ def main(argv=None):
     if args.offset < 0 or args.limit is not None and args.limit <= 0 or not 0.05 <= args.pause <= 10 or args.max_consecutive_failures < 1:
         raise ValueError("Invalid batch controls")
     items, sources = requests_for(args.mode, args.start, args.end)
+    if args.symbols:
+        chosen = set(args.symbols)
+        items = [r for r in items if r["code"] in chosen]
+        if len(chosen) != len(args.symbols) or {r["code"] for r in items} != chosen:
+            raise ValueError("Unknown or duplicate requested securities")
     selected = items[args.offset:args.offset + args.limit if args.limit else None]
     if not selected:
         raise ValueError("Empty acquisition batch")
@@ -237,6 +243,7 @@ def main(argv=None):
     # login server can take far longer than a query under load, and a socket
     # timeout there surfaces as a spurious network-receive failure. The timeout
     # is applied after login, where it guards against stale replies.
+    socket.setdefaulttimeout(60)
     login = bs.login()
     if login.error_code != "0":
         manifest["errors"].append({"stage": "login", "code": login.error_code, "message": login.error_msg})

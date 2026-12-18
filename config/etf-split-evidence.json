@@ -1,0 +1,17 @@
+{
+  "splits": [
+    {
+      "symbol": "510500",
+      "effective_date": "2022-08-26",
+      "effective_phase": "end_of_day",
+      "first_adjusted_session": "2022-08-29",
+      "shares_multiplier": 1.14539,
+      "rounding_rule": "ceil_fractional_holder_units",
+      "announcement_date": "2022-08-23",
+      "source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2022-08-23/510500_20220823_1_aMMa3ZNB.pdf",
+      "result_notice_url": "https://pdf.dfcfw.com/pdf/H2_AN202208291577764682_1.pdf",
+      "path": "data/external/etf_announcements/510500_20220823_split.pdf",
+      "sha256": "2c933c4c0fddf34b5e90ab711990d34be0644d66275a7d8ea9a40467ebdb586c"
+    }
+  ]
+}

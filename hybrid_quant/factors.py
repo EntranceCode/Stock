@@ -318,7 +318,12 @@ def build_factors(project_root: Path, request: FactorRequest, output_root: Path,
             # here so the factor product still chains to the exact files read.
             outputs_without_registered_hash += 1
         rows = []
-        for row in _read_rows(path, _FINANCE_COLUMNS):
+        columns = _FINANCE_COLUMNS
+        if entry.get("report_name", finance_manifest.get("report_name")) == "RPT_LICO_FN_CPD":
+            # This feed has no historical share counts or currency field.
+            # Let the existing missing-input path withhold the factors.
+            columns = tuple(c for c in columns if c not in ("TOTAL_SHARE", "CURRENCY"))
+        for row in _read_rows(path, columns):
             report_date = _as_date(row.get("REPORT_DATE"))
             if report_date is None:
                 continue

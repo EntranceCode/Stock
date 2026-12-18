@@ -12,3 +12,11 @@ dist/
 *.egg-info/
 /data/research/
 /reports/research/
+/backups/
+/.venv/
+/data/
+/docs/investment-plan.*
+/reports/causal/
+/reports/hybrid/
+.env
+.env.*

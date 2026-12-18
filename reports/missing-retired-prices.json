@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-10-09T10:42:04.506951+00:00",
-  "output": "D:\\vscode\\Stock\\data\\external\\history_requirements\\20261009T104204Z_ff593aef",
+  "generated_at": "2026-12-17T10:46:56.863371+00:00",
+  "output": "D:\\vscode\\Stock\\data\\external\\history_requirements\\20261217T104656Z_84d6dea2",
   "research_window_candidate": [
     "2018-01-01",
     "2026-07-07"
@@ -8,17 +8,17 @@
   "backtest_ready": false,
   "source_manifests": [
     {
-      "path": "D:\\vscode\\Stock\\data\\normalized\\20261007T082337Z_34eda55f\\manifest.json",
-      "sha256": "c63b9f778f037bc3c8d30d9241ebc01f079a6ab3a8b544440973d85d9e46d18f"
+      "path": "D:\\vscode\\Stock\\data\\normalized\\20261217T042039Z_eaf1ab86\\manifest.json",
+      "sha256": "acd80d63688aeca530b45250679e8f11c14cdf3c2eeb12c808486b68423baacb"
     },
     {
-      "path": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261009T104055Z_f66ddd14\\manifest.json",
-      "sha256": "90673d331a60b9a36df6b0b1d0ffb17f43d6a998d4aaa5b698e6a3b0303a66ad"
+      "path": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261217T104452Z_2f5b3b9c\\manifest.json",
+      "sha256": "bb5ba56de8342cef225175b25b1482894d358b41a0a824a309aff1143f27cc08"
     }
   ],
   "source_audit": {
-    "path": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261009T104055Z_f66ddd14\\audit.json",
-    "sha256": "6b1fbdf1d7e0678682e5e28c682aa83d96a81d131c0d59e2b15dca4da05074a5"
+    "path": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261217T104452Z_2f5b3b9c\\audit.json",
+    "sha256": "fe1e0a1558e0c41bdab1537032a3bc0c4c82abb3c4895bb2b8048685b6163fb4"
   },
   "scope": "Observed terminated A-share codes in acquired exchange exports; not a complete historical universe",
   "candidate_retired_codes": 236,
@@ -55,8 +55,8 @@
           ],
           "display_name_at_collection": "ST星源",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
           "source_row": 4,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -78,9 +78,9 @@
           ],
           "display_name_at_collection": "神城A退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 7,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 8,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -101,9 +101,9 @@
           ],
           "display_name_at_collection": "*ST深天",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 8,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 9,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -124,9 +124,9 @@
           ],
           "display_name_at_collection": "大通退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 11,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 12,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -147,9 +147,9 @@
           ],
           "display_name_at_collection": "*ST旭蓝",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 12,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 13,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -170,9 +170,9 @@
           ],
           "display_name_at_collection": "*ST泛海",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 13,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 14,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -193,9 +193,9 @@
           ],
           "display_name_at_collection": "*ST宜康",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 15,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 16,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -216,9 +216,9 @@
           ],
           "display_name_at_collection": "ST旭电",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 19,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 20,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -239,9 +239,9 @@
           ],
           "display_name_at_collection": "*ST民控",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 20,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 21,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -262,9 +262,9 @@
           ],
           "display_name_at_collection": "小天鹅Ａ",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 21,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 22,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -285,9 +285,9 @@
           ],
           "display_name_at_collection": "绿景退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 22,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 23,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -308,9 +308,9 @@
           ],
           "display_name_at_collection": "烯碳退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 24,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 25,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -331,9 +331,9 @@
           ],
           "display_name_at_collection": "*ST中天",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 29,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 30,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -354,9 +354,9 @@
           ],
           "display_name_at_collection": "工智退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 37,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 38,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -377,9 +377,9 @@
           ],
           "display_name_at_collection": "东电退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 38,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 39,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -400,9 +400,9 @@
           ],
           "display_name_at_collection": "*ST金洲",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 39,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 40,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -423,9 +423,9 @@
           ],
           "display_name_at_collection": "顺利退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 43,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 44,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -446,9 +446,9 @@
           ],
           "display_name_at_collection": "天首退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 44,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 45,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -469,9 +469,9 @@
           ],
           "display_name_at_collection": "东海A退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 45,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 46,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -492,9 +492,9 @@
           ],
           "display_name_at_collection": "*ST海投",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 46,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 47,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -515,9 +515,9 @@
           ],
           "display_name_at_collection": "恒立退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 49,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 50,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -538,9 +538,9 @@
           ],
           "display_name_at_collection": "*ST天茂",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 50,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 51,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -561,9 +561,9 @@
           ],
           "display_name_at_collection": "*ST万方",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 51,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 52,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -584,9 +584,9 @@
           ],
           "display_name_at_collection": "天夏退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 55,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 56,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -607,9 +607,9 @@
           ],
           "display_name_at_collection": "经纬纺机",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 56,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 57,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -630,9 +630,9 @@
           ],
           "display_name_at_collection": "ST美置",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 57,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 58,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -653,9 +653,9 @@
           ],
           "display_name_at_collection": "ST阳光城",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 58,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 59,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -676,9 +676,9 @@
           ],
           "display_name_at_collection": "当代退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 59,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 60,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -699,9 +699,9 @@
           ],
           "display_name_at_collection": "华讯退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 61,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 62,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -722,9 +722,9 @@
           ],
           "display_name_at_collection": "华泽退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 63,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 64,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -745,9 +745,9 @@
           ],
           "display_name_at_collection": "ST泰禾",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 66,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 67,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -768,9 +768,9 @@
           ],
           "display_name_at_collection": "斯太退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 68,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 69,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -791,9 +791,9 @@
           ],
           "display_name_at_collection": "ST平能",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 72,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 73,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -814,9 +814,9 @@
           ],
           "display_name_at_collection": "银河退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 75,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 76,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -837,9 +837,9 @@
           ],
           "display_name_at_collection": "长动退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 79,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 80,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -860,9 +860,9 @@
           ],
           "display_name_at_collection": "ST富通",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 80,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 81,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -883,9 +883,9 @@
           ],
           "display_name_at_collection": "*ST高鸿",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 81,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 82,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -906,9 +906,9 @@
           ],
           "display_name_at_collection": "海印股份",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 82,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 83,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -929,9 +929,9 @@
           ],
           "display_name_at_collection": "*ST嘉凯",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 85,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 86,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -952,9 +952,9 @@
           ],
           "display_name_at_collection": "凯迪退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 86,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 87,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -975,9 +975,9 @@
           ],
           "display_name_at_collection": "ST中南",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 88,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 89,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -998,9 +998,9 @@
           ],
           "display_name_at_collection": "*ST高升",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 89,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 90,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1021,9 +1021,9 @@
           ],
           "display_name_at_collection": "*ST华铁",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 90,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 91,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1044,9 +1044,9 @@
           ],
           "display_name_at_collection": "中弘退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 91,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 92,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1067,9 +1067,9 @@
           ],
           "display_name_at_collection": "中银绒业",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 92,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 93,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1090,9 +1090,9 @@
           ],
           "display_name_at_collection": "中期退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 93,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 94,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1113,9 +1113,9 @@
           ],
           "display_name_at_collection": "ST鸿达",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 94,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 95,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1136,9 +1136,9 @@
           ],
           "display_name_at_collection": "中航机电",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 95,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 96,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1159,9 +1159,9 @@
           ],
           "display_name_at_collection": "华信退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 96,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 97,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1182,9 +1182,9 @@
           ],
           "display_name_at_collection": "众和退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 97,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 98,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1205,9 +1205,9 @@
           ],
           "display_name_at_collection": "长城退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 98,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 99,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1228,9 +1228,9 @@
           ],
           "display_name_at_collection": "新纺退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 99,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 100,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1251,9 +1251,9 @@
           ],
           "display_name_at_collection": "新海退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 100,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 101,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1274,9 +1274,9 @@
           ],
           "display_name_at_collection": "*ST天润",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 101,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 102,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1297,9 +1297,9 @@
           ],
           "display_name_at_collection": "*ST紫鑫",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 102,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 103,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1320,9 +1320,9 @@
           ],
           "display_name_at_collection": "印纪退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 103,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 104,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1343,9 +1343,9 @@
           ],
           "display_name_at_collection": "新光退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 104,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 105,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1366,9 +1366,9 @@
           ],
           "display_name_at_collection": "天宝退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 105,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 106,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1389,9 +1389,9 @@
           ],
           "display_name_at_collection": "*ST奥维",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 106,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 107,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1412,9 +1412,9 @@
           ],
           "display_name_at_collection": "德奥退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 107,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 108,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1435,9 +1435,9 @@
           ],
           "display_name_at_collection": "ST联络",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 108,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 109,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1458,9 +1458,9 @@
           ],
           "display_name_at_collection": "*ST超华",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 109,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 110,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1481,9 +1481,9 @@
           ],
           "display_name_at_collection": "*ST威创",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 110,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 111,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1504,9 +1504,9 @@
           ],
           "display_name_at_collection": "*ST洪涛",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 111,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 112,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1527,9 +1527,9 @@
           ],
           "display_name_at_collection": "人乐退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 112,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 113,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1550,9 +1550,9 @@
           ],
           "display_name_at_collection": "ST新纶",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 113,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 114,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1573,9 +1573,9 @@
           ],
           "display_name_at_collection": "北讯退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 114,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 115,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1596,9 +1596,9 @@
           ],
           "display_name_at_collection": "必康退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 115,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 116,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1619,9 +1619,9 @@
           ],
           "display_name_at_collection": "深南退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 116,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 117,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1642,9 +1642,9 @@
           ],
           "display_name_at_collection": "太安退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 117,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 118,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1665,9 +1665,9 @@
           ],
           "display_name_at_collection": "ST长康",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 118,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 119,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1688,9 +1688,9 @@
           ],
           "display_name_at_collection": "晨鑫退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 119,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 120,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1711,9 +1711,9 @@
           ],
           "display_name_at_collection": "康得退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 120,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 121,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1734,9 +1734,9 @@
           ],
           "display_name_at_collection": "众应退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 121,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 122,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1757,9 +1757,9 @@
           ],
           "display_name_at_collection": "圣莱退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 122,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 123,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1780,9 +1780,9 @@
           ],
           "display_name_at_collection": "雏鹰退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 123,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 124,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1803,9 +1803,9 @@
           ],
           "display_name_at_collection": "科林退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 124,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 125,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1826,9 +1826,9 @@
           ],
           "display_name_at_collection": "ST鼎龙",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 125,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 126,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1849,9 +1849,9 @@
           ],
           "display_name_at_collection": "*ST搜特",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 126,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 127,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1872,9 +1872,9 @@
           ],
           "display_name_at_collection": "*ST弘高",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 127,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 128,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1895,9 +1895,9 @@
           ],
           "display_name_at_collection": "鹏都农牧",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 128,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 129,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1918,9 +1918,9 @@
           ],
           "display_name_at_collection": "天茂退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 129,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 130,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1941,9 +1941,9 @@
           ],
           "display_name_at_collection": "龙力退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 130,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 131,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1964,9 +1964,9 @@
           ],
           "display_name_at_collection": "ST爱康",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 131,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 132,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -1987,9 +1987,9 @@
           ],
           "display_name_at_collection": "丹邦退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 132,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 133,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2010,9 +2010,9 @@
           ],
           "display_name_at_collection": "*ST艾格",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 133,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 134,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2033,9 +2033,9 @@
           ],
           "display_name_at_collection": "*ST美吉",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 134,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 135,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2056,9 +2056,9 @@
           ],
           "display_name_at_collection": "ST航高",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 135,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 136,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2079,9 +2079,9 @@
           ],
           "display_name_at_collection": "长生退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 136,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 137,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2102,9 +2102,9 @@
           ],
           "display_name_at_collection": "猛狮退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 137,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 138,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2125,9 +2125,9 @@
           ],
           "display_name_at_collection": "*ST美盛",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 138,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 139,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2148,9 +2148,9 @@
           ],
           "display_name_at_collection": "欧浦退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 139,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 140,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2171,9 +2171,9 @@
           ],
           "display_name_at_collection": "*ST爱迪",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 140,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 143,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2194,9 +2194,9 @@
           ],
           "display_name_at_collection": "龙津退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 141,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 144,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2217,9 +2217,9 @@
           ],
           "display_name_at_collection": "易尚退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 142,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 145,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2240,9 +2240,9 @@
           ],
           "display_name_at_collection": "科迪退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 143,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 146,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2263,9 +2263,9 @@
           ],
           "display_name_at_collection": "*ST柏龙",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 144,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 147,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2286,9 +2286,9 @@
           ],
           "display_name_at_collection": "奇信退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 145,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 148,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2309,9 +2309,9 @@
           ],
           "display_name_at_collection": "宝德退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 169,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 174,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2332,9 +2332,9 @@
           ],
           "display_name_at_collection": "金亚退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 170,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 175,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2355,9 +2355,9 @@
           ],
           "display_name_at_collection": "数知退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 172,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 177,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2378,9 +2378,9 @@
           ],
           "display_name_at_collection": "金刚退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 173,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 178,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2401,9 +2401,9 @@
           ],
           "display_name_at_collection": "文化退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 174,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 179,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2424,9 +2424,9 @@
           ],
           "display_name_at_collection": "盛运退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 175,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 180,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2447,9 +2447,9 @@
           ],
           "display_name_at_collection": "乐视退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 176,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 181,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2470,9 +2470,9 @@
           ],
           "display_name_at_collection": "*ST吉药",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 177,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 182,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2493,9 +2493,9 @@
           ],
           "display_name_at_collection": "*ST保力",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 178,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 183,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2516,9 +2516,9 @@
           ],
           "display_name_at_collection": "*ST嘉寓",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 179,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 184,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2539,9 +2539,9 @@
           ],
           "display_name_at_collection": "神雾退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 180,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 185,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2562,9 +2562,9 @@
           ],
           "display_name_at_collection": "腾邦退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 181,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 186,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2585,9 +2585,9 @@
           ],
           "display_name_at_collection": "聚龙退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 183,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 188,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2608,9 +2608,9 @@
           ],
           "display_name_at_collection": "中程退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 184,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 189,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2631,9 +2631,9 @@
           ],
           "display_name_at_collection": "千山退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 185,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 190,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2654,9 +2654,9 @@
           ],
           "display_name_at_collection": "*ST巴安",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 186,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 191,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2677,9 +2677,9 @@
           ],
           "display_name_at_collection": "和佳退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 187,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 192,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2700,9 +2700,9 @@
           ],
           "display_name_at_collection": "紫天退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 188,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 193,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2723,9 +2723,9 @@
           ],
           "display_name_at_collection": "三盛退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 189,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 194,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2746,9 +2746,9 @@
           ],
           "display_name_at_collection": "蓝盾退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 190,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 195,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2769,9 +2769,9 @@
           ],
           "display_name_at_collection": "吉艾退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 191,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 196,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2792,9 +2792,9 @@
           ],
           "display_name_at_collection": "邦讯退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 192,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 197,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2815,9 +2815,9 @@
           ],
           "display_name_at_collection": "德威退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 193,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 198,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2838,9 +2838,9 @@
           ],
           "display_name_at_collection": "计通退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 194,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 199,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2861,9 +2861,9 @@
           ],
           "display_name_at_collection": "新文退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 195,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 200,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2884,9 +2884,9 @@
           ],
           "display_name_at_collection": "立方退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 196,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 201,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2907,9 +2907,9 @@
           ],
           "display_name_at_collection": "光一退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 197,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 202,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2930,9 +2930,9 @@
           ],
           "display_name_at_collection": "天翔退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 198,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 203,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2953,9 +2953,9 @@
           ],
           "display_name_at_collection": "网力退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 199,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 204,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2976,9 +2976,9 @@
           ],
           "display_name_at_collection": "东通退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 201,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 206,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -2999,9 +2999,9 @@
           ],
           "display_name_at_collection": "长药退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 202,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 207,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -3022,9 +3022,9 @@
           ],
           "display_name_at_collection": "腾信退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 203,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 208,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -3045,9 +3045,9 @@
           ],
           "display_name_at_collection": "暴风退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 204,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 209,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -3068,9 +3068,9 @@
           ],
           "display_name_at_collection": "*ST美尚",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 205,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 210,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -3091,9 +3091,9 @@
           ],
           "display_name_at_collection": "中潜退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 206,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 211,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -3114,9 +3114,9 @@
           ],
           "display_name_at_collection": "普利退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 207,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 212,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -3137,9 +3137,9 @@
           ],
           "display_name_at_collection": "越博退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 208,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 213,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -3160,9 +3160,9 @@
           ],
           "display_name_at_collection": "左江退",
           "source_dataset": "szse_delisted",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\szse_delisted.xlsx",
-          "source_sha256": "d476b57a1245332375eaa1e86666a2fe0928aa8175bbcf0aff8aa8321c201b40",
-          "source_row": 209,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+          "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+          "source_row": 214,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -3183,8 +3183,8 @@
           ],
           "display_name_at_collection": "葛洲坝",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 7,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3206,8 +3206,8 @@
           ],
           "display_name_at_collection": "退市银鸽",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 8,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3229,8 +3229,8 @@
           ],
           "display_name_at_collection": "*ST富润",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 9,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3252,8 +3252,8 @@
           ],
           "display_name_at_collection": "退市保千",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 10,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3275,8 +3275,8 @@
           ],
           "display_name_at_collection": "*ST宋都",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 11,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3298,8 +3298,8 @@
           ],
           "display_name_at_collection": "*ST博信",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 12,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3321,8 +3321,8 @@
           ],
           "display_name_at_collection": "退市金钰",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 13,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3344,8 +3344,8 @@
           ],
           "display_name_at_collection": "退市济堂",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 15,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3367,8 +3367,8 @@
           ],
           "display_name_at_collection": "退市明科",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 16,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3390,8 +3390,8 @@
           ],
           "display_name_at_collection": "退市易见",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 18,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3413,8 +3413,8 @@
           ],
           "display_name_at_collection": "*ST天成",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 20,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3436,8 +3436,8 @@
           ],
           "display_name_at_collection": "*ST宏图",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 21,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3459,8 +3459,8 @@
           ],
           "display_name_at_collection": "*ST西源",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 22,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3482,8 +3482,8 @@
           ],
           "display_name_at_collection": "退市新亿",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 23,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3505,8 +3505,8 @@
           ],
           "display_name_at_collection": "退市环球",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 24,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3528,8 +3528,8 @@
           ],
           "display_name_at_collection": "退市美都",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 25,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3551,8 +3551,8 @@
           ],
           "display_name_at_collection": "退市锦港",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 27,
           "multiple_listing_records_require_review": true,
           "termination_boundary_verified": false
@@ -3567,8 +3567,8 @@
           ],
           "display_name_at_collection": "退市锦港",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 28,
           "multiple_listing_records_require_review": true,
           "termination_boundary_verified": false
@@ -3590,8 +3590,8 @@
           ],
           "display_name_at_collection": "退市创兴",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 29,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3613,8 +3613,8 @@
           ],
           "display_name_at_collection": "退市苏吴",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 30,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3636,8 +3636,8 @@
           ],
           "display_name_at_collection": "退市罗顿",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 32,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3659,8 +3659,8 @@
           ],
           "display_name_at_collection": "*ST亚星",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 33,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3682,8 +3682,8 @@
           ],
           "display_name_at_collection": "ST阳光",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 34,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3705,8 +3705,8 @@
           ],
           "display_name_at_collection": "退市卓朗",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 35,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3728,8 +3728,8 @@
           ],
           "display_name_at_collection": "退市华业",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 36,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3751,8 +3751,8 @@
           ],
           "display_name_at_collection": "退市中昌",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 37,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3774,8 +3774,8 @@
           ],
           "display_name_at_collection": "*ST成城",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 38,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3797,8 +3797,8 @@
           ],
           "display_name_at_collection": "*ST凯乐",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 40,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3820,8 +3820,8 @@
           ],
           "display_name_at_collection": "外运发展",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 42,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3843,8 +3843,8 @@
           ],
           "display_name_at_collection": "退市昌鱼",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 43,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3866,8 +3866,8 @@
           ],
           "display_name_at_collection": "ST亿利",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 44,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3889,8 +3889,8 @@
           ],
           "display_name_at_collection": "*ST华仪",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 46,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3912,8 +3912,8 @@
           ],
           "display_name_at_collection": "退市西水",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 47,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3935,8 +3935,8 @@
           ],
           "display_name_at_collection": "广汇汽车",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 49,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3958,8 +3958,8 @@
           ],
           "display_name_at_collection": "退市商城",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 50,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -3981,8 +3981,8 @@
           ],
           "display_name_at_collection": "*ST荣华",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 51,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4004,8 +4004,8 @@
           ],
           "display_name_at_collection": "营口港",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 52,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4027,8 +4027,8 @@
           ],
           "display_name_at_collection": "正源股份",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 53,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4050,8 +4050,8 @@
           ],
           "display_name_at_collection": "*ST精伦",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 54,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4073,8 +4073,8 @@
           ],
           "display_name_at_collection": "退市金泰",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 56,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4096,8 +4096,8 @@
           ],
           "display_name_at_collection": "退市海越",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 57,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4119,8 +4119,8 @@
           ],
           "display_name_at_collection": "ST粤泰",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 58,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4142,8 +4142,8 @@
           ],
           "display_name_at_collection": "退市海润",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 59,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4165,8 +4165,8 @@
           ],
           "display_name_at_collection": "退市华嵘",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 60,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4188,8 +4188,8 @@
           ],
           "display_name_at_collection": "退市吉恩",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 61,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4211,8 +4211,8 @@
           ],
           "display_name_at_collection": "退市九有",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 62,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4234,8 +4234,8 @@
           ],
           "display_name_at_collection": "*ST蓝光",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 63,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4257,8 +4257,8 @@
           ],
           "display_name_at_collection": "*ST信威",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 65,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4280,8 +4280,8 @@
           ],
           "display_name_at_collection": "退市未来",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 66,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4303,8 +4303,8 @@
           ],
           "display_name_at_collection": "退市海创",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 68,
           "multiple_listing_records_require_review": true,
           "termination_boundary_verified": false
@@ -4319,8 +4319,8 @@
           ],
           "display_name_at_collection": "退市海创",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 69,
           "multiple_listing_records_require_review": true,
           "termination_boundary_verified": false
@@ -4342,8 +4342,8 @@
           ],
           "display_name_at_collection": "ST迪马",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 70,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4365,8 +4365,8 @@
           ],
           "display_name_at_collection": "退市熊猫",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 72,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4388,8 +4388,8 @@
           ],
           "display_name_at_collection": "退市沪科",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 74,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4403,22 +4403,6 @@
       "candidate_records": [
         {
           "exchange": "SSE",
-          "source_listing_date": "1992-08-28",
-          "source_termination_date": "2021-07-22",
-          "acquisition_window_candidate": [
-            "2018-01-01",
-            "2021-07-22"
-          ],
-          "display_name_at_collection": "退市鹏起",
-          "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 75,
-          "multiple_listing_records_require_review": true,
-          "termination_boundary_verified": false
-        },
-        {
-          "exchange": "SSE",
           "source_listing_date": "1992-07-28",
           "source_termination_date": "2021-07-22",
           "acquisition_window_candidate": [
@@ -4427,8 +4411,24 @@
           ],
           "display_name_at_collection": "退市鹏起",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 75,
+          "multiple_listing_records_require_review": true,
+          "termination_boundary_verified": false
+        },
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1992-08-28",
+          "source_termination_date": "2021-07-22",
+          "acquisition_window_candidate": [
+            "2018-01-01",
+            "2021-07-22"
+          ],
+          "display_name_at_collection": "退市鹏起",
+          "source_dataset": "sse_delisted_main",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 76,
           "multiple_listing_records_require_review": true,
           "termination_boundary_verified": false
@@ -4450,8 +4450,8 @@
           ],
           "display_name_at_collection": "退市富控",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 82,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4473,8 +4473,8 @@
           ],
           "display_name_at_collection": "退市国化",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 83,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4496,8 +4496,8 @@
           ],
           "display_name_at_collection": "退市同达",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 85,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4519,8 +4519,8 @@
           ],
           "display_name_at_collection": "退市游久",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 86,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4542,8 +4542,8 @@
           ],
           "display_name_at_collection": "*ST航通",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 92,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4565,8 +4565,8 @@
           ],
           "display_name_at_collection": "*ST上普",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 93,
           "multiple_listing_records_require_review": true,
           "termination_boundary_verified": false
@@ -4581,8 +4581,8 @@
           ],
           "display_name_at_collection": "*ST上普",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 94,
           "multiple_listing_records_require_review": true,
           "termination_boundary_verified": false
@@ -4604,8 +4604,8 @@
           ],
           "display_name_at_collection": "退市刚泰",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 95,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4619,22 +4619,6 @@
       "candidate_records": [
         {
           "exchange": "SSE",
-          "source_listing_date": "1993-12-15",
-          "source_termination_date": "2022-06-15",
-          "acquisition_window_candidate": [
-            "2018-01-01",
-            "2022-06-15"
-          ],
-          "display_name_at_collection": "退市绿庭",
-          "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 96,
-          "multiple_listing_records_require_review": true,
-          "termination_boundary_verified": false
-        },
-        {
-          "exchange": "SSE",
           "source_listing_date": "1993-11-22",
           "source_termination_date": "2022-06-15",
           "acquisition_window_candidate": [
@@ -4643,8 +4627,24 @@
           ],
           "display_name_at_collection": "退市绿庭",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 96,
+          "multiple_listing_records_require_review": true,
+          "termination_boundary_verified": false
+        },
+        {
+          "exchange": "SSE",
+          "source_listing_date": "1993-12-15",
+          "source_termination_date": "2022-06-15",
+          "acquisition_window_candidate": [
+            "2018-01-01",
+            "2022-06-15"
+          ],
+          "display_name_at_collection": "退市绿庭",
+          "source_dataset": "sse_delisted_main",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 97,
           "multiple_listing_records_require_review": true,
           "termination_boundary_verified": false
@@ -4666,8 +4666,8 @@
           ],
           "display_name_at_collection": "退市岩石",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 98,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4689,8 +4689,8 @@
           ],
           "display_name_at_collection": "退市工新",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 100,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4712,8 +4712,8 @@
           ],
           "display_name_at_collection": "中航产融",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 101,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4735,8 +4735,8 @@
           ],
           "display_name_at_collection": "首商股份",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 103,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4758,8 +4758,8 @@
           ],
           "display_name_at_collection": "退市大控",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 104,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4781,8 +4781,8 @@
           ],
           "display_name_at_collection": "退市园城",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 107,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4804,8 +4804,8 @@
           ],
           "display_name_at_collection": "退市运盛",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 108,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4827,8 +4827,8 @@
           ],
           "display_name_at_collection": "退市辅仁",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 110,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4850,8 +4850,8 @@
           ],
           "display_name_at_collection": "退市鹏博",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 114,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4873,8 +4873,8 @@
           ],
           "display_name_at_collection": "退市昆机",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 115,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4896,8 +4896,8 @@
           ],
           "display_name_at_collection": "*ST东方",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 116,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4919,8 +4919,8 @@
           ],
           "display_name_at_collection": "*ST世茂",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 118,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4942,8 +4942,8 @@
           ],
           "display_name_at_collection": "*ST易连",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 120,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4965,8 +4965,8 @@
           ],
           "display_name_at_collection": "海通证券",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 121,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -4988,8 +4988,8 @@
           ],
           "display_name_at_collection": "退市中天",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 125,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -5011,8 +5011,8 @@
           ],
           "display_name_at_collection": "退市厦华",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 126,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -5034,8 +5034,8 @@
           ],
           "display_name_at_collection": "退市中房",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 128,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -5057,8 +5057,8 @@
           ],
           "display_name_at_collection": "退市秋林",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 129,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -5080,8 +5080,8 @@
           ],
           "display_name_at_collection": "退市海医",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 130,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -5103,8 +5103,8 @@
           ],
           "display_name_at_collection": "*ST美讯",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 131,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -5126,8 +5126,8 @@
           ],
           "display_name_at_collection": "*ST宜生",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 133,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -5149,8 +5149,8 @@
           ],
           "display_name_at_collection": "玉龙股份",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
           "source_row": 135,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
@@ -5172,9 +5172,9 @@
           ],
           "display_name_at_collection": "*ST庞大",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 136,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 138,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5195,9 +5195,9 @@
           ],
           "display_name_at_collection": "退市锐电",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 139,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 141,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5218,9 +5218,9 @@
           ],
           "display_name_at_collection": "中国重工",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 140,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 142,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5241,9 +5241,9 @@
           ],
           "display_name_at_collection": "退市龙宇",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 141,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 143,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5264,9 +5264,9 @@
           ],
           "display_name_at_collection": "德邦股份",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 142,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 144,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5287,9 +5287,9 @@
           ],
           "display_name_at_collection": "退市碳元",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 143,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 145,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5310,9 +5310,9 @@
           ],
           "display_name_at_collection": "退市拉夏",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 144,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 146,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5333,9 +5333,9 @@
           ],
           "display_name_at_collection": "*ST元成",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 145,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 147,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5356,9 +5356,9 @@
           ],
           "display_name_at_collection": "ST贵人",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 146,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 148,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5379,9 +5379,9 @@
           ],
           "display_name_at_collection": "退市博天",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 147,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 149,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5402,9 +5402,9 @@
           ],
           "display_name_at_collection": "*ST大药",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 148,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 150,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5425,9 +5425,9 @@
           ],
           "display_name_at_collection": "退市中新",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 149,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 151,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }
@@ -5448,9 +5448,9 @@
           ],
           "display_name_at_collection": "退市太和",
           "source_dataset": "sse_delisted_main",
-          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261009T102931Z_2cd04e7f\\sse_delisted_main.xls",
-          "source_sha256": "23d3e24561cb9e80ea531d18a446cdb815425ebc3d4ac3537848aa35d8f0815c",
-          "source_row": 150,
+          "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+          "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+          "source_row": 152,
           "multiple_listing_records_require_review": false,
           "termination_boundary_verified": false
         }

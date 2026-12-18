@@ -77,7 +77,9 @@ def limit_ratio(symbol: str, day: date, is_st: bool, kind: str | None = None) ->
         return 0.10
     if symbol.startswith("688"):
         return 0.20
-    if symbol.startswith(("300", "301")):
+    # The provider labels 300114's history with its successor 302132.
+    # The code change does not move this issue off ChiNext.
+    if symbol.startswith(("300", "301", "302132")):
         return 0.20 if day >= CHINEXT_WIDE_LIMIT else 0.10
     if is_st:
         return 0.10 if day >= ST_WIDE_LIMIT else 0.05
@@ -171,7 +173,7 @@ def main():
                                    "ipo_and_relisting_limit_exemptions_not_modelled", "provider_flags_unverified",
                                    "instrument_kind_inferred_from_code", "etf_family_rules_not_modelled",
                                    "st_band_change_date_inferred_from_prices"],
-                "limit_rules": {"star_688": 0.20, "chinext_300_301": {"before_2020_08_24": 0.10, "from": 0.20},
+                "limit_rules": {"star_688": 0.20, "chinext_300_301_302132": {"before_2020_08_24": 0.10, "from": 0.20},
                                 "main_board": 0.10, "main_board_st": 0.05, "etf": 0.10,
                                 "etf_st_band_applied": False, "ticks": {"stock": STOCK_TICK, "etf": ETF_TICK}},
                 "validation": "derived limits are checked against observed high and low, skipping each series first five rows and every bar that follows a break longer than seven days",

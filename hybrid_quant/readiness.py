@@ -19,6 +19,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import date, datetime, timezone
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -49,6 +50,7 @@ GATED_DATASETS = (CALENDAR_DATASET, STOCK_DATASET, ETF_DATASET, FINANCIALS_DATAS
 ENRICHED_DATASET = "daily_bar_enriched"
 ADJUSTED_DATASET = "adjusted_prices"
 RESIDUAL_DATASET = "adjustment_residuals"
+ETF_RESIDUAL_DATASET = "etf_adjustment_residuals"
 UNIVERSE_DATASET = "etf_universe"
 SUPPLEMENT_DATASET = "listing_supplement"
 BOUNDARY_DATASET = "delisting_boundaries"
@@ -349,7 +351,10 @@ def _bar_reverse_check(registry) -> CriterionResult:
     if not calendars:
         return CriterionResult(CALENDAR_DATASET, "bar_reverse_check_zero_conflicts", False,
                                "no exchange calendar is registered", "config/datasets.json")
+    import pyarrow as pa
+    import pyarrow.compute as pc
     closed_days = set().union(*(item[4] for item in calendars))
+    closed_array = pa.array(sorted(closed_days), type=pa.date32())
     evidence = "; ".join(f"{dataset} {len(open_days)} open / {len(closed)} closed"
                          for dataset, _, _, open_days, closed in calendars)
     conflicts, scanned, by_dataset = 0, 0, {}
@@ -361,15 +366,15 @@ def _bar_reverse_check(registry) -> CriterionResult:
         for entry in _file_entries(dataset_manifest):
             path = registry._inside(_entry_path(manifest_path, entry))
             try:
-                days = [row["trade_date"] for row in _rows(path, ("trade_date",))]
+                with _parquet().ParquetFile(path) as source:
+                    days = source.read(columns=["trade_date"]).column("trade_date")
+                if not pa.types.is_date32(days.type):
+                    days = days.cast(pa.date32())
+                dataset_conflicts += pc.sum(pc.is_in(days, value_set=closed_array)).as_py() or 0
             except (OSError, KeyError, TypeError, ValueError) as exc:
                 return CriterionResult(CALENDAR_DATASET, "bar_reverse_check_zero_conflicts", False,
                                        f"cannot read registered bar dates: {exc}", str(path))
             scanned += 1
-            for day in days:
-                day = day.date() if isinstance(day, datetime) else day
-                if day in closed_days:
-                    dataset_conflicts += 1
         by_dataset[dataset] = dataset_conflicts
         conflicts += dataset_conflicts
     return CriterionResult(CALENDAR_DATASET, "bar_reverse_check_zero_conflicts", conflicts == 0,
@@ -443,12 +448,7 @@ def _daily_missing_days(registry, dataset: str) -> CriterionResult:
     if fast is not None:
         return CriterionResult(dataset, "missing_days_zero_or_recorded", fast[0], fast[1], fast[2])
     exchange_of = _security_exchange_map(registry)
-    incomplete = [item for item in recorded
-                  if not (isinstance(item, dict) and item.get("symbol")
-                          and isinstance(item.get("dates"), list) and item.get("cause"))]
-    recorded_symbols = {item["symbol"] for item in recorded
-                        if isinstance(item, dict) and item.get("symbol")
-                        and isinstance(item.get("dates"), list) and item.get("cause")}
+    recorded_symbols, incomplete = session_gaps.recorded_dates(recorded)
     missing_total, affected, unbounded, unrecorded = 0, [], 0, []
     open_days_by_exchange: dict[str, list[date]] = {}
     for entry in entries:
@@ -476,16 +476,17 @@ def _daily_missing_days(registry, dataset: str) -> CriterionResult:
         # Expected sessions are counted inside the window this series actually
         # covers: comparing a calendar-window expectation with a lifetime row
         # count silently zeroes out every series that predates the calendar.
-        covered = [day for day in open_days if min(series) <= day <= max(series)]
+        first, last = min(series), max(series)
+        covered = [day for day in open_days if first <= day <= last]
         missing = [day for day in covered if day not in series]
         if missing:
             missing_total += len(missing)
             affected.append(symbol)
-            if symbol not in recorded_symbols:
+            if any(d.isoformat() not in recorded_symbols.get(symbol, set()) for d in missing):
                 unrecorded.append(symbol)
         if open_days and max(series) > open_days[-1]:
             unbounded += 1
-    passed = not unrecorded and not incomplete
+    passed = not unrecorded and not incomplete and not unbounded
     detail = (f"{missing_total} missing session(s) across {len(affected)} securities; "
               f"{len(recorded_symbols)} session_gap record(s) registered; "
               f"{len(unrecorded)} unexplained "
@@ -515,25 +516,29 @@ def _symbols_with_turnover(registry, datasets: Sequence[str]) -> tuple[set, int]
     covered: set = set()
     nulls = 0
     pq = _parquet()
+    relevant = set()
     for dataset in datasets:
         path, manifest = _manifest(registry, dataset)
         if path is None or manifest is None:
             continue
+        if dataset != ENRICHED_DATASET:
+            relevant.update(_bare_symbol(e["symbol"]) for e in _file_entries(manifest) if e.get("symbol"))
         for entry in _file_entries(manifest):
-            parquet_path = _entry_path(path, entry)
+            symbol = _bare_symbol(entry.get("symbol", ""))
+            if dataset == ENRICHED_DATASET and symbol and symbol not in relevant:
+                continue
+            parquet_path = registry._inside(_entry_path(path, entry))
             try:
-                schema = pq.read_schema(parquet_path).names
+                with pq.ParquetFile(parquet_path) as source:
+                    column = next((name for name in TURNOVER_COLUMNS if name in source.schema_arrow.names), None)
+                    if column is None:
+                        continue
+                    values = source.read(columns=[column]).column(column)
             except (OSError, ValueError):
                 continue
-            column = next((name for name in TURNOVER_COLUMNS if name in schema), None)
-            if column is None:
-                continue
-            symbol = entry.get("symbol", parquet_path.name.split("_")[0])
-            for value in _rows(parquet_path, (column,)):
-                if value.get(column) is None:
-                    nulls += 1
-                else:
-                    covered.add(_bare_symbol(symbol))
+            nulls += values.null_count
+            if values.null_count < len(values):
+                covered.add(_bare_symbol(entry.get("symbol", parquet_path.name.split("_")[0])))
     return covered, nulls
 
 
@@ -559,12 +564,22 @@ def _turnover_coverage(registry, dataset: str, universe_dataset: str | None = No
     if universe_path is None or universe_manifest is None:
         return CriterionResult(dataset, name, False,
                                f"declared universe '{universe_dataset}' is not registered", "config/datasets.json")
-    universe = {_bare_symbol(entry.get("symbol", "")) for entry in _file_entries(universe_manifest)}
-    universe.discard("")
+    if universe_dataset == UNIVERSE_DATASET:
+        universe = set()
+        for entry in _file_entries(universe_manifest):
+            source = registry._inside(_entry_path(universe_path, entry))
+            if source.suffix == ".parquet":
+                for row in _rows(source, ("symbol",)):
+                    if row.get("symbol"):
+                        universe.add(_bare_symbol(row["symbol"]))
+    else:
+        universe = {_bare_symbol(entry.get("symbol", "")) for entry in _file_entries(universe_manifest)}
+        universe.discard("")
     if not universe:
         return CriterionResult(dataset, name, False, "the declared universe holds no symbols", str(universe_path))
     covered, nulls = _symbols_with_turnover(registry, (dataset, ENRICHED_DATASET))
-    covered &= universe
+    registered = {_bare_symbol(entry["symbol"]) for entry in _file_entries(manifest) if entry.get("symbol")}
+    covered &= universe & registered
     share = len(covered) / len(universe)
     passed = share >= policy["threshold"] and len(covered) >= policy["minimum"]
     excluded = sorted(universe - covered)
@@ -625,12 +640,35 @@ def _adjustment_residuals(registry, dataset: str) -> CriterionResult:
     enumerates them with the event fields behind each one; a count without the
     enumeration, or a non-zero count, fails the criterion.
     """
-    path, manifest = _manifest(registry, RESIDUAL_DATASET)
+    evidence_name = ETF_RESIDUAL_DATASET if dataset == ETF_DATASET else RESIDUAL_DATASET
+    path, manifest = _manifest(registry, evidence_name)
     if path is None:
         return CriterionResult(dataset, "adjustment_residual_jumps_logged", False,
-                               f"residual evidence dataset '{RESIDUAL_DATASET}' is not registered",
+                               f"residual evidence dataset '{evidence_name}' is not registered",
                                "config/datasets.json")
-    count = manifest.get("ex_dates_beyond_price_limit_after_adjustment")
+    scope = manifest.get("audited_datasets")
+    if scope != [dataset]:
+        return CriterionResult(dataset, "adjustment_residual_jumps_logged", False,
+                               f"registered residual audit does not cover {dataset}", str(path))
+    if dataset == ETF_DATASET:
+        sources = {"split_evidence": registry._inside(registry.project_root / "config/etf-split-evidence.json")}
+        for key in (ETF_DATASET, ACTION_DATASET):
+            sources[key], _ = _manifest(registry, key)
+        hashes = manifest.get("source_hashes", {})
+        if any(not src or not src.is_file() or hashlib.sha256(src.read_bytes()).hexdigest() != hashes.get(key)
+               for key, src in sources.items()):
+            return CriterionResult(dataset, "adjustment_residual_jumps_logged", False,
+                                   "ETF adjustment evidence has missing or changed sources", str(path))
+        _, daily = _manifest(registry, dataset)
+        expected = {e["symbol"]: e["rows"] for e in _file_entries(daily)}
+        actual = {e["symbol"]: e["rows"] for e in _file_entries(manifest) if e.get("symbol")}
+        if (not expected or expected != actual
+                or sum(expected.values()) - len(expected) != manifest.get("session_pairs_checked")):
+            return CriterionResult(dataset, "adjustment_residual_jumps_logged", False,
+                                   "ETF audit coverage differs from the registered daily series", str(path))
+        count = manifest.get("preclose_conflicts")
+    else:
+        count = manifest.get("ex_dates_beyond_price_limit_after_adjustment")
     if not isinstance(count, int) or isinstance(count, bool):
         return CriterionResult(dataset, "adjustment_residual_jumps_logged", False,
                                "registered residual record lacks its count", str(path))
@@ -642,6 +680,11 @@ def _adjustment_residuals(registry, dataset: str) -> CriterionResult:
         if not enumeration.is_absolute():
             enumeration = path.parent / enumeration
         if not registry._inside(enumeration).is_file():
+            enumeration = None
+    if enumeration is not None and dataset == ETF_DATASET:
+        inventory = [e for e in _file_entries(manifest) if e.get("path") == evidence]
+        if (len(inventory) != 1 or inventory[0].get("rows") != count
+                or hashlib.sha256(enumeration.read_bytes()).hexdigest() != inventory[0].get("sha256")):
             enumeration = None
     if enumeration is None:
         return CriterionResult(dataset, "adjustment_residual_jumps_logged", False,
@@ -657,6 +700,13 @@ def _adjustment_residuals(registry, dataset: str) -> CriterionResult:
                                str(enumeration))
     if checked is None:
         checked = manifest.get("ex_dates_audited")
+    if type(checked) is not int or checked <= 0:
+        return CriterionResult(dataset, "adjustment_residual_jumps_logged", False,
+                               "residual audit has no verified ex-dates", str(path))
+    if dataset == ETF_DATASET:
+        return CriterionResult(dataset, "adjustment_residual_jumps_logged", count == 0,
+                               f"{count} ETF preclose conflict(s) in {manifest['session_pairs_checked']} "
+                               f"session pairs; {checked} event(s) checked", str(enumeration))
     return CriterionResult(dataset, "adjustment_residual_jumps_logged", count == 0,
                            f"{count} residual adjustment jump(s) beyond the price limit, "
                            f"each individually logged; {checked} ex-date(s) checked",
@@ -808,9 +858,10 @@ def _financial_sample_verification(registry) -> CriterionResult:
         return CriterionResult(FINANCIALS_DATASET, "announced_at_sample_verified", False,
                                "registered verification record lacks its sample counts", str(path))
     share = matched / compared
-    passed = share >= SAMPLE_VERIFICATION_FLOOR and compared >= SAMPLE_VERIFICATION_MIN_ROWS
+    passed = (share >= SAMPLE_VERIFICATION_FLOOR and compared >= SAMPLE_VERIFICATION_MIN_ROWS
+              and matched <= compared and not manifest.get("unresolved_rows"))
     return CriterionResult(FINANCIALS_DATASET, "announced_at_sample_verified", passed,
-                           f"{matched}/{compared} announcement dates matched original notices "
+                           f"{matched}/{compared} announcement dates matched source captures "
                            f"({share:.4f} ≥ {SAMPLE_VERIFICATION_FLOOR} over ≥{SAMPLE_VERIFICATION_MIN_ROWS} rows required)",
                            str(path))
 
@@ -967,11 +1018,8 @@ CRITERIA: tuple[tuple[str, str, Callable], ...] = (
      lambda registry: _adjustment_residuals(registry, STOCK_DATASET)),
     (ETF_DATASET, "missing_days_zero_or_recorded",
      lambda registry: _daily_missing_days(registry, ETF_DATASET)),
-    # The ETF universe artifact is one table of 1,706 products rather than a
-    # per-symbol inventory, so it cannot serve as a denominator. The absolute
-    # floor is what keeps six registered products from passing.
     (ETF_DATASET, "turnover_coverage",
-     lambda registry: _turnover_coverage(registry, ETF_DATASET, policy_key="etf_turnover")),
+     lambda registry: _turnover_coverage(registry, ETF_DATASET, UNIVERSE_DATASET, "etf_turnover")),
     (ETF_DATASET, "price_limit_recheck_zero_breaches",
      lambda registry: _limit_recheck(registry, ETF_DATASET)),
     (ETF_DATASET, "adjustment_residual_jumps_logged",

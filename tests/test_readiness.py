@@ -194,11 +194,23 @@ class EvidenceTree:
         (self.root / "evidence/residuals/residual_jumps.jsonl").write_text("", encoding="utf-8")
         self.write_json("evidence/residuals/manifest.json", {
             "backtest_ready": True, "ex_dates_checked": 25_440,
+            "audited_datasets": ["stock_daily"],
             "ex_dates_beyond_price_limit_after_adjustment": 0,
             "residual_jump_evidence": "residual_jumps.jsonl",
             "files": [{"path": str(self.root / "evidence/residuals/residual_jumps.jsonl"),
                        "sha256": sha256(self.root / "evidence/residuals/residual_jumps.jsonl"),
                        "rows": 0}]})
+        split = self.write_json("config/etf-split-evidence.json", {"splits": []})
+        daily = self.root / "etf_daily/manifest.json"
+        empty = self.root / "evidence/residuals/residual_jumps.jsonl"
+        self.write_json("evidence/residuals/etf.json", {
+            "ex_dates_checked": 1, "audited_datasets": ["etf_daily"], "preclose_conflicts": 0,
+            "session_pairs_checked": len(SESSIONS) - 1,
+            "source_hashes": {"etf_daily": sha256(daily), "split_evidence": sha256(split),
+                              "action_samples": sha256(self.root / "actions/manifest.json")},
+            "residual_jump_evidence": "residual_jumps.jsonl",
+            "files": [{"path": empty.name, "sha256": sha256(empty), "rows": 0},
+                      *json.loads(daily.read_text(encoding="utf-8"))["files"]]})
         (self.root / "evidence" / "adjusted").mkdir(parents=True, exist_ok=True)
         self.write_json("evidence/adjusted/manifest.json", {
             "backtest_ready": True, "ex_dates_beyond_price_limit_after_adjustment": 0,
@@ -224,6 +236,8 @@ class EvidenceTree:
             "security_metadata": {"manifest": "metadata/manifest.json"},
             "daily_bar_enriched": {"manifest": "evidence/enriched/manifest.json"},
             "adjusted_prices": {"manifest": "evidence/adjusted/manifest.json"},
+            "etf_universe": {"manifest": "etf_daily/manifest.json"},
+            "etf_adjustment_residuals": {"manifest": "evidence/residuals/etf.json"},
             "adjustment_residuals": {"manifest": "evidence/residuals/manifest.json"},
             "delisting_boundaries": {"manifest": "evidence/boundaries/manifest.json"},
             "financial_availability": {"manifest": "evidence/availability/manifest.json"},
@@ -381,6 +395,10 @@ class ReadinessCriteriaTests(unittest.TestCase):
         manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
         self.assertTrue(self.tree.criterion("stock_daily", "missing_days_zero_or_recorded").passed)
 
+        manifest["session_gap_records"][0]["dates"] = [SESSIONS[1].isoformat()]
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+        self.assertFalse(self.tree.criterion("stock_daily", "missing_days_zero_or_recorded").passed)
+
     def test_turnover_coverage_counts_covered_symbols_not_files(self):
         # The criterion asks how much of the declared universe carries a real
         # turnover value, not whether every file happens to hold the column.
@@ -437,6 +455,20 @@ class ReadinessCriteriaTests(unittest.TestCase):
         self.assertTrue(self.tree.criterion("stock_daily",
                                             "price_limit_recheck_zero_breaches").passed)
 
+    def test_residual_evidence_requires_matching_scope_and_observations(self):
+        residuals = self.root / "evidence/residuals/manifest.json"
+        manifest = json.loads(residuals.read_text(encoding="utf-8"))
+        config = self.root / "config/datasets.json"
+        registry = json.loads(config.read_text(encoding="utf-8"))
+        registry["datasets"]["etf_adjustment_residuals"] = registry["datasets"]["adjustment_residuals"]
+        config.write_text(json.dumps(registry), encoding="utf-8")
+        name = "adjustment_residual_jumps_logged"
+        self.assertFalse(self.tree.criterion("etf_daily", name).passed)
+        self.assertTrue(self.tree.criterion("stock_daily", name).passed)
+        manifest["ex_dates_checked"] = 0
+        residuals.write_text(json.dumps(manifest), encoding="utf-8")
+        self.assertFalse(self.tree.criterion("stock_daily", name).passed)
+
     def test_residual_jumps_are_enumerated_before_the_criterion_answers(self):
         # The enumeration dataset decides; the adjusted run alone cannot.
         registry_path = self.root / "config/datasets.json"
@@ -475,6 +507,19 @@ class ReadinessCriteriaTests(unittest.TestCase):
         residuals.write_text(json.dumps(manifest), encoding="utf-8")
         self.assertTrue(self.tree.criterion("stock_daily",
                                             "adjustment_residual_jumps_logged").passed)
+
+    def test_etf_turnover_denominator_includes_candidates_without_bars(self):
+        path = self.root / "etf_universe/candidates.parquet"
+        write_table(path, [{"symbol": "sh510300"}, {"symbol": "sh510500"}])
+        self.tree.write_json("etf_universe/manifest.json", {"files": [
+            {"path": path.name, "rows": 2, "sha256": sha256(path)}]})
+        config = self.root / "config/datasets.json"
+        registry = json.loads(config.read_text(encoding="utf-8"))
+        registry["datasets"]["etf_universe"]["manifest"] = "etf_universe/manifest.json"
+        config.write_text(json.dumps(registry), encoding="utf-8")
+        result = self.tree.criterion("etf_daily", "turnover_coverage")
+        self.assertFalse(result.passed)
+        self.assertIn("1 of 2", result.detail)
 
     def test_etf_universe_must_be_rebuilt_from_listing_information(self):
         self.assertTrue(self.tree.criterion("etf_daily", "universe_rebuilt_from_listing").passed)

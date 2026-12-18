@@ -74,6 +74,9 @@ def main():
     registry = json.loads((PROJECT / "config/datasets.json").read_text(encoding="utf-8"))
     latest = max((PROJECT / "data/external/financial_originals").iterdir())
     index_path = latest / "announcement-index.json"
+    archive = json.loads((latest / "manifest.json").read_bytes())
+    if sha(index_path) != archive["announcement_index"]["sha256"]:
+        raise ValueError("Changed announcement index")
     original = json.loads(index_path.read_text(encoding="utf-8"))
     announced = {}
     for row in original["rows"]:
@@ -89,6 +92,8 @@ def main():
     validated = matched = 0
     for entry in files:
         symbol = entry["symbol"]
+        if entry.get("output_sha256") and sha(entry["path"]) != entry["output_sha256"]:
+            raise ValueError("Changed financial rows for " + symbol)
         table = pq.read_table(entry["path"], columns=["REPORT_DATE", "NOTICE_DATE", "UPDATE_DATE"])
         periods = {}
         for rd, nd, ud in zip(table.column("REPORT_DATE").to_pylist(),
@@ -101,7 +106,12 @@ def main():
             year, month, day = (int(part) for part in period.split("-"))
             following = periods.get(str(plus_year(date(year, month, day))))
             next_notice = following[0] if following else None
-            state = classify_update(notice, update, next_notice)
+            observed_update = classify_update(notice, update, next_notice)
+            # A current performance table has no verified first-disclosure values
+            # or historical share counts. A matching date cannot supply either.
+            unverified = (manifest.get("original_vintage_verified") is False
+                          or manifest.get("report_name") == "RPT_LICO_FN_CPD")
+            state = "snapshot_unverified" if unverified else observed_update
             counts[state] = counts.get(state, 0) + 1
             if notice and update and update > notice:
                 lag_days.append((date.fromisoformat(update) - date.fromisoformat(notice)).days)
@@ -109,7 +119,7 @@ def main():
                 validated += 1
                 matched += notice in announced[symbol][period]
             records.append({"symbol": symbol, "report_date": period, "available_at": notice,
-                            "provider_update_date": update, "update_classification": state})
+                            "provider_update_date": update, "observed_update": observed_update, "update_classification": state})
     lag_days.sort()
     output = PROJECT / "data/external/financial_availability" / (datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
     output.mkdir(parents=True)
@@ -122,6 +132,7 @@ def main():
                                      "historical_share_counts_and_corporate_actions"],
                   "source_manifest": str(manifest_path), "source_manifest_sha256": sha(manifest_path),
                   "original_announcement_index": str(index_path),
+                  "original_index_errors": archive.get("errors", []),
                   "original_announcement_index_sha256": sha(index_path)}
     table = pa.Table.from_pylist(records)
     table = table.replace_schema_metadata({b"stock.provenance": json.dumps(provenance).encode()})

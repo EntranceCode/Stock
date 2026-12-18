@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-10-14T11:59:08.418067+00:00",
-  "output": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261014T115907Z_5c19f323",
-  "as_of": "2026-10-14",
+  "generated_at": "2026-12-17T10:44:53.801523+00:00",
+  "output": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261217T104452Z_2f5b3b9c",
+  "as_of": "2026-10-07",
   "backtest_ready": false,
   "source_sheets": [
     {
@@ -36,7 +36,7 @@
     {
       "dataset": "szse_delisted",
       "sheet": "终止上市",
-      "rows": 208,
+      "rows": 214,
       "columns": [
         "证券代码",
         "证券简称",
@@ -47,7 +47,7 @@
     {
       "dataset": "szse_name_changes",
       "sheet": "简称变更",
-      "rows": 7493,
+      "rows": 7489,
       "columns": [
         "变更日期",
         "证券代码",
@@ -59,7 +59,7 @@
     {
       "dataset": "sse_delisted_main",
       "sheet": "终止上市公司",
-      "rows": 156,
+      "rows": 158,
       "columns": [
         "原公司代码",
         "原公司简称",
@@ -70,7 +70,7 @@
     {
       "dataset": "sse_current",
       "sheet": "pageHelp.data",
-      "rows": 1632,
+      "rows": 1633,
       "columns": [
         "COMPANY_ABBR_EN",
         "LIST_BOARD",
@@ -90,14 +90,18 @@
     }
   ],
   "staged_counts": {
-    "listing_candidates": 4901,
-    "name_events": 7493,
-    "current_metadata_snapshot": 2905
+    "listing_candidates": 4897,
+    "name_events": 7489,
+    "current_metadata_snapshot": 2900
   },
   "name_event_start": "1994-01-03",
-  "name_event_end": "2026-10-14",
-  "local_codes_with_listing_reference": 4215,
+  "name_event_end": "2026-09-30",
+  "local_codes_with_listing_reference": 4212,
   "local_codes_without_listing_reference": [
+    "000016",
+    "002717",
+    "002731",
+    "301139",
     "600053",
     "600079",
     "600080",
@@ -120,7 +124,6 @@
     "600363",
     "600365",
     "600370",
-    "600381",
     "600423",
     "600439",
     "600476",
@@ -142,6 +145,8 @@
     "600889",
     "600965",
     "601010",
+    "601059",
+    "601198",
     "601718",
     "603008",
     "603021",
@@ -152,9 +157,7 @@
     "603378",
     "603398",
     "603429",
-    "603517",
-    "603557",
-    "603595"
+    "603557"
   ],
   "delisted_A_codes_in_sources": 330,
   "delisted_A_codes_missing_local_prices": [
@@ -792,7 +795,293 @@
       "reason": "Dates disagree; source/venue/prelisting/relisting semantics require review, no bars removed"
     }
   ],
-  "quarantined_rows": [],
+  "quarantined_rows": [
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_current.xlsx",
+      "source_sha256": "c3fd2af580c22a619ca88bbc40de8d29b9f25b159f2a1422106c6225ce25f923",
+      "source_row": 517,
+      "source_retrieved_at": "2026-12-17T10:28:55.389288+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_current",
+      "reason": "Source date outside supported snapshot bounds: 2026-11-03",
+      "raw_record": {
+        "板块": "主板",
+        "公司全称": "皇冠新材料科技股份有限公司",
+        "英文名称": "Crown New Materials Technology Co., Ltd.",
+        "注册地址": "广东省中山市横栏镇茂辉工业区乐丰六路10号之1",
+        "A股代码": "001381",
+        "A股简称": "皇冠新材",
+        "A股上市日期": "2026-11-03",
+        "A股总股本": "468,980,000",
+        "A股流通股本": "44,097,241",
+        "B股代码": "",
+        "B股 简 称": "",
+        "B股上市日期": "",
+        "B股总股本": "0",
+        "B股流通股本": "0",
+        "地      区": "华南",
+        "省    份": "广东",
+        "城     市": "中山市",
+        "所属行业": "C 制造业",
+        "公司网址": "www.crown.com.cn",
+        "目前尚未盈利": "否",
+        "具有表决权差异安排": "否",
+        "具有协议控制架构": "否"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_current.xlsx",
+      "source_sha256": "c3fd2af580c22a619ca88bbc40de8d29b9f25b159f2a1422106c6225ce25f923",
+      "source_row": 2835,
+      "source_retrieved_at": "2026-12-17T10:28:55.389288+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_current",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-15",
+      "raw_record": {
+        "板块": "创业板",
+        "公司全称": "南通联亚药业股份有限公司",
+        "英文名称": "Novast Laboratories, Limited",
+        "注册地址": "江苏省南通市经济技术开发区综合保税区广兴路1号",
+        "A股代码": "301569",
+        "A股简称": "联亚药业",
+        "A股上市日期": "2026-10-15",
+        "A股总股本": "891,597,091",
+        "A股流通股本": "116,847,958",
+        "B股代码": "",
+        "B股 简 称": "",
+        "B股上市日期": "",
+        "B股总股本": "0",
+        "B股流通股本": "0",
+        "地      区": "华东",
+        "省    份": "江苏",
+        "城     市": "南通市",
+        "所属行业": "C 制造业",
+        "公司网址": "www.novast.cn",
+        "目前尚未盈利": "否",
+        "具有表决权差异安排": "否",
+        "具有协议控制架构": "否"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_current.xlsx",
+      "source_sha256": "c3fd2af580c22a619ca88bbc40de8d29b9f25b159f2a1422106c6225ce25f923",
+      "source_row": 2882,
+      "source_retrieved_at": "2026-12-17T10:28:55.389288+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_current",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-13",
+      "raw_record": {
+        "板块": "创业板",
+        "公司全称": "粤芯半导体技术股份有限公司",
+        "英文名称": "CanSemi Technology Inc.",
+        "注册地址": "广东省广州市黄埔区凤凰五路28号",
+        "A股代码": "301660",
+        "A股简称": "粤芯半导体-U",
+        "A股上市日期": "2026-10-13",
+        "A股总股本": "2,955,133,397",
+        "A股流通股本": "243,784,639",
+        "B股代码": "",
+        "B股 简 称": "",
+        "B股上市日期": "",
+        "B股总股本": "0",
+        "B股流通股本": "0",
+        "地      区": "华南",
+        "省    份": "广东",
+        "城     市": "广州市",
+        "所属行业": "C 制造业",
+        "公司网址": "www.cansemitech.com",
+        "目前尚未盈利": "是",
+        "具有表决权差异安排": "否",
+        "具有协议控制架构": "否"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_current.xlsx",
+      "source_sha256": "c3fd2af580c22a619ca88bbc40de8d29b9f25b159f2a1422106c6225ce25f923",
+      "source_row": 2883,
+      "source_retrieved_at": "2026-12-17T10:28:55.389288+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_current",
+      "reason": "Source date outside supported snapshot bounds: 2026-12-08",
+      "raw_record": {
+        "板块": "创业板",
+        "公司全称": "苏州猎奇智能设备股份有限公司",
+        "英文名称": "Suzhou Lieqi Intelligent Equipment Co., Ltd.",
+        "注册地址": "江苏省昆山市玉山镇新塘路826号12栋、13栋",
+        "A股代码": "301661",
+        "A股简称": "猎奇智能",
+        "A股上市日期": "2026-12-08",
+        "A股总股本": "55,000,000",
+        "A股流通股本": "9,141,014",
+        "B股代码": "",
+        "B股 简 称": "",
+        "B股上市日期": "",
+        "B股总股本": "0",
+        "B股流通股本": "0",
+        "地      区": "华东",
+        "省    份": "江苏",
+        "城     市": "苏州市",
+        "所属行业": "C 制造业",
+        "公司网址": "suzhoulieqi.com",
+        "目前尚未盈利": "否",
+        "具有表决权差异安排": "否",
+        "具有协议控制架构": "否"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_current.xlsx",
+      "source_sha256": "c3fd2af580c22a619ca88bbc40de8d29b9f25b159f2a1422106c6225ce25f923",
+      "source_row": 2905,
+      "source_retrieved_at": "2026-12-17T10:28:55.389288+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_current",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-22",
+      "raw_record": {
+        "板块": "创业板",
+        "公司全称": "广州通则康威科技股份有限公司",
+        "英文名称": "Tozed Kangwei Tech Co., Ltd",
+        "注册地址": "广东省广州市南沙区香江金融商务中心南沙街金隆37号1301房",
+        "A股代码": "301718",
+        "A股简称": "通则康威",
+        "A股上市日期": "2026-10-22",
+        "A股总股本": "145,769,200",
+        "A股流通股本": "34,566,535",
+        "B股代码": "",
+        "B股 简 称": "",
+        "B股上市日期": "",
+        "B股总股本": "0",
+        "B股流通股本": "0",
+        "地      区": "华南",
+        "省    份": "广东",
+        "城     市": "广州市",
+        "所属行业": "C 制造业",
+        "公司网址": "www.gztozed.com",
+        "目前尚未盈利": "否",
+        "具有表决权差异安排": "否",
+        "具有协议控制架构": "否"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+      "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+      "source_row": 7,
+      "source_retrieved_at": "2026-12-17T10:28:56.646300+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_delisted",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-23",
+      "raw_record": {
+        "证券代码": "000016",
+        "证券简称": "*ST康佳A",
+        "上市日期": "1992-03-27",
+        "终止上市日期": "2026-10-23"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+      "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+      "source_row": 141,
+      "source_retrieved_at": "2026-12-17T10:28:56.646300+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_delisted",
+      "reason": "Source date outside supported snapshot bounds: 2026-12-14",
+      "raw_record": {
+        "证券代码": "002717",
+        "证券简称": "*ST岭南",
+        "上市日期": "2014-02-19",
+        "终止上市日期": "2026-12-14"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+      "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+      "source_row": 142,
+      "source_retrieved_at": "2026-12-17T10:28:56.646300+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_delisted",
+      "reason": "Source date outside supported snapshot bounds: 2026-11-13",
+      "raw_record": {
+        "证券代码": "002731",
+        "证券简称": "萃华退",
+        "上市日期": "2014-11-04",
+        "终止上市日期": "2026-11-13"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+      "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+      "source_row": 155,
+      "source_retrieved_at": "2026-12-17T10:28:56.646300+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_delisted",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-23",
+      "raw_record": {
+        "证券代码": "200016",
+        "证券简称": "*ST康佳B",
+        "上市日期": "1992-03-27",
+        "终止上市日期": "2026-10-23"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+      "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+      "source_row": 170,
+      "source_retrieved_at": "2026-12-17T10:28:56.646300+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_delisted",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-16",
+      "raw_record": {
+        "证券代码": "200706",
+        "证券简称": "瓦轴B",
+        "上市日期": "1997-03-25",
+        "终止上市日期": "2026-10-16"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
+      "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
+      "source_row": 215,
+      "source_retrieved_at": "2026-12-17T10:28:56.646300+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "szse_delisted",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-28",
+      "raw_record": {
+        "证券代码": "301139",
+        "证券简称": "元道退",
+        "上市日期": "2022-07-08",
+        "终止上市日期": "2026-10-28"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+      "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+      "source_row": 136,
+      "source_retrieved_at": "2026-12-17T10:28:58.111004+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "sse_delisted_main",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-19",
+      "raw_record": {
+        "原公司代码": "601059",
+        "原公司简称": "信达证券",
+        "上市日期": "20230201",
+        "终止上市日期": "20261019"
+      }
+    },
+    {
+      "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
+      "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
+      "source_row": 137,
+      "source_retrieved_at": "2026-12-17T10:28:58.111004+00:00",
+      "snapshot_as_of": "2026-10-07",
+      "source_dataset": "sse_delisted_main",
+      "reason": "Source date outside supported snapshot bounds: 2026-10-19",
+      "raw_record": {
+        "原公司代码": "601198",
+        "原公司简称": "东兴证券",
+        "上市日期": "20150226",
+        "终止上市日期": "20261019"
+      }
+    }
+  ],
   "readiness_gaps": [
     "full_exchange_and_lifecycle_coverage",
     "delisting_date_boundary_and_relisting",

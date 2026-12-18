@@ -56,15 +56,28 @@ def newest_staging() -> dict[str, Path]:
     return {symbol: path for symbol, (_, path) in newest.items()}
 
 
-def build(project_root: Path) -> tuple[dict, Path, list[str]]:
+def build(project_root: Path, *, base=None, batch=None) -> tuple[dict, Path, list[str]]:
     import pyarrow as pa
     import pyarrow.parquet as pq
 
     project_root = Path(project_root)
     config = json.loads((project_root / "config/datasets.json").read_text(encoding="utf-8"))
-    registered_manifest_path = Path(config["datasets"]["etf_daily"]["manifest"])
+    registered_manifest_path = (project_root / (base or config["datasets"]["etf_daily"]["manifest"])).resolve()
     registered = json.loads(registered_manifest_path.read_text(encoding="utf-8"))
-    staging = newest_staging()
+    gap_records = []
+    if batch:
+        batch = json.loads(Path(batch).read_bytes())
+        if not batch.get("complete") or batch.get("errors"):
+            raise ValueError("Incomplete ETF history batch")
+        observations = {item["symbol"]: item for item in batch["observations"]}
+        staging = {item["symbol"]: Path(item["output"]) for item in batch["files"]}
+        for item in batch["files"]:
+            if sha(staging[item["symbol"]]) != item["output_sha256"]:
+                raise ValueError("Changed ETF staging file")
+    else:
+        staging = newest_staging()
+    if not registered.get("files") or registered.get("errors"):
+        raise ValueError("No complete ETF price record")
 
     output = project_root / "data/external/etf_daily_enriched" / (
         datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
@@ -73,13 +86,35 @@ def build(project_root: Path) -> tuple[dict, Path, list[str]]:
     for entry in registered.get("files", []):
         symbol = str(entry.get("symbol"))
         bare = symbol[2:] if symbol[:2] in ("sh", "sz") else symbol
+        if sha(Path(entry["path"])) != entry["sha256"]:
+            raise ValueError(f"{symbol}: changed registered bars")
         bars = pq.read_table(Path(entry["path"])).to_pylist()
         staged_path = staging.get(bare)
         staged_rows = pq.read_table(staged_path).to_pylist() if staged_path else []
         staged = {day_of(row["trade_date"]): row for row in staged_rows}
         series = {day_of(row["trade_date"]): row for row in bars}
+        if batch:
+            item = observations[bare]
+            if sha(Path(item["path"])) != item["sha256"]:
+                raise ValueError("Changed ETF status evidence")
+            observed = pq.read_table(item["path"], columns=["trade_date", "symbol", "provider_trade_status"]).to_pylist()
+            if (len(observed) != item["rows"] or any(r["symbol"] != bare for r in observed)
+                    or len({r["trade_date"] for r in observed}) != len(observed)
+                    or {day_of(r["trade_date"]) for r in observed if r["provider_trade_status"] == 1} != set(staged)):
+                raise ValueError("Invalid ETF status observations")
+            halted = [day_of(r["trade_date"]) for r in observed if r["provider_trade_status"] == 0
+                      and min(series) < day_of(r["trade_date"]) < max(series)]
+            if halted:
+                gap_records.append(dict(symbol=symbol, dates=halted, cause="provider_halt_observation",
+                                        source=item["path"], sha256=item["sha256"]))
         only_registered = sorted(set(series) - set(staged))
         only_staged = sorted(set(staged) - set(series))
+        if len(series) != len(bars) or len(staged) != len(staged_rows) or len(bars) != entry["rows"]:
+            problems.append(f"{symbol}: duplicate dates or unexpected row count")
+        if only_registered or only_staged:
+            problems.append(f"{symbol}: different trading sessions")
+        if any(row["symbol"] != bare for row in bars + staged_rows):
+            problems.append(f"{symbol}: unexpected security")
         mismatches = []
         for day in sorted(set(series) & set(staged)):
             for field in ("open", "high", "low", "close"):
@@ -98,7 +133,8 @@ def build(project_root: Path) -> tuple[dict, Path, list[str]]:
         for row in bars:
             day = day_of(row["trade_date"])
             staged_row = staged.get(day, {})
-            enriched.append({**row, **{field: staged_row.get(field) for field in STAGING_FIELDS}})
+            enriched.append({**row, **{field: staged_row.get(field) for field in STAGING_FIELDS},
+                             "turnover": staged_row.get("turnover_cny_reported")})
         path = output / "stocks" / (bare + "_daily_enriched.parquet")
         table = pa.Table.from_pylist(enriched).replace_schema_metadata({
             b"stock.provenance": json.dumps({
@@ -123,11 +159,15 @@ def build(project_root: Path) -> tuple[dict, Path, list[str]]:
         "run_id": output.name, "output": str(output),
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "backtest_ready": False,
+        "as_of": registered.get("as_of"),
+        "readiness_gaps": ["sample_universe", "historical_tradability_unverified",
+                           "provider_status_only", "available_at_unknown"],
         "purpose": "registered ETF daily bars joined with provider staging fields "
                    "(turnover, share volume, previous close, trade status)",
         "source_manifests": [
             {"path": str(registered_manifest_path), "sha256": sha(registered_manifest_path),
              "role": "registered ETF daily bars (price record)"}],
+        "session_gap_records": gap_records,
         "cross_verification": cross_checks,
         "cross_verification_problems": problems,
         "symbols": len(files), "rows": sum(item["rows"] for item in files),
@@ -143,9 +183,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--register", action="store_true",
                         help="replace the registered etf_daily dataset with this run")
+    parser.add_argument("--base", type=Path, help="Explicit ETF daily manifest for rebuilding the registered run")
+    parser.add_argument("--batch", type=Path, help="Verified BaoStock history manifest")
     args = parser.parse_args()
 
-    manifest, manifest_path, problems = build(PROJECT)
+    manifest, manifest_path, problems = build(PROJECT, base=args.base, batch=args.batch)
     print(json.dumps({"output": str(manifest_path), "symbols": manifest["symbols"],
                       "rows": manifest["rows"], "rows_with_turnover": manifest["rows_with_turnover"],
                       "cross_verification_problems": problems}, ensure_ascii=False))

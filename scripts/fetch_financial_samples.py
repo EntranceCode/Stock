@@ -71,7 +71,7 @@ def main(argv=None):
     for index, symbol in enumerate(symbols, 1):
         params = {"reportName": manifest["report_name"], "columns": "ALL",
                   "filter": f'(SECURITY_CODE="{symbol}")(REPORT_DATE>=\'2018-01-01\')',
-                  "pageSize": 200, "pageNumber": 1, "sortColumns": "REPORT_DATE", "sortTypes": -1,
+                  "pageSize": 50, "pageNumber": 1, "sortColumns": "REPORT_DATE", "sortTypes": -1,
                   "source": "WEB", "client": "WEB"}
         try:
             raw = output / "raw" / f"{symbol}.json"

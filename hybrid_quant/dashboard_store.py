@@ -166,8 +166,8 @@ class DashboardStore:
 
         reports, report_values = {}, {}
         for name, filename in (("readiness", "reports/readiness/latest.json"),
-                               ("security_audit", "security-reference-audit.json"),
-                               ("retired_prices", "missing-retired-prices.json")):
+                               ("security_audit", "reports/security-reference-audit.json"),
+                               ("retired_prices", "reports/missing-retired-prices.json")):
             path = self.project_root / filename
             try:
                 value = self._object(path)

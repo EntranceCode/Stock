@@ -223,7 +223,9 @@ def main():
     table = pa.Table.from_pandas(frame, preserve_index=False)
     table = table.replace_schema_metadata({**(table.schema.metadata or {}), b"stock.provenance": json.dumps(provenance).encode()})
     pq.write_table(table, output / "events.parquet", compression="zstd")
+    path = output / "events.parquet"
     manifest = {**provenance, "output": str(output), "rows": len(frame), "errors": errors,
+                "files": [{"path": str(path), "rows": len(frame), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}],
                 "source_download_errors": [item for item in original["errors"] if not (args.issuer_source and item.get("symbol") == "511010")],
                 "source_error_history": original["errors"] + (stock_manifest.get("errors", []) if stock_manifest else []),
                 "excluded_plans": len(excluded),

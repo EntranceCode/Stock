@@ -64,7 +64,8 @@ def build(project_root: Path) -> tuple[dict, Path]:
     config = json.loads((project_root / "config/datasets.json").read_text(encoding="utf-8"))
     financials_manifest_path = inside(Path(config["datasets"]["financials"]["manifest"]), project_root)
     financials = json.loads(financials_manifest_path.read_text(encoding="utf-8"))
-    raw_root = inside(Path(financials["cached_snapshot"]) / "raw", project_root)
+    raw_root = inside(Path(financials.get("cached_snapshot") or financials_manifest_path.parent) / "raw", project_root)
+    pages = {e["page"]: e for e in financials.get("pages", [])}
     entries = sorted(financials["files"], key=lambda entry: entry["symbol"])
     stride = max(1, len(entries) // SAMPLE_SECURITIES)
     sampled = entries[::stride][:SAMPLE_SECURITIES]
@@ -81,19 +82,36 @@ def build(project_root: Path) -> tuple[dict, Path]:
     comparisons, unresolved = [], []
     for entry in sampled:
         symbol = entry["symbol"]
-        capture = raw_root / f"{symbol}.json"
-        if not capture.is_file():
-            unresolved.append({"symbol": symbol, "reason": "raw provider capture is missing"})
-            continue
-        raw = json.loads(capture.read_text(encoding="utf-8"))
-        original = {str(row.get("REPORT_DATE"))[:10]: notice_key(row.get("NOTICE_DATE"))
-                    for row in raw.get("payload", {}).get("result", {}).get("data", [])}
-        table = pq.read_table(entry["path"], columns=["REPORT_DATE", "NOTICE_DATE"])
+        use_page = entry.get("report_name", financials.get("report_name")) == "RPT_LICO_FN_CPD"
+        columns = ["REPORT_DATE", "NOTICE_DATE"] + (["source_page"] if use_page else [])
+        table = pq.read_table(entry["path"], columns=columns)
         rows = table.to_pylist()
         if not rows:
             unresolved.append({"symbol": symbol, "reason": "normalized parquet holds no rows"})
             continue
-        row = rows[0]  # the provider sorts by REPORT_DATE descending: the latest report
+        row = max(rows, key=lambda r: str(r["REPORT_DATE"]))
+        if entry.get("output_sha256") and sha256(Path(entry["path"])) != entry["output_sha256"]:
+            raise ValueError("Changed normalized financial file")
+        if use_page:
+            reference = pages[row["source_page"]]
+            capture = inside(Path(reference["path"]), project_root)
+            if sha256(capture) != reference["sha256"]:
+                raise ValueError("Changed performance report page")
+            raw = json.loads(capture.read_bytes())
+            data = json.loads(raw["response_text"])["result"]["data"]
+            original = {r["REPORTDATE"][:10]: notice_key(r["NOTICE_DATE"]) for r in data
+                        if r["SECURITY_CODE"] == symbol}
+        else:
+            capture = inside(Path(entry.get("source_original_file") or raw_root / f"{symbol}.json"), project_root)
+            if not capture.is_file():
+                unresolved.append({"symbol": symbol, "reason": "raw provider capture is missing"})
+                continue
+            if entry.get("source_sha256") and sha256(capture) != entry["source_sha256"]:
+                raise ValueError("Changed financial capture")
+            raw = json.loads(capture.read_bytes())
+            payload = raw.get("payload") or json.loads(raw["response_text"])
+            original = {str(r.get("REPORT_DATE"))[:10]: notice_key(r.get("NOTICE_DATE"))
+                        for r in payload["result"]["data"] if r.get("SECURITY_CODE", symbol) == symbol}
         report_date = str(row["REPORT_DATE"])[:10]
         record = {"symbol": symbol, "report_date": report_date,
                   "normalized_notice_date": notice_key(row["NOTICE_DATE"])}
@@ -103,7 +121,7 @@ def build(project_root: Path) -> tuple[dict, Path]:
             unresolved.append({"symbol": symbol, "reason": record["reason"]})
         else:
             record["original_notice_date"] = original[report_date]
-            record["matched"] = record["normalized_notice_date"] == original[report_date]
+            record["matched"] = bool(original[report_date] and record["normalized_notice_date"] == original[report_date])
         comparisons.append(record)
 
     sample_path = run_dir / "sample_comparison.jsonl"
