@@ -16,7 +16,13 @@ dist/
 /.venv/
 /data/
 /docs/investment-plan.*
-/reports/causal/
-/reports/hybrid/
+/reports/causal/*
+!/reports/causal/20261215T113203Z_a2635e0e/
+!/reports/causal/20261215T113221Z_8e5d8bcb/
+/reports/hybrid/*
+!/reports/hybrid/20261215T120126Z_3d26f9c0/
+/reports/quality/
+/reports/causal_validation/*
+!/reports/causal_validation/20261215T113215Z_2ed2f1e7/
 .env
 .env.*

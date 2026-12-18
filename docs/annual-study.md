@@ -30,7 +30,7 @@
 
 ## 哪些条件保持不变
 
-- **个股**　[年度入选名单](../hybrid_quant/annual_selection.json)由[因子实验仓](https://github.com/EntranceCode/astock-factor-lab)按年初首个交易日收盘截面导出。沿用 `size` 因子，即近 20 日平均成交额的负对数。至少 60 条连续观察、正常交易、非 ST，截面至少 100 只。取因子最高五分位，剔除组内当日成交额最低的 20%，限制收盘价不高于 20 元。按代码排序后每年重置随机种子 7，抽取 10 只，每只占初始预算的 5%。按 100 股取整，三年分别实际持有 9、7、8 只，空余额度留现金。逐日比较七组个股持仓。
+- **个股**　[年度入选名单](../hybrid_quant/annual_selection.json)由[选股脚本](../eval/annual_selection.py)按年初首个交易日收盘截面导出。沿用 `size` 因子，即近 20 日平均成交额的负对数。至少 60 条连续观察、正常交易、非 ST，截面至少 100 只。取因子最高五分位，剔除组内当日成交额最低的 20%，限制收盘价不高于 20 元。按代码排序后每年重置随机种子 7，抽取 10 只，每只占初始预算的 5%。按 100 股取整，三年分别实际持有 9、7、8 只，空余额度留现金。逐日比较七组个股持仓。
 - **ETF**　剩余 50% 初始预算分别留现金、每月轮动或年初一次买入指定基金。轮动在每月首个交易日收盘计算过去 60 个交易日含分红总回报，选择最高且为正的一只，同分按代码升序，否则保留现金。三个年度各有 4、4、1 个月没有正信号。持有组不按月再平衡。
 - **动态组**　按组合日终净值高点计算回撤。在 8%、12%、16%、20% 处将 ETF 目标从 50% 依次降为 40%、25%、12.5%、0%。回撤连续 10 个交易日低于当前触发线减 2 个百分点后恢复一级，达到 20% 则锁定到年末。月中只减仓，补仓等月度决策。上次卖单遇跌停时，若最新降档要求卖得更多，仅以新单替换该基金旧单。该机制不卖个股，实际仓位可能偏离目标。
 - **执行**　收盘决策，下一交易日开盘尝试成交。费用采用情景参数，佣金万三、最低 5 元，股票卖出另按万五计税，未计滑点和红利税。除息前持有的份额在除息日计入应收，支付日收盘转入现金。年末无虚拟卖出，2024 年动态组最后一笔减仓委托仍待成交。
@@ -41,24 +41,18 @@
 
 2023–2025 已在过往实验中使用，封存样本外交易日为零。固定历史样本存在幸存者偏差。全市场挂牌与退市边界、历史行业、停复牌、完整公司行动和行情修订时点仍需补证。ETF 未核验盘口深度和全量停牌。此处只审计研究情景，`backtest_ready=false`，尚未评价投资有效性。
 
-[旧四组实验](shared-research.md)的 2024 年固定轮动、留现金两条日终账本必须逐项保持一致。实验仓另从原始收盘价、股息和开盘价复算 36 个决策日、144 个评分、5,089 条日终记录、258 笔成交和分基金损益。年度程序最后写入清单，工作台检查 138 个结果文件及摘要和账本的一致性。
+[旧四组实验](shared-research.md)的 2024 年固定轮动、留现金两条日终账本必须逐项保持一致。[独立审计](../verify/audit_annual.py)另从原始收盘价、股息和开盘价复算 36 个决策日、144 个评分、5,089 条日终记录、258 笔成交和分基金损益。年度程序最后写入清单，工作台检查 138 个结果文件及摘要和账本的一致性。
 
 ## 本地复现
 
-在 Stock 根目录使用 PowerShell。实验仓需要已有的 `data/raw` 历史分区和 `data/etf_2024/cfe09f08c82e` 原始快照。先按实验仓说明安装依赖。下列采集命令仅补充缺少的年度日历、腾讯行情和公告，未在 GitHub 发布原始行情或 PDF。历史响应发生变化时应调查来源差异，保留原校验值。
+在 Stock 根目录激活本仓虚拟环境。所需的本地材料包括 `data/raw` 分区、`data/etf_2024/cfe09f08c82e` 和 `data/research/annual`。先按[归档说明](evidence-archive.md)复查来源。新采集响应可能变化，不能用新数据覆盖冻结材料。
 
 ```powershell
-$lab = (Resolve-Path "../A股量化系统设计").Path
-$python = "$lab/.venv/Scripts/python.exe"
-& $python "$lab/eval/annual_selection.py" --check hybrid_quant/annual_selection.json
-if ($LASTEXITCODE -ne 0) { throw "年度选股不一致" }
-& $python scripts/fetch_annual_evidence.py
-if ($LASTEXITCODE -ne 0) { throw "采集失败" }
-$run = & $python -B -m hybrid_quant.annual --lab-root $lab
-if ($LASTEXITCODE -ne 0) { throw "年度回放失败" }
-& $python "$lab/verify/audit_annual.py" --run $run --stock-root . --lab-root $lab
-if ($LASTEXITCODE -ne 0) { throw "独立核对失败" }
-& $python -B -m hybrid_quant serve --port 8765
+python -B -m hybrid_quant study
+if ($LASTEXITCODE -ne 0) { throw "年度复核失败，请排查输入和账户差异" }
+python -B -m hybrid_quant serve --port 8765
 ```
+
+`study` 重新计算名单，在暂存目录完成回放，调用独立解释器核账，再比较[原始输出清单](annual-reference.json)及[独立审计回执](annual-audit.json)。清单来自合并前批次 `20261216T234742Z_665381ce`。文件哈希按原 Windows 字节计算，其他平台换行差异也会被报告。复核成功后，程序将该批次移入 `reports/research/annual/`。
 
 打开[工作台概览](http://127.0.0.1:8765/#overview)，按年份切换七组账户。下一步应提前冻结候选方案、费用压力情景、连续账户和评估窗口，记录已用样本，再用未参与开发的数据验证。

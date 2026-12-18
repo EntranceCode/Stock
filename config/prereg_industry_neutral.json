@@ -1,0 +1,34 @@
+{
+ "experiment": "size_industry_neutral",
+ "preregistered_at": "2026-12-07T19:45+08:00",
+ "status": "PRE_REGISTERED_BEFORE_RUN",
+ "question": "size（-ln 20日均成交额）的超额收益，有多少来自行业配置、多少来自行业内选股？",
+ "method": {
+  "do": "行业内截面排名（industry-neutral rank）",
+  "not_do": "不做回归残差（10 只票样本下回归不稳，且残差法对行业哑变量共线敏感）",
+  "steps": [
+   "每个交易日，在每个行业内对 f_size 做 rank(pct=True)",
+   "再用这个行业内百分位跨行业 qcut 五组，取 Q5",
+   "其余口径与 eval/bt.py 完全一致：T 收盘信号 / T+1 开盘买 / T+2 开盘卖 / 可成交过滤 / 20bp 双边"
+  ],
+  "industry_source": "baostock query_stock_industry()（证监会一级分类，无 token）",
+  "industry_asof": "该接口只返回当前行业快照，无历史变更日期 — 属已知前视风险，见 known_bias"
+ },
+ "judgement": {
+  "metric": "size Q5 多头净夏普（20bp）",
+  "baseline_in_sample": 0.623,
+  "kill_threshold": 0.3,
+  "rule": "中性化后净夏普 < 0.3 → 判定「大半收益来自行业配置，因子需重新定性」",
+  "no_post_hoc_softening": "不许事后解释成「仍有效只是弱了」。<0.3 就是 <0.3。"
+ },
+ "must_report": [
+  "中性化前后 Q5 的行业分布表（哪些行业被超配）",
+  "中性化前后的净年化、净夏普、年换手、逐年净收益",
+  "行业分类的时点问题与偏差方向"
+ ],
+ "known_bias": {
+  "lookahead": "行业为当前快照，用它回填 2015 年的持仓分布属于前视",
+  "direction": "小市值/低流动性票多分布在后来的「传统行业」（机械、化工、纺织、房地产）。用当前行业回填，等于提前知道「这只票后来属于哪个行业」，会高估行业中性化的效果（即让中性化后的数字偏好看），不会高估因子本身。因此若中性化后仍 <0.3，这个结论是稳健的（真实情况只会更差）。"
+ },
+ "t_stat_caveat": "本文所有 t 均为「逐日 IC 的 mean/std × √有效日」，而 IC 用 5 日前瞻收益、相邻日高度重叠，t 被高估；只能同窗口横向比，不能当绝对显著性。"
+}

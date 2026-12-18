@@ -1,0 +1,1696 @@
+{
+  "2024-01-02": {
+    "local_files": 4112,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3211,
+    "only_cache": 48
+  },
+  "2024-01-03": {
+    "local_files": 4112,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3211,
+    "only_cache": 48
+  },
+  "2024-01-04": {
+    "local_files": 4112,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3211,
+    "only_cache": 48
+  },
+  "2024-01-05": {
+    "local_files": 4113,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3212,
+    "only_cache": 48
+  },
+  "2024-01-08": {
+    "local_files": 4113,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3212,
+    "only_cache": 48
+  },
+  "2024-01-09": {
+    "local_files": 4112,
+    "cache": 949,
+    "common": 900,
+    "only_local": 3212,
+    "only_cache": 49
+  },
+  "2024-01-10": {
+    "local_files": 4114,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3213,
+    "only_cache": 48
+  },
+  "2024-01-11": {
+    "local_files": 4115,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3214,
+    "only_cache": 48
+  },
+  "2024-01-12": {
+    "local_files": 4113,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3212,
+    "only_cache": 48
+  },
+  "2024-01-15": {
+    "local_files": 4115,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3214,
+    "only_cache": 48
+  },
+  "2024-01-16": {
+    "local_files": 4116,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3215,
+    "only_cache": 48
+  },
+  "2024-01-17": {
+    "local_files": 4116,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3215,
+    "only_cache": 48
+  },
+  "2024-01-18": {
+    "local_files": 4117,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3216,
+    "only_cache": 48
+  },
+  "2024-01-19": {
+    "local_files": 4118,
+    "cache": 949,
+    "common": 901,
+    "only_local": 3217,
+    "only_cache": 48
+  },
+  "2024-01-22": {
+    "local_files": 4119,
+    "cache": 949,
+    "common": 902,
+    "only_local": 3217,
+    "only_cache": 47
+  },
+  "2024-01-23": {
+    "local_files": 4119,
+    "cache": 949,
+    "common": 902,
+    "only_local": 3217,
+    "only_cache": 47
+  },
+  "2024-01-24": {
+    "local_files": 4121,
+    "cache": 949,
+    "common": 902,
+    "only_local": 3219,
+    "only_cache": 47
+  },
+  "2024-01-25": {
+    "local_files": 4122,
+    "cache": 949,
+    "common": 902,
+    "only_local": 3220,
+    "only_cache": 47
+  },
+  "2024-01-26": {
+    "local_files": 4121,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3219,
+    "only_cache": 46
+  },
+  "2024-01-29": {
+    "local_files": 4122,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3220,
+    "only_cache": 46
+  },
+  "2024-01-30": {
+    "local_files": 4122,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3220,
+    "only_cache": 46
+  },
+  "2024-01-31": {
+    "local_files": 4122,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3220,
+    "only_cache": 46
+  },
+  "2024-02-01": {
+    "local_files": 4122,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3220,
+    "only_cache": 46
+  },
+  "2024-02-02": {
+    "local_files": 4122,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3220,
+    "only_cache": 46
+  },
+  "2024-02-05": {
+    "local_files": 4122,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3220,
+    "only_cache": 46
+  },
+  "2024-02-06": {
+    "local_files": 4124,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3222,
+    "only_cache": 46
+  },
+  "2024-02-07": {
+    "local_files": 4124,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3222,
+    "only_cache": 46
+  },
+  "2024-02-08": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-02-19": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-02-20": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-02-21": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-02-22": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-02-23": {
+    "local_files": 4124,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3222,
+    "only_cache": 46
+  },
+  "2024-02-26": {
+    "local_files": 4123,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3221,
+    "only_cache": 46
+  },
+  "2024-02-27": {
+    "local_files": 4124,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3222,
+    "only_cache": 46
+  },
+  "2024-02-28": {
+    "local_files": 4124,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3222,
+    "only_cache": 46
+  },
+  "2024-02-29": {
+    "local_files": 4124,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3222,
+    "only_cache": 46
+  },
+  "2024-03-01": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-03-04": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-03-05": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-03-06": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-03-07": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-03-08": {
+    "local_files": 4126,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3224,
+    "only_cache": 46
+  },
+  "2024-03-11": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-03-12": {
+    "local_files": 4126,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3224,
+    "only_cache": 46
+  },
+  "2024-03-13": {
+    "local_files": 4127,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3225,
+    "only_cache": 46
+  },
+  "2024-03-14": {
+    "local_files": 4127,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3225,
+    "only_cache": 46
+  },
+  "2024-03-15": {
+    "local_files": 4126,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3224,
+    "only_cache": 46
+  },
+  "2024-03-18": {
+    "local_files": 4125,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-03-19": {
+    "local_files": 4127,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3225,
+    "only_cache": 46
+  },
+  "2024-03-20": {
+    "local_files": 4128,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3227,
+    "only_cache": 47
+  },
+  "2024-03-21": {
+    "local_files": 4128,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3227,
+    "only_cache": 47
+  },
+  "2024-03-22": {
+    "local_files": 4128,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3227,
+    "only_cache": 47
+  },
+  "2024-03-25": {
+    "local_files": 4128,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3227,
+    "only_cache": 47
+  },
+  "2024-03-26": {
+    "local_files": 4128,
+    "cache": 948,
+    "common": 900,
+    "only_local": 3228,
+    "only_cache": 48
+  },
+  "2024-03-27": {
+    "local_files": 4129,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3228,
+    "only_cache": 47
+  },
+  "2024-03-28": {
+    "local_files": 4130,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3229,
+    "only_cache": 47
+  },
+  "2024-03-29": {
+    "local_files": 4129,
+    "cache": 948,
+    "common": 900,
+    "only_local": 3229,
+    "only_cache": 48
+  },
+  "2024-04-01": {
+    "local_files": 4131,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3230,
+    "only_cache": 47
+  },
+  "2024-04-02": {
+    "local_files": 4132,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3231,
+    "only_cache": 47
+  },
+  "2024-04-03": {
+    "local_files": 4131,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3230,
+    "only_cache": 47
+  },
+  "2024-04-08": {
+    "local_files": 4133,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3232,
+    "only_cache": 47
+  },
+  "2024-04-09": {
+    "local_files": 4134,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3232,
+    "only_cache": 46
+  },
+  "2024-04-10": {
+    "local_files": 4134,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3232,
+    "only_cache": 46
+  },
+  "2024-04-11": {
+    "local_files": 4134,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3232,
+    "only_cache": 46
+  },
+  "2024-04-12": {
+    "local_files": 4134,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3232,
+    "only_cache": 46
+  },
+  "2024-04-15": {
+    "local_files": 4134,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3232,
+    "only_cache": 46
+  },
+  "2024-04-16": {
+    "local_files": 4134,
+    "cache": 948,
+    "common": 902,
+    "only_local": 3232,
+    "only_cache": 46
+  },
+  "2024-04-17": {
+    "local_files": 4133,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3232,
+    "only_cache": 47
+  },
+  "2024-04-18": {
+    "local_files": 4133,
+    "cache": 948,
+    "common": 901,
+    "only_local": 3232,
+    "only_cache": 47
+  },
+  "2024-04-19": {
+    "local_files": 4133,
+    "cache": 947,
+    "common": 901,
+    "only_local": 3232,
+    "only_cache": 46
+  },
+  "2024-04-22": {
+    "local_files": 4132,
+    "cache": 947,
+    "common": 900,
+    "only_local": 3232,
+    "only_cache": 47
+  },
+  "2024-04-23": {
+    "local_files": 4131,
+    "cache": 947,
+    "common": 901,
+    "only_local": 3230,
+    "only_cache": 46
+  },
+  "2024-04-24": {
+    "local_files": 4131,
+    "cache": 947,
+    "common": 900,
+    "only_local": 3231,
+    "only_cache": 47
+  },
+  "2024-04-25": {
+    "local_files": 4130,
+    "cache": 947,
+    "common": 900,
+    "only_local": 3230,
+    "only_cache": 47
+  },
+  "2024-04-26": {
+    "local_files": 4124,
+    "cache": 947,
+    "common": 901,
+    "only_local": 3223,
+    "only_cache": 46
+  },
+  "2024-04-29": {
+    "local_files": 4121,
+    "cache": 946,
+    "common": 898,
+    "only_local": 3223,
+    "only_cache": 48
+  },
+  "2024-04-30": {
+    "local_files": 4115,
+    "cache": 946,
+    "common": 895,
+    "only_local": 3220,
+    "only_cache": 51
+  },
+  "2024-05-06": {
+    "local_files": 4134,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3232,
+    "only_cache": 44
+  },
+  "2024-05-07": {
+    "local_files": 4133,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3231,
+    "only_cache": 44
+  },
+  "2024-05-08": {
+    "local_files": 4131,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3229,
+    "only_cache": 44
+  },
+  "2024-05-09": {
+    "local_files": 4133,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3231,
+    "only_cache": 44
+  },
+  "2024-05-10": {
+    "local_files": 4133,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3231,
+    "only_cache": 44
+  },
+  "2024-05-13": {
+    "local_files": 4131,
+    "cache": 946,
+    "common": 900,
+    "only_local": 3231,
+    "only_cache": 46
+  },
+  "2024-05-14": {
+    "local_files": 4134,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3233,
+    "only_cache": 45
+  },
+  "2024-05-15": {
+    "local_files": 4135,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3233,
+    "only_cache": 44
+  },
+  "2024-05-16": {
+    "local_files": 4135,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3233,
+    "only_cache": 44
+  },
+  "2024-05-17": {
+    "local_files": 4136,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3234,
+    "only_cache": 44
+  },
+  "2024-05-20": {
+    "local_files": 4132,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3230,
+    "only_cache": 44
+  },
+  "2024-05-21": {
+    "local_files": 4135,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3233,
+    "only_cache": 44
+  },
+  "2024-05-22": {
+    "local_files": 4136,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3234,
+    "only_cache": 44
+  },
+  "2024-05-23": {
+    "local_files": 4136,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3234,
+    "only_cache": 44
+  },
+  "2024-05-24": {
+    "local_files": 4136,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3234,
+    "only_cache": 44
+  },
+  "2024-05-27": {
+    "local_files": 4134,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3233,
+    "only_cache": 45
+  },
+  "2024-05-28": {
+    "local_files": 4134,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3233,
+    "only_cache": 45
+  },
+  "2024-05-29": {
+    "local_files": 4133,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3232,
+    "only_cache": 45
+  },
+  "2024-05-30": {
+    "local_files": 4133,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3232,
+    "only_cache": 45
+  },
+  "2024-05-31": {
+    "local_files": 4133,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3232,
+    "only_cache": 45
+  },
+  "2024-06-03": {
+    "local_files": 4134,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3233,
+    "only_cache": 45
+  },
+  "2024-06-04": {
+    "local_files": 4132,
+    "cache": 946,
+    "common": 900,
+    "only_local": 3232,
+    "only_cache": 46
+  },
+  "2024-06-05": {
+    "local_files": 4135,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3234,
+    "only_cache": 45
+  },
+  "2024-06-06": {
+    "local_files": 4135,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3234,
+    "only_cache": 45
+  },
+  "2024-06-07": {
+    "local_files": 4134,
+    "cache": 946,
+    "common": 900,
+    "only_local": 3234,
+    "only_cache": 46
+  },
+  "2024-06-11": {
+    "local_files": 4132,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3231,
+    "only_cache": 45
+  },
+  "2024-06-12": {
+    "local_files": 4135,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3234,
+    "only_cache": 45
+  },
+  "2024-06-13": {
+    "local_files": 4136,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3234,
+    "only_cache": 44
+  },
+  "2024-06-14": {
+    "local_files": 4138,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3236,
+    "only_cache": 44
+  },
+  "2024-06-17": {
+    "local_files": 4137,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3236,
+    "only_cache": 45
+  },
+  "2024-06-18": {
+    "local_files": 4137,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3235,
+    "only_cache": 44
+  },
+  "2024-06-19": {
+    "local_files": 4138,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3236,
+    "only_cache": 44
+  },
+  "2024-06-20": {
+    "local_files": 4138,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3236,
+    "only_cache": 44
+  },
+  "2024-06-21": {
+    "local_files": 4138,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3236,
+    "only_cache": 44
+  },
+  "2024-06-24": {
+    "local_files": 4139,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3237,
+    "only_cache": 44
+  },
+  "2024-06-25": {
+    "local_files": 4135,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3234,
+    "only_cache": 45
+  },
+  "2024-06-26": {
+    "local_files": 4141,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3239,
+    "only_cache": 44
+  },
+  "2024-06-27": {
+    "local_files": 4139,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3237,
+    "only_cache": 44
+  },
+  "2024-06-28": {
+    "local_files": 4141,
+    "cache": 946,
+    "common": 902,
+    "only_local": 3239,
+    "only_cache": 44
+  },
+  "2024-07-01": {
+    "local_files": 4139,
+    "cache": 946,
+    "common": 900,
+    "only_local": 3239,
+    "only_cache": 46
+  },
+  "2024-07-02": {
+    "local_files": 4140,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3239,
+    "only_cache": 45
+  },
+  "2024-07-03": {
+    "local_files": 4141,
+    "cache": 946,
+    "common": 901,
+    "only_local": 3240,
+    "only_cache": 45
+  },
+  "2024-07-04": {
+    "local_files": 4142,
+    "cache": 944,
+    "common": 902,
+    "only_local": 3240,
+    "only_cache": 42
+  },
+  "2024-07-05": {
+    "local_files": 4142,
+    "cache": 944,
+    "common": 902,
+    "only_local": 3240,
+    "only_cache": 42
+  },
+  "2024-07-08": {
+    "local_files": 4139,
+    "cache": 944,
+    "common": 901,
+    "only_local": 3238,
+    "only_cache": 43
+  },
+  "2024-07-09": {
+    "local_files": 4141,
+    "cache": 944,
+    "common": 901,
+    "only_local": 3240,
+    "only_cache": 43
+  },
+  "2024-07-10": {
+    "local_files": 4143,
+    "cache": 944,
+    "common": 902,
+    "only_local": 3241,
+    "only_cache": 42
+  },
+  "2024-07-11": {
+    "local_files": 4143,
+    "cache": 944,
+    "common": 902,
+    "only_local": 3241,
+    "only_cache": 42
+  },
+  "2024-07-12": {
+    "local_files": 4143,
+    "cache": 943,
+    "common": 902,
+    "only_local": 3241,
+    "only_cache": 41
+  },
+  "2024-07-15": {
+    "local_files": 4144,
+    "cache": 943,
+    "common": 902,
+    "only_local": 3242,
+    "only_cache": 41
+  },
+  "2024-07-16": {
+    "local_files": 4144,
+    "cache": 943,
+    "common": 902,
+    "only_local": 3242,
+    "only_cache": 41
+  },
+  "2024-07-17": {
+    "local_files": 4143,
+    "cache": 943,
+    "common": 902,
+    "only_local": 3241,
+    "only_cache": 41
+  },
+  "2024-07-18": {
+    "local_files": 4143,
+    "cache": 943,
+    "common": 902,
+    "only_local": 3241,
+    "only_cache": 41
+  },
+  "2024-07-19": {
+    "local_files": 4142,
+    "cache": 943,
+    "common": 901,
+    "only_local": 3241,
+    "only_cache": 42
+  },
+  "2024-07-22": {
+    "local_files": 4143,
+    "cache": 943,
+    "common": 901,
+    "only_local": 3242,
+    "only_cache": 42
+  },
+  "2024-07-23": {
+    "local_files": 4143,
+    "cache": 943,
+    "common": 901,
+    "only_local": 3242,
+    "only_cache": 42
+  },
+  "2024-07-24": {
+    "local_files": 4143,
+    "cache": 943,
+    "common": 901,
+    "only_local": 3242,
+    "only_cache": 42
+  },
+  "2024-07-25": {
+    "local_files": 4142,
+    "cache": 942,
+    "common": 901,
+    "only_local": 3241,
+    "only_cache": 41
+  },
+  "2024-07-26": {
+    "local_files": 4144,
+    "cache": 942,
+    "common": 901,
+    "only_local": 3243,
+    "only_cache": 41
+  },
+  "2024-07-29": {
+    "local_files": 4143,
+    "cache": 942,
+    "common": 901,
+    "only_local": 3242,
+    "only_cache": 41
+  },
+  "2024-07-30": {
+    "local_files": 4144,
+    "cache": 942,
+    "common": 901,
+    "only_local": 3243,
+    "only_cache": 41
+  },
+  "2024-07-31": {
+    "local_files": 4144,
+    "cache": 942,
+    "common": 901,
+    "only_local": 3243,
+    "only_cache": 41
+  },
+  "2024-08-01": {
+    "local_files": 4143,
+    "cache": 942,
+    "common": 900,
+    "only_local": 3243,
+    "only_cache": 42
+  },
+  "2024-08-02": {
+    "local_files": 4145,
+    "cache": 942,
+    "common": 902,
+    "only_local": 3243,
+    "only_cache": 40
+  },
+  "2024-08-05": {
+    "local_files": 4145,
+    "cache": 942,
+    "common": 902,
+    "only_local": 3243,
+    "only_cache": 40
+  },
+  "2024-08-06": {
+    "local_files": 4146,
+    "cache": 942,
+    "common": 902,
+    "only_local": 3244,
+    "only_cache": 40
+  },
+  "2024-08-07": {
+    "local_files": 4146,
+    "cache": 942,
+    "common": 902,
+    "only_local": 3244,
+    "only_cache": 40
+  },
+  "2024-08-08": {
+    "local_files": 4147,
+    "cache": 942,
+    "common": 902,
+    "only_local": 3245,
+    "only_cache": 40
+  },
+  "2024-08-09": {
+    "local_files": 4147,
+    "cache": 942,
+    "common": 902,
+    "only_local": 3245,
+    "only_cache": 40
+  },
+  "2024-08-12": {
+    "local_files": 4147,
+    "cache": 942,
+    "common": 902,
+    "only_local": 3245,
+    "only_cache": 40
+  },
+  "2024-08-13": {
+    "local_files": 4147,
+    "cache": 941,
+    "common": 902,
+    "only_local": 3245,
+    "only_cache": 39
+  },
+  "2024-08-14": {
+    "local_files": 4148,
+    "cache": 941,
+    "common": 902,
+    "only_local": 3246,
+    "only_cache": 39
+  },
+  "2024-08-15": {
+    "local_files": 4149,
+    "cache": 941,
+    "common": 902,
+    "only_local": 3247,
+    "only_cache": 39
+  },
+  "2024-08-16": {
+    "local_files": 4150,
+    "cache": 940,
+    "common": 902,
+    "only_local": 3248,
+    "only_cache": 38
+  },
+  "2024-08-19": {
+    "local_files": 4149,
+    "cache": 940,
+    "common": 902,
+    "only_local": 3247,
+    "only_cache": 38
+  },
+  "2024-08-20": {
+    "local_files": 4150,
+    "cache": 939,
+    "common": 902,
+    "only_local": 3248,
+    "only_cache": 37
+  },
+  "2024-08-21": {
+    "local_files": 4151,
+    "cache": 939,
+    "common": 902,
+    "only_local": 3249,
+    "only_cache": 37
+  },
+  "2024-08-22": {
+    "local_files": 4150,
+    "cache": 939,
+    "common": 902,
+    "only_local": 3248,
+    "only_cache": 37
+  },
+  "2024-08-23": {
+    "local_files": 4149,
+    "cache": 939,
+    "common": 901,
+    "only_local": 3248,
+    "only_cache": 38
+  },
+  "2024-08-26": {
+    "local_files": 4151,
+    "cache": 938,
+    "common": 902,
+    "only_local": 3249,
+    "only_cache": 36
+  },
+  "2024-08-27": {
+    "local_files": 4150,
+    "cache": 937,
+    "common": 902,
+    "only_local": 3248,
+    "only_cache": 35
+  },
+  "2024-08-28": {
+    "local_files": 4150,
+    "cache": 937,
+    "common": 901,
+    "only_local": 3249,
+    "only_cache": 36
+  },
+  "2024-08-29": {
+    "local_files": 4149,
+    "cache": 936,
+    "common": 900,
+    "only_local": 3249,
+    "only_cache": 36
+  },
+  "2024-08-30": {
+    "local_files": 4149,
+    "cache": 936,
+    "common": 900,
+    "only_local": 3249,
+    "only_cache": 36
+  },
+  "2024-09-02": {
+    "local_files": 4148,
+    "cache": 936,
+    "common": 901,
+    "only_local": 3247,
+    "only_cache": 35
+  },
+  "2024-09-03": {
+    "local_files": 4149,
+    "cache": 935,
+    "common": 900,
+    "only_local": 3249,
+    "only_cache": 35
+  },
+  "2024-09-04": {
+    "local_files": 4150,
+    "cache": 935,
+    "common": 900,
+    "only_local": 3250,
+    "only_cache": 35
+  },
+  "2024-09-05": {
+    "local_files": 4150,
+    "cache": 935,
+    "common": 900,
+    "only_local": 3250,
+    "only_cache": 35
+  },
+  "2024-09-06": {
+    "local_files": 4151,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3251,
+    "only_cache": 34
+  },
+  "2024-09-09": {
+    "local_files": 4149,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3249,
+    "only_cache": 34
+  },
+  "2024-09-10": {
+    "local_files": 4149,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3249,
+    "only_cache": 34
+  },
+  "2024-09-11": {
+    "local_files": 4153,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3252,
+    "only_cache": 33
+  },
+  "2024-09-12": {
+    "local_files": 4153,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3252,
+    "only_cache": 33
+  },
+  "2024-09-13": {
+    "local_files": 4153,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3252,
+    "only_cache": 33
+  },
+  "2024-09-18": {
+    "local_files": 4149,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3248,
+    "only_cache": 33
+  },
+  "2024-09-19": {
+    "local_files": 4153,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3251,
+    "only_cache": 32
+  },
+  "2024-09-20": {
+    "local_files": 4153,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3251,
+    "only_cache": 32
+  },
+  "2024-09-23": {
+    "local_files": 4154,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3252,
+    "only_cache": 32
+  },
+  "2024-09-24": {
+    "local_files": 4155,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3253,
+    "only_cache": 32
+  },
+  "2024-09-25": {
+    "local_files": 4156,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3254,
+    "only_cache": 32
+  },
+  "2024-09-26": {
+    "local_files": 4156,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3254,
+    "only_cache": 32
+  },
+  "2024-09-27": {
+    "local_files": 4156,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3254,
+    "only_cache": 32
+  },
+  "2024-09-30": {
+    "local_files": 4153,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3251,
+    "only_cache": 32
+  },
+  "2024-10-08": {
+    "local_files": 4150,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3248,
+    "only_cache": 32
+  },
+  "2024-10-09": {
+    "local_files": 4150,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3249,
+    "only_cache": 33
+  },
+  "2024-10-10": {
+    "local_files": 4151,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3250,
+    "only_cache": 33
+  },
+  "2024-10-11": {
+    "local_files": 4152,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3251,
+    "only_cache": 33
+  },
+  "2024-10-14": {
+    "local_files": 4153,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3252,
+    "only_cache": 33
+  },
+  "2024-10-15": {
+    "local_files": 4153,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3253,
+    "only_cache": 34
+  },
+  "2024-10-16": {
+    "local_files": 4156,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3254,
+    "only_cache": 32
+  },
+  "2024-10-17": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3257,
+    "only_cache": 32
+  },
+  "2024-10-18": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 902,
+    "only_local": 3256,
+    "only_cache": 32
+  },
+  "2024-10-21": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3257,
+    "only_cache": 33
+  },
+  "2024-10-22": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3258,
+    "only_cache": 33
+  },
+  "2024-10-23": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3257,
+    "only_cache": 33
+  },
+  "2024-10-24": {
+    "local_files": 4160,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3259,
+    "only_cache": 33
+  },
+  "2024-10-25": {
+    "local_files": 4160,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3259,
+    "only_cache": 33
+  },
+  "2024-10-28": {
+    "local_files": 4157,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3257,
+    "only_cache": 34
+  },
+  "2024-10-29": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3258,
+    "only_cache": 34
+  },
+  "2024-10-30": {
+    "local_files": 4156,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3256,
+    "only_cache": 34
+  },
+  "2024-10-31": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 901,
+    "only_local": 3257,
+    "only_cache": 33
+  },
+  "2024-11-01": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3259,
+    "only_cache": 35
+  },
+  "2024-11-04": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3260,
+    "only_cache": 36
+  },
+  "2024-11-05": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3261,
+    "only_cache": 36
+  },
+  "2024-11-06": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 897,
+    "only_local": 3262,
+    "only_cache": 37
+  },
+  "2024-11-07": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 895,
+    "only_local": 3264,
+    "only_cache": 39
+  },
+  "2024-11-08": {
+    "local_files": 4161,
+    "cache": 934,
+    "common": 897,
+    "only_local": 3264,
+    "only_cache": 37
+  },
+  "2024-11-11": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 895,
+    "only_local": 3263,
+    "only_cache": 39
+  },
+  "2024-11-12": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 896,
+    "only_local": 3263,
+    "only_cache": 38
+  },
+  "2024-11-13": {
+    "local_files": 4160,
+    "cache": 934,
+    "common": 896,
+    "only_local": 3264,
+    "only_cache": 38
+  },
+  "2024-11-14": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 896,
+    "only_local": 3263,
+    "only_cache": 38
+  },
+  "2024-11-15": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 897,
+    "only_local": 3262,
+    "only_cache": 37
+  },
+  "2024-11-18": {
+    "local_files": 4156,
+    "cache": 934,
+    "common": 896,
+    "only_local": 3260,
+    "only_cache": 38
+  },
+  "2024-11-19": {
+    "local_files": 4158,
+    "cache": 934,
+    "common": 897,
+    "only_local": 3261,
+    "only_cache": 37
+  },
+  "2024-11-20": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3261,
+    "only_cache": 36
+  },
+  "2024-11-21": {
+    "local_files": 4160,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3261,
+    "only_cache": 35
+  },
+  "2024-11-22": {
+    "local_files": 4162,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3263,
+    "only_cache": 35
+  },
+  "2024-11-25": {
+    "local_files": 4162,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3262,
+    "only_cache": 34
+  },
+  "2024-11-26": {
+    "local_files": 4163,
+    "cache": 934,
+    "common": 900,
+    "only_local": 3263,
+    "only_cache": 34
+  },
+  "2024-11-27": {
+    "local_files": 4162,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3263,
+    "only_cache": 35
+  },
+  "2024-11-28": {
+    "local_files": 4160,
+    "cache": 934,
+    "common": 897,
+    "only_local": 3263,
+    "only_cache": 37
+  },
+  "2024-11-29": {
+    "local_files": 4164,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3265,
+    "only_cache": 35
+  },
+  "2024-12-02": {
+    "local_files": 4162,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3263,
+    "only_cache": 35
+  },
+  "2024-12-03": {
+    "local_files": 4161,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3262,
+    "only_cache": 35
+  },
+  "2024-12-04": {
+    "local_files": 4161,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3262,
+    "only_cache": 35
+  },
+  "2024-12-05": {
+    "local_files": 4162,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3263,
+    "only_cache": 35
+  },
+  "2024-12-06": {
+    "local_files": 4161,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3263,
+    "only_cache": 36
+  },
+  "2024-12-09": {
+    "local_files": 4159,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3261,
+    "only_cache": 36
+  },
+  "2024-12-10": {
+    "local_files": 4161,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3263,
+    "only_cache": 36
+  },
+  "2024-12-11": {
+    "local_files": 4162,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3264,
+    "only_cache": 36
+  },
+  "2024-12-12": {
+    "local_files": 4163,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3264,
+    "only_cache": 35
+  },
+  "2024-12-13": {
+    "local_files": 4163,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3264,
+    "only_cache": 35
+  },
+  "2024-12-16": {
+    "local_files": 4167,
+    "cache": 934,
+    "common": 899,
+    "only_local": 3268,
+    "only_cache": 35
+  },
+  "2024-12-17": {
+    "local_files": 4164,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3266,
+    "only_cache": 36
+  },
+  "2024-12-18": {
+    "local_files": 4164,
+    "cache": 934,
+    "common": 897,
+    "only_local": 3267,
+    "only_cache": 37
+  },
+  "2024-12-19": {
+    "local_files": 4163,
+    "cache": 934,
+    "common": 897,
+    "only_local": 3266,
+    "only_cache": 37
+  },
+  "2024-12-20": {
+    "local_files": 4167,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3269,
+    "only_cache": 36
+  },
+  "2024-12-23": {
+    "local_files": 4166,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3268,
+    "only_cache": 36
+  },
+  "2024-12-24": {
+    "local_files": 4166,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3268,
+    "only_cache": 36
+  },
+  "2024-12-25": {
+    "local_files": 4163,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3265,
+    "only_cache": 36
+  },
+  "2024-12-26": {
+    "local_files": 4166,
+    "cache": 934,
+    "common": 898,
+    "only_local": 3268,
+    "only_cache": 36
+  },
+  "2024-12-27": {
+    "local_files": 4164,
+    "cache": 934,
+    "common": 897,
+    "only_local": 3267,
+    "only_cache": 37
+  },
+  "2024-12-30": {
+    "local_files": 4161,
+    "cache": 934,
+    "common": 894,
+    "only_local": 3267,
+    "only_cache": 40
+  },
+  "2024-12-31": {
+    "local_files": 4164,
+    "cache": 934,
+    "common": 895,
+    "only_local": 3269,
+    "only_cache": 39
+  }
+}

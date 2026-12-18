@@ -50,7 +50,7 @@ from pathlib import Path
 from typing import Iterable, Mapping, Sequence
 from uuid import uuid4
 
-from . import __version__
+from .system import SYSTEM_VERSION
 from .data_registry import DataNotReady, DatasetRegistry
 from .market_data import _use_vendored_parquet
 from .models import (ENGINE_TRAILING_WINDOW_SESSIONS, AssetType, DailyBar,
@@ -777,7 +777,7 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
     index = {
         "series_id": series_id,
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "system_version": __version__,
+        "system_version": SYSTEM_VERSION,
         "purpose": "candidate_snapshot_series",
         "synthetic": False,
         "historical_data_admitted": admission["status"] == "admitted",

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stock-hybrid-quant"
-version = "0.4.0"
+dynamic = ["version"]
 description = "Independent daily stock and ETF quantitative research system"
 requires-python = ">=3.11"
 dependencies = []
@@ -35,6 +35,9 @@ test = ["hypothesis>=6"]
 
 [project.scripts]
 hybrid-quant = "hybrid_quant.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "hybrid_quant.system.SYSTEM_VERSION"}
 
 [tool.setuptools.packages.find]
 include = ["hybrid_quant*"]

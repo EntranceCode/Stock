@@ -49,7 +49,7 @@ from pathlib import Path
 from typing import Mapping, Sequence
 from uuid import uuid4
 
-from . import __version__
+from .system import SYSTEM_VERSION
 from .data_registry import DatasetRegistry
 from .snapshot_series import (_entry_path, _inside, _json_bytes, _manifest_files,
                               _parquet_module, _read_rows, _sha256, _write_once)
@@ -357,7 +357,7 @@ def build_factors(project_root: Path, request: FactorRequest, output_root: Path,
     index = {
         "run_id": run_id,
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "system_version": __version__,
+        "system_version": SYSTEM_VERSION,
         "purpose": "point_in_time_factor_observations",
         "synthetic": False,
         "sources": {

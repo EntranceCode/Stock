@@ -1,4 +1,4 @@
-"""Stage daily provider observations from the lab. Never overwrite local prices or infer missing dates."""
+"""Stage daily provider observations from local partitions. Never overwrite local prices or infer missing dates."""
 import argparse
 from datetime import datetime, date, timezone
 from pathlib import Path
@@ -107,7 +107,7 @@ def import_data(lab, start, end, supplements=()):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--lab-root", required=True, type=Path)
+    parser.add_argument("--lab-root", default=ROOT, type=Path)
     parser.add_argument("--supplement", type=Path, action="append", default=[])
     parser.add_argument("--start", type=date.fromisoformat, default=date(2018, 1, 1))
     parser.add_argument("--end", type=date.fromisoformat, required=True)

@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-15T11:32:21.404722+00:00",
+  "backtest_ready": false,
+  "code": [
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\run_causal.py",
+      "snapshot": "code\\run_causal.py",
+      "sha256": "151d91d97909eecbdc36cc55804a65668426a1c48bb9f8f54f58395d2228fe26"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\causal_engine.py",
+      "snapshot": "code\\causal_engine.py",
+      "sha256": "57a4bceffea3ea7ac39f6748fd8c01484981bd026bd5e2e0db76b65d730729fd"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\causal_research.py",
+      "snapshot": "code\\causal_research.py",
+      "sha256": "cc71144dcdbb1e63f608498fd29a8e867400ca3dedc00676f63c8fff4bd86e16"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\ic.py",
+      "snapshot": "code\\ic.py",
+      "sha256": "7af16e5dd9329e8b73ef0d880ac3eaee2bc5e9135256dc35bdffa209386e3703"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\dividends.py",
+      "snapshot": "code\\dividends.py",
+      "sha256": "2e587821b0cb827ee6fe21eed1aebdbc1f838822c7a9bc33fc27e90005231d8e"
+    },
+    {
+      "path": "D:\\vscode\\A股量化系统设计\\eval\\dividends_2024.json",
+      "snapshot": "code\\dividends_2024.json",
+      "sha256": "60cb024b02b9fa3e53e3d74a20b3953c0b121b9cc8b29cc268c7514ad6fa9216"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "code\\causal_engine.py",
+      "sha256": "57a4bceffea3ea7ac39f6748fd8c01484981bd026bd5e2e0db76b65d730729fd"
+    },
+    {
+      "path": "code\\causal_research.py",
+      "sha256": "cc71144dcdbb1e63f608498fd29a8e867400ca3dedc00676f63c8fff4bd86e16"
+    },
+    {
+      "path": "code\\dividends.py",
+      "sha256": "2e587821b0cb827ee6fe21eed1aebdbc1f838822c7a9bc33fc27e90005231d8e"
+    },
+    {
+      "path": "code\\dividends_2024.json",
+      "sha256": "60cb024b02b9fa3e53e3d74a20b3953c0b121b9cc8b29cc268c7514ad6fa9216"
+    },
+    {
+      "path": "code\\ic.py",
+      "sha256": "7af16e5dd9329e8b73ef0d880ac3eaee2bc5e9135256dc35bdffa209386e3703"
+    },
+    {
+      "path": "code\\run_causal.py",
+      "sha256": "151d91d97909eecbdc36cc55804a65668426a1c48bb9f8f54f58395d2228fe26"
+    },
+    {
+      "path": "config.json",
+      "sha256": "fdbc92c603d421ac311f01dd8f8d7be2eebc3af3f13ae176d93ae639ed76cedf"
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "be843fd6f2bc1f731d8e441e40369a9ca0c10c41122171584ed7e416900a88a5"
+    },
+    {
+      "path": "size_decisions.json",
+      "sha256": "6c69f2522b0dba7fbb2f06734228b129f9ab6d9495a0c697cd11bff12221ee31"
+    },
+    {
+      "path": "size_equity.json",
+      "sha256": "b4c01f76a4c0cb02264f3342030bce817e59860f3ae30315a59cd52d4b1dde67"
+    },
+    {
+      "path": "size_events.json",
+      "sha256": "afc6c84097607d8953b5ea7a79e1e723c74e7d3623c4054a6cf92787eb08b6fd"
+    },
+    {
+      "path": "size_fills.json",
+      "sha256": "2cec5cd22c0089b7b37c25aaa51f2241a5b2de7eb3aac744c785d046bf568195"
+    },
+    {
+      "path": "size_orders.json",
+      "sha256": "8aa573416504cb646ea988dfff6e4d97cb8cd3e1595dc9d5ab7dfb8f08b8bd9a"
+    },
+    {
+      "path": "size_pending.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "size_selections.json",
+      "sha256": "7553331943df723d1ba84d88d8f4f7b1ece18047901a54a940c05b38b834df76"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "7234d628443264c891667b8815b687537e68d431747e04702af6a0657e7e39e4"
+    }
+  ]
+}

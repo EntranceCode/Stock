@@ -1,0 +1,23 @@
+{
+ "version": "v1",
+ "updated": "2026-12-07",
+ "note": "搜索预算硬配置。所有搜索类调用前必须经 eval/budget_guard.py 校验，超限直接抛异常终止，不做降级、不做警告。",
+ "max_operators": 24,
+ "max_depth": 5,
+ "max_rounds": 20,
+ "max_candidates": 50,
+ "m_ceiling": 4,
+ "m_basis": "共线簇数（N_eff 对齐），不是因子/算子个数。m 超过该值时必须先做去冗余，不许直接扩大检验家族。",
+ "enforced": [
+    "operators", "depth", "rounds", "candidates", "m"
+ ],
+ "hard_stop": true,
+ "fail_mode": "raise",
+ "rationale": {
+  "operators": "24 = 现有 5 因子所用算子 + 19 个待审算子的上限；超此数必须先过 lookahead_audit 白名单",
+  "depth": "5 = 栈深度；与 AlphaMaster 借用思路一致，但按本周实测把无效组合前置到采样掩码",
+  "rounds": "20 = 单次会话搜索轮数上限；每轮结束落盘一次，可断点",
+  "candidates": "50 = 单轮候选上限，避免一轮就把多重检验家族撑爆",
+  "m_ceiling": "4 = 当前实测独立簇数；新增因子若使簇数 >4，必须先合并同簇再申请"
+ }
+}

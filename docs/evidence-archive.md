@@ -2,7 +2,13 @@
 
 这份归档解决两个具体问题。重新下载可能得到不同版本的数据，直接移动项目又会使清单里的绝对路径失效。先恢复已有版本，确认实验可重复，再决定要补哪些数据。
 
-## 2026-12-18 演练
+## 单仓版本
+
+新建的 v2 归档直接从 Stock 读取 `data/quotes/stocks`、`data/raw`、`data/ext2005root`、基金报价、2024 历史快照和公告。旧清单里的来源路径仅用于计算相对位置，按原哈希验证本地副本。恢复后行情和研究输入都在新目录的 `data/` 下。v1 仍按原来的 `inputs/` 布局恢复和演练。
+
+当前 v2 实测批次含 26,220 个文件。恢复使用独立目录，核验 14,709 项登记记录、准入原因与 138 个年度文件。此批次归档时命令行入口尚未加入 `study`，演练如实报告 `cli.py` 变化，年度核心一致。这里只提供代码，ZIP 和旁边的 SHA-256 文件需单独保存。
+
+## 2026-12-18 初次演练（v1）
 
 在同一台 Windows 电脑的另一目录完成。18 个已登记数据集共 14,709 项，其中 14,701 项使用绝对路径。归档共包含 26,019 个文件，另有一份归档索引。恢复后核验全部登记项的 SHA-256 与行数，读取了 000001 和 sh510300 日线，工作台能读取 2024 年四组对照、年度七组对照及三份核验报告。
 
@@ -18,7 +24,7 @@
 
 ```powershell
 python -X utf8 -B -m hybrid_quant check-data
-python -X utf8 -B scripts/evidence_archive.py create --lab-root "../A股量化系统设计" --raw-root "../data/A股数据/parquet"
+python -X utf8 -B scripts/evidence_archive.py create
 ```
 
 脚本先验证登记文件，再核对归档中的内容与登记摘要，写入新文件。创建中断时留下的 `.partial` 不能用于恢复。完成后在 `backups/` 生成同名的 ZIP 和 SHA-256 文件，请成对保存。两份文件都在同一硬盘时，无法防止硬盘损坏。归档未加密，含原始数据、本机路径和历史响应，目录已加入 Git 忽略列表，切勿发布。
@@ -28,7 +34,7 @@ python -X utf8 -B scripts/evidence_archive.py create --lab-root "../A股量化�
 把下方名称换成选定的批次。恢复需要一个尚不存在的目录。校验或写入失败时保留已写入的文件以便排查，换新目录重试。不要往现有工作目录覆盖解包。
 
 ```powershell
-$archive = "backups/stock-20261218T114026Z-22a477de.zip"
+$archive = "backups/stock-20261218T120100Z-3260869f.zip"
 $target = "backups/recovered-20261218"
 python -X utf8 -B scripts/evidence_archive.py verify $archive
 if ($LASTEXITCODE -ne 0) { throw "归档完整性校验失败" }

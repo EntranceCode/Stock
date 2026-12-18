@@ -15,10 +15,11 @@ def main() -> int:
     tempfile.tempdir = str(temporary_root)
     sys.path.insert(0, str(PROJECT))
     suite = unittest.defaultTestLoader.discover(str(PROJECT / "tests"))
+    suite.addTests(unittest.TestLoader().discover(str(PROJECT / "verify")))
     result = unittest.TextTestRunner(verbosity=2).run(suite)
     if result.skipped:
         print(f"\nNOTE: {len(result.skipped)} checks were skipped because optional dependencies are missing. "
-              "Install pandas and pyarrow, or restore .deps/parquet, to run them.")
+              "Install the data and test extras to run them.")
     return 0 if result.wasSuccessful() else 1
 
 

@@ -1,0 +1,80 @@
+{
+ "name": "attrib2026",
+ "created_for": "判定 size 因子 2026 年 -7.29% 是常态波动还是真实失效；只有判定为偏离才启动归因",
+ "frozen_at": "2026-12-07",
+ "immutable": true,
+ "note": "本文件在任何数值计算之前落盘。跑完后不得修改任何阈值、口径或分支条件；若口径确实有错，另建 v2 并把 v1 留档，不得原地改。",
+
+ "data": {
+  "root": "D:\\vscode\\A股量化系统设计\\data\\ext2005root\\data\\raw",
+  "why_this_root": "需要 2005-2026 的年度序列。主数据 data\\raw 只覆盖 2015 起（12 个年值），不足以构成年度分布，故本轮一律用 130 只的 ext2005root。",
+  "universe_codes": 130,
+  "factors": ["size", "vol20"],
+  "factor_def": "eval/ic.py:FACTOR_RECIPE 原样，不改定义"
+ },
+
+ "window_rule": {
+  "problem": "2026 只有 2026-01-01 ~ 2026-12-04，约 11 个月，不能与整年比",
+  "rule": "所有年份一律截到 [当年 01-01, 当年 12-04]（含端点）后重算。2026 天然落在这个窗口内。",
+  "year_return_def": "该窗口内逐日净收益的累乘 - 1（不是年化，是窗口内累计）",
+  "cost_bp": 20,
+  "cost_note": "与全期口径一致，20bp 双边。55bp 是 size10 实盘规则口径，不用于本判定。",
+  "min_days_per_year": 100,
+  "min_days_note": "可比窗口内有效交易日 <100 的年份不参与分布（会标注）。"
+ },
+
+ "reference_set": {
+  "definition": "2005..2025 各年的窗口净收益，共至多 21 个年值；2026 自身不进入参考分布",
+  "why": "用含 2026 的分布去算 2026 的分位数是循环论证"
+ },
+
+ "computed_metrics": [
+  "neg_share：参考集中负年占比",
+  "worst_ref：参考集最差年（负得最多）",
+  "best_ref：参考集最好年",
+  "max_neg_streak：参考集最长连续负年长度",
+  "ratio：|r2026| / |worst_ref|，2026 跌幅占历史最差跌幅的比例",
+  "rank_from_worst：1 + count(ref < r2026)，2026 在含 2026 的全序列里从最差数排第几",
+  "pct_better：count(ref > r2026) / len(ref)，2026 好于多少比例的历史年份",
+  "sync：size 与 vol20 的 2026 是否同负，以及各自是否落在自己历史的底部 20% 分位"
+ ],
+
+ "decision_rule": {
+  "BOTH_SIDES_ARE_PRE_REGISTERED": true,
+  "branch_A_normal": {
+   "label": "未失效，属常态波动",
+   "condition": "neg_share >= 0.25 AND ratio <= 0.25 AND rank_from_worst > 3",
+   "action": "立即停止归因，不出第二步；结论写『路径 A 不成立，建议进 B』"
+  },
+  "branch_B_deviation": {
+   "label": "偏离历史常态，需归因",
+   "condition": "NOT(branch_A) 中任一条件不满足即进入；具体包括 rank_from_worst <= 3（进入历史最差 3 年），或 ratio > 0.25，或 neg_share < 0.25",
+   "action": "才允许进入第二步四条假设的检验"
+  },
+  "sync_rule": {
+   "definition": "sync_negative = size 与 vol20 的 2026 同时为负，且两者各自在自身参考分布中位于底部 20% 分位",
+   "power": "sync_negative 单独不足以进入 branch_B；它只能在 branch_B 已被跌幅条件触发后，作为『共因』的支持证据",
+   "why": "用户原文『或与 vol20 同步负且背后有共同指标异动』中的『共同指标异动』只能在第二步里检验，第一步无法自证，故不设为独立触发器"
+  },
+  "boundary_handling": {
+   "tie_rule": "ratio 在 [0.24, 0.26] 区间时判为『边界』，仍按 <=0.25 的机械结果走分支，但报告必须显式标注『边界判定，结论不稳』，不得四舍五入到有利一侧。",
+   "no_post_hoc": "若结果落在边界，不允许因为『看起来不合理』而换口径重算。"
+  }
+ },
+
+ "data_integrity_gate": {
+  "why": "不许把数据缺口当成因子失效",
+  "checks": [
+   "逐年参与截面计算的股票只数（剔除后）",
+   "逐年可成交行数 / 交易日数",
+   "2026 的停牌率（tradestatus != 1 占比）与 2025 对比",
+   "2026 的 Q5 持仓只数中位数与 2025 对比",
+   "退市/新股：2026 窗口内 code 数与 2025 窗口内 code 数对比"
+  ],
+  "fail_condition": "若 2026 的『Q5 持仓中位只数』或『可成交行数/交易日』相对 2025 偏离超过 20%，判定『数据覆盖异常』，本轮结论作废并先修数据，不进入分支判定。"
+ },
+
+ "t_caveat": "本文所有 t 值（若有）由『逐日 IC 的 mean/std × sqrt(有效日)』得出，IC 使用 5 日前瞻收益、相邻日高度重叠，t 被系统性高估；只能同窗口横向比较，不能当绝对显著性。",
+
+ "explicitly_out_of_scope": ["Web 控制台", "实盘", "分钟线", "RL 搜索", "扩到 200 只", "第二步归因（除非判定 branch_B）"]
+}

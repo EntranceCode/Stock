@@ -1,6 +1,25 @@
 # 混合策略量化投资系统
 
-当前版本 v0.4.0。系统面向 A 股个股选股与场内 ETF 轮动，按日线决策，只做多、不加杠杆。最大回撤研究目标为 15%–20%。
+当前系统 v0.5.0，冻结研究核心 v0.4.0。系统面向 A 股个股选股与场内 ETF 轮动，按日线决策，只做多、不加杠杆。最大回撤研究目标为 15%–20%。
+
+**唯一开发仓库为 Stock。** 本轮目标、可复核结果和下一轮优先事项见[迭代记录](docs/iterations.md)。后续工作先定义一个可检验的研究问题，保留失败结果和数据限制。
+
+## 从这里开始
+
+在 Stock 根目录用 PowerShell 运行。首次安装需要 Python 3.11 或更高版本。完整测试使用合成数据和已发布的历史对照文件，无需账号或本地行情。
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[data,test]"
+.\.venv\Scripts\python.exe -B scripts/run_tests.py
+```
+
+已有本地研究数据后，执行一次年度选股、回放和独立复核。只有通过冻结清单和独立账本核对的输出才进入工作台。首次克隆缺少行情时请先阅读[恢复说明](docs/evidence-archive.md)。
+
+```powershell
+.\.venv\Scripts\python.exe -B -m hybrid_quant study
+.\.venv\Scripts\python.exe -B -m hybrid_quant serve --port 8765
+```
 
 **[本地归档与恢复演练](docs/evidence-archive.md)** 换目录或重新开始研究时，优先恢复已核验批次。可在独立目录复查准入判据并比对年度实验的 138 个输出文件。
 
@@ -8,7 +27,7 @@
 
 **[2023–2025 年度七组对照](docs/annual-study.md)** 在相同个股持仓下比较留现金、固定轮动、按回撤调仓和四种单只 ETF 持有方案。三个开发年度分别重置本金，均未观察到轮动组期末资产超过任一单只持有组。工作台支持按年切换。正式历史回测仍未准入。
 
-**[共享研究账户与 2024 年四组对照](docs/shared-research.md)** 包含快照构建、独立重放和对账命令。Stock 统一维护交易与账户实现，因子实验仓负责选股假设和独立核对。工作台会分别显示研究结果、合成演示和正式数据准入。
+**[共享研究账户与 2024 年四组对照](docs/shared-research.md)** 包含快照构建、独立重放和对账命令。Stock 统一维护交易与账户实现，选股在 `eval/`，独立核对在 `verify/`。工作台会分别显示研究结果、合成演示和正式数据准入。
 
 正式接入仍按[实施设计](docs/implementation-design.md)逐项核验。下文的历史覆盖率和验收项对应各自版本，当前本地状态以 `check-data` 重新检查为准。
 
@@ -16,7 +35,9 @@
 
 已实现个股多因子、ETF轮动、防御模块、组合风控、次日订单模拟与现金持仓账本，并提供合成数据演示。新增本地工作台，可查看数据覆盖、查询股票与ETF日线、浏览只读策略配置、运行工程演示和分页检查订单/成交/决策记录。运行时无AlphaMaster依赖；原有行情只作为待核验数据来源。实现范围及后续开发见 [开发状态](docs/development-status.md)，研究规则见 [混合策略系统设计](docs/hybrid-system-design.md)。权重和参数仍是待验证假设，正式历史回测仍需数据准入，系统未连接券商。
 
-在本目录运行：
+## 其他本地命令
+
+以下命令在已激活的 Stock 虚拟环境中运行。
 
 ```powershell
 python -B -m hybrid_quant serve --port 8765
@@ -26,32 +47,11 @@ python -B -m hybrid_quant check-data
 python -B scripts/run_tests.py
 ```
 
-启动`serve`后打开 [本地研究工作台](http://127.0.0.1:8765)。服务仅监听本机地址；在运行服务的终端按`Ctrl+C`停止。当前已安装的解释器也可使用`D:\miniconda3\python.exe`。核心和合成演示使用Python标准库；真实行情预览另需`pyarrow`，依赖安装方法见下文。
+启动`serve`后打开 [本地研究工作台](http://127.0.0.1:8765)。服务仅监听本机地址；在运行服务的终端按`Ctrl+C`停止。核心和合成演示使用Python标准库；真实行情预览另需`pyarrow`，依赖安装方法见下文。
 
-## 从仓库克隆后
+## 数据与安装范围
 
-```powershell
-git clone git@github.com:EntranceCode/Stock.git
-```
-
-仓库只包含代码、配置、文档与核验报告。真实数据目录`data/`（约27 GB，37,000 余个文件，含不可再取的公告与 PDF 归档）和本地依赖`.deps/`（约87 MB）按`.gitignore`排除，不在版本库内，需要单独取得或重新采集。
-
-| 用途 | 需要的依赖 |
-|---|---|
-| `hybrid_quant`核心、`demo`、`status`、`check-data` | 仅Python 3.11+标准库 |
-| `serve`工作台启动与页面浏览 | 仅标准库（日线预览接口另需`pyarrow`） |
-| `scripts/`中读写Parquet的脚本 | `pyarrow`，部分还需`pandas` |
-| `scripts/fetch_baostock_history.py`采集 | `baostock` 0.9.4 与 `pyarrow` |
-| 完整测试套件 | `pyarrow` 与 `pandas` |
-
-相关脚本会先把项目内的`.deps/parquet`与`.deps/baostock`加入模块搜索路径，因此恢复可选依赖有两种等价方式：
-
-```powershell
-pip install pyarrow pandas baostock
-# 或把依赖放回项目内的 .deps/parquet 与 .deps/baostock
-```
-
-缺少`pyarrow`时`scripts/run_tests.py`仍会运行并返回0：需要Parquet的81项检查以明确的跳过原因记录，其余检查照常执行（在当前完整环境中为212项全部通过、无跳过）。
+完整测试和研究命令使用上面的可编辑安装。合成演示使用标准库。原始行情、PDF、备份、密钥和个人计划都留在本地。
 
 真实数据集不随仓库分发，因此克隆后`status`会把注册表中每个数据集报告为`manifest_missing`，`check-data`返回退出码2，日线预览返回依赖或证据不可用的明确错误。这不是故障，而是准入门的正常行为：准入由 §5.1 可判定判据的合取计算，未满足前真实历史数据不会被当作可回测输入。
 

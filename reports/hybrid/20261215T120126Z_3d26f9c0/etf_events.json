@@ -1,0 +1,15 @@
+[
+  {
+    "date": "2024-05-17",
+    "code": "sh.510500",
+    "reason": "explicit_action",
+    "shares": 3600,
+    "receivable": "313.20"
+  },
+  {
+    "date": "2024-05-22",
+    "code": "sh.510500",
+    "reason": "dividend_paid",
+    "amount": "313.20"
+  }
+]

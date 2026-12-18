@@ -31,6 +31,19 @@ class EvidenceArchiveTests(unittest.TestCase):
             bundle.writestr(archive.INDEX, json.dumps(index))
         self.path.with_suffix(".sha256").write_text(archive.file_hash(self.path), encoding="ascii")
 
+    def test_historical_roots_are_provenance_only(self):
+        original = self.root / "unavailable"
+        base = self.root / "current"
+        for rel in ("data/raw/year=2025/part-01.parquet", "data/ext2005root/data/raw/year=2020/part-01.parquet",
+                    "stocks/000001_daily.parquet"):
+            with self.subTest(rel=rel):
+                path, src = archive.local_input(original / rel, original, base, rel.startswith("stocks/"))
+                self.assertEqual(src, base / rel)
+                self.assertEqual(path.as_posix(), rel)
+        for rel in ("../stocks/a.parquet", "data/raw/year=2020/../secret.parquet", "data/raw/year=2020/x.txt"):
+            with self.assertRaises(ValueError):
+                archive.local_input(original / rel, original, base, False)
+
     def test_archive_and_external_checksum_must_agree(self):
         self.pack({"payload": b"data"})
         self.assertEqual(len(archive.unpack(self.path)["files"]), 1)

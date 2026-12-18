@@ -1,0 +1,35 @@
+{
+ "experiment": "rev5_weekly",
+ "preregistered_at": "2026-12-07T18:30+08:00",
+ "status": "PRE_REGISTERED_BEFORE_RUN",
+ "why": "rev5 日频死于换手 167 倍/年、成本吃掉毛利 155%。降频到周频是一个新假设，不是对日频结论的修补。",
+ "hypothesis": "把调仓频率从日频降到周频，成本占比从 155% 降到 30% 左右，使净夏普转正。",
+ "predictions_before_run": {
+  "ann_turnover": {"point": 33, "range": [25, 45], "basis": "日频 166.8 / 5 ≈ 33.4"},
+  "cost_share_of_gross": {"point": 0.30, "range": [0.20, 0.45],
+                          "basis": "毛利若维持在 20% 上下，成本 = 33 × 20bp = 6.6%，占比约 30%"},
+  "net_ann_gross_preserved": {"expect": "毛年化掉到日频的 50%~75%",
+                              "basis": "降频必然损失部分反转效应，5 日反转在周频上已衰减"},
+  "net_sharpe_at_20bp": {"expect": "> 0 且 < size 的 1.49", "point": 0.4}
+ },
+ "judgement_rules": {
+  "m_family": 5,
+  "m_reason": "在已失败的 rev5 上追加第 2 次尝试，检验家族从 4 变 5",
+  "t_crit_two_sided": 2.576,
+  "same_sign_years_min": "10/12",
+  "net_sharpe_at_20bp": "> 0",
+  "all_three_required": true,
+  "if_fail": "判死，不许再降到月频继续试（那是第 3 次尝试，属过拟合）"
+ },
+ "execution_caliber": {
+  "signal": "每周最后一个交易日收盘算 rev5",
+  "entry": "下一交易日开盘",
+  "exit": "再下一周信号日之后的交易日开盘（约持 5 个交易日）",
+  "cost_bp": 20,
+  "tradable_filter": "同 eval/bt.py：T 日可交易、T+1 开盘未封涨停、非 ST、上市>=60 日"
+ },
+ "known_confounders": [
+  "周频后样本数从 2836 天降到约 570 周，t 的自由度下降，属于提前接受的代价",
+  "2005 扩容未完成，仍只在 2015-2026 的 12 年上检验"
+ ]
+}

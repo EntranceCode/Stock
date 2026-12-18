@@ -7,15 +7,15 @@ on:
 
 jobs:
   tests:
-    # The workspace and the data-acquisition scripts target Windows, so the
-    # suite is verified on the platform it actually runs on. The checks use
-    # only pathlib and project-relative paths, so a Linux job can be added
-    # once it has been confirmed there.
-    runs-on: windows-latest
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12"]
+        os: [windows-latest]
+        python-version: ["3.11", "3.12", "3.13"]
+        include:
+          - os: ubuntu-latest
+            python-version: "3.13"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,7 +26,7 @@ jobs:
         # the declared sets are sufficient for the whole suite.
         run: |
           python -m pip install --upgrade pip
-          python -m pip install ".[data,test]"
+          python -m pip install -e ".[data,test]"
       - name: Run the project checks
         # The real data directories are not distributed; the suite is
         # self-contained and must pass without them.

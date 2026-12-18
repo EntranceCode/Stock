@@ -16,7 +16,8 @@ import math
 from pathlib import Path
 import re
 
-from . import __version__, annual, research
+from . import annual, research
+from .system import SYSTEM_VERSION
 from .data_registry import DataNotReady, DatasetRegistry
 
 
@@ -244,8 +245,8 @@ class DashboardStore:
                 label = f"{dataset_readiness.dataset}.{failure.criterion}"
                 if label not in history_gaps:
                     history_gaps.append(label)
-        return {"project": {"name": "独立混合量化投资系统", "root": str(self.project_root), "system_version": __version__, "independent_system": True},
-                "system_version": __version__, "historical_data_admitted": admission["status"] == "admitted", "admission": admission,
+        return {"project": {"name": "独立混合量化投资系统", "root": str(self.project_root), "system_version": SYSTEM_VERSION, "independent_system": True},
+                "system_version": SYSTEM_VERSION, "historical_data_admitted": admission["status"] == "admitted", "admission": admission,
                 "datasets": datasets, "warnings": warnings, "history_gaps": history_gaps, "stock_date_range": stock_range,
                 "retired_prices": retired_summary, "security_coverage": coverage, "reports": reports,
                 "latest_run": valid_runs[0] if valid_runs else None,

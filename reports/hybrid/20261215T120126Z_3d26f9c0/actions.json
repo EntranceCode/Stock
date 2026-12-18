@@ -1,0 +1,90 @@
+[
+  {
+    "code": "sh.603508",
+    "ex_date": "2024-05-20",
+    "available_on": "2024-05-15",
+    "cash_per_share": "0.75655",
+    "multiplier": "1",
+    "pay_date": "2024-05-20"
+  },
+  {
+    "code": "sz.300259",
+    "ex_date": "2024-05-23",
+    "available_on": "2024-05-17",
+    "cash_per_share": "0.07",
+    "multiplier": "1",
+    "pay_date": "2024-05-23"
+  },
+  {
+    "code": "sh.600866",
+    "ex_date": "2024-06-17",
+    "available_on": "2024-06-08",
+    "cash_per_share": "0.38",
+    "multiplier": "1",
+    "pay_date": "2024-06-17"
+  },
+  {
+    "code": "sh.600308",
+    "ex_date": "2024-06-27",
+    "available_on": "2024-06-22",
+    "cash_per_share": "0.0478",
+    "multiplier": "1",
+    "pay_date": "2024-06-27"
+  },
+  {
+    "code": "sz.002752",
+    "ex_date": "2024-07-10",
+    "available_on": "2024-07-04",
+    "cash_per_share": "0.10",
+    "multiplier": "1",
+    "pay_date": "2024-07-10"
+  },
+  {
+    "code": "sh.603508",
+    "ex_date": "2024-12-05",
+    "available_on": "2024-11-30",
+    "cash_per_share": "0.25",
+    "multiplier": "1",
+    "pay_date": "2024-12-05"
+  },
+  {
+    "code": "sz.300259",
+    "ex_date": "2024-12-10",
+    "available_on": "2024-12-04",
+    "cash_per_share": "0.02",
+    "multiplier": "1",
+    "pay_date": "2024-12-10"
+  },
+  {
+    "code": "sh.510050",
+    "ex_date": "2023-11-27",
+    "available_on": "2023-11-21",
+    "cash_per_share": "0.039",
+    "multiplier": "1",
+    "pay_date": "2023-11-30"
+  },
+  {
+    "code": "sh.510300",
+    "ex_date": "2024-01-18",
+    "available_on": "2024-01-12",
+    "cash_per_share": "0.069",
+    "multiplier": "1",
+    "pay_date": "2024-01-23"
+  },
+  {
+    "code": "sh.510500",
+    "ex_date": "2024-05-17",
+    "available_on": "2024-05-11",
+    "cash_per_share": "0.087",
+    "multiplier": "1",
+    "pay_date": "2024-05-22"
+  },
+  {
+    "code": "sh.510050",
+    "ex_date": "2024-12-02",
+    "available_on": "2024-11-26",
+    "cash_per_share": "0.055",
+    "multiplier": "1",
+    "pay_date": "2024-12-05"
+  }
+]

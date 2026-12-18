@@ -16,10 +16,11 @@ sys.path.insert(0, str(ROOT))
 from scripts.register_evidence_dataset import audit_registry, inside
 
 INDEX = "archive-index.json"
-VERSION = "stock.local-evidence.v1"
+LEGACY = "stock.local-evidence.v1"
+VERSION = "stock.local-evidence.v2"
 FUNDS = "data/etf_2024/cfe09f08c82e"
 REPORTS = ("reports/security-reference-audit.json", "reports/missing-retired-prices.json")
-TREES = ("data/normalized", "data/external", "data/research", "reports/research",
+TREES = ("data/cninfo", "data/history_2024", "data/normalized", "data/external", "data/research", "reports/research",
          "reports/source-verification")
 SUFFIXES = {".parquet", ".json", ".jsonl", ".pdf", ".qq", ".sina", ".body",
             ".html", ".csv", ".xlsx", ".xls", ".md"}
@@ -49,7 +50,35 @@ def safe_name(name):
     return name
 
 
-def sources(root, lab, raw, registry):
+def source_roots(root, registry):
+    """Read historical provenance as text. Never open a directory from a source record."""
+    datasets = registry["datasets"]
+    quotes = read(inside(datasets["stock_daily"]["manifest"], root))["files"]
+    parts = read(inside(datasets["stock_status_reference"]["manifest"], root))["source_partitions"]
+    quote = Path(quotes[0]["source"])
+    part = Path(parts[0]["path"])
+    if not quote.is_absolute() or not part.is_absolute() or quote.parent.name != "stocks":
+        raise ValueError("Unexpected historical input layout")
+    lab = part.parents[3]
+    if lab.name == "ext2005root":
+        lab = lab.parents[1]
+    return {"project": str(root), "lab": str(lab), "quotes": str(quote.parents[1])}
+
+
+def local_input(path, original, base, is_quote):
+    rel = Path(path).relative_to(original)
+    prefixes = (("stocks",),) if is_quote else (("data", "raw"), ("data", "ext2005root", "data", "raw"))
+    expected_parent = rel.parts[:-1] if is_quote else rel.parts[:-2]
+    if (expected_parent not in prefixes or ".." in rel.parts or rel.suffix != ".parquet"
+            or (not is_quote and not rel.parent.name.startswith("year="))):
+        raise ValueError(f"Unexpected historical input: {rel}")
+    src = base / rel
+    if inside(src, base) != src:
+        raise ValueError(f"Redirected historical input: {rel}")
+    return rel, src
+
+
+def sources(root, lab, raw, registry, origins):
     for tree in TREES:
         for folder, _, names in os.walk(root / tree, onerror=raise_io):
             for name in sorted(names):
@@ -64,20 +93,24 @@ def sources(root, lab, raw, registry):
     # Only import the named, previously hashed raw inputs. Never traverse a sibling repository.
     datasets = registry["datasets"]
     for key, field, path_key, hash_key, base, prefix in (
-        ("stock_daily", "files", "source", "source_sha256", raw, "inputs/quotes"),
-        ("stock_status_reference", "source_partitions", "path", "sha256", lab, "inputs/lab"),
+        ("stock_daily", "files", "source", "source_sha256", raw, "quotes"),
+        ("stock_status_reference", "source_partitions", "path", "sha256", lab, "lab"),
     ):
         manifest = read(inside(datasets[key]["manifest"], root))
         for item in manifest[field]:
-            src = inside(item[path_key], base)
-            if src.suffix != ".parquet" or not item[hash_key]:
+            rel, src = local_input(item[path_key], origins[prefix], base, prefix == "quotes")
+            if not item[hash_key]:
                 raise ValueError(f"Unexpected raw input: {src}")
-            yield prefix + "/" + src.relative_to(base).as_posix(), src, base, item[hash_key]
+            name = ("data/quotes/" if prefix == "quotes" else "") + rel.as_posix()
+            yield name, src, base, item[hash_key]
     from hybrid_quant.etf_data import CODES
     for code in CODES:
         for suffix in (".sina", ".qq"):
             rel = f"{FUNDS}/{code}{suffix}"
-            yield "inputs/lab/" + rel, lab / rel, lab, None
+            yield rel, lab / rel, lab, None
+    for file in sorted((lab / FUNDS).iterdir()):
+        if file.suffix == ".pdf" or file.name == "sources.json":
+            yield file.relative_to(lab).as_posix(), file, lab, None
 
 
 def raise_io(error):
@@ -89,6 +122,7 @@ def create(root, lab, raw):
     path = root / "config/datasets.json"
     initial = path.read_bytes()
     config = json.loads(initial)
+    origins = source_roots(root, config)
     manifests = {k: inside(v["manifest"], root) for k, v in config["datasets"].items()}
     before = {p.relative_to(root).as_posix(): file_hash(p) for p in manifests.values()}
     audit = audit_registry(root)
@@ -103,7 +137,7 @@ def create(root, lab, raw):
     files = {}
     seen = set()
     with ZipFile(pending, "x") as output:
-        for name, src, base, expected in sources(root, lab, raw, config):
+        for name, src, base, expected in sources(root, lab, raw, config, origins):
             safe_name(name)
             if name.casefold() in seen or inside(src, base) != src:
                 raise ValueError(f"Duplicate or redirected source: {name}")
@@ -125,7 +159,7 @@ def create(root, lab, raw):
         code = {p.relative_to(root).as_posix(): file_hash(p) for p in (root / "hybrid_quant").glob("*")
                 if p.suffix in (".py", ".json")}
         index = dict(schema=VERSION, created=stamp, registry_entries=audit["verified_files"],
-                     roots={"project": str(root), "lab": str(lab), "quotes": str(raw)},
+                     roots=origins,
                      files=files, code=code)
         output.writestr(INDEX, json.dumps(index, ensure_ascii=False, indent=2).encode())
     checksum = file_hash(pending)
@@ -143,7 +177,7 @@ def unpack(archive, target=None):
     with ZipFile(archive) as bundle:
         index = json.loads(bundle.read(INDEX))
         files = index["files"]
-        if index["schema"] != VERSION or not isinstance(files, dict) or not files:
+        if index["schema"] not in (LEGACY, VERSION) or not isinstance(files, dict) or not files:
             raise ValueError("Unsupported archive index")
         names = bundle.namelist()
         if len({safe_name(n).casefold() for n in names}) != len(names) or set(names) != {*files, INDEX}:
@@ -165,6 +199,10 @@ def relocate(target, index):
     roots = index["roots"]
     replacements = [(roots["project"], target), (roots["quotes"], target / "inputs/quotes"),
                     (roots["lab"], target / "inputs/lab")]
+    if index["schema"] == VERSION:
+        replacements = [(roots["quotes"], target / "data/quotes"), (roots["lab"], target),
+                        (roots["project"], target)]
+        replacements.sort(key=lambda pair: len(pair[0]), reverse=True)
     config_path = target / "config/datasets.json"
     datasets = read(config_path)["datasets"]
     paths = [inside(entry["manifest"], target) for entry in datasets.values()]
@@ -292,7 +330,7 @@ def drill(target):
     print("Recovered dashboard and readiness:", sum(actual.values()), "/", len(actual), flush=True)
     reference = target / "reports/research/annual" / overview["annual_research"]["run_id"]
     original = read(reference / "manifest.json")["outputs"]
-    lab = target / "inputs/lab"
+    lab = target if (target / "data/raw").is_dir() else target / "inputs/lab"
     replay = annual.run(lab, target / "data/research/annual", lab / FUNDS, target / "drills")
     if (read(replay / "manifest.json")["outputs"] != original
             or read(replay / "summary.json") != read(target / "docs/annual-results.json")):
@@ -313,8 +351,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     save = commands.add_parser("create")
-    save.add_argument("--lab-root", type=Path, required=True)
-    save.add_argument("--raw-root", type=Path, required=True)
+    save.add_argument("--lab-root", type=Path, default=ROOT)
+    save.add_argument("--raw-root", type=Path, default=ROOT / "data/quotes")
     check = commands.add_parser("verify")
     check.add_argument("archive", type=Path)
     recover = commands.add_parser("restore")
