@@ -1,7 +1,7 @@
 import csv
 import hashlib
 import json
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import shutil
 import tempfile
 import unittest
@@ -23,9 +23,6 @@ class DashboardStoreTests(unittest.TestCase):
         shutil.copytree(PROJECT / "reports/demo" / RUN_ID, self.run_dir)
         self.manifest_path = self.run_dir / "manifest.json"
         self.manifest = json.loads(self.manifest_path.read_text(encoding="utf-8"))
-        for entry in self.manifest["files"]:
-            entry["path"] = str(self.run_dir / Path(entry["path"]).name)
-        self.save_manifest()
         self.store = DashboardStore(self.root)
 
     def save_manifest(self):
@@ -33,9 +30,23 @@ class DashboardStoreTests(unittest.TestCase):
 
     def refresh_hash(self, name):
         for entry in self.manifest["files"]:
-            if Path(entry["path"]).name == name:
+            if PureWindowsPath(entry["path"]).name == name:
                 entry["sha256"] = hashlib.sha256((self.run_dir / name).read_bytes()).hexdigest()
         self.save_manifest()
+
+    def test_run_relative_paths_are_portable_and_confined(self):
+        for item in self.manifest["files"]:
+            item["path"] = PureWindowsPath(item["path"]).name
+        self.save_manifest()
+        self.assertEqual(len(self.store.run_detail(RUN_ID)["equity"]), 80)
+        first = self.manifest["files"][0]
+        name = first["path"]
+        for invalid in ("../" + RUN_ID + "/" + name, "C:/reports/demo/another/" + name,
+                        "C:/../reports/demo/" + RUN_ID + "/" + name):
+            with self.subTest(path=invalid), self.assertRaises(ValueError):
+                first["path"] = invalid
+                self.save_manifest()
+                self.store.run_detail(RUN_ID)
 
     def test_read_only_view_parses_real_saved_demo_and_paginates(self):
         result = self.store.run_detail(RUN_ID)

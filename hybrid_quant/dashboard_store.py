@@ -13,7 +13,7 @@ import hashlib
 import io
 import json
 import math
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import re
 
 from . import annual, research
@@ -418,10 +418,19 @@ class DashboardStore:
         bodies = {}
         for entry in files:
             file_path = Path(entry["path"])
-            if not file_path.is_absolute():
+            # Legacy Windows reports carry an absolute producer path. Accept only
+            # the original run layout, then read the local file, never that path.
+            legacy = PureWindowsPath(entry["path"])
+            if legacy.is_absolute() and legacy.parent.parts[-3:] == ("reports", "demo", run_id):
+                if ".." in legacy.parts or legacy.name not in RUN_FILES:
+                    raise ValueError("Invalid archived run file")
+                file_path = run_dir / legacy.name
+            elif not file_path.is_absolute():
+                if entry["path"] not in RUN_FILES:
+                    raise ValueError("Invalid relative run file")
                 file_path = run_dir / file_path
             path = self._inside(file_path)
-            if path.parent != run_dir or path.name not in RUN_FILES or path.name in bodies:
+            if path != file_path or path.parent != run_dir or path.name not in RUN_FILES or path.name in bodies:
                 raise ValueError("Run file path must uniquely identify an expected file in the run directory")
             body = path.read_bytes()
             if hashlib.sha256(body).hexdigest() != entry["sha256"]:

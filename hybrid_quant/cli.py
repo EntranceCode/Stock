@@ -137,7 +137,7 @@ def create_demo_report(config_path: Path, output_root: Path) -> dict:
 配置、输出文件和代码哈希保存在manifest.json。真实历史数据仍须独立通过准入检查。当前实现范围与待办见docs/development-status.md。
 """
     (output / "report.md").write_text(report, encoding="utf-8")
-    manifest["files"] = [{"path": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+    manifest["files"] = [{"path": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
                          for path in sorted(output.iterdir()) if path.is_file()]
     write_json(output / "manifest.json", manifest)
     return {"run_id": run_id, "purpose": manifest["purpose"], "validation_only": True, "output": str(output),
