@@ -17,8 +17,9 @@ switch that turns a failing criterion into a pass.
 """
 from __future__ import annotations
 
+from collections import Counter
 from dataclasses import dataclass
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 import hashlib
 import json
 import os
@@ -40,6 +41,7 @@ ETF_DATASET = "etf_daily"
 FINANCIALS_DATASET = "financials"
 ACTION_DATASET = "action_samples"
 METADATA_DATASET = "security_metadata"
+CHINA_TZ = timezone(timedelta(hours=8))
 
 GATED_DATASETS = (CALENDAR_DATASET, STOCK_DATASET, ETF_DATASET, FINANCIALS_DATASET,
                   ACTION_DATASET, METADATA_DATASET)
@@ -927,6 +929,74 @@ def _action_quarantine_evidence(registry) -> CriterionResult:
                            f"{len(records)} quarantined action(s) each carry a reason and original evidence", str(path))
 
 
+def _verify_cutoff_report(registry, manifest):
+    """The source snapshot and row-level audit must still support the exclusions."""
+    if manifest.get("cutoff_policy") != "exchange_events_v1":
+        raise ValueError("Unsupported security metadata cutoff policy")
+    cutoff = date.fromisoformat(manifest["as_of"])
+    if registry.config.get("as_of") != str(cutoff):
+        raise ValueError("Exchange and registry cutoffs disagree")
+    body = registry._inside(Path(manifest["report"])).read_bytes()
+    if hashlib.sha256(body).hexdigest() != manifest["report_sha256"]:
+        raise ValueError("Exchange event audit hash mismatch")
+    report = json.loads(body)
+    source = registry._inside(Path(manifest["source_snapshot"]))
+    raw = registry._inside(source / "manifest.json").read_bytes()
+    if hashlib.sha256(raw).hexdigest() != report["source_manifest_sha256"]:
+        raise ValueError("Exchange export inventory changed")
+    exports = json.loads(raw)
+    if (report["as_of"] != str(cutoff) or exports["as_of"] != str(cutoff) or report["quarantined_rows"]
+            or exports["errors"] or exports["all_requests_succeeded"] is not True):
+        raise ValueError("Incomplete or inconsistent exchange event audit")
+    sources = {}
+    for entry in exports["files"]:
+        path = registry._inside(source / Path(entry["path"]).name)
+        if hashlib.sha256(path.read_bytes()).hexdigest() != entry["sha256"]:
+            raise ValueError("Exchange export hash mismatch")
+        sources[entry["dataset"]] = entry
+    events = report["post_cutoff_events"]
+    counts = Counter(event["event_type"] for event in events)
+    if (counts != report["post_cutoff_counts"] or counts != manifest["coverage"]["post_cutoff_counts"]
+            or len({event["source_ref"] for event in events}) != len(events)):
+        raise ValueError("Invalid post-cutoff event inventory")
+    actions = {"listing": "exclude_event", "name_change": "exclude_event", "termination": "retain_listing_only"}
+    for event in events:
+        export = sources[event["source_dataset"]]
+        ref = hashlib.sha256(f"{export['sha256']}:{event['source_row']}".encode()).hexdigest()
+        retrieved = datetime.fromisoformat(export["retrieved_at"])
+        if (retrieved.tzinfo is None or event["source_sha256"] != export["sha256"]
+                or event["source_ref"] != ref or event["snapshot_as_of"] != str(cutoff)
+                or event["disposition"] != actions[event["event_type"]]
+                or not cutoff < date.fromisoformat(event["event_date"]) <= retrieved.astimezone(CHINA_TZ).date()):
+            raise ValueError("Invalid post-cutoff event attribution")
+
+
+def _auxiliary_rows(registry, path, evidence, metadata):
+    """Reject stale results after changing an exchange snapshot or research date."""
+    if metadata.get("cutoff_policy") == "exchange_events_v1":
+        if evidence.get("as_of") != metadata["as_of"]:
+            raise ValueError("Stale security evidence cutoff")
+        expected = {}
+        for name in (STOCK_DATASET, METADATA_DATASET, UNIVERSE_DATASET):
+            src, _ = _manifest(registry, name)
+            if src is None:
+                raise ValueError(f"Missing security input: {name}")
+            expected[src] = hashlib.sha256(src.read_bytes()).hexdigest()
+        actual = {registry._inside(Path(item["path"])): item["sha256"] for item in evidence["source_manifests"]}
+        if actual != expected or len(actual) != len(evidence["source_manifests"]):
+            raise ValueError("Stale security evidence sources")
+    records = []
+    for entry in _file_entries(evidence):
+        body = registry._inside(_entry_path(path, entry)).read_bytes()
+        if hashlib.sha256(body).hexdigest() != entry["sha256"]:
+            raise ValueError("Security evidence hash mismatch")
+        rows = [json.loads(line) for line in body.splitlines() if line.strip()]
+        if len(rows) != entry["rows"]:
+            raise ValueError("Security evidence row count mismatch")
+        records.extend(rows)
+    return records
+
+
 def _listing_coverage(registry) -> CriterionResult:
     """security_metadata: every local code has a listing reference.
 
@@ -943,31 +1013,44 @@ def _listing_coverage(registry) -> CriterionResult:
     coverage = manifest.get("coverage")
     if isinstance(coverage, dict) and isinstance(coverage.get("local_codes_without_listing_reference"), int):
         declared = coverage["local_codes_without_listing_reference"]
-    listed, official_sources = _listing_dates(registry)
+    if "cutoff_policy" in manifest or "post_cutoff_counts" in (coverage or {}):
+        _verify_cutoff_report(registry, manifest)
+    # Count exchange listings only. The ETF universe is not stock evidence.
+    listed, official_sources = set(), []
+    cutoff = date.fromisoformat(manifest["as_of"]) if manifest.get("as_of") else None
+    for entry in _file_entries(manifest):
+        candidate = registry._inside(_entry_path(path, entry))
+        if entry.get("dataset") != "listing_candidates" and candidate.name != "listing_candidates.parquet":
+            continue
+        official_sources.append(str(candidate))
+        for row in _rows(candidate, ("symbol", "source_listing_date", "source_termination_date")):
+            start, end = row["source_listing_date"], row["source_termination_date"]
+            if not start or (end and end < start) or (cutoff and (start > cutoff or (end and end > cutoff))):
+                raise ValueError("Invalid exchange interval or date after cutoff")
+            listed.add(row["symbol"])
     stock_path, stock_manifest = _manifest(registry, STOCK_DATASET)
     local_codes = {str(entry.get("symbol")) for entry in _file_entries(stock_manifest or {})
                    if entry.get("symbol")}
     supplement_path, supplement = _manifest(registry, SUPPLEMENT_DATASET)
     supplemented = set()
     if supplement is not None and supplement_path is not None:
-        for entry in _file_entries(supplement):
-            if str(entry.get("path", "")).endswith(".jsonl"):
-                try:
-                    for line in registry._inside(_entry_path(supplement_path, entry)) \
-                            .read_text(encoding="utf-8").splitlines():
-                        if line.strip():
-                            supplemented.add(str(json.loads(line).get("symbol")))
-                except (OSError, ValueError):
-                    supplemented = set()
-                    break
-    missing = sorted(local_codes - set(listed) - supplemented)
+        for row in _auxiliary_rows(registry, supplement_path, supplement, manifest):
+            start = date.fromisoformat(row["provider_listing_date"])
+            end = date.fromisoformat(row["provider_out_date"]) if row.get("provider_out_date") else None
+            symbol = row["symbol"]
+            if (symbol in listed or symbol in supplemented or symbol not in local_codes
+                    or (end and end < start) or (cutoff and (start > cutoff or (end and end > cutoff)))):
+                raise ValueError("Conflicting or out-of-window provider listing")
+            supplemented.add(symbol)
+    missing = sorted(local_codes - listed - supplemented)
     detail = (f"{len(missing)} of {len(local_codes)} local codes lack a listing reference; "
-              f"{len(listed)} resolved from {len(official_sources)} official evidence file(s); "
+              f"{len(local_codes & listed)} resolved from {len(official_sources)} official evidence file(s); "
               f"{len(supplemented)} provider-supplemented"
               + (f"; manifest declares {declared} uncovered" if declared is not None
                  else "; manifest declares no uncovered count"))
-    return CriterionResult(METADATA_DATASET, "listing_coverage_complete", not missing,
-                           detail, "; ".join(official_sources) or str(path))
+    evidence = official_sources + ([str(supplement_path)] if supplemented else [])
+    return CriterionResult(METADATA_DATASET, "listing_coverage_complete", bool(local_codes) and not missing,
+                           detail, "; ".join(evidence) or str(path))
 
 
 def _delisting_boundary(registry) -> CriterionResult:
@@ -993,6 +1076,12 @@ def _delisting_boundary(registry) -> CriterionResult:
         return CriterionResult(METADATA_DATASET, "delisting_boundary_decidable", False,
                                "registered boundary record lacks its counts", str(boundary_path))
     counts = boundary.get("decision_state_counts")
+    if manifest.get("cutoff_policy") == "exchange_events_v1":
+        rows = _auxiliary_rows(registry, boundary_path, boundary, manifest)
+        if (len(rows) != terminated or sum(r["boundary_decidable"] is True for r in rows) != decidable
+                or Counter(r["decision_state"] for r in rows) != counts
+                or any(r["official_termination_date"] > manifest["as_of"] for r in rows)):
+            raise ValueError("Inconsistent delisting boundary evidence")
     states = "; ".join(f"{state}: {count}" for state, count in sorted(counts.items())) \
         if isinstance(counts, dict) else "states not recorded"
     undecidable = terminated - decidable

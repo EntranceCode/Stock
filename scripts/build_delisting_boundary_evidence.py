@@ -40,24 +40,7 @@ sys.path.append(str(PROJECT / ".deps/parquet"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 
-def sha256(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def inside(path: Path, project_root: Path) -> Path:
-    resolved = Path(path)
-    if not resolved.is_absolute():
-        resolved = Path(project_root) / resolved
-    return resolved.resolve()
-
-
-def as_day(value) -> str | None:
-    if isinstance(value, datetime):
-        return value.date().isoformat()
-    if value is None:
-        return None
-    text = str(value).strip()
-    return text[:10] if text and text != "--" else None
+from build_listing_supplement_evidence import as_day, evidence_cutoff, inside, provider_stocks, sha256
 
 
 def build(project_root: Path) -> tuple[dict, Path]:
@@ -70,6 +53,8 @@ def build(project_root: Path) -> tuple[dict, Path]:
         path = inside(Path(config["datasets"][dataset]["manifest"]), project_root)
         return path, json.loads(path.read_text(encoding="utf-8"))
 
+    meta_path, meta = manifest_of("security_metadata")
+    cutoff = evidence_cutoff(config, meta)
     stock_path, stock = manifest_of("stock_daily")
     last_bar = {str(entry["symbol"]): as_day(entry.get("end"))
                 for entry in stock.get("files", []) if entry.get("symbol")}
@@ -77,6 +62,8 @@ def build(project_root: Path) -> tuple[dict, Path]:
                         if entry.get("start")), default=None)
     window_end = max((as_day(entry.get("end")) for entry in stock.get("files", [])
                       if entry.get("end")), default=None)
+    if cutoff and window_end and window_end > cutoff:
+        raise ValueError("Local price series ends after the metadata cutoff")
     # An observed last bar can also be the end of a partial acquisition.
     staged_last: dict[str, str] = {}
     staged_run: dict[str, str] = {}
@@ -92,42 +79,39 @@ def build(project_root: Path) -> tuple[dict, Path]:
             if symbol in staged_run and run.name <= staged_run[symbol]:
                 continue
             rows = pq.read_table(path, columns=["trade_date"]).to_pylist()
-            days = sorted(as_day(row.get("trade_date")) for row in rows if as_day(row.get("trade_date")))
+            days = [day for row in rows if (day := as_day(row.get("trade_date"))) and (not cutoff or day <= cutoff)]
             if not days:
                 continue
-            staged_last[symbol] = days[-1]
+            staged_last[symbol] = max(days)
             staged_run[symbol] = run.name
 
-    meta_path, meta = manifest_of("security_metadata")
     terminated = []
     for entry in meta.get("files", []):
         if entry.get("dataset") != "listing_candidates":
             continue
         columns = ["symbol", "exchange", "source_listing_date", "source_termination_date",
                    "termination_boundary_verified", "source_file"]
-        rows = pq.read_table(inside(Path(entry["path"]), project_root), columns=columns).to_pylist()
+        path = inside(Path(entry["path"]), project_root)
+        if sha256(path) != entry["sha256"]:
+            raise ValueError("Listing candidate hash mismatch")
+        rows = pq.read_table(path, columns=columns).to_pylist()
         for row in rows:
             if not row.get("source_termination_date"):
                 continue
+            if cutoff and as_day(row["source_termination_date"]) > cutoff:
+                raise ValueError("Unfiltered official termination after cutoff")
             terminated.append({
                 "symbol": str(row["symbol"]),
                 "exchange": row.get("exchange"),
                 "official_listing_date": as_day(row.get("source_listing_date")),
                 "official_termination_date": as_day(row.get("source_termination_date")),
                 "source_file": row.get("source_file"),
-                "listed_at_snapshot": row.get("termination_boundary_verified"),
+                "listed_at_snapshot": False,
+                "termination_boundary_verified": row.get("termination_boundary_verified"),
             })
 
     universe_path, universe = manifest_of("etf_universe")
-    provider_file = next(entry for entry in universe.get("files", [])
-                         if str(entry.get("path", "")).endswith("query_stock_basic.json"))
-    payload = json.loads(inside(Path(provider_file["path"]), project_root).read_text(encoding="utf-8"))
-    provider_out = {}
-    for index, record in enumerate(payload.get("rows", [])):
-        out_date = as_day(record[3])
-        if out_date:
-            provider_out[str(record[0]).split(".")[-1].lower()] = {
-                "provider_out_date": out_date, "provider_row": index}
+    provider = provider_stocks(project_root, universe, cutoff)
 
     records, counts = [], {}
     for item in terminated:
@@ -135,10 +119,10 @@ def build(project_root: Path) -> tuple[dict, Path]:
         local_last = last_bar.get(symbol)
         staged = staged_last.get(symbol)
         observed_last = max((day for day in (local_last, staged) if day), default=None)
-        provider = provider_out.get(symbol)
-        item["provider_termination_date"] = (provider or {}).get("provider_out_date")
-        item["provider_agrees_with_official"] = (
-            item["provider_termination_date"] == term if provider else None)
+        record = provider.get((item["exchange"], symbol))
+        provider_date = record["provider_out_date"] if record else None
+        item["provider_termination_date"] = provider_date
+        item["provider_agrees_with_official"] = provider_date == term if provider_date else None
         item["local_last_bar_date"] = local_last
         item["staged_last_active_bar_date"] = staged
         if observed_last is None:
@@ -170,7 +154,8 @@ def build(project_root: Path) -> tuple[dict, Path]:
     manifest = {
         "run_id": run_id,
         "evidence_kind": "delisting_boundaries",
-        "as_of": datetime.now(timezone.utc).isoformat(),
+        "as_of": cutoff,
+        "generated_at": datetime.now(timezone.utc).isoformat(),
         "purpose": "per-security delisting-boundary decision state from registered evidence "
                    "(design §5.1); a termination date is not the last tradable day",
         "source_manifests": [

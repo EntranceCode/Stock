@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T10:46:56.863371+00:00",
-  "output": "D:\\vscode\\Stock\\data\\external\\history_requirements\\20261217T104656Z_84d6dea2",
+  "generated_at": "2026-12-19T12:54:10.491943+00:00",
+  "output": "D:\\vscode\\Stock\\data\\external\\history_requirements\\20261219T125410Z_2d4fdf42",
   "research_window_candidate": [
     "2018-01-01",
     "2026-07-07"
@@ -12,13 +12,13 @@
       "sha256": "acd80d63688aeca530b45250679e8f11c14cdf3c2eeb12c808486b68423baacb"
     },
     {
-      "path": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261217T104452Z_2f5b3b9c\\manifest.json",
-      "sha256": "bb5ba56de8342cef225175b25b1482894d358b41a0a824a309aff1143f27cc08"
+      "path": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261219T125406Z_3d2c7e16\\manifest.json",
+      "sha256": "d7537fbeaf2cbfcc52659396a4ea9099799759fed0e50471a662d3e97366731d"
     }
   ],
   "source_audit": {
-    "path": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261217T104452Z_2f5b3b9c\\audit.json",
-    "sha256": "fe1e0a1558e0c41bdab1537032a3bc0c4c82abb3c4895bb2b8048685b6163fb4"
+    "path": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261219T125406Z_3d2c7e16\\audit.json",
+    "sha256": "463b97150024b9123765c5022c73e40edca8ef885fa4412e34778f8e1584ec25"
   },
   "scope": "Observed terminated A-share codes in acquired exchange exports; not a complete historical universe",
   "candidate_retired_codes": 236,
@@ -53,7 +53,7 @@
             "2018-01-01",
             "2024-04-26"
           ],
-          "display_name_at_collection": "ST星源",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -76,7 +76,7 @@
             "2018-01-01",
             "2020-01-07"
           ],
-          "display_name_at_collection": "神城A退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -99,7 +99,7 @@
             "2018-01-01",
             "2024-09-02"
           ],
-          "display_name_at_collection": "*ST深天",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -122,7 +122,7 @@
             "2018-01-01",
             "2023-07-12"
           ],
-          "display_name_at_collection": "大通退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -145,7 +145,7 @@
             "2018-01-01",
             "2025-04-30"
           ],
-          "display_name_at_collection": "*ST旭蓝",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -168,7 +168,7 @@
             "2018-01-01",
             "2024-02-07"
           ],
-          "display_name_at_collection": "*ST泛海",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -191,7 +191,7 @@
             "2018-01-01",
             "2023-06-09"
           ],
-          "display_name_at_collection": "*ST宜康",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -214,7 +214,7 @@
             "2018-01-01",
             "2024-10-11"
           ],
-          "display_name_at_collection": "ST旭电",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -237,7 +237,7 @@
             "2018-01-01",
             "2024-06-05"
           ],
-          "display_name_at_collection": "*ST民控",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -260,7 +260,7 @@
             "2018-01-01",
             "2019-06-21"
           ],
-          "display_name_at_collection": "小天鹅Ａ",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -283,7 +283,7 @@
             "2018-01-01",
             "2022-06-27"
           ],
-          "display_name_at_collection": "绿景退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -306,7 +306,7 @@
             "2018-01-01",
             "2018-07-18"
           ],
-          "display_name_at_collection": "烯碳退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -329,7 +329,7 @@
             "2018-01-01",
             "2023-06-30"
           ],
-          "display_name_at_collection": "*ST中天",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -352,7 +352,7 @@
             "2018-01-01",
             "2025-07-11"
           ],
-          "display_name_at_collection": "工智退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -375,7 +375,7 @@
             "2018-01-01",
             "2022-05-24"
           ],
-          "display_name_at_collection": "东电退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -398,7 +398,7 @@
             "2018-01-01",
             "2023-04-03"
           ],
-          "display_name_at_collection": "*ST金洲",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -421,7 +421,7 @@
             "2018-01-01",
             "2023-07-06"
           ],
-          "display_name_at_collection": "顺利退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -444,7 +444,7 @@
             "2018-01-01",
             "2022-06-28"
           ],
-          "display_name_at_collection": "天首退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -467,7 +467,7 @@
             "2018-01-01",
             "2022-06-29"
           ],
-          "display_name_at_collection": "东海A退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -490,7 +490,7 @@
             "2018-01-01",
             "2023-08-23"
           ],
-          "display_name_at_collection": "*ST海投",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -513,7 +513,7 @@
             "2018-01-01",
             "2025-07-16"
           ],
-          "display_name_at_collection": "恒立退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -536,7 +536,7 @@
             "2018-01-01",
             "2025-09-30"
           ],
-          "display_name_at_collection": "*ST天茂",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -559,7 +559,7 @@
             "2018-01-01",
             "2026-06-03"
           ],
-          "display_name_at_collection": "*ST万方",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -582,7 +582,7 @@
             "2018-01-01",
             "2021-04-12"
           ],
-          "display_name_at_collection": "天夏退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -605,7 +605,7 @@
             "2018-01-01",
             "2023-10-26"
           ],
-          "display_name_at_collection": "经纬纺机",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -628,7 +628,7 @@
             "2018-01-01",
             "2023-07-14"
           ],
-          "display_name_at_collection": "ST美置",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -651,7 +651,7 @@
             "2018-01-01",
             "2023-08-16"
           ],
-          "display_name_at_collection": "ST阳光城",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -674,7 +674,7 @@
             "2018-01-01",
             "2022-07-04"
           ],
-          "display_name_at_collection": "当代退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -697,7 +697,7 @@
             "2018-01-01",
             "2022-06-17"
           ],
-          "display_name_at_collection": "华讯退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -720,7 +720,7 @@
             "2018-01-01",
             "2019-07-09"
           ],
-          "display_name_at_collection": "华泽退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -743,7 +743,7 @@
             "2018-01-01",
             "2023-08-04"
           ],
-          "display_name_at_collection": "ST泰禾",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -766,7 +766,7 @@
             "2018-01-01",
             "2021-07-23"
           ],
-          "display_name_at_collection": "斯太退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -789,7 +789,7 @@
             "2018-01-01",
             "2022-01-24"
           ],
-          "display_name_at_collection": "ST平能",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -812,7 +812,7 @@
             "2018-01-01",
             "2023-07-06"
           ],
-          "display_name_at_collection": "银河退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -835,7 +835,7 @@
             "2018-01-01",
             "2022-05-23"
           ],
-          "display_name_at_collection": "长动退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -858,7 +858,7 @@
             "2018-01-01",
             "2024-08-12"
           ],
-          "display_name_at_collection": "ST富通",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -881,7 +881,7 @@
             "2018-01-01",
             "2025-11-11"
           ],
-          "display_name_at_collection": "*ST高鸿",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -904,7 +904,7 @@
             "2018-01-01",
             "2024-09-18"
           ],
-          "display_name_at_collection": "海印股份",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -927,7 +927,7 @@
             "2018-01-01",
             "2023-07-28"
           ],
-          "display_name_at_collection": "*ST嘉凯",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -950,7 +950,7 @@
             "2018-01-01",
             "2020-12-17"
           ],
-          "display_name_at_collection": "凯迪退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -973,7 +973,7 @@
             "2018-01-01",
             "2024-07-11"
           ],
-          "display_name_at_collection": "ST中南",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -996,7 +996,7 @@
             "2018-01-01",
             "2024-07-24"
           ],
-          "display_name_at_collection": "*ST高升",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1019,7 +1019,7 @@
             "2018-01-01",
             "2024-08-27"
           ],
-          "display_name_at_collection": "*ST华铁",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1042,7 +1042,7 @@
             "2018-01-01",
             "2018-12-28"
           ],
-          "display_name_at_collection": "中弘退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1065,7 +1065,7 @@
             "2018-01-01",
             "2024-08-12"
           ],
-          "display_name_at_collection": "中银绒业",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1088,7 +1088,7 @@
             "2018-01-01",
             "2024-06-28"
           ],
-          "display_name_at_collection": "中期退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1111,7 +1111,7 @@
             "2018-01-01",
             "2024-03-18"
           ],
-          "display_name_at_collection": "ST鸿达",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1134,7 +1134,7 @@
             "2018-01-01",
             "2023-03-17"
           ],
-          "display_name_at_collection": "中航机电",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1157,7 +1157,7 @@
             "2018-01-01",
             "2019-11-01"
           ],
-          "display_name_at_collection": "华信退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1180,7 +1180,7 @@
             "2018-01-01",
             "2019-07-09"
           ],
-          "display_name_at_collection": "众和退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1203,7 +1203,7 @@
             "2018-01-01",
             "2021-05-07"
           ],
-          "display_name_at_collection": "长城退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1226,7 +1226,7 @@
             "2018-01-01",
             "2024-06-28"
           ],
-          "display_name_at_collection": "新纺退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1249,7 +1249,7 @@
             "2018-01-01",
             "2024-04-18"
           ],
-          "display_name_at_collection": "新海退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1272,7 +1272,7 @@
             "2018-01-01",
             "2023-08-11"
           ],
-          "display_name_at_collection": "*ST天润",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1295,7 +1295,7 @@
             "2018-01-01",
             "2023-08-04"
           ],
-          "display_name_at_collection": "*ST紫鑫",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1318,7 +1318,7 @@
             "2018-01-01",
             "2019-11-29"
           ],
-          "display_name_at_collection": "印纪退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1341,7 +1341,7 @@
             "2018-01-01",
             "2022-06-23"
           ],
-          "display_name_at_collection": "新光退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1364,7 +1364,7 @@
             "2018-01-01",
             "2020-08-11"
           ],
-          "display_name_at_collection": "天宝退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1387,7 +1387,7 @@
             "2018-01-01",
             "2026-03-27"
           ],
-          "display_name_at_collection": "*ST奥维",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1410,7 +1410,7 @@
             "2018-01-01",
             "2022-06-17"
           ],
-          "display_name_at_collection": "德奥退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1433,7 +1433,7 @@
             "2018-01-01",
             "2024-08-16"
           ],
-          "display_name_at_collection": "ST联络",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1456,7 +1456,7 @@
             "2018-01-01",
             "2024-08-19"
           ],
-          "display_name_at_collection": "*ST超华",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1479,7 +1479,7 @@
             "2018-01-01",
             "2024-09-27"
           ],
-          "display_name_at_collection": "*ST威创",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1502,7 +1502,7 @@
             "2018-01-01",
             "2024-08-15"
           ],
-          "display_name_at_collection": "*ST洪涛",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1525,7 +1525,7 @@
             "2018-01-01",
             "2025-07-04"
           ],
-          "display_name_at_collection": "人乐退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1548,7 +1548,7 @@
             "2018-01-01",
             "2024-08-23"
           ],
-          "display_name_at_collection": "ST新纶",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1571,7 +1571,7 @@
             "2018-01-01",
             "2021-07-23"
           ],
-          "display_name_at_collection": "北讯退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1594,7 +1594,7 @@
             "2018-01-01",
             "2023-07-12"
           ],
-          "display_name_at_collection": "必康退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1617,7 +1617,7 @@
             "2018-01-01",
             "2023-07-10"
           ],
-          "display_name_at_collection": "深南退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1640,7 +1640,7 @@
             "2018-01-01",
             "2024-07-05"
           ],
-          "display_name_at_collection": "太安退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1663,7 +1663,7 @@
             "2018-01-01",
             "2024-08-15"
           ],
-          "display_name_at_collection": "ST长康",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1686,7 +1686,7 @@
             "2018-01-01",
             "2022-06-27"
           ],
-          "display_name_at_collection": "晨鑫退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1709,7 +1709,7 @@
             "2018-01-01",
             "2021-05-31"
           ],
-          "display_name_at_collection": "康得退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1732,7 +1732,7 @@
             "2018-01-01",
             "2022-06-28"
           ],
-          "display_name_at_collection": "众应退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1755,7 +1755,7 @@
             "2018-01-01",
             "2022-06-22"
           ],
-          "display_name_at_collection": "圣莱退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1778,7 +1778,7 @@
             "2018-01-01",
             "2019-10-16"
           ],
-          "display_name_at_collection": "雏鹰退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1801,7 +1801,7 @@
             "2018-01-01",
             "2023-04-18"
           ],
-          "display_name_at_collection": "科林退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1824,7 +1824,7 @@
             "2018-01-01",
             "2024-09-05"
           ],
-          "display_name_at_collection": "ST鼎龙",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1847,7 +1847,7 @@
             "2018-01-01",
             "2023-08-11"
           ],
-          "display_name_at_collection": "*ST搜特",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1870,7 +1870,7 @@
             "2018-01-01",
             "2023-08-21"
           ],
-          "display_name_at_collection": "*ST弘高",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1893,7 +1893,7 @@
             "2018-01-01",
             "2024-08-30"
           ],
-          "display_name_at_collection": "鹏都农牧",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1916,7 +1916,7 @@
             "2018-01-01",
             "2020-07-20"
           ],
-          "display_name_at_collection": "天茂退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1939,7 +1939,7 @@
             "2018-01-01",
             "2020-07-15"
           ],
-          "display_name_at_collection": "龙力退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1962,7 +1962,7 @@
             "2018-01-01",
             "2024-08-12"
           ],
-          "display_name_at_collection": "ST爱康",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -1985,7 +1985,7 @@
             "2018-01-01",
             "2022-06-22"
           ],
-          "display_name_at_collection": "丹邦退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2008,7 +2008,7 @@
             "2018-01-01",
             "2022-04-28"
           ],
-          "display_name_at_collection": "*ST艾格",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2031,7 +2031,7 @@
             "2018-01-01",
             "2024-08-05"
           ],
-          "display_name_at_collection": "*ST美吉",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2054,7 +2054,7 @@
             "2018-01-01",
             "2024-08-26"
           ],
-          "display_name_at_collection": "ST航高",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2077,7 +2077,7 @@
             "2018-01-01",
             "2019-11-27"
           ],
-          "display_name_at_collection": "长生退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2100,7 +2100,7 @@
             "2018-01-01",
             "2022-06-27"
           ],
-          "display_name_at_collection": "猛狮退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2123,7 +2123,7 @@
             "2018-01-01",
             "2024-06-05"
           ],
-          "display_name_at_collection": "*ST美盛",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2146,7 +2146,7 @@
             "2018-01-01",
             "2021-07-15"
           ],
-          "display_name_at_collection": "欧浦退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2169,7 +2169,7 @@
             "2018-01-01",
             "2024-03-04"
           ],
-          "display_name_at_collection": "*ST爱迪",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2192,7 +2192,7 @@
             "2018-01-01",
             "2025-06-27"
           ],
-          "display_name_at_collection": "龙津退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2215,7 +2215,7 @@
             "2018-01-01",
             "2023-07-13"
           ],
-          "display_name_at_collection": "易尚退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2238,7 +2238,7 @@
             "2018-01-01",
             "2022-06-23"
           ],
-          "display_name_at_collection": "科迪退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2261,7 +2261,7 @@
             "2018-01-01",
             "2024-01-25"
           ],
-          "display_name_at_collection": "*ST柏龙",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2284,7 +2284,7 @@
             "2018-01-01",
             "2023-07-05"
           ],
-          "display_name_at_collection": "奇信退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2307,7 +2307,7 @@
             "2018-01-01",
             "2022-06-29"
           ],
-          "display_name_at_collection": "宝德退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2330,7 +2330,7 @@
             "2018-01-01",
             "2020-08-03"
           ],
-          "display_name_at_collection": "金亚退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2353,7 +2353,7 @@
             "2018-01-01",
             "2022-06-30"
           ],
-          "display_name_at_collection": "数知退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2376,7 +2376,7 @@
             "2018-01-01",
             "2022-06-27"
           ],
-          "display_name_at_collection": "金刚退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2399,7 +2399,7 @@
             "2018-01-01",
             "2023-07-13"
           ],
-          "display_name_at_collection": "文化退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2422,7 +2422,7 @@
             "2018-01-01",
             "2020-08-25"
           ],
-          "display_name_at_collection": "盛运退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2445,7 +2445,7 @@
             "2018-01-01",
             "2020-07-21"
           ],
-          "display_name_at_collection": "乐视退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2468,7 +2468,7 @@
             "2018-01-01",
             "2025-05-29"
           ],
-          "display_name_at_collection": "*ST吉药",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2491,7 +2491,7 @@
             "2018-01-01",
             "2024-07-25"
           ],
-          "display_name_at_collection": "*ST保力",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2514,7 +2514,7 @@
             "2018-01-01",
             "2025-04-30"
           ],
-          "display_name_at_collection": "*ST嘉寓",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2537,7 +2537,7 @@
             "2018-01-01",
             "2020-08-25"
           ],
-          "display_name_at_collection": "神雾退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2560,7 +2560,7 @@
             "2018-01-01",
             "2022-06-22"
           ],
-          "display_name_at_collection": "腾邦退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2583,7 +2583,7 @@
             "2018-01-01",
             "2022-07-04"
           ],
-          "display_name_at_collection": "聚龙退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2606,7 +2606,7 @@
             "2018-01-01",
             "2025-07-21"
           ],
-          "display_name_at_collection": "中程退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2629,7 +2629,7 @@
             "2018-01-01",
             "2020-09-16"
           ],
-          "display_name_at_collection": "千山退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2652,7 +2652,7 @@
             "2018-01-01",
             "2024-08-19"
           ],
-          "display_name_at_collection": "*ST巴安",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2675,7 +2675,7 @@
             "2018-01-01",
             "2023-07-06"
           ],
-          "display_name_at_collection": "和佳退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2698,7 +2698,7 @@
             "2018-01-01",
             "2025-10-14"
           ],
-          "display_name_at_collection": "紫天退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2721,7 +2721,7 @@
             "2018-01-01",
             "2024-07-18"
           ],
-          "display_name_at_collection": "三盛退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2744,7 +2744,7 @@
             "2018-01-01",
             "2023-07-31"
           ],
-          "display_name_at_collection": "蓝盾退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2767,7 +2767,7 @@
             "2018-01-01",
             "2023-05-30"
           ],
-          "display_name_at_collection": "吉艾退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2790,7 +2790,7 @@
             "2018-01-01",
             "2022-07-04"
           ],
-          "display_name_at_collection": "邦讯退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2813,7 +2813,7 @@
             "2018-01-01",
             "2022-06-28"
           ],
-          "display_name_at_collection": "德威退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2836,7 +2836,7 @@
             "2018-01-01",
             "2023-05-24"
           ],
-          "display_name_at_collection": "计通退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2859,7 +2859,7 @@
             "2018-01-01",
             "2023-07-05"
           ],
-          "display_name_at_collection": "新文退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2882,7 +2882,7 @@
             "2018-01-01",
             "2026-04-22"
           ],
-          "display_name_at_collection": "立方退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2905,7 +2905,7 @@
             "2018-01-01",
             "2023-07-13"
           ],
-          "display_name_at_collection": "光一退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2928,7 +2928,7 @@
             "2018-01-01",
             "2021-08-30"
           ],
-          "display_name_at_collection": "天翔退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2951,7 +2951,7 @@
             "2018-01-01",
             "2022-06-30"
           ],
-          "display_name_at_collection": "网力退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2974,7 +2974,7 @@
             "2018-01-01",
             "2026-01-22"
           ],
-          "display_name_at_collection": "东通退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -2997,7 +2997,7 @@
             "2018-01-01",
             "2026-04-13"
           ],
-          "display_name_at_collection": "长药退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -3020,7 +3020,7 @@
             "2018-01-01",
             "2023-07-10"
           ],
-          "display_name_at_collection": "腾信退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -3043,7 +3043,7 @@
             "2018-01-01",
             "2020-11-10"
           ],
-          "display_name_at_collection": "暴风退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -3066,7 +3066,7 @@
             "2018-01-01",
             "2024-09-20"
           ],
-          "display_name_at_collection": "*ST美尚",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -3089,7 +3089,7 @@
             "2018-01-01",
             "2023-07-12"
           ],
-          "display_name_at_collection": "中潜退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -3112,7 +3112,7 @@
             "2018-01-01",
             "2025-05-22"
           ],
-          "display_name_at_collection": "普利退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -3135,7 +3135,7 @@
             "2018-05-08",
             "2024-07-22"
           ],
-          "display_name_at_collection": "越博退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -3158,7 +3158,7 @@
             "2019-10-29",
             "2024-07-29"
           ],
-          "display_name_at_collection": "左江退",
+          "display_name_at_collection": null,
           "source_dataset": "szse_delisted",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\szse_delisted.xlsx",
           "source_sha256": "62fdba0bc1977e2b061efdd9eb008fb7ad912dde8140f48e014b78eb3a48cf9e",
@@ -3181,7 +3181,7 @@
             "2018-01-01",
             "2021-09-13"
           ],
-          "display_name_at_collection": "葛洲坝",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3204,7 +3204,7 @@
             "2018-01-01",
             "2020-08-28"
           ],
-          "display_name_at_collection": "退市银鸽",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3227,7 +3227,7 @@
             "2018-01-01",
             "2025-04-30"
           ],
-          "display_name_at_collection": "*ST富润",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3250,7 +3250,7 @@
             "2018-01-01",
             "2020-06-03"
           ],
-          "display_name_at_collection": "退市保千",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3273,7 +3273,7 @@
             "2018-01-01",
             "2023-07-25"
           ],
-          "display_name_at_collection": "*ST宋都",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3296,7 +3296,7 @@
             "2018-01-01",
             "2025-03-05"
           ],
-          "display_name_at_collection": "*ST博信",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3319,7 +3319,7 @@
             "2018-01-01",
             "2021-03-18"
           ],
-          "display_name_at_collection": "退市金钰",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3342,7 +3342,7 @@
             "2018-01-01",
             "2022-07-07"
           ],
-          "display_name_at_collection": "退市济堂",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3365,7 +3365,7 @@
             "2018-01-01",
             "2022-06-21"
           ],
-          "display_name_at_collection": "退市明科",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3388,7 +3388,7 @@
             "2018-01-01",
             "2022-06-23"
           ],
-          "display_name_at_collection": "退市易见",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3411,7 +3411,7 @@
             "2018-01-01",
             "2024-08-15"
           ],
-          "display_name_at_collection": "*ST天成",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3434,7 +3434,7 @@
             "2018-01-01",
             "2023-06-26"
           ],
-          "display_name_at_collection": "*ST宏图",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3457,7 +3457,7 @@
             "2018-01-01",
             "2023-03-27"
           ],
-          "display_name_at_collection": "*ST西源",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3480,7 +3480,7 @@
             "2018-01-01",
             "2022-04-28"
           ],
-          "display_name_at_collection": "退市新亿",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3503,7 +3503,7 @@
             "2018-01-01",
             "2022-06-30"
           ],
-          "display_name_at_collection": "退市环球",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3526,7 +3526,7 @@
             "2018-01-01",
             "2020-08-17"
           ],
-          "display_name_at_collection": "退市美都",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3549,7 +3549,7 @@
             "2018-01-01",
             "2025-07-28"
           ],
-          "display_name_at_collection": "退市锦港",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3565,7 +3565,7 @@
             "2018-01-01",
             "2025-07-28"
           ],
-          "display_name_at_collection": "退市锦港",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3588,7 +3588,7 @@
             "2018-01-01",
             "2026-07-06"
           ],
-          "display_name_at_collection": "退市创兴",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3611,7 +3611,7 @@
             "2018-01-01",
             "2025-12-31"
           ],
-          "display_name_at_collection": "退市苏吴",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3634,7 +3634,7 @@
             "2018-01-01",
             "2022-06-22"
           ],
-          "display_name_at_collection": "退市罗顿",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3657,7 +3657,7 @@
             "2018-01-01",
             "2024-10-17"
           ],
-          "display_name_at_collection": "*ST亚星",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3680,7 +3680,7 @@
             "2018-01-01",
             "2024-07-10"
           ],
-          "display_name_at_collection": "ST阳光",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3703,7 +3703,7 @@
             "2018-01-01",
             "2025-03-06"
           ],
-          "display_name_at_collection": "退市卓朗",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3726,7 +3726,7 @@
             "2018-01-01",
             "2020-02-06"
           ],
-          "display_name_at_collection": "退市华业",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3749,7 +3749,7 @@
             "2018-01-01",
             "2023-06-29"
           ],
-          "display_name_at_collection": "退市中昌",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3772,7 +3772,7 @@
             "2018-01-01",
             "2021-03-22"
           ],
-          "display_name_at_collection": "*ST成城",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3795,7 +3795,7 @@
             "2018-01-01",
             "2023-02-15"
           ],
-          "display_name_at_collection": "*ST凯乐",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3818,7 +3818,7 @@
             "2018-01-01",
             "2018-12-28"
           ],
-          "display_name_at_collection": "外运发展",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3841,7 +3841,7 @@
             "2018-01-01",
             "2022-06-22"
           ],
-          "display_name_at_collection": "退市昌鱼",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3864,7 +3864,7 @@
             "2018-01-01",
             "2024-07-18"
           ],
-          "display_name_at_collection": "ST亿利",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3887,7 +3887,7 @@
             "2018-01-01",
             "2024-01-16"
           ],
-          "display_name_at_collection": "*ST华仪",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3910,7 +3910,7 @@
             "2018-01-01",
             "2022-06-14"
           ],
-          "display_name_at_collection": "退市西水",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3933,7 +3933,7 @@
             "2018-01-01",
             "2024-08-28"
           ],
-          "display_name_at_collection": "广汇汽车",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3956,7 +3956,7 @@
             "2018-01-01",
             "2024-06-26"
           ],
-          "display_name_at_collection": "退市商城",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -3979,7 +3979,7 @@
             "2018-01-01",
             "2023-03-27"
           ],
-          "display_name_at_collection": "*ST荣华",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4002,7 +4002,7 @@
             "2018-01-01",
             "2021-01-29"
           ],
-          "display_name_at_collection": "营口港",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4025,7 +4025,7 @@
             "2018-01-01",
             "2024-06-27"
           ],
-          "display_name_at_collection": "正源股份",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4048,7 +4048,7 @@
             "2018-01-01",
             "2026-04-27"
           ],
-          "display_name_at_collection": "*ST精伦",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4071,7 +4071,7 @@
             "2018-01-01",
             "2022-07-07"
           ],
-          "display_name_at_collection": "退市金泰",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4094,7 +4094,7 @@
             "2018-01-01",
             "2025-07-11"
           ],
-          "display_name_at_collection": "退市海越",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4117,7 +4117,7 @@
             "2018-01-01",
             "2023-07-18"
           ],
-          "display_name_at_collection": "ST粤泰",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4140,7 +4140,7 @@
             "2018-01-01",
             "2019-07-15"
           ],
-          "display_name_at_collection": "退市海润",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4163,7 +4163,7 @@
             "2018-01-01",
             "2026-06-26"
           ],
-          "display_name_at_collection": "退市华嵘",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4186,7 +4186,7 @@
             "2018-01-01",
             "2018-07-13"
           ],
-          "display_name_at_collection": "退市吉恩",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4209,7 +4209,7 @@
             "2018-01-01",
             "2025-07-21"
           ],
-          "display_name_at_collection": "退市九有",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4232,7 +4232,7 @@
             "2018-01-01",
             "2023-06-06"
           ],
-          "display_name_at_collection": "*ST蓝光",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4255,7 +4255,7 @@
             "2018-01-01",
             "2021-06-01"
           ],
-          "display_name_at_collection": "*ST信威",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4278,7 +4278,7 @@
             "2018-01-01",
             "2023-06-28"
           ],
-          "display_name_at_collection": "退市未来",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4301,7 +4301,7 @@
             "2018-01-01",
             "2022-07-14"
           ],
-          "display_name_at_collection": "退市海创",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4317,7 +4317,7 @@
             "2018-01-01",
             "2022-07-14"
           ],
-          "display_name_at_collection": "退市海创",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4340,7 +4340,7 @@
             "2018-01-01",
             "2024-08-07"
           ],
-          "display_name_at_collection": "ST迪马",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4363,7 +4363,7 @@
             "2018-01-01",
             "2026-06-26"
           ],
-          "display_name_at_collection": "退市熊猫",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4386,7 +4386,7 @@
             "2018-01-01",
             "2026-07-03"
           ],
-          "display_name_at_collection": "退市沪科",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4409,7 +4409,7 @@
             "2018-01-01",
             "2021-07-22"
           ],
-          "display_name_at_collection": "退市鹏起",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4425,7 +4425,7 @@
             "2018-01-01",
             "2021-07-22"
           ],
-          "display_name_at_collection": "退市鹏起",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4448,7 +4448,7 @@
             "2018-01-01",
             "2021-07-22"
           ],
-          "display_name_at_collection": "退市富控",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4471,7 +4471,7 @@
             "2018-01-01",
             "2026-06-29"
           ],
-          "display_name_at_collection": "退市国化",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4494,7 +4494,7 @@
             "2018-01-01",
             "2024-07-03"
           ],
-          "display_name_at_collection": "退市同达",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4517,7 +4517,7 @@
             "2018-01-01",
             "2022-06-21"
           ],
-          "display_name_at_collection": "退市游久",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4540,7 +4540,7 @@
             "2018-01-01",
             "2021-03-18"
           ],
-          "display_name_at_collection": "*ST航通",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4563,7 +4563,7 @@
             "2018-01-01",
             "2019-05-24"
           ],
-          "display_name_at_collection": "*ST上普",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4579,7 +4579,7 @@
             "2018-01-01",
             "2019-05-24"
           ],
-          "display_name_at_collection": "*ST上普",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4602,7 +4602,7 @@
             "2018-01-01",
             "2021-03-04"
           ],
-          "display_name_at_collection": "退市刚泰",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4625,7 +4625,7 @@
             "2018-01-01",
             "2022-06-15"
           ],
-          "display_name_at_collection": "退市绿庭",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4641,7 +4641,7 @@
             "2018-01-01",
             "2022-06-15"
           ],
-          "display_name_at_collection": "退市绿庭",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4664,7 +4664,7 @@
             "2018-01-01",
             "2026-06-29"
           ],
-          "display_name_at_collection": "退市岩石",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4687,7 +4687,7 @@
             "2018-01-01",
             "2021-05-06"
           ],
-          "display_name_at_collection": "退市工新",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4710,7 +4710,7 @@
             "2018-01-01",
             "2025-05-27"
           ],
-          "display_name_at_collection": "中航产融",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4733,7 +4733,7 @@
             "2018-01-01",
             "2021-10-22"
           ],
-          "display_name_at_collection": "首商股份",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4756,7 +4756,7 @@
             "2018-01-01",
             "2019-12-13"
           ],
-          "display_name_at_collection": "退市大控",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4779,7 +4779,7 @@
             "2018-01-01",
             "2024-07-03"
           ],
-          "display_name_at_collection": "退市园城",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4802,7 +4802,7 @@
             "2018-01-01",
             "2023-06-29"
           ],
-          "display_name_at_collection": "退市运盛",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4825,7 +4825,7 @@
             "2018-01-01",
             "2023-06-28"
           ],
-          "display_name_at_collection": "退市辅仁",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4848,7 +4848,7 @@
             "2018-01-01",
             "2025-07-03"
           ],
-          "display_name_at_collection": "退市鹏博",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4871,7 +4871,7 @@
             "2018-01-01",
             "2018-07-13"
           ],
-          "display_name_at_collection": "退市昆机",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4894,7 +4894,7 @@
             "2018-01-01",
             "2025-04-30"
           ],
-          "display_name_at_collection": "*ST东方",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4917,7 +4917,7 @@
             "2018-01-01",
             "2024-06-14"
           ],
-          "display_name_at_collection": "*ST世茂",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4940,7 +4940,7 @@
             "2018-01-01",
             "2024-07-11"
           ],
-          "display_name_at_collection": "*ST易连",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4963,7 +4963,7 @@
             "2018-01-01",
             "2025-03-04"
           ],
-          "display_name_at_collection": "海通证券",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -4986,7 +4986,7 @@
             "2018-01-01",
             "2022-06-22"
           ],
-          "display_name_at_collection": "退市中天",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5009,7 +5009,7 @@
             "2018-01-01",
             "2022-06-30"
           ],
-          "display_name_at_collection": "退市厦华",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5032,7 +5032,7 @@
             "2018-01-01",
             "2022-06-21"
           ],
-          "display_name_at_collection": "退市中房",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5055,7 +5055,7 @@
             "2018-01-01",
             "2021-05-12"
           ],
-          "display_name_at_collection": "退市秋林",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5078,7 +5078,7 @@
             "2018-01-01",
             "2022-07-25"
           ],
-          "display_name_at_collection": "退市海医",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5101,7 +5101,7 @@
             "2018-01-01",
             "2025-02-10"
           ],
-          "display_name_at_collection": "*ST美讯",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5124,7 +5124,7 @@
             "2018-01-01",
             "2021-03-22"
           ],
-          "display_name_at_collection": "*ST宜生",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5147,7 +5147,7 @@
             "2018-01-01",
             "2025-05-27"
           ],
-          "display_name_at_collection": "玉龙股份",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5170,7 +5170,7 @@
             "2018-01-01",
             "2023-06-30"
           ],
-          "display_name_at_collection": "*ST庞大",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5193,7 +5193,7 @@
             "2018-01-01",
             "2020-07-03"
           ],
-          "display_name_at_collection": "退市锐电",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5216,7 +5216,7 @@
             "2018-01-01",
             "2025-09-05"
           ],
-          "display_name_at_collection": "中国重工",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5239,7 +5239,7 @@
             "2018-01-01",
             "2025-07-03"
           ],
-          "display_name_at_collection": "退市龙宇",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5262,7 +5262,7 @@
             "2018-01-16",
             "2026-03-31"
           ],
-          "display_name_at_collection": "德邦股份",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5285,7 +5285,7 @@
             "2018-01-01",
             "2024-07-03"
           ],
-          "display_name_at_collection": "退市碳元",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5308,7 +5308,7 @@
             "2018-01-01",
             "2022-05-24"
           ],
-          "display_name_at_collection": "退市拉夏",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5331,7 +5331,7 @@
             "2018-01-01",
             "2025-12-05"
           ],
-          "display_name_at_collection": "*ST元成",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5354,7 +5354,7 @@
             "2018-01-01",
             "2024-03-29"
           ],
-          "display_name_at_collection": "ST贵人",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5377,7 +5377,7 @@
             "2018-01-01",
             "2024-04-25"
           ],
-          "display_name_at_collection": "退市博天",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5400,7 +5400,7 @@
             "2018-01-01",
             "2025-03-21"
           ],
-          "display_name_at_collection": "*ST大药",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5423,7 +5423,7 @@
             "2018-01-01",
             "2022-05-24"
           ],
-          "display_name_at_collection": "退市中新",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",
@@ -5446,7 +5446,7 @@
             "2021-02-09",
             "2026-07-03"
           ],
-          "display_name_at_collection": "退市太和",
+          "display_name_at_collection": null,
           "source_dataset": "sse_delisted_main",
           "source_file": "D:\\vscode\\Stock\\data\\external\\security_references\\20261217T102855Z_e5a0c8e5\\sse_delisted_main.xls",
           "source_sha256": "af883bc6c5631af30eb4796adab098cf7f056fbb2927098fa63835a1b239df05",

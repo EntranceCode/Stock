@@ -663,6 +663,63 @@ class ReadinessCriteriaTests(unittest.TestCase):
 
     # ---------- gate behaviour ----------
 
+    def test_metadata_row_error_blocks_even_when_all_file_hashes_match(self):
+        path = self.root / "metadata/manifest.json"
+        meta = json.loads(path.read_bytes())
+        meta["errors"] = [{"source_row": 2, "reason": "Termination precedes listing"}]
+        self.tree.write_json("metadata/manifest.json", meta)
+        with self.assertRaisesRegex(DataNotReady, "acquisition errors: security_metadata"):
+            self.tree.registry().validate_for_backtest()
+
+    def test_superseded_security_derivatives_cannot_pass_after_a_snapshot_change(self):
+        from hybrid_quant.readiness import _auxiliary_rows
+        registry = self.tree.registry()
+        metadata = {"cutoff_policy": "exchange_events_v1", "as_of": "2024-01-01"}
+        path = self.root / "evidence/boundaries/manifest.json"
+        boundary = json.loads(path.read_bytes())
+        boundary.update(as_of=metadata["as_of"], source_manifests=[])
+        for name in ("stock_daily", "security_metadata", "etf_universe"):
+            source = self.root / registry.config["datasets"][name]["manifest"]
+            boundary["source_manifests"].append({"path": str(source), "sha256": sha256(source)})
+        self.assertEqual(len(_auxiliary_rows(registry, path, boundary, metadata)), 1)
+        boundary["source_manifests"][1]["sha256"] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "Stale security evidence sources"):
+            _auxiliary_rows(registry, path, boundary, metadata)
+
+    def test_source_and_cutoff_audit_tampering_is_rejected(self):
+        from hybrid_quant.readiness import _verify_cutoff_report
+        registry = self.tree.registry()
+        cutoff = "2024-01-01"
+        registry.config["as_of"] = cutoff
+        source = self.root / "exports"
+        source.mkdir()
+        original = source / "raw.xlsx"
+        original.write_bytes(b"unchanged")
+        export = {"dataset": "szse_delisted", "path": str(original), "sha256": sha256(original),
+                  "retrieved_at": "2024-01-03T00:00:00+00:00"}
+        inventory = self.tree.write_json("exports/manifest.json", {
+            "as_of": cutoff, "errors": [], "all_requests_succeeded": True, "files": [export]})
+        event = dict(source_ref=hashlib.sha256((export["sha256"] + ":2").encode()).hexdigest(),
+                     source_sha256=export["sha256"], source_row=2, source_dataset=export["dataset"],
+                     snapshot_as_of=cutoff, event_date="2024-01-02", event_type="termination",
+                     disposition="retain_listing_only")
+        report = {"as_of": cutoff, "source_manifest_sha256": sha256(inventory), "quarantined_rows": [],
+                  "post_cutoff_counts": {"termination": 1}, "post_cutoff_events": [event]}
+        audit = self.tree.write_json("metadata/audit.json", report)
+        meta = dict(as_of=cutoff, cutoff_policy="exchange_events_v1", source_snapshot=str(source),
+                    report=str(audit), report_sha256=sha256(audit), coverage={"post_cutoff_counts": {"termination": 1}})
+        _verify_cutoff_report(registry, meta)
+        event["event_date"] = cutoff
+        self.tree.write_json("metadata/audit.json", report)
+        with self.assertRaisesRegex(ValueError, "audit hash mismatch"):
+            _verify_cutoff_report(registry, meta)
+        meta["report_sha256"] = sha256(audit)
+        with self.assertRaisesRegex(ValueError, "Invalid post-cutoff"):
+            _verify_cutoff_report(registry, meta)
+        original.write_bytes(b"changed")
+        with self.assertRaisesRegex(ValueError, "export hash mismatch"):
+            _verify_cutoff_report(registry, meta)
+
     def test_unreadable_evidence_fails_the_criterion_instead_of_raising(self):
         target = self.root / "stock_daily/600000.parquet"
         target.write_text("not a parquet file", encoding="utf-8")

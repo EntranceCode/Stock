@@ -1,6 +1,6 @@
 {
   "as_of": "2026-10-07",
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-19",
   "datasets": {
     "stock_daily": {
       "manifest": "data/normalized/20261217T042039Z_eaf1ab86/manifest.json",
@@ -23,7 +23,7 @@
       "purpose": "Official SSE annual notices and amendments with five ETF cross-checks through September 2026."
     },
     "security_metadata": {
-      "manifest": "data/external/security_metadata/20261217T104452Z_2f5b3b9c/manifest.json",
+      "manifest": "data/external/security_metadata/20261219T125406Z_3d2c7e16/manifest.json",
       "purpose": "Exchange snapshots and candidate listing intervals with separate name events. Date exclusions and conflicts retained."
     },
     "financial_availability": {
@@ -55,15 +55,15 @@
       "purpose": "Stock adjustment residuals and limit-band observations. ETF adjustments require their own audit."
     },
     "listing_supplement": {
-      "manifest": "data/external/listing_supplement/20261217T104656Z_05a4b731/manifest.json",
+      "manifest": "data/external/listing_supplement/20261219T125411Z_46bdf78a/manifest.json",
       "purpose": "BaoStock references for local codes missing from official snapshots. Conflicts retain official dates."
     },
     "delisting_boundaries": {
-      "manifest": "data/external/delisting_boundaries/20261217T105508Z_21365298/manifest.json",
+      "manifest": "data/external/delisting_boundaries/20261219T125425Z_21365298/manifest.json",
       "purpose": "Termination dates and last observed bars. No inference of last tradable day from partial series."
     },
     "session_gaps": {
-      "manifest": "data/external/session_gaps/20261217T105523Z_497fb781/manifest.json",
+      "manifest": "data/external/session_gaps/20261219T125449Z_1a718142/manifest.json",
       "purpose": "Individual missing stock sessions and supporting provider observations. Unresolved dates remain excluded."
     },
     "financial_availability_rows": {

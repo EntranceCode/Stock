@@ -276,7 +276,17 @@ function renderOverview(overview, config) {
       const checks = collection(item.criteria);
       if (!checks.length) return tag("辅助证据");
       const passed = checks.filter((check) => check.passed === true).length;
-      return tag(`${passed} / ${checks.length} 通过`, item.ready === true ? "teal" : "amber");
+      const result = tag(`${passed} / ${checks.length} 通过`, item.ready === true ? "teal" : "amber");
+      const counts = overview.security_coverage?.post_cutoff_counts;
+      if (item.name === "security_metadata" && counts && overview.reports?.security_audit?.status === "available") {
+        const total = Object.values(counts).reduce((sum, value) => sum + value, 0);
+        if (total > 0) {
+          const group = node("div");
+          group.append(result, node("div", "kpi-note", `已隔离 ${number(total)} 条截止日后事件`));
+          return group;
+        }
+      }
+      return result;
     } }
   ], datasets, "没有已登记的数据集。请检查本地数据登记。");
   const project = typeof overview.project === "object" ? overview.project : {};

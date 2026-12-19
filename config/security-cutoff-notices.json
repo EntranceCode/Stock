@@ -1,0 +1,23 @@
+{
+  "purpose": "Post-cutoff event audit only. Never use these announcements for historical eligibility or last trading dates.",
+  "notices": [
+    {
+      "exchange": "SZSE",
+      "symbol": "200016",
+      "event_date": "2026-10-23",
+      "notice_id": "2026-103",
+      "source_url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-23/4334c9b6-2093-468d-aa67-4d33b8f7a8a1.PDF",
+      "path": "data/external/security_notices/200016_delisting.pdf",
+      "sha256": "63d22af39ae73ee789d4492c4643f5a4b4ea02edfe51992d8752028b12dc320d"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "200706",
+      "event_date": "2026-10-16",
+      "notice_id": "2026-41",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607491.PDF",
+      "path": "data/external/security_notices/200706_delisting.pdf",
+      "sha256": "2d2a7d92095cbf47d364efe3213b12f8e983cf89f81a10f815d126a67debbf4c"
+    }
+  ]
+}

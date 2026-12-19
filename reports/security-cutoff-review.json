@@ -1,0 +1,154 @@
+{
+  "as_of": "2026-10-07",
+  "metadata_run": "20261219T125406Z_3d2c7e16",
+  "source_manifest_sha256": "a8ae6de63ffd4655b54bf7b048688ebbd7e718fcb6112dc7a2cff19bfb6f6ade",
+  "audit_sha256": "463b97150024b9123765c5022c73e40edca8ef885fa4412e34778f8e1584ec25",
+  "baostock_sha256": "9ce09aea3045bce1e841a94f510cd148d4d653e0ede7a5d478dffadfa4c2a38c",
+  "post_cutoff": 13,
+  "counts": {
+    "listing": 5,
+    "termination": 8
+  },
+  "exchange_reconciled": true,
+  "issuer_notices": 2,
+  "uncorroborated": [],
+  "baostock": {
+    "match": 11,
+    "missing": 2
+  },
+  "events": [
+    {
+      "exchange": "SZSE",
+      "symbol": "001381",
+      "event_type": "listing",
+      "event_date": "2026-11-03",
+      "disposition": "exclude_event",
+      "source_dataset": "szse_current",
+      "source_row": 517,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "301569",
+      "event_type": "listing",
+      "event_date": "2026-10-15",
+      "disposition": "exclude_event",
+      "source_dataset": "szse_current",
+      "source_row": 2835,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "301660",
+      "event_type": "listing",
+      "event_date": "2026-10-13",
+      "disposition": "exclude_event",
+      "source_dataset": "szse_current",
+      "source_row": 2882,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "301661",
+      "event_type": "listing",
+      "event_date": "2026-12-08",
+      "disposition": "exclude_event",
+      "source_dataset": "szse_current",
+      "source_row": 2883,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "301718",
+      "event_type": "listing",
+      "event_date": "2026-10-22",
+      "disposition": "exclude_event",
+      "source_dataset": "szse_current",
+      "source_row": 2905,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "000016",
+      "event_type": "termination",
+      "event_date": "2026-10-23",
+      "disposition": "retain_listing_only",
+      "source_dataset": "szse_delisted",
+      "source_row": 7,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "002717",
+      "event_type": "termination",
+      "event_date": "2026-12-14",
+      "disposition": "retain_listing_only",
+      "source_dataset": "szse_delisted",
+      "source_row": 141,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "002731",
+      "event_type": "termination",
+      "event_date": "2026-11-13",
+      "disposition": "retain_listing_only",
+      "source_dataset": "szse_delisted",
+      "source_row": 142,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "200016",
+      "event_type": "termination",
+      "event_date": "2026-10-23",
+      "disposition": "retain_listing_only",
+      "source_dataset": "szse_delisted",
+      "source_row": 155,
+      "baostock": "missing",
+      "issuer_notice": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-23/4334c9b6-2093-468d-aa67-4d33b8f7a8a1.PDF"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "200706",
+      "event_type": "termination",
+      "event_date": "2026-10-16",
+      "disposition": "retain_listing_only",
+      "source_dataset": "szse_delisted",
+      "source_row": 170,
+      "baostock": "missing",
+      "issuer_notice": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607491.PDF"
+    },
+    {
+      "exchange": "SZSE",
+      "symbol": "301139",
+      "event_type": "termination",
+      "event_date": "2026-10-28",
+      "disposition": "retain_listing_only",
+      "source_dataset": "szse_delisted",
+      "source_row": 215,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SSE",
+      "symbol": "601059",
+      "event_type": "termination",
+      "event_date": "2026-10-19",
+      "disposition": "retain_listing_only",
+      "source_dataset": "sse_delisted_main",
+      "source_row": 136,
+      "baostock": "match"
+    },
+    {
+      "exchange": "SSE",
+      "symbol": "601198",
+      "event_type": "termination",
+      "event_date": "2026-10-19",
+      "disposition": "retain_listing_only",
+      "source_dataset": "sse_delisted_main",
+      "source_row": 137,
+      "baostock": "match"
+    }
+  ],
+  "backtest_ready": false
+}

@@ -1,10 +1,8 @@
 """Supplement listing references from the registered provider universe (design §5.1).
 
-The official SZSE/SSE snapshots registered in the security_metadata run cover
-4,215 of the 4,272 local codes; 57 codes (600053, 600079, ...) have no official
-listing reference although their bars run to the end of the research window.
-The registered provider universe (baostock ``query_stock_basic``, 9,006
-securities with listing dates, hash-inventoried) covers them.
+The provider snapshot is collected after the research date. Only stock dates
+within the registered cutoff are candidates. Its current trading status is
+never evidence of status on a historical date.
 
 This script builds a clearly labeled supplement: for every local code the
 official candidates do not cover, it records the provider's listing and
@@ -22,8 +20,9 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -39,7 +38,10 @@ def inside(path: Path, project_root: Path) -> Path:
     resolved = Path(path)
     if not resolved.is_absolute():
         resolved = Path(project_root) / resolved
-    return resolved.resolve()
+    resolved = resolved.resolve()
+    if not resolved.is_relative_to(project_root.resolve()):
+        raise ValueError("Evidence outside project")
+    return resolved
 
 
 def as_day(value) -> str | None:
@@ -49,6 +51,60 @@ def as_day(value) -> str | None:
         return None
     text = str(value).strip()
     return text[:10] if text and text != "--" else None
+
+
+def evidence_cutoff(config: dict, metadata: dict) -> str | None:
+    """Apply both time limits. Legacy fixtures can lack either or both."""
+    days = [date.fromisoformat(source["as_of"]) for source in (config, metadata)
+            if "as_of" in source]
+    return min(days).isoformat() if days else None
+
+
+def stock_exchange(symbol: str) -> str | None:
+    # The local A-share inventory uses six bare digits and no exchange field.
+    if symbol.startswith(("60", "68")):
+        return "SSE"
+    if symbol.startswith(("00", "30")):
+        return "SZSE"
+    return None
+
+
+def provider_stocks(project_root: Path, universe: dict, cutoff: str | None) -> dict:
+    """Read exactly the verified stock-basic response shared by both builders."""
+    files = [f for f in universe["files"] if Path(f["path"]).name == "query_stock_basic.json"]
+    if len(files) != 1:
+        raise ValueError("Expected one registered query_stock_basic.json")
+    entry = files[0]
+    path = inside(Path(entry["path"]), project_root)
+    body = path.read_bytes()
+    if hashlib.sha256(body).hexdigest() != entry.get("sha256"):
+        raise ValueError("query_stock_basic.json SHA-256 mismatch")
+    rows = json.loads(body)["rows"]
+    if not isinstance(rows, list) or len(rows) != entry["rows"]:
+        raise ValueError("query_stock_basic.json row count mismatch")
+    provider = {}
+    for index, row in enumerate(rows):
+        raw_code, _, listed, out, kind, _status = row
+        if str(kind) != "1":
+            continue
+        if not re.fullmatch(r"(sh|sz)\.[0-9]{6}", raw_code):
+            raise ValueError(f"Invalid provider stock code at row {index}")
+        exchange = "SSE" if raw_code.startswith("sh.") else "SZSE"
+        key = exchange, raw_code[3:]
+        if listed in (None, "", "--"):
+            continue
+        listed = date.fromisoformat(listed).isoformat()
+        terminated = None if out in (None, "", "--") else date.fromisoformat(out).isoformat()
+        if key in provider or (terminated and terminated < listed):
+            raise ValueError(f"Conflicting provider stock evidence for {raw_code}")
+        if cutoff and listed > cutoff:
+            continue
+        if terminated and cutoff and terminated > cutoff:
+            terminated = None
+        provider[key] = {"row": index, "provider_code": raw_code, "provider_type": kind,
+                         "provider_listing_date": listed, "provider_out_date": terminated,
+                         "source_file": str(path), "source_sha256": entry["sha256"]}
+    return provider
 
 
 def build(project_root: Path) -> tuple[dict, Path]:
@@ -66,37 +122,30 @@ def build(project_root: Path) -> tuple[dict, Path]:
                           if entry.get("symbol")})
 
     meta_path, meta = manifest_of("security_metadata")
-    official: dict[str, str] = {}
+    cutoff = evidence_cutoff(config, meta)
+    official = {}
     for entry in meta.get("files", []):
         if entry.get("dataset") != "listing_candidates":
             continue
-        for row in pq.read_table(inside(Path(entry["path"]), project_root),
-                                 columns=["symbol", "source_listing_date"]).to_pylist():
+        path = inside(Path(entry["path"]), project_root)
+        if sha256(path) != entry["sha256"]:
+            raise ValueError("Listing candidate hash mismatch")
+        for row in pq.read_table(path,
+                                 columns=["symbol", "exchange", "source_listing_date"]).to_pylist():
             symbol, listed_on = row.get("symbol"), as_day(row.get("source_listing_date"))
             if symbol and listed_on:
-                official[str(symbol)] = listed_on
+                if cutoff and listed_on > cutoff:
+                    raise ValueError("Unfiltered official listing after cutoff")
+                official[str(symbol)] = (row["exchange"], listed_on)
 
     universe_path, universe = manifest_of("etf_universe")
-    provider_file = next(entry for entry in universe.get("files", [])
-                         if str(entry.get("path", "")).endswith("query_stock_basic.json"))
-    payload = json.loads(inside(Path(provider_file["path"]), project_root).read_text(encoding="utf-8"))
-    provider_rows = payload.get("rows", [])
-    provider: dict[str, dict] = {}
-    for index, record in enumerate(provider_rows):
-        raw_code = str(record[0])
-        # provider codes carry a venue prefix ("sh.600053"); local bars carry
-        # the bare code ("600053"), so the numeric part is the join key.
-        code = raw_code.split(".")[-1].lower()
-        provider[code] = {"row": index, "provider_code": raw_code,
-                          "provider_listing_date": as_day(record[2]),
-                          "provider_out_date": as_day(record[3]),
-                          "provider_type": record[4], "provider_status": record[5]}
+    provider = provider_stocks(project_root, universe, cutoff)
 
     uncovered = [code for code in local_codes if code not in official]
     conflicts = []
-    for symbol, listed_on in sorted(official.items()):
-        record = provider.get(symbol)
-        if record and record["provider_listing_date"] and record["provider_listing_date"] != listed_on:
+    for symbol, (exchange, listed_on) in sorted(official.items()):
+        record = provider.get((exchange, symbol))
+        if record and record["provider_listing_date"] != listed_on:
             conflicts.append({"symbol": symbol, "official_listing_date": listed_on,
                               "provider_listing_date": record["provider_listing_date"],
                               "resolution": "official record stays authoritative; provider date recorded"})
@@ -104,13 +153,11 @@ def build(project_root: Path) -> tuple[dict, Path]:
     supplement = []
     still_missing = []
     for code in uncovered:
-        record = provider.get(code)
-        if record and record["provider_listing_date"]:
+        record = provider.get((stock_exchange(code), code))
+        if record:
             supplement.append({"symbol": code, **record,
                                "reference_kind": "provider_listing_date",
-                               "official_reference": False,
-                               "source_file": str(inside(Path(provider_file["path"]), project_root)),
-                               "source_sha256": provider_file.get("sha256")})
+                               "official_reference": False})
         else:
             still_missing.append(code)
 
@@ -124,7 +171,8 @@ def build(project_root: Path) -> tuple[dict, Path]:
     manifest = {
         "run_id": run_id,
         "evidence_kind": "listing_supplement",
-        "as_of": datetime.now(timezone.utc).isoformat(),
+        "as_of": cutoff,
+        "generated_at": datetime.now(timezone.utc).isoformat(),
         "purpose": "provider listing references for local codes the official snapshots "
                    "do not cover (design §5.1 listing coverage)",
         "source_manifests": [

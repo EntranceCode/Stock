@@ -1,7 +1,8 @@
 """Stage official listing dates and name events without inventing historical status."""
 from __future__ import annotations
 import argparse
-from datetime import date, datetime, timezone
+from collections import Counter
+from datetime import date, datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -36,6 +37,8 @@ def source_date(value, as_of: date) -> date:
     text = str(value).strip()
     if re.fullmatch(r"[0-9]{8}", text):
         text = f"{text[:4]}-{text[4:6]}-{text[6:]}"
+    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", text):
+        raise ValueError(f"Invalid source date: {text}")
     parsed = date.fromisoformat(text)
     if not date(1990, 1, 1) <= parsed <= as_of:
         raise ValueError(f"Source date outside supported snapshot bounds: {parsed}")
@@ -59,6 +62,8 @@ def listing_record(row, code_column, name_column, listed_column, terminated_colu
     terminated = source_date(row[terminated_column], as_of) if terminated_column else None
     if terminated is not None and terminated < listed:
         raise ValueError("Termination precedes listing")
+    if pd.isna(row[name_column]) or not str(row[name_column]).strip():
+        raise ValueError("Missing security name")
     return {"symbol": security_code(row[code_column]), "exchange": exchange, "source_listing_date": listed,
             "source_termination_date": terminated, "display_name_at_collection": str(row[name_column]),
             "listed_at_snapshot": terminated is None, "termination_boundary_verified": False,
@@ -76,6 +81,71 @@ def name_event(row, as_of):
             "regulatory_status_verified": False, "announcement_time_verified": False}
 
 
+def collection_day(value):
+    stamp = datetime.fromisoformat(value)
+    if stamp.tzinfo is None:
+        raise ValueError("Source timestamp must include its timezone")
+    return stamp.astimezone(timezone(timedelta(hours=8))).date()
+
+
+def project_row(row, identity, as_of, collected):
+    """Validate the complete export row before separating out-of-window events."""
+    dataset = identity["source_dataset"]
+    ref = hashlib.sha256(f"{identity['source_sha256']}:{identity['source_row']}".encode()).hexdigest()
+
+    def exclusion(record, kind, day, disposition="exclude_event"):
+        return {**identity, "source_ref": ref, "symbol": record["symbol"], "exchange": record["exchange"],
+                "event_type": kind, "event_date": day.isoformat(), "disposition": disposition}
+
+    if dataset == "szse_name_changes":
+        event = name_event(row, collected)
+        if event["change_date"] > as_of:
+            return None, None, None, exclusion(event, "name_change", event["change_date"])
+        if collected > as_of:
+            event["display_name_at_collection"] = None
+        return None, {**event, **identity}, None, None
+
+    if dataset == "sse_current":
+        end = None if str(row.get("DELIST_DATE") or "-").strip() in ("", "-") else "DELIST_DATE"
+        columns = ("A_STOCK_CODE", "COMPANY_ABBR", "LIST_DATE", end, "SSE")
+    elif dataset == "szse_current":
+        columns = ("A股代码", "A股简称", "A股上市日期", None, "SZSE")
+    elif dataset == "szse_delisted":
+        columns = ("证券代码", "证券简称", "上市日期", "终止上市日期", "SZSE")
+    elif dataset == "sse_delisted_main":
+        columns = ("原公司代码", "原公司简称", "上市日期", "终止上市日期", "SSE")
+    else:
+        raise ValueError("Unexpected source dataset")
+    record = listing_record(row, *columns, collected)
+    listed, terminated = record["source_listing_date"], record["source_termination_date"]
+    if listed > as_of:
+        return None, None, None, exclusion(record, "listing", listed)
+    excluded = None
+    if terminated and terminated > as_of:
+        excluded = exclusion(record, "termination", terminated, "retain_listing_only")
+        record["source_termination_date"] = None
+
+    snapshot = None
+    if dataset == "szse_current":
+        snapshot = {**identity, "symbol": record["symbol"], "exchange": "SZSE",
+                    "industry_current_snapshot_only": row.get("所属行业"),
+                    "total_A_shares_current_snapshot_only": row.get("A股总股本"),
+                    "float_A_shares_current_snapshot_only": row.get("A股流通股本"),
+                    "name_current_snapshot_only": record["display_name_at_collection"],
+                    "historical_values_verified": False}
+
+    record.update(identity, source_ref=ref)
+    if collected > as_of:
+        record["display_name_at_collection"] = None
+        if record["source_termination_date"] is None:
+            # Both export lists get the same treatment. A filename or even the
+            # presence of a status mask could otherwise reveal later delistings.
+            record["listed_at_snapshot"] = None
+            for key in ("source_file", "source_sha256", "source_row", "source_retrieved_at", "source_dataset"):
+                record[key] = None
+    return record, None, snapshot, excluded
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, required=True)
@@ -84,14 +154,27 @@ def main():
     if args.excel_library_path:
         sys.path.append(str(args.excel_library_path.resolve()))
     source = args.source.resolve()
-    original = json.loads((source / "manifest.json").read_text(encoding="utf-8"))
+    source_manifest = (source / "manifest.json").read_bytes()
+    original = json.loads(source_manifest)
     as_of = date.fromisoformat(original["as_of"])
+    registry = json.loads((PROJECT / "config/datasets.json").read_bytes())
+    if registry.get("as_of") and as_of != date.fromisoformat(registry["as_of"]):
+        raise ValueError("Source and registry cutoffs differ")
+    required = {"szse_current", "sse_current", "szse_delisted", "sse_delisted_main", "szse_name_changes"}
+    if (original.get("errors") or original.get("all_requests_succeeded") is not True
+            or Counter(f["dataset"] for f in original["files"]) != Counter(required)):
+        raise ValueError("Incomplete exchange exports or acquisition errors")
     run = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8]
     output = PROJECT / "data/external/security_metadata" / run
     output.mkdir(parents=True)
-    listings, events, current_snapshots, errors, sheets = [], [], [], [], []
+    listings, events, current_snapshots, errors, sheets, exclusions = [], [], [], [], [], []
     for entry in original["files"]:
-        path = Path(entry["path"])
+        path = (source / Path(entry["path"]).name).resolve()
+        if path.parent != source or entry.get("http_status") != 200:
+            raise ValueError("Invalid source file or unsuccessful request")
+        collected = collection_day(entry["retrieved_at"])
+        if collected < as_of:
+            raise ValueError("Source collected before the requested cutoff")
         if hashlib.sha256(path.read_bytes()).hexdigest() != entry["sha256"]:
             raise ValueError("Source export hash changed")
         dataset = entry["dataset"]
@@ -111,45 +194,31 @@ def main():
                     raise ValueError("Unexpected multiple sheets; inspect mapping explicitly")
                 sheet_name, frame = next(iter(frames.items()))
                 sheets.append({"dataset": dataset, "sheet": sheet_name, "rows": len(frame), "columns": list(frame.columns)})
+            if frame.empty or entry.get("rows", len(frame)) != len(frame):
+                raise ValueError("Source export is empty or has an unexpected row count")
             for source_row, (_, row) in enumerate(frame.iterrows(), 2):
                 identity = {"source_file": str(path), "source_sha256": entry["sha256"], "source_row": source_row,
                             "source_retrieved_at": entry["retrieved_at"], "snapshot_as_of": str(as_of), "source_dataset": dataset}
                 try:
-                    if dataset == "sse_current":
-                        code = str(row.get("A_STOCK_CODE") or "").strip()
-                        if not re.fullmatch(r"[0-9]{6}", code):
-                            errors.append({**identity, "reason": "No A-share code; raw row retained",
-                                           "raw_record": row.fillna("").to_dict()})
-                            continue
-                        listings.append({**listing_record(row, "A_STOCK_CODE", "COMPANY_ABBR", "LIST_DATE",
-                                                          None if str(row.get("DELIST_DATE") or "-").strip() in ("", "-") else "DELIST_DATE",
-                                                          "SSE", as_of), **identity})
-                    elif dataset == "szse_current":
-                        if pd.isna(row["A股代码"]) or not str(row["A股代码"]).strip():
-                            errors.append({**identity, "reason": "No A-share code; raw row retained", "raw_record": row.fillna("").to_dict()})
-                            continue
-                        record = listing_record(row, "A股代码", "A股简称", "A股上市日期", None, "SZSE", as_of)
-                        listings.append({**record, **identity})
-                        current_snapshots.append({**identity, "symbol": record["symbol"], "exchange": "SZSE",
-                                                  "industry_current_snapshot_only": row.get("所属行业"),
-                                                  "total_A_shares_current_snapshot_only": row.get("A股总股本"),
-                                                  "float_A_shares_current_snapshot_only": row.get("A股流通股本"),
-                                                  "name_current_snapshot_only": record["display_name_at_collection"],
-                                                  "historical_values_verified": False})
-                    elif dataset in ("szse_delisted", "sse_delisted_main"):
-                        code_col, name_col = ("证券代码", "证券简称") if dataset.startswith("szse") else ("原公司代码", "原公司简称")
-                        listings.append({**listing_record(row, code_col, name_col, "上市日期", "终止上市日期", "SZSE" if dataset.startswith("szse") else "SSE", as_of), **identity})
-                    elif dataset == "szse_name_changes":
-                        events.append({**name_event(row, as_of), **identity})
-                    else:
-                        raise ValueError("Unexpected source dataset")
+                    listing, event, snapshot, excluded = project_row(row, identity, as_of, collected)
+                    if listing:
+                        listings.append(listing)
+                    if event:
+                        events.append(event)
+                    if snapshot:
+                        current_snapshots.append(snapshot)
+                    if excluded:
+                        exclusions.append(excluded)
                 except (ValueError, KeyError) as exc:
                     errors.append({**identity, "reason": str(exc), "raw_record": row.fillna("").to_dict()})
         except Exception as exc:
             errors.append({"source_file": str(path), "dataset": dataset, "reason": str(exc)})
+    # Hide source file grouping without reordering multiple intervals of one symbol.
+    listings.sort(key=lambda item: item["symbol"])
     listing_frame, event_frame, snapshot_frame = map(pd.DataFrame, (listings, events, current_snapshots))
     if listing_frame.empty or event_frame.empty:
         raise ValueError("No listing/name event data staged; inspect source and dependencies")
+    listing_frame["source_row"] = listing_frame["source_row"].astype("Int64")
     listing_frame["multiple_listing_records_require_review"] = listing_frame.duplicated(["exchange", "symbol"], keep=False)
     event_frame["multiple_events_same_day_require_review"] = event_frame.duplicated(["exchange", "symbol", "change_date"], keep=False)
     provenance = {"source_snapshot": str(source), "as_of": str(as_of), "backtest_ready": False,
@@ -164,7 +233,6 @@ def main():
         destination = output / f"{name}.parquet"
         pq.write_table(table, destination, compression="zstd")
         files.append({"dataset": name, "rows": len(frame), "path": str(destination), "sha256": hashlib.sha256(destination.read_bytes()).hexdigest()})
-    registry = json.loads((PROJECT / "config/datasets.json").read_text(encoding="utf-8"))
     local_manifest = json.loads((PROJECT / registry["datasets"]["stock_daily"]["manifest"]).read_text(encoding="utf-8"))
     local = {item["symbol"]: item for item in local_manifest["files"]}
     codes = set(listing_frame.symbol)
@@ -182,7 +250,9 @@ def main():
                 conflicts.append({"symbol": row["symbol"], "local_first": str(start), "local_last": str(end),
                                   "source_listing": str(row["source_listing_date"]), "source_termination": str(row["source_termination_date"]) if row["source_termination_date"] else None,
                                   "reason": "Dates disagree; source/venue/prelisting/relisting semantics require review, no bars removed"})
+    cutoff_counts = dict(sorted(Counter(item["event_type"] for item in exclusions).items()))
     report = {"generated_at": datetime.now(timezone.utc).isoformat(), "output": str(output), "as_of": str(as_of), "backtest_ready": False,
+              "source_manifest_sha256": hashlib.sha256(source_manifest).hexdigest(),
               "source_sheets": sheets, "staged_counts": {item["dataset"]: item["rows"] for item in files},
               "name_event_start": str(event_frame.change_date.min()), "name_event_end": str(event_frame.change_date.max()),
               "local_codes_with_listing_reference": len(set(local) & codes), "local_codes_without_listing_reference": sorted(set(local) - codes),
@@ -192,6 +262,7 @@ def main():
               "retired_A_codes_overlapping_research_missing_local_prices": sorted(retired_during_research - set(local)),
               "multiple_listing_record_rows": int(listing_frame.multiple_listing_records_require_review.sum()),
               "multiple_name_events_same_day_rows": int(event_frame.multiple_events_same_day_require_review.sum()),
+              "post_cutoff_events": exclusions, "post_cutoff_counts": cutoff_counts,
               "date_conflicts": conflicts, "quarantined_rows": errors, "readiness_gaps": provenance["readiness_gaps"]}
     # Each version keeps its own audit; the reports directory is only a latest-view copy.
     audit_path = output / "audit.json"
@@ -203,40 +274,57 @@ def main():
         "research_window_candidate": report["research_window_candidate"],
         "retired_A_codes_overlapping_research": report["retired_A_codes_overlapping_research"],
         "retired_A_codes_overlapping_research_missing_local_prices": len(report["retired_A_codes_overlapping_research_missing_local_prices"]),
+        "post_cutoff_counts": cutoff_counts,
         "listing_date_conflicts": len(conflicts),
         "multiple_listing_record_rows": report["multiple_listing_record_rows"],
     }
-    manifest = {**provenance, "output": str(output), "files": files, "errors": errors,
+    manifest = {**provenance, "cutoff_policy": "exchange_events_v1", "output": str(output), "files": files, "errors": errors,
                 "coverage": coverage, "report": str(audit_path),
                 "report_sha256": hashlib.sha256(audit_path.read_bytes()).hexdigest()}
     (output / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
-    (PROJECT / "reports/security-reference-audit.json").write_text(audit_text, encoding="utf-8")
-    markdown = f"""# 交易所证券元信息接入审计
+    labels = {"listing": "上市", "termination": "退市", "name_change": "更名"}
+    detail = "\n".join(
+        f"| {item['exchange']} | {item['symbol']} | {item['event_date']} | {labels[item['event_type']]} | "
+        f"{item['source_dataset']} #{item['source_row']} | "
+        f"{'仅保留上市日候选' if item['disposition'] == 'retain_listing_only' else '整条排除'} |"
+        for item in exclusions)
+    markdown = f"""# 交易所证券元信息审计
 
-生成时间：{report['generated_at']}；源筛选日期：{as_of}。仅用于数据检查，未开放策略回测。
+生成于 {report['generated_at']}，研究截止日为 {as_of}。仅用于核验。正式历史回测仍受准入限制。
 
 | 产物 | 行数 |
-|---|---:|
-| 上市/终止日期候选 | {len(listing_frame):,} |
+| --- | ---: |
+| 上市及终止日期候选 | {len(listing_frame):,} |
 | 历史名称事件 | {len(event_frame):,} |
-| 当前行业/股本等快照 | {len(snapshot_frame):,} |
+| 采集时行业与股本快照 | {len(snapshot_frame):,} |
 
-历史名称区间为{report['name_event_start']}至{report['name_event_end']}。源当前名称只作为采集时展示字段，历史名称使用变更前/后字段；ST/PT等前缀仅名称观察，不证明完整风险警示、涨跌幅或成交资格。没有名称事件的初始状态保持未知。
+## 截止日隔离
 
-本地{len(local):,}个股票代码中，{report['local_codes_with_listing_reference']:,}个取得候选上市日期；{len(report['local_codes_without_listing_reference']):,}个未匹配。源退市A股代码{len(retired_a):,}个，其中{len(report['delisted_A_codes_missing_local_prices']):,}个没有本地价格文件，不能将当前本地池称作无幸存者偏差的完整历史股票池。
+共有 {len(exclusions)} 条期后事件。另有 {len(errors)} 条未解决的来源异常。完整证据见[逐行审计](security-reference-audit.json)。
 
-将区间限定为{research_start}至{research_end}后，候选挂牌区间与研究期有重叠的退市A股代码为{len(retired_during_research):,}个，其中{len(retired_during_research - set(local)):,}个没有本地价格文件。这是源范围内的缺价观察；源仍没有覆盖所有板块及多次挂牌完整性，不能用当前名单代替历史股票池。
+| 交易所 | 代码 | 事件日 | 类型 | 来源与行号 | 处理 |
+| --- | --- | --- | --- | --- | --- |
+{detail}
 
-发现{len(conflicts):,}条价格日期与候选挂牌区间不符、{report['multiple_listing_record_rows']:,}条重复证券挂牌记录、{report['multiple_name_events_same_day_rows']:,}条同日名称事件。保留所有来源记录，不强行合并重新上市或同日事件，不删除价格。终止日边界与最后可交易日需要原公告，上市区间不能直接替代可成交状态。
+期后上市与更名事件不进入历史表。期后退市只保留截止日前的上市日候选。对截止日后采集且截止日尚无终止记录的证券，名称、状态和能识别退市文件的字段统一留空。可用原文件 SHA-256 和行号计算 source_ref 核对出处。行业、股本和当前名称快照不能回填历史。
 
-当前行业、股本与名称单独存为snapshot，禁止回填历史。源包含非A股代码时亦保留并待分类；只有明确A股代码前缀用于本次退市缺价观察。异常行{len(errors):,}条详见JSON。来源URL、原文件SHA-256与行号保留在快照及Parquet元数据中。
+## 剩余限制
 
-下一步核验上市日期冲突、重新上市、多段挂牌、完整停复牌与风险警示原公告，并补历史价格及原始财务版本。
+历史名称区间为 {report['name_event_start']} 至 {report['name_event_end']}。名称前缀无法证明监管状态或成交资格。
+
+本地 {len(local):,} 个股票代码中，{report['local_codes_with_listing_reference']:,} 个取得交易所上市日期候选，{len(report['local_codes_without_listing_reference']):,} 个未匹配。交易所来源中有 {len(retired_a):,} 个退市 A 股代码，其中 {len(report['delisted_A_codes_missing_local_prices']):,} 个没有本地价格文件。
+
+在 {research_start} 至 {research_end} 区间，{len(retired_during_research):,} 个退市 A 股代码的挂牌区间与研究期重叠，其中 {len(retired_during_research - set(local)):,} 个缺本地行情。来源仍未覆盖所有板块及多次挂牌历史。
+
+价格日期与候选挂牌区间冲突 {len(conflicts):,} 条，重复挂牌记录 {report['multiple_listing_record_rows']:,} 条，同日名称事件 {report['multiple_name_events_same_day_rows']:,} 条。保留冲突和原始价格。最后可交易日需要公告与停复牌证据。
 """
     (output / "audit.md").write_text(markdown, encoding="utf-8")
+    if errors:
+        raise SystemExit(f"{len(errors)} unresolved exchange errors. Inspect {audit_path}")
+    (PROJECT / "reports/security-reference-audit.json").write_text(audit_text, encoding="utf-8")
     (PROJECT / "reports/security-reference-audit.md").write_text(markdown, encoding="utf-8")
     print(json.dumps({key: report[key] for key in ("output", "staged_counts", "local_codes_with_listing_reference", "delisted_A_codes_in_sources", "multiple_listing_record_rows", "multiple_name_events_same_day_rows")}, ensure_ascii=True, indent=2))
-    print("Quarantined", len(errors), "date conflicts", len(conflicts), "missing retired A-share prices", len(retired_a - set(local)))
+    print("Post-cutoff events", cutoff_counts, "quarantined", len(errors), "date conflicts", len(conflicts), "missing retired A-share prices", len(retired_a - set(local)))
 
 
 if __name__ == "__main__":
