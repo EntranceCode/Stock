@@ -57,6 +57,7 @@ import sys
 from typing import Any
 
 from .data_registry import DataNotReady, DatasetRegistry
+from .first_bars import load_reviews, overlaps
 from .models import AssetType, DailyBar, DataSnapshot, Security, StockFactorObservation
 
 
@@ -306,6 +307,7 @@ class StagedMarketData:
         for key in ("securities", "bars", "factors"):
             if not isinstance(payload[key], list):
                 raise ValueError(f"{key} must be an explicit list")
+        reviews = load_reviews(self.registry)
         securities = {}
         for record in payload["securities"]:
             _required(record, {field.name for field in fields(Security)}, "security")
@@ -348,6 +350,11 @@ class StagedMarketData:
             bar = DailyBar(**values)
             if bar.trade_date < securities[bar.symbol].listed_on:
                 raise ValueError("Verified price history cannot precede the listing date")
+            review = reviews.get(bar.symbol)
+            if review and (overlaps(review, bar.trade_date)
+                           or review["exchange"] != securities[bar.symbol].exchange
+                           or review["listed_on"] != str(securities[bar.symbol].listed_on)):
+                raise ValueError("Verified history conflicts with the first-bar review")
             histories[bar.symbol].append(bar)
         factors: dict[str, list[StockFactorObservation]] = {symbol: [] for symbol in securities}
         for record in payload["factors"]:

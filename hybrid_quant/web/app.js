@@ -280,9 +280,13 @@ function renderOverview(overview, config) {
       const counts = overview.security_coverage?.post_cutoff_counts;
       if (item.name === "security_metadata" && counts && overview.reports?.security_audit?.status === "available") {
         const total = Object.values(counts).reduce((sum, value) => sum + value, 0);
-        if (total > 0) {
+        const review = overview.security_coverage.first_bar_review;
+        if (total > 0 || review) {
           const group = node("div");
-          group.append(result, node("div", "kpi-note", `已隔离 ${number(total)} 条截止日后事件`));
+          group.append(result);
+          if (total > 0) group.append(node("div", "kpi-note", `已隔离 ${number(total)} 条截止日后事件`));
+          if (review) group.append(node("div", "kpi-note",
+            `${number(review.symbols)} 只首日冲突已复核，隔离范围含 ${number(review.pre_listing_rows)} 条挂牌前日线`));
           return group;
         }
       }

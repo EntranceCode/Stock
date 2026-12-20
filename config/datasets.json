@@ -1,6 +1,6 @@
 {
   "as_of": "2026-10-07",
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "datasets": {
     "stock_daily": {
       "manifest": "data/normalized/20261217T042039Z_eaf1ab86/manifest.json",
@@ -74,5 +74,8 @@
       "manifest": "data/external/etf_adjustment_residuals/20261217T111355Z_04ca2736/manifest.json",
       "purpose": "ETF factors checked against provider preclose and issuer split evidence."
     }
+  },
+  "first_bar_review": {
+    "sha256": "fea8f6f379f7ab59e273e71827ed5ea6f7dbcbf6829e6fd3c2dd37360a5abb9b"
   }
 }

@@ -18,6 +18,7 @@ import re
 
 from . import annual, research
 from .system import SYSTEM_VERSION
+from .first_bars import load_reviews
 from .data_registry import DataNotReady, DatasetRegistry
 
 
@@ -231,6 +232,16 @@ class DashboardStore:
             retired_summary.update(candidate_codes=retired["candidate_retired_codes"], missing_codes=retired["missing_local_price_codes"],
                                    research_window=retired.get("research_window_candidate"), scope=retired.get("scope"))
         coverage = manifests.get("security_metadata", {}).get("coverage")
+        if registry and isinstance(coverage, dict) and "first_bar_review" in registry.config:
+            try:
+                reviews = load_reviews(registry)
+                coverage = {**coverage, "first_bar_review": {
+                    "symbols": len(reviews),
+                    "pre_listing_rows": sum(len(r["pre_listing_dates"]) for r in reviews.values()),
+                    "withheld_rows": sum(r["withheld_local_rows"] for r in reviews.values()),
+                }}
+            except (ValueError, KeyError, TypeError, OSError) as exc:
+                warnings.append(f"First-bar review unavailable: {exc}")
         runs = self.runs()["items"]
         valid_runs = [item for item in runs if item["valid"]]
         invalid_runs = [item for item in runs if not item["valid"]]

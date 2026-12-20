@@ -18,7 +18,7 @@
 
 ## 准入仍缺的证据
 
-[本次准入报告](../reports/readiness/latest.json)的 18 项检查通过 13 项。原先标记为来源异常的 13 条记录均发生在研究截止日之后，已按事件类型隔离。[证券元信息审计](../reports/security-reference-audit.md)中的 8 条价格与挂牌日期冲突仍待解决。4,272 只本地股票中，4,218 只由交易所提供上市日期候选，54 只由供应商补充。
+[本次准入报告](../reports/readiness/latest.json)的 18 项检查通过 13 项。原先标记为来源异常的 13 条记录均发生在研究截止日之后，已按事件类型隔离。[证券元信息审计](../reports/security-reference-audit.md)保留了 8 条原始首日冲突。另有[逐只复核报告](../reports/first-bar-review.md)记录挂牌日与隔离范围。4,272 只本地股票中，4,218 只由交易所提供上市日期候选，54 只由供应商补充。
 
 | 未通过项 | 现状 | 下一步验收 |
 | --- | --- | --- |
@@ -38,10 +38,11 @@ BaoStock 能复核 11 条 A 股事件。另两条 B 股摘牌日期由[康佳公
 
 ## 复核步骤
 
-在项目根目录使用安装了项目依赖的 Python 执行。前两步检查不同问题。文件核验返回 0 代表登记的文件存在、哈希与行数匹配。准入检查返回 2 表示真实历史回测继续受限。
+在项目根目录使用安装了项目依赖的 Python 执行。前两步分别核验登记文件与首日证据。文件核验返回 0 代表登记的文件存在、哈希与行数匹配。准入检查返回 2 表示真实历史回测继续受限。
 
 ```powershell
 python -X utf8 -B scripts/register_evidence_dataset.py --check-all
+python -X utf8 -B scripts/audit_first_bars.py
 python -X utf8 -B -m hybrid_quant check-data
 python -X utf8 -B scripts/run_tests.py
 python -X utf8 -B -m hybrid_quant serve --port 8765

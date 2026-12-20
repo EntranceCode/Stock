@@ -90,6 +90,10 @@ def sources(root, lab, raw, registry, origins):
     for rel in (*REPORTS, "docs/annual-results.json", "reports/readiness/latest.json"):
         yield rel, root / rel, root, None
 
+    if "first_bar_review" in registry:
+        name = "reports/first-bar-review.json"
+        yield name, root / name, root, registry["first_bar_review"]["sha256"]
+
     # Only import the named, previously hashed raw inputs. Never traverse a sibling repository.
     datasets = registry["datasets"]
     for key, field, path_key, hash_key, base, prefix in (

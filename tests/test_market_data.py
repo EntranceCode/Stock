@@ -114,6 +114,20 @@ class MarketDataTests(unittest.TestCase):
         self.assertFalse(observation.original_version_verified)
         self.assertGreater(observation.available_at, snapshot.decision_at)
 
+    def test_imported_bundle_cannot_reintroduce_disputed_post_listing_prices(self):
+        from unittest.mock import patch
+        self.registry.validate_for_backtest = Mock(return_value=None)
+        review = dict(exchange="SZSE", listed_on="2020-01-01", quarantine_through="2024-01-03")
+        path = self.save_bundle(self.bundle())
+        with patch("hybrid_quant.market_data.load_reviews", return_value={"000001": review}):
+            with self.assertRaisesRegex(ValueError, "first-bar review"):
+                self.adapter.load_snapshot(path)
+            review["quarantine_through"] = "2024-01-02"
+            self.assertEqual(len(self.adapter.load_snapshot(path).known_history("000001")), 1)
+            review["exchange"] = "SSE"
+            with self.assertRaisesRegex(ValueError, "first-bar review"):
+                self.adapter.load_snapshot(path)
+
     def test_bundle_unknown_adjustments_and_forged_boolean_are_rejected(self):
         self.registry.validate_for_backtest = Mock(return_value=None)
         payload = self.bundle()

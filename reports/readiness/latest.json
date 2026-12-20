@@ -1,5 +1,5 @@
 {
-  "evaluated_at": "2026-12-19T13:03:03.776722+00:00",
+  "evaluated_at": "2026-12-20T06:21:03.205533+00:00",
   "ready": false,
   "datasets": [
     {
@@ -159,8 +159,8 @@
           "dataset": "security_metadata",
           "criterion": "listing_coverage_complete",
           "passed": true,
-          "detail": "0 of 4272 local codes lack a listing reference; 4218 resolved from 1 official evidence file(s); 54 provider-supplemented; manifest declares 54 uncovered",
-          "evidence": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261219T125406Z_3d2c7e16\\listing_candidates.parquet; D:\\vscode\\Stock\\data\\external\\listing_supplement\\20261219T125411Z_46bdf78a\\manifest.json"
+          "detail": "0 of 4272 local codes lack a listing reference; 4218 resolved from 1 official evidence file(s); 54 provider-supplemented; manifest declares 54 uncovered; 8 first-bar conflicts reviewed with quarantine",
+          "evidence": "D:\\vscode\\Stock\\data\\external\\security_metadata\\20261219T125406Z_3d2c7e16\\listing_candidates.parquet; D:\\vscode\\Stock\\data\\external\\listing_supplement\\20261219T125411Z_46bdf78a\\manifest.json; reports/first-bar-review.json"
         }
       ]
     }

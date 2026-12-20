@@ -1,0 +1,302 @@
+{
+  "directory": "data/external/first_bar_evidence/20261220T055247Z",
+  "stocks": {
+    "000012": {
+      "exchange": "SZSE",
+      "historical_code": "sz000012",
+      "listed_on": "1992-02-28",
+      "document": {
+        "file": "000012.pdf",
+        "url": "https://www.csgholding.com/upload/20170316/58c9fa213ea67.pdf",
+        "retrieved_at": "2026-12-20T06:02:02.089834+00:00",
+        "sha256": "8b206a497d158f5a8f9ca35f970795699829b1d215c3402c8a2a28956e900450",
+        "page": 6,
+        "issuer": "南玻"
+      },
+      "tencent": {
+        "file": "qq_sz000012_1992-01-01.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000012%2Cday%2C1992-01-01%2C1993-01-15%2C640%2C",
+        "retrieved_at": "2026-12-20T05:56:09.492803+00:00",
+        "sha256": "f44c6d4e92b3855b79c37b014670ecd5d3e4c64d03d69dbf1107e4e9a96393d4"
+      },
+      "sohu": {
+        "file": "sohu_sz000012_1992-01-01.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000012&start=19920101&end=19930115&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:56:10.056314+00:00",
+        "sha256": "7328e285482283f0ec53a84900199b838c768580ac88aa828902b0ea1922446d"
+      }
+    },
+    "000028": {
+      "exchange": "SZSE",
+      "historical_code": "sz000028",
+      "listed_on": "1993-08-09",
+      "document": {
+        "file": "000028.pdf",
+        "url": "https://static.cninfo.com.cn/finalpage/2014-03-20/63698504.PDF",
+        "retrieved_at": "2026-12-20T06:02:02.362136+00:00",
+        "sha256": "ecc18df86ecb25889961073843c404dea60f4fa679984df8f4c4533994aeae81",
+        "page": 5,
+        "issuer": "000028"
+      },
+      "tencent": {
+        "file": "sz000028.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000028%2Cday%2C1993-06-01%2C1993-09-10%2C640%2C",
+        "retrieved_at": "2026-12-20T05:52:48.690819+00:00",
+        "sha256": "683c203f9db9cbe2c7cac5784047ac2b5663eabf7722da360a878a139f342d70"
+      },
+      "sohu": {
+        "file": "sohu_sz000028_1993-06-08.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000028&start=19930608&end=19930910&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:53:54.585561+00:00",
+        "sha256": "bfbb4febfe3f07da11f32d4ebfb20a3d01418fae0af695cc426fb6abb6022b7c"
+      }
+    },
+    "000514": {
+      "exchange": "SZSE",
+      "historical_code": "sz000514",
+      "listed_on": "1993-07-12",
+      "document": {
+        "file": "000514.pdf",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-08-06/1224413572.PDF",
+        "retrieved_at": "2026-12-20T06:02:02.617995+00:00",
+        "sha256": "54b15af2c47852794ae42c8292a07fa24e027c32a16e845ab0bfe26b4fb5f361",
+        "page": 1,
+        "issuer": "000514"
+      },
+      "tencent": {
+        "file": "qq_sz000514_1993-07-01.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000514%2Cday%2C1993-07-01%2C1993-12-31%2C640%2C",
+        "retrieved_at": "2026-12-20T05:53:52.821454+00:00",
+        "sha256": "0201d384f87afb1c6f4a72d52587675b3a0bbfa0d98d57eac4e07ac5853fe3de"
+      },
+      "sohu": {
+        "file": "sohu_sz000514_1993-07-02.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000514&start=19930702&end=19931231&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T06:10:05.760232+00:00",
+        "sha256": "156ebf4f3100fe0578513a78a1f92dbea3a246b57f18cc37aa2ead139b8a25a8"
+      }
+    },
+    "001872": {
+      "exchange": "SZSE",
+      "historical_code": "sz000022",
+      "listed_on": "1993-05-05",
+      "document": {
+        "file": "001872.pdf",
+        "url": "https://static.cninfo.com.cn/finalpage/2018-12-24/1205685040.PDF",
+        "retrieved_at": "2026-12-20T06:02:02.901646+00:00",
+        "sha256": "af21e3372dfe6c7bcaab8e54ed246c6fe43a1bc3980b44f292bab80f00fc1ceb",
+        "page": 12,
+        "issuer": "001872"
+      },
+      "tencent": {
+        "file": "qq_sz000022_1992-05-01.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000022%2Cday%2C1992-05-01%2C1993-06-30%2C640%2C",
+        "retrieved_at": "2026-12-20T05:56:10.689069+00:00",
+        "sha256": "57f0f2264e810d48bed3d4ebcceb6e6d3d1bdf5a767a9336ced2249ec2241c7f"
+      },
+      "sohu": {
+        "file": "sohu_sz000022_1992-05-01.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000022&start=19920501&end=19930630&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:56:11.248008+00:00",
+        "sha256": "4bf8d2db15bbac887688d5503f37ebaf5ba6195c2c2afd97198ce8621b060aef"
+      }
+    },
+    "600618": {
+      "exchange": "SSE",
+      "historical_code": "sh600618",
+      "listed_on": "1992-11-13",
+      "document": {
+        "file": "600618.pdf",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791391.PDF",
+        "retrieved_at": "2026-12-20T06:01:53.672763+00:00",
+        "sha256": "310b4857965672ce1b7dcaf5d462ccc2d65e4aa7d744e8fc539ae523ae82010b",
+        "page": 19,
+        "issuer": "氯碱化工"
+      },
+      "tencent": {
+        "file": "qq_sh600618_1992-11-01.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600618%2Cday%2C1992-11-01%2C1992-12-31%2C640%2C",
+        "retrieved_at": "2026-12-20T05:56:13.131202+00:00",
+        "sha256": "464cba487f4b79700e4a23127b9e573a9121cc6979260928800aed0d6ef1b82f"
+      },
+      "sohu": {
+        "file": "sohu_sh600618_1992-11-01.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_600618&start=19921101&end=19921231&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:56:13.757012+00:00",
+        "sha256": "22e6a98b6c52ab8bba0b1dfd1f46bbb15d69437d1fc749b18002755b11570d25"
+      }
+    },
+    "600619": {
+      "exchange": "SSE",
+      "historical_code": "sh600619",
+      "listed_on": "1992-11-16",
+      "document": {
+        "file": "600619.pdf",
+        "url": "https://static.cninfo.com.cn/finalpage/2015-07-25/1201342568.PDF",
+        "retrieved_at": "2026-12-20T06:01:54.004835+00:00",
+        "sha256": "e9f2e11d3ecd249b1e104f3de389d246acfa33b0704fce09241627641fb471ee",
+        "page": 35,
+        "issuer": "600619"
+      },
+      "tencent": {
+        "file": "qq_sh600619_1992-11-01.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600619%2Cday%2C1992-11-01%2C1993-04-30%2C640%2C",
+        "retrieved_at": "2026-12-20T05:56:15.587162+00:00",
+        "sha256": "aaa574f18f10de732fd4125802b601dda7e6bed57d950eec9c2044c0d0f3eecb"
+      },
+      "sohu": {
+        "file": "sohu_sh600619_1992-11-01.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_600619&start=19921101&end=19930430&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:56:16.161032+00:00",
+        "sha256": "4004e412bb14f8be67ca9f1b7833555c6ba3c5a2824154cccdadc094df1c1335"
+      }
+    },
+    "600620": {
+      "exchange": "SSE",
+      "historical_code": "sh600620",
+      "listed_on": "1992-11-17",
+      "document": {
+        "file": "600620listing.pdf",
+        "url": "https://dataclouds.cninfo.com.cn/shgonggao/2025/2025-06-25/8684f1d250dd11f09437fa163e957f7a.pdf",
+        "retrieved_at": "2026-12-20T06:02:56.291394+00:00",
+        "sha256": "1d98d0b56ca0e983edd89eb6d43736189b9ea2ee9cc1f4c7a15f435d31ce472b",
+        "page": 3,
+        "issuer": "天宸"
+      },
+      "tencent": {
+        "file": "qq_sh600620_1992-11-01.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600620%2Cday%2C1992-11-01%2C1992-12-31%2C640%2C",
+        "retrieved_at": "2026-12-20T05:56:14.395983+00:00",
+        "sha256": "fde8ff4f2f444733f669807bfd858a649cde866dffb81d2828cf8fd10a1e93ef"
+      },
+      "sohu": {
+        "file": "sohu_sh600620_1992-11-01.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_600620&start=19921101&end=19921231&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:56:14.940481+00:00",
+        "sha256": "e1c31cde647fbf517fc7b408e4e8ebe60f6ccd6eb723d65faa4e1a380cbfef53"
+      }
+    },
+    "600744": {
+      "exchange": "SSE",
+      "historical_code": "sh600744",
+      "listed_on": "1996-09-05",
+      "document": {
+        "file": "600744listing.pdf",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628606.PDF",
+        "retrieved_at": "2026-12-20T06:02:56.554261+00:00",
+        "sha256": "76d052ae0fa19ea3cb2d1f51205dacabe21d2aa640a8d6dd935cf6d3e02636d1",
+        "page": 3,
+        "issuer": "华银"
+      },
+      "tencent": {
+        "file": "sh600744.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600744%2Cday%2C1996-08-28%2C1996-10-07%2C640%2C",
+        "retrieved_at": "2026-12-20T05:52:53.081415+00:00",
+        "sha256": "f1ad930858bcffb70fbdf73ea91a93994500c5ba0a6e59ab12db79a1e58c68af"
+      },
+      "sohu": {
+        "file": "sohu_sh600744_1996-09-04.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_600744&start=19960904&end=19961007&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:53:57.455907+00:00",
+        "sha256": "6dedf13f879a854e9b1144730aff56e4ab7adce004f3d6e2a4ae772e8d9e8001"
+      }
+    },
+    "000510": {
+      "exchange": "SZSE",
+      "historical_code": "sz000510",
+      "listed_on": "1993-05-07",
+      "document": {
+        "file": "000510.pdf",
+        "url": "https://static.cninfo.com.cn/finalpage/2024-02-07/1219108366.PDF",
+        "retrieved_at": "2026-12-20T06:02:57.140457+00:00",
+        "sha256": "9b5c306a585cfe32e062e6e8e913aa8f1303c854fa7023570f9f366f7d1f3a90",
+        "page": 9,
+        "issuer": "000510"
+      },
+      "tencent": {
+        "file": "qq_sz000510_1993-06-30.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000510%2Cday%2C1993-06-30%2C1993-08-31%2C640%2C",
+        "retrieved_at": "2026-12-20T05:56:11.887403+00:00",
+        "sha256": "e0b0330d33bf3e118549ad3b4c9e42f826f98ddc17f3187b6f5906a5382a8b43"
+      },
+      "sohu": {
+        "file": "sohu_sz000510_1993-06-30.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000510&start=19930630&end=19930831&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:56:12.484372+00:00",
+        "sha256": "008104a393ede8b923c48cf7d4eebaa3f7728969ad4d51a4fd4aa7c9d691db64"
+      }
+    },
+    "000024": {
+      "exchange": "SZSE",
+      "historical_code": "sz000024",
+      "listed_on": "1993-06-07",
+      "document": {
+        "file": "000024.pdf",
+        "url": "https://static.cninfo.com.cn/finalpage/2015-03-10/1200684438.PDF",
+        "retrieved_at": "2026-12-20T06:02:56.848012+00:00",
+        "sha256": "065f99139c80c9d9b93f54a68bab177357aaafb8159442244a0d9b23c595385b",
+        "page": 4,
+        "issuer": "招商地产"
+      },
+      "tencent": {
+        "file": "qq_sz000024_1993-06-01.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000024%2Cday%2C1993-06-01%2C1993-08-12%2C640%2C",
+        "retrieved_at": "2026-12-20T05:57:52.901461+00:00",
+        "sha256": "645558d7b4618a5fabad1369f89bc575243e2d39e79b498046087f501d2217d9"
+      },
+      "sohu": {
+        "file": "sohu_sz000024_1993-06-01.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000024&start=19930601&end=19930812&stat=0&order=A&period=d&rt=json",
+        "retrieved_at": "2026-12-20T05:57:53.453761+00:00",
+        "sha256": "181ec0e00c7b9ccd4497cf2ad8767907c7a0e681d367b6a97990ae97c902bb6a"
+      }
+    }
+  },
+  "disclosures": [
+    {
+      "file": "rename.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2018-12-26/1205690369.PDF",
+      "retrieved_at": "2026-12-20T06:02:03.219871+00:00",
+      "sha256": "bf406b1759dd7fda45cc46927e36316840b0b1152bb40677a7b52e11568d4350",
+      "page": 1,
+      "match": [
+        "000022",
+        "001872",
+        "2018年12月26日"
+      ]
+    },
+    {
+      "file": "600618.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-08-05/1220791391.PDF",
+      "retrieved_at": "2026-12-20T06:01:53.672763+00:00",
+      "sha256": "310b4857965672ce1b7dcaf5d462ccc2d65e4aa7d744e8fc539ae523ae82010b",
+      "page": 19,
+      "match": [
+        "1992年12月10日",
+        "10元拆细为1元"
+      ]
+    },
+    {
+      "file": "600619.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2015-07-25/1201342568.PDF",
+      "retrieved_at": "2026-12-20T06:01:54.004835+00:00",
+      "sha256": "e9f2e11d3ecd249b1e104f3de389d246acfa33b0704fce09241627641fb471ee",
+      "page": 37,
+      "match": [
+        "1993年4月6日",
+        "拆细为每股面值1元"
+      ]
+    },
+    {
+      "file": "600620.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2014-06-14/64136501.PDF",
+      "retrieved_at": "2026-12-20T06:01:54.356778+00:00",
+      "sha256": "5acf4b7a2cfb5ae47499e49ee4b883a817c5f45e98feafbfdd9a0d1f56a1f5d2",
+      "page": 50,
+      "match": [
+        "1992年12月",
+        "十元拆细为一元"
+      ]
+    }
+  ]
+}

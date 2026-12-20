@@ -229,6 +229,45 @@ class SnapshotSeriesTests(unittest.TestCase):
 
     # ---------- checks ----------
 
+    def test_reviewed_prefix_blocks_lookback_but_not_a_later_window(self):
+        from unittest.mock import patch
+        path = self.root / "data/normalized/000001_daily.parquet"
+        # A simple weekday series. Index 127 first observes index 7 in a 121-row window.
+        listing_path = self.root / "data/meta/listing_candidates.parquet"
+        entries = pq.read_table(listing_path).to_pylist()
+        next(r for r in entries if r["symbol"] == "000001")["source_listing_date"] = SESSIONS[6]
+        write_table(listing_path, entries)
+        review = dict(exchange="SZSE", listed_on=str(SESSIONS[6]),
+                      local_first=str(SESSIONS[0]), output_sha256=sha256(path),
+                      quarantine_through=str(SESSIONS[7]))
+        options = dict(symbols=("000001",), trailing_window=121)
+        with patch("hybrid_quant.snapshot_series.load_reviews", return_value={"000001": review}):
+            early = self.build(start=SESSIONS[127], end=SESSIONS[127], **options)
+            self.assertEqual(early["symbols"]["excluded_reasons"], {"first_bar_quarantine_in_window": 1})
+            self.assertFalse(early["sessions"])
+            later = self.build(start=SESSIONS[128], end=SESSIONS[129], **options)
+            self.assertEqual(later["symbols"]["included"], ["000001"])
+            self.assertIn("first_bar_quarantine_research_only", later["readiness_gaps"])
+            for session, payload in self.payloads(later).items():
+                self.assertEqual(len(payload["bars"]), 121)
+                self.assertTrue(all(review["quarantine_through"] < b["trade_date"] <= session
+                                    for b in payload["bars"]))
+            review["output_sha256"] = "0" * 64
+            with self.assertRaisesRegex(SeriesError, "Reviewed listing or prices changed"):
+                self.build(start=SESSIONS[128], end=SESSIONS[129], verify_hashes=False, **options)
+
+    def test_only_reviewed_early_prices_can_clear_the_original_exclusion(self):
+        from unittest.mock import patch
+        path = self.root / "data/normalized/600006_daily.parquet"
+        review = dict(exchange="SSE", listed_on=str(SESSIONS[10]), local_first=str(SESSIONS[0]),
+                      output_sha256=sha256(path), quarantine_through=str(SESSIONS[9]))
+        with patch("hybrid_quant.snapshot_series.load_reviews", return_value={"600006": review}):
+            index = self.build(symbols=("600006",), start=SESSIONS[-1], end=SESSIONS[-1], trailing_window=121)
+            self.assertEqual(index["symbols"]["excluded_reasons"], {"first_bar_quarantine_in_window": 1})
+            review["listed_on"] = str(SESSIONS[9])
+            with self.assertRaisesRegex(SeriesError, "Reviewed listing or prices changed"):
+                self.build(symbols=("600006",))
+
     def test_full_series_builds_engine_compatible_bundles(self):
         index = self.build()
         self.assertEqual(len(index["sessions"]), 40)

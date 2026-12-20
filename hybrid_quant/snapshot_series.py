@@ -53,6 +53,7 @@ from uuid import uuid4
 from .system import SYSTEM_VERSION
 from .data_registry import DataNotReady, DatasetRegistry
 from .market_data import _use_vendored_parquet
+from .first_bars import load_reviews, overlaps
 from .models import (ENGINE_TRAILING_WINDOW_SESSIONS, AssetType, DailyBar,
                      DataSnapshot, Security, StockFactorObservation)
 
@@ -210,7 +211,7 @@ class _DerivativeIndex:
         self._etf: dict[str, dict[str, dict]] = {}
         self.etf_manifest: dict = {}
 
-    def _load(self, directory: Path, target: dict, columns: Sequence[str]) -> None:
+    def _load(self, directory: Path, target: dict, columns: Sequence[str], wanted=()) -> None:
         manifest_path = directory / "manifest.json"
         if not manifest_path.is_file():
             raise SeriesError(f"Derivative product manifest not found: {manifest_path}")
@@ -222,6 +223,8 @@ class _DerivativeIndex:
             symbol = entry.get("symbol")
             if not isinstance(symbol, str):
                 raise SeriesError("Derivative inventory item lacks a symbol")
+            if wanted and symbol not in wanted:
+                continue
             path = _entry_path(manifest_path, entry)
             if not path.is_file():
                 raise SeriesError(f"Derivative file not found: {path}")
@@ -234,10 +237,10 @@ class _DerivativeIndex:
                 table[day.isoformat()] = row
             target[symbol] = table
 
-    def load(self) -> None:
-        self._load(self.adjusted_dir, self._adjusted, ("trade_date", "close_adjusted"))
+    def load(self, wanted=()) -> None:
+        self._load(self.adjusted_dir, self._adjusted, ("trade_date", "close_adjusted"), wanted)
         self._load(self.enriched_dir, self._enriched,
-                   ("trade_date", "turnover_cny_reported", "provider_trade_status"))
+                   ("trade_date", "turnover_cny_reported", "provider_trade_status"), wanted)
         if self.etf_dir is not None:
             manifest_path = self.etf_dir / "manifest.json"
             if not manifest_path.is_file():
@@ -476,7 +479,7 @@ def _window_floor(source: SymbolSource, earliest: date, trailing_window: int) ->
 
 
 def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeIndex,
-                  assume: frozenset[str], decision_time: time) -> list[DailyBar]:
+                  assume: frozenset[str], decision_time: time, trailing_window: int) -> list[DailyBar]:
     """Trailing window of contract-valid bars for one symbol at one session.
 
     The window is taken from the bars observable at this session, not from the
@@ -485,7 +488,7 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
     """
     decision_at = datetime.combine(session, decision_time, CHINA_TIME)
     observable = bisect_right(source.rows, session, key=lambda row: row["trade_date"])
-    window = source.rows[max(0, observable - ENGINE_TRAILING_WINDOW_SESSIONS):observable]
+    window = source.rows[max(0, observable - trailing_window):observable]
     bars: list[DailyBar] = []
     for row in window:
         key = row["trade_date"].isoformat()
@@ -602,7 +605,8 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
     open_dates, calendar_path, calendar_exchanges = _load_calendar(registry, request.calendar_path)
     open_date_set = set(open_dates)
     derivatives = _DerivativeIndex(request.adjusted_dir, request.enriched_dir, request.etf_dir)
-    derivatives.load()
+    derivatives.load(request.symbols)
+    reviews = load_reviews(registry)
     sources, skipped = _load_symbol_sources(registry, request)
     if request.etf_dir is not None:
         etf_sources, etf_skipped = _etf_sources(derivatives, request)
@@ -655,6 +659,17 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             excluded.append({"symbol": source.symbol, "reason": "no_bars_in_window"})
             continue
         since = _window_floor(source, earliest, request.trailing_window)
+        case = reviews.get(source.symbol) if source.dataset == "stock_daily" else None
+        if case:
+            candidate = candidates.get(source.symbol)
+            if (not candidate or candidate["exchange"] != case["exchange"]
+                    or str(candidate["listed_on"]) != case["listed_on"]
+                    or str(source.rows[0]["trade_date"]) != case["local_first"]
+                    or _sha256(source.source_path) != case["output_sha256"]):
+                raise SeriesError(f"Reviewed listing or prices changed for {source.symbol}")
+            if overlaps(case, since):
+                excluded.append({"symbol": source.symbol, "reason": "first_bar_quarantine_in_window"})
+                continue
         reason = _validate_symbol(source, derivatives, assume, since, request.end)
         if reason is not None:
             excluded.append({"symbol": source.symbol, "reason": reason})
@@ -665,18 +680,23 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
     excluded.extend(security_exclusions)
     included = [source for source in eligible if source.symbol in securities]
 
-    # A price history that starts before its listing candidate is a documented
-    # discrepancy; such a symbol cannot receive a nonnegative listing age.
+    # Without a verified review, the original whole-history exclusion still applies.
     for source in list(included):
         first_bar = source.rows[0]["trade_date"]
+        if source.dataset == "stock_daily" and source.symbol in reviews:
+            # The complete observation window has already cleared the pinned boundary.
+            continue
         if first_bar < securities[source.symbol].listed_on:
             excluded.append({"symbol": source.symbol, "reason": "price_precedes_listing_candidate"})
             included.remove(source)
             del securities[source.symbol]
 
-    # The registered calendar is a single exchange's planned sessions. Using it
-    # for another exchange's securities is recorded as a gap, not assumed away:
-    # the independent SZSE calendar exists but is not registered yet (§8.5).
+    reviewed = {s.symbol: reviews[s.symbol]["quarantine_through"] for s in sources
+                if s.dataset == "stock_daily" and s.symbol in reviews}
+    if set(reviewed).intersection(securities):
+        gaps.add("first_bar_quarantine_research_only")
+
+    # Flag securities whose venue differs from the selected trading calendar.
     for symbol in sorted(securities):
         exchange = str(candidates.get(symbol, {}).get("exchange") or "")
         if exchange and calendar_exchanges and exchange not in calendar_exchanges:
@@ -698,7 +718,11 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
         decision_at = datetime.combine(session, request.decision_time, CHINA_TIME)
         bars: list[DailyBar] = []
         for source in sorted(included, key=lambda item: item.symbol):
-            bars.extend(_session_bars(source, session, derivatives, assume, request.decision_time))
+            window = _session_bars(source, session, derivatives, assume, request.decision_time,
+                                   request.trailing_window)
+            if source.symbol in reviewed and window and overlaps(reviews[source.symbol], window[0].trade_date):
+                raise SeriesError("Quarantined history reached a snapshot")
+            bars.extend(window)
         if not bars:
             continue
         factors = []
@@ -803,7 +827,10 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             "included": sorted(securities),
             "excluded_count": len(excluded),
             "excluded_reasons": _tally(excluded),
+            "exclusions": excluded,
         },
+        "first_bar_quarantine": {"through_by_symbol": reviewed,
+                                 "review_sha256": registry.config.get("first_bar_review", {}).get("sha256")},
         "sessions": sessions_index,
         "bars_on_non_calendar_days": off_calendar,
         "notes": [

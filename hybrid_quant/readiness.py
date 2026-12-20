@@ -28,6 +28,7 @@ import sys
 from typing import Callable, Mapping, Sequence
 
 from . import session_gaps
+from .first_bars import load_reviews
 
 # Registered dataset names (design §5.1 rows), mapped to the registry keys.
 # Both exchanges' calendars are registered separately; the criteria aggregate
@@ -1015,6 +1016,7 @@ def _listing_coverage(registry) -> CriterionResult:
         declared = coverage["local_codes_without_listing_reference"]
     if "cutoff_policy" in manifest or "post_cutoff_counts" in (coverage or {}):
         _verify_cutoff_report(registry, manifest)
+    reviews = load_reviews(registry)
     # Count exchange listings only. The ETF universe is not stock evidence.
     listed, official_sources = set(), []
     cutoff = date.fromisoformat(manifest["as_of"]) if manifest.get("as_of") else None
@@ -1048,7 +1050,11 @@ def _listing_coverage(registry) -> CriterionResult:
               f"{len(supplemented)} provider-supplemented"
               + (f"; manifest declares {declared} uncovered" if declared is not None
                  else "; manifest declares no uncovered count"))
+    if reviews:
+        detail += f"; {len(reviews)} first-bar conflicts reviewed with quarantine"
     evidence = official_sources + ([str(supplement_path)] if supplemented else [])
+    if reviews:
+        evidence.append("reports/first-bar-review.json")
     return CriterionResult(METADATA_DATASET, "listing_coverage_complete", bool(local_codes) and not missing,
                            detail, "; ".join(evidence) or str(path))
 
