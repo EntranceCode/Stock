@@ -7,6 +7,7 @@ evidence leaves them the engine must hold cash, and every relaxed run must
 reconcile.
 """
 from datetime import date, datetime, time, timedelta, timezone
+from hashlib import sha256
 import json
 from pathlib import Path
 import sys
@@ -30,12 +31,12 @@ SESSIONS = [date(2024, 1, 2) + timedelta(days=offset) for offset in range(SESSIO
 SYMBOLS = ("600000", "600004", "600006")
 
 
-def write_series(root: Path) -> Path:
+def write_series(root: Path, count: int = SESSION_COUNT) -> Path:
     """Write the same files the builder produces, with trailing windows."""
     series_dir = root / "series"
     (series_dir / "sessions").mkdir(parents=True)
     sessions = []
-    for index, day in enumerate(SESSIONS):
+    for index, day in enumerate(SESSIONS[:count]):
         directory = series_dir / "sessions" / day.isoformat()
         directory.mkdir()
         securities = [{"symbol": symbol, "exchange": "SSE", "asset_type": "stock",
@@ -115,6 +116,62 @@ class FullValidationTests(unittest.TestCase):
         for name, run in self.gated["ablations"].items():
             self.assertEqual(run["orders"], 0, name)
             self.assertEqual(run["fills"], 0, name)
+
+    def test_legacy_reports_keep_their_existing_fields(self):
+        for report in (self.gated, self.relaxed):
+            for key in ("backtest_ready", "readiness_gaps", "research_window"):
+                self.assertNotIn(key, report)
+
+    def test_research_window_is_retained_in_reports_and_cannot_be_silently_removed(self):
+        series = write_series(self.root / "limited", count=3)
+        path = series / "series.json"
+        index = json.loads(path.read_text(encoding="utf-8"))
+        gaps = ["other_gap", "window_limited_evidence_research_only"]
+        window = {"start": "2024-01-02", "end": "2024-01-04", "history_start": "2023-01-01",
+                  "scope": "example", "evidence_sha256": "1" * 64}
+        index.update(readiness_gaps=gaps, sources={"research_window": window})
+
+        def seal():
+            for entry in index["sessions"]:
+                manifest_path = series / entry["manifest"]
+                digest = sha256(manifest_path.with_name("payload.json").read_bytes()).hexdigest()
+                manifest_path.write_bytes(json.dumps(dict(payload="payload.json", trade_date=entry["trade_date"],
+                                                           readiness_gaps=gaps, payload_sha256=digest)).encode())
+                entry.update(payload_sha256=digest, manifest_sha256=sha256(manifest_path.read_bytes()).hexdigest())
+            path.write_bytes(json.dumps(index).encode())
+
+        seal()
+        with self.assertRaisesRegex(ValueError, "research window in payload"):
+            full_validation.load_series(series, False)
+        for entry in index["sessions"]:
+            payload_path = (series / entry["manifest"]).with_name("payload.json")
+            payload = json.loads(payload_path.read_text(encoding="utf-8"))
+            payload["readiness_gaps"] = gaps
+            payload_path.write_text(json.dumps(payload), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Payload hash mismatch"):
+            full_validation.load_series(series, False)
+        seal()
+        window["history_start"] = "2024-01-03"
+        path.write_bytes(json.dumps(index).encode())
+        with self.assertRaisesRegex(ValueError, "Invalid research lookback"):
+            full_validation.load_series(series, False)
+        window["history_start"] = "2023-01-01"
+        path.write_bytes(json.dumps(index).encode())
+        for mode in ([], ["--relax-gates"]):
+            output = series / ("relaxed" if mode else "gated")
+            self.assertEqual(full_validation.main(["--series", str(series), "--out", str(output), *mode]), 0)
+            report = json.loads((output / "test-series.json").read_text(encoding="utf-8"))
+            self.assertIs(report["backtest_ready"], False)
+            self.assertEqual(report["readiness_gaps"], gaps)
+            self.assertEqual(report["research_window"], window)
+        del index["readiness_gaps"]
+        path.write_text(json.dumps(index), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "research window in series index"):
+            full_validation.load_series(series, True)
+        del index["sources"]
+        path.write_text(json.dumps(index), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "research window in payload"):
+            full_validation.load_series(series, True)
 
     def test_relaxed_runs_reconcile_and_cover_every_section(self):
         report = self.relaxed

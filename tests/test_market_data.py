@@ -155,6 +155,16 @@ class MarketDataTests(unittest.TestCase):
         with self.assertRaises(DataNotReady):
             self.adapter.load_snapshot(path)
 
+    def test_clean_manifest_cannot_clear_payload_readiness_gaps(self):
+        self.registry.validate_for_backtest = Mock(return_value=None)
+        payload = self.bundle()
+        for gaps in (["window_limited_evidence_research_only"], ["other_gap"], None, False):
+            payload["readiness_gaps"] = gaps
+            with self.subTest(gaps=gaps), self.assertRaisesRegex(DataNotReady, "payload"):
+                self.adapter.load_snapshot(self.save_bundle(payload))
+        payload["readiness_gaps"] = []
+        self.assertEqual(len(self.adapter.load_snapshot(self.save_bundle(payload)).known_history("000001")), 1)
+
     def test_security_master_and_volume_fields_must_be_explicit(self):
         self.registry.validate_for_backtest = Mock(return_value=None)
         payload = self.bundle()

@@ -28,6 +28,7 @@ PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT))
 
 from hybrid_quant.backtest import run_backtest
+from hybrid_quant.snapshot_series import WINDOW_GAP, verified_bundle_payload
 from hybrid_quant.models import (AssetType, DailyBar, DataSnapshot, FeeConfig,
                                  RiskConfig, Security, StockFactorObservation)
 
@@ -46,6 +47,10 @@ def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
                 end: date | None = None) -> tuple[DataSnapshot, ...]:
     """Rebuild engine snapshots from a written series, optionally gated open."""
     index = json.loads((series_dir / "series.json").read_text(encoding="utf-8"))
+    window = index.get("sources", {}).get("research_window")
+    limited = WINDOW_GAP in index.get("readiness_gaps", [])
+    if limited != (window is not None) or (limited and not isinstance(window, dict)):
+        raise ValueError("Inconsistent research window in series index")
     snapshots = []
     for entry in index["sessions"]:
         day = date.fromisoformat(entry["trade_date"])
@@ -53,7 +58,18 @@ def load_series(series_dir: Path, relaxed: bool, start: date | None = None,
             continue
         if end is not None and day > end:
             continue
-        payload = json.loads((series_dir / entry["manifest"]).parent.joinpath("payload.json").read_text(encoding="utf-8"))
+        if limited:
+            if not window["start"] <= entry["trade_date"] <= window["end"]:
+                raise ValueError(f"Outside research window: {day}")
+            payload = verified_bundle_payload(series_dir, entry, index["readiness_gaps"])
+            if (payload["decision_at"][:10] != entry["trade_date"] or
+                    any(not window["history_start"] <= row["trade_date"] <= entry["trade_date"]
+                        for row in payload["bars"])):
+                raise ValueError(f"Invalid research lookback: {day}")
+        else:
+            payload = json.loads((series_dir / entry["manifest"]).with_name("payload.json").read_bytes())
+        if limited != (WINDOW_GAP in payload.get("readiness_gaps", [])):
+            raise ValueError(f"Inconsistent research window in payload for {day}")
         securities = {}
         for record in payload["securities"]:
             securities[record["symbol"]] = Security(
@@ -262,6 +278,9 @@ def main(argv=None):
         "time_split": split,
         "benchmark": benchmark(snapshots, BUDGETS),
     }
+    if WINDOW_GAP in index.get("readiness_gaps", []):
+        report.update(backtest_ready=False, readiness_gaps=index["readiness_gaps"],
+                      research_window=index["sources"]["research_window"])
     args.out.mkdir(parents=True, exist_ok=True)
     destination = args.out / f"{index['series_id']}.json"
     destination.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

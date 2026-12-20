@@ -353,6 +353,12 @@ class SnapshotSeriesTests(unittest.TestCase):
         self.assertIn("buy_lot_size_assumption_not_granted", reasons)
         self.assertNotIn("turnover_assumption_not_granted", reasons)
 
+    def test_buy_and_sell_cannot_be_inferred_without_explicit_assumption(self):
+        assumptions = tuple(a for a in ALL_ASSUMPTIONS if a != "buy_sell_equal_to_tradable")
+        index = self.build(assume=assumptions, etf_dir=self.write_etf_evidence())
+        self.assertEqual(index["sessions"], [])
+        self.assertIn("buy_sell_assumption_not_granted", index["symbols"]["excluded_reasons"])
+
     def test_missing_coverage_excludes_with_precise_reasons(self):
         index = self.build()
         reasons = index["symbols"]["excluded_reasons"]
@@ -377,6 +383,117 @@ class SnapshotSeriesTests(unittest.TestCase):
         index = self.build(symbols=("511020",))
         self.assertEqual(index["sessions"], [])
         self.assertIn("asset_type_unmapped", index["symbols"]["excluded_reasons"])
+
+    def window_products(self):
+        window = dict(start=str(SESSIONS[1]), end=str(SESSIONS[3]), history_start=str(SESSIONS[0]),
+                      scope="fixture", evidence_sha256="a" * 64)
+        for directory in ("adjusted", "enriched"):
+            path = self.root / directory / "manifest.json"
+            manifest = json.loads(path.read_bytes())
+            manifest["research_window"] = window
+            for file in manifest["files"]:
+                file["sha256"] = sha256(Path(file["path"]))
+                file["path"] = "../" + directory + "/" + Path(file["path"]).name
+            self.write_manifest(directory + "/manifest.json", manifest)
+        return window
+
+    def test_window_evidence_reaches_index_and_every_bundle(self):
+        window = self.window_products()
+        index = self.build(start=SESSIONS[1], end=SESSIONS[3])
+        self.assertEqual(index["sources"]["research_window"], window)
+        self.assertFalse(index["historical_data_admitted"])
+        self.assertIn("window_limited_evidence_research_only", index["readiness_gaps"])
+        payloads = self.payloads(index)
+        self.assertEqual(len(payloads), 3)
+        for day, payload in payloads.items():
+            self.assertEqual(payload["readiness_gaps"], index["readiness_gaps"])
+            self.assertEqual(self.manifest_of(index, day)["readiness_gaps"], index["readiness_gaps"])
+
+    def test_mismatched_unpaired_or_outside_window_is_rejected(self):
+        self.window_products()
+        for start, end in ((0, 2), (1, 4)):
+            with self.assertRaisesRegex(SeriesError, "outside"):
+                self.build(start=SESSIONS[start], end=SESSIONS[end])
+        path = self.root / "adjusted/manifest.json"
+        manifest = json.loads(path.read_bytes())
+        manifest["research_window"]["scope"] = "changed"
+        with self.assertRaisesRegex(SeriesError, "must match"):
+            self.write_manifest("adjusted/manifest.json", manifest)
+            self.build(start=SESSIONS[1], end=SESSIONS[2])
+        del manifest["research_window"]
+        self.write_manifest("adjusted/manifest.json", manifest)
+        with self.assertRaisesRegex(SeriesError, "must match"):
+            self.build(start=SESSIONS[1], end=SESSIONS[2])
+
+    def test_short_window_cannot_import_earlier_history(self):
+        self.window_products()
+        for directory in ("adjusted", "enriched"):
+            name = directory + "/manifest.json"
+            manifest = json.loads((self.root / name).read_bytes())
+            manifest["research_window"]["history_start"] = str(SESSIONS[1])
+            self.write_manifest(name, manifest)
+        index = self.build(start=SESSIONS[1], end=SESSIONS[2], symbols=("000001",))
+        self.assertEqual(index["symbols"]["excluded_reasons"], {"lookback_outside_research_window": 1})
+
+    def test_window_hash_and_count_checks_cannot_be_disabled(self):
+        self.window_products()
+        name = "adjusted/manifest.json"
+        manifest = json.loads((self.root / name).read_bytes())
+        item = manifest["files"][0]
+        for key, value in (("rows", 12), ("sha256", "0" * 64), ("rows", None), ("sha256", None)):
+            broken = item.copy()
+            if value is None:
+                del broken[key]
+            else:
+                broken[key] = value
+            manifest["files"][0] = broken
+            self.write_manifest(name, manifest)
+            with self.subTest(key=key, value=value), self.assertRaises(SeriesError):
+                self.build(start=SESSIONS[1], end=SESSIONS[2], verify_hashes=False)
+
+    def test_legacy_declared_digest_and_duplicate_inventory_are_checked(self):
+        name = "enriched/manifest.json"
+        manifest = json.loads((self.root / name).read_bytes())
+        item = manifest["files"][0]
+        item["sha256"] = "0" * 64
+        self.write_manifest(name, manifest)
+        with self.assertRaisesRegex(SeriesError, "hash mismatch"):
+            self.build(verify_hashes=False)
+        item["sha256"] = sha256(Path(item["path"]))
+        manifest["files"].append(item)
+        self.write_manifest(name, manifest)
+        with self.assertRaisesRegex(SeriesError, "Duplicate derivative symbol"):
+            self.build()
+
+    def test_wrong_symbol_and_duplicate_day_cannot_replace_a_row(self):
+        rows = adjusted_rows("000001", self.stock_rows["000001"])
+        path = self.root / "adjusted/000001_adjusted.parquet"
+        for key, value in (("symbol", "600000"), ("trade_date", rows[0]["trade_date"])):
+            altered = [r.copy() for r in rows]
+            altered[1][key] = value
+            write_table(path, altered)
+            with self.subTest(key=key), self.assertRaises(SeriesError):
+                self.build(symbols=("000001",))
+
+    def test_invalid_observations_cannot_become_tradable(self):
+        rows = self.stock_rows["000001"]
+        for field, value, reason in (
+                ("turnover_cny_reported", -1, "turnover_unavailable"),
+                ("turnover_cny_reported", float("nan"), "turnover_unavailable"),
+                ("turnover_cny_reported", 0, "turnover_unavailable"),
+                ("provider_trade_status", 2, "tradability_unavailable"),
+                ("provider_trade_status", "1", "tradability_unavailable"),
+                ("close_adjusted", "1.5", "adjusted_close_unavailable"),
+                ("close_adjusted", float("inf"), "adjusted_close_unavailable"),
+                ("close_adjusted", 0, "adjusted_close_unavailable")):
+            adjusted, enriched = adjusted_rows("000001", rows), enriched_rows("000001", rows)
+            for row in adjusted if field == "close_adjusted" else enriched:
+                row[field] = value
+            write_table(self.root / "enriched/000001_enriched.parquet", enriched)
+            write_table(self.root / "adjusted/000001_adjusted.parquet", adjusted)
+            with self.subTest(field=field, value=value):
+                index = self.build(symbols=("000001",), end=SESSIONS[1])
+                self.assertEqual(index["symbols"]["excluded_reasons"], {reason: 1})
 
     def test_series_output_must_stay_inside_the_project(self):
         outside = Path(self.root.anchor) / "outside-series"
@@ -486,11 +603,8 @@ class SnapshotSeriesTests(unittest.TestCase):
         etf_dir = self.write_etf_evidence()
         manifest_path = etf_dir / "manifest.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        manifest["files"].append({"symbol": "511990", "asset_type": "money_market_etf",
-                                  "name": "511990", "exchange": "SSE", "listed_on": "2015-01-01",
-                                  "tracking_index": None,
-                                  "path": manifest["files"][0]["path"],
-                                  "sha256": manifest["files"][0]["sha256"], "rows": 30})
+        item = next(e for e in manifest["files"] if e["symbol"] == "511990")
+        item["asset_type"] = "money_market_etf"
         manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
         index = self.build(end=SESSIONS[29], etf_dir=etf_dir)
         self.assertIn("asset_type_unmapped", index["symbols"]["excluded_reasons"])

@@ -17,7 +17,8 @@ flag. Both manifest and JSON payload require ``schema_version: '1.0'`` and
 ``source_kind: 'verified_history'``. The manifest also requires an empty
 ``readiness_gaps`` list - the explicit record that no declared derivation
 (documented assumption) is still pending - and provides ``payload`` (a relative
-JSON path) and ``payload_sha256``. The payload has these explicit fields:
+JSON path) and ``payload_sha256``. A payload declaring ``readiness_gaps`` must
+also provide an empty list. The payload has these explicit fields:
 
 * ``decision_at``: timezone-aware ISO timestamp, e.g. 2024-01-02T16:30:00+08:00.
 * ``securities``: list of objects containing every Security field: symbol,
@@ -303,6 +304,8 @@ class StagedMarketData:
                             "listing_age_sessions"}, "snapshot")
         if payload["schema_version"] != "1.0" or payload["source_kind"] != "verified_history":
             raise DataNotReady("Snapshot payload must be verified_history schema 1.0")
+        if payload.get("readiness_gaps", []) != []:
+            raise DataNotReady("Snapshot payload has unresolved readiness gaps")
         decision_at = _timestamp(payload["decision_at"], "decision_at")
         for key in ("securities", "bars", "factors"):
             if not isinstance(payload[key], list):

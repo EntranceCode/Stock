@@ -45,7 +45,10 @@ from bisect import bisect_left, bisect_right
 from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta, timezone
 import hashlib
+from io import BytesIO
 import json
+import math
+import re
 from pathlib import Path
 from typing import Iterable, Mapping, Sequence
 from uuid import uuid4
@@ -199,6 +202,31 @@ def _entry_path(manifest_path: Path, entry: Mapping) -> Path:
     return path
 
 
+WINDOW_GAP = "window_limited_evidence_research_only"
+
+
+def _research_window(adjusted, enriched, request):
+    if "research_window" not in adjusted and "research_window" not in enriched:
+        return None
+    window = adjusted.get("research_window")
+    if not isinstance(window, dict) or window != enriched.get("research_window"):
+        raise SeriesError("Adjusted and enriched research windows must match")
+    try:
+        history, start, end = (date.fromisoformat(window[k]) for k in ("history_start", "start", "end"))
+    except (ValueError, KeyError, TypeError) as exc:
+        raise SeriesError("Invalid research window dates") from exc
+    if (not history <= start <= end or not isinstance(window.get("scope"), str)
+            or not window["scope"].strip() or not _valid_digest(window.get("evidence_sha256"))):
+        raise SeriesError("Invalid research window evidence")
+    if request.start < start or request.end > end:
+        raise SeriesError("Requested dates outside derivative research window")
+    return window
+
+
+def _valid_digest(value):
+    return isinstance(value, str) and re.fullmatch(r"[0-9a-fA-F]{64}", value) is not None
+
+
 class _DerivativeIndex:
     """Adjusted-price, enriched-bar and ETF-evidence products, by symbol."""
 
@@ -206,49 +234,80 @@ class _DerivativeIndex:
         self.adjusted_dir = Path(adjusted_dir)
         self.enriched_dir = Path(enriched_dir)
         self.etf_dir = Path(etf_dir) if etf_dir is not None else None
-        self._adjusted: dict[str, dict[str, float]] = {}
+        self.research_window: dict | None = None
+        self._adjusted: dict[str, dict[str, dict]] = {}
         self._enriched: dict[str, dict[str, dict]] = {}
         self._etf: dict[str, dict[str, dict]] = {}
         self.etf_manifest: dict = {}
 
-    def _load(self, directory: Path, target: dict, columns: Sequence[str], wanted=()) -> None:
-        manifest_path = directory / "manifest.json"
-        if not manifest_path.is_file():
-            raise SeriesError(f"Derivative product manifest not found: {manifest_path}")
-        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        entries = manifest.get("files")
-        if not isinstance(entries, list) or not entries:
-            raise SeriesError(f"Derivative product has no file inventory: {manifest_path}")
-        for entry in entries:
-            symbol = entry.get("symbol")
-            if not isinstance(symbol, str):
+    @staticmethod
+    def _manifest(root, directory):
+        path = _inside(root, directory / "manifest.json")
+        if not path.is_file():
+            raise SeriesError(f"Derivative product manifest not found: {path}")
+        manifest = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(manifest, dict) or not isinstance(manifest.get("files"), list) or not manifest["files"]:
+            raise SeriesError(f"Derivative product has no file inventory: {path}")
+        return path, manifest
+
+    def _load(self, root, product, target: dict, columns: Sequence[str], wanted=()) -> None:
+        manifest_path, manifest = product
+        seen = set()
+        limited = "research_window" in manifest
+        for entry in manifest["files"]:
+            symbol = entry.get("symbol") if isinstance(entry, dict) else None
+            if not isinstance(symbol, str) or not symbol:
                 raise SeriesError("Derivative inventory item lacks a symbol")
+            if symbol in seen:
+                raise SeriesError(f"Duplicate derivative symbol: {symbol}")
+            seen.add(symbol)
+            count, digest = entry.get("rows"), entry.get("sha256")
+            if (limited or "rows" in entry) and (type(count) is not int or count < 0):
+                raise SeriesError(f"Invalid derivative row count: {symbol}")
+            if (limited or "sha256" in entry) and not _valid_digest(digest):
+                raise SeriesError(f"Invalid derivative SHA-256: {symbol}")
             if wanted and symbol not in wanted:
                 continue
-            path = _entry_path(manifest_path, entry)
+            path = _inside(root, _entry_path(manifest_path, entry))
             if not path.is_file():
                 raise SeriesError(f"Derivative file not found: {path}")
+            # Hash and parse the same bytes. The daily-file verification flag never
+            # disables an explicit digest on a derivative inventory.
+            body = path.read_bytes()
+            if digest is not None and hashlib.sha256(body).hexdigest() != digest.lower():
+                raise SeriesError(f"Derivative hash mismatch: {symbol}")
+            source = _parquet_module().ParquetFile(BytesIO(body))
+            if count is not None and count != source.metadata.num_rows:
+                raise SeriesError(f"Derivative row count mismatch: {symbol}")
+            fields = list(columns)
+            if "symbol" in source.schema_arrow.names:
+                fields.append("symbol")
+            elif target is not self._etf:
+                raise SeriesError(f"Derivative symbol column missing: {symbol}")
             table: dict[str, dict] = {}
-            for row in _read_rows(path, columns):
+            for row in source.read(columns=fields).to_pylist():
+                if row.get("symbol", symbol) != symbol:
+                    raise SeriesError(f"Derivative symbol mismatch: {symbol}")
                 day = row.get("trade_date")
                 day = day.date() if isinstance(day, datetime) else day
-                if not isinstance(day, date):
-                    raise SeriesError(f"Derivative row lacks a trade_date: {path.name}")
+                if not isinstance(day, date) or day.isoformat() in table:
+                    raise SeriesError(f"Derivative dates missing or duplicate: {symbol}")
                 table[day.isoformat()] = row
             target[symbol] = table
 
-    def load(self, wanted=()) -> None:
-        self._load(self.adjusted_dir, self._adjusted, ("trade_date", "close_adjusted"), wanted)
-        self._load(self.enriched_dir, self._enriched,
-                   ("trade_date", "turnover_cny_reported", "provider_trade_status"), wanted)
+    def load(self, root: Path, request: SeriesRequest) -> None:
+        adjusted = self._manifest(root, self.adjusted_dir)
+        enriched = self._manifest(root, self.enriched_dir)
+        self.research_window = _research_window(adjusted[1], enriched[1], request)
+        self._load(root, adjusted, self._adjusted, ("trade_date", "close_adjusted"), request.symbols)
+        self._load(root, enriched, self._enriched,
+                   ("trade_date", "turnover_cny_reported", "provider_trade_status"), request.symbols)
         if self.etf_dir is not None:
-            manifest_path = self.etf_dir / "manifest.json"
-            if not manifest_path.is_file():
-                raise SeriesError(f"ETF evidence manifest not found: {manifest_path}")
-            self.etf_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-            self._load(self.etf_dir, self._etf,
+            etf = self._manifest(root, self.etf_dir)
+            self.etf_manifest = etf[1]
+            self._load(root, etf, self._etf,
                        ("trade_date", "open", "high", "low", "close", "turnover",
-                        "trade_status", "adjusted_close"))
+                        "trade_status", "adjusted_close"), request.symbols)
 
     def etf_asset_types(self) -> dict[str, AssetType]:
         types: dict[str, AssetType] = {}
@@ -261,7 +320,7 @@ class _DerivativeIndex:
     def adjusted_close(self, symbol: str, day: str) -> float | None:
         row = self._adjusted.get(symbol, {}).get(day)
         value = row.get("close_adjusted") if row else None
-        return float(value) if value is not None else None
+        return value
 
     def enriched(self, symbol: str, day: str) -> dict | None:
         return self._enriched.get(symbol, {}).get(day)
@@ -444,6 +503,8 @@ def _validate_symbol(source: SymbolSource, derivatives: _DerivativeIndex, assume
         return "turnover_assumption_not_granted"
     if "session_close_availability" not in assume:
         return "available_at_assumption_not_granted"
+    if derivatives.research_window and since < date.fromisoformat(derivatives.research_window["history_start"]):
+        return "lookback_outside_research_window"
     for row in source.rows:
         if row["trade_date"] > through or row["trade_date"] < since:
             continue
@@ -452,21 +513,22 @@ def _validate_symbol(source: SymbolSource, derivatives: _DerivativeIndex, assume
             bar = derivatives.etf_bar(source.symbol, key)
             if bar is None:
                 return "etf_coverage_missing"
-            if bar.get("turnover") is None:
-                return "turnover_unavailable"
-            if bar.get("trade_status") is None:
-                return "tradability_unavailable"
-            if bar.get("adjusted_close") is None:
-                return "adjusted_close_unavailable"
-            continue
-        enriched = derivatives.enriched(source.symbol, key)
-        if enriched is None:
-            return "enriched_coverage_missing"
-        if enriched.get("turnover_cny_reported") is None:
-            return "turnover_unavailable"
-        if enriched.get("provider_trade_status") is None:
+            amount = bar.get("turnover")
+            status = bar.get("trade_status")
+            adjusted = bar.get("adjusted_close")
+        else:
+            enriched = derivatives.enriched(source.symbol, key)
+            if enriched is None:
+                return "enriched_coverage_missing"
+            amount = enriched.get("turnover_cny_reported")
+            status = enriched.get("provider_trade_status")
+            adjusted = derivatives.adjusted_close(source.symbol, key)
+        if type(status) not in (int, float) or status not in (0, 1):
             return "tradability_unavailable"
-        if derivatives.adjusted_close(source.symbol, key) is None:
+        if (type(amount) not in (int, float) or not math.isfinite(amount) or amount < 0
+                or (status == 1 and amount == 0)):
+            return "turnover_unavailable"
+        if type(adjusted) not in (int, float) or not math.isfinite(adjusted) or adjusted <= 0:
             return "adjusted_close_unavailable"
     return None
 
@@ -479,7 +541,7 @@ def _window_floor(source: SymbolSource, earliest: date, trailing_window: int) ->
 
 
 def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeIndex,
-                  assume: frozenset[str], decision_time: time, trailing_window: int) -> list[DailyBar]:
+                  decision_time: time, trailing_window: int) -> list[DailyBar]:
     """Trailing window of contract-valid bars for one symbol at one session.
 
     The window is taken from the bars observable at this session, not from the
@@ -505,8 +567,8 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
                 adjusted_close=float(bar["adjusted_close"]),
                 volume=None,
                 tradable=tradable,
-                buyable=tradable if "buy_sell_equal_to_tradable" in assume else tradable,
-                sellable=tradable if "buy_sell_equal_to_tradable" in assume else tradable,
+                buyable=tradable,
+                sellable=tradable,
             ))
             continue
         enriched = derivatives.enriched(source.symbol, key)
@@ -519,8 +581,8 @@ def _session_bars(source: SymbolSource, session: date, derivatives: _DerivativeI
             adjusted_close=derivatives.adjusted_close(source.symbol, key),
             volume=None,
             tradable=tradable,
-            buyable=tradable if "buy_sell_equal_to_tradable" in assume else tradable,
-            sellable=tradable if "buy_sell_equal_to_tradable" in assume else tradable,
+            buyable=tradable,
+            sellable=tradable,
         ))
     return bars
 
@@ -548,6 +610,9 @@ def _build_securities(eligible: Sequence[SymbolSource], candidates: Mapping[str,
             continue
         if "settlement_conventional_default" not in assume:
             excluded.append({"symbol": source.symbol, "reason": "settlement_assumption_not_granted"})
+            continue
+        if "buy_sell_equal_to_tradable" not in assume:
+            excluded.append({"symbol": source.symbol, "reason": "buy_sell_assumption_not_granted"})
             continue
         try:
             securities[source.symbol] = Security(
@@ -605,7 +670,7 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
     open_dates, calendar_path, calendar_exchanges = _load_calendar(registry, request.calendar_path)
     open_date_set = set(open_dates)
     derivatives = _DerivativeIndex(request.adjusted_dir, request.enriched_dir, request.etf_dir)
-    derivatives.load(request.symbols)
+    derivatives.load(project_root, request)
     reviews = load_reviews(registry)
     sources, skipped = _load_symbol_sources(registry, request)
     if request.etf_dir is not None:
@@ -628,6 +693,8 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
 
     assume = frozenset(request.assume)
     gaps = {LISTING_GAP, VOLUME_GAP}
+    if derivatives.research_window:
+        gaps.add(WINDOW_GAP)
     factor_index: dict[str, dict[str, dict]] = {}
     if request.factors_dir is not None:
         from .factors import load_factor_index
@@ -718,7 +785,7 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
         decision_at = datetime.combine(session, request.decision_time, CHINA_TIME)
         bars: list[DailyBar] = []
         for source in sorted(included, key=lambda item: item.symbol):
-            window = _session_bars(source, session, derivatives, assume, request.decision_time,
+            window = _session_bars(source, session, derivatives, request.decision_time,
                                    request.trailing_window)
             if source.symbol in reviewed and window and overlaps(reviews[source.symbol], window[0].trade_date):
                 raise SeriesError("Quarantined history reached a snapshot")
@@ -766,6 +833,8 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
                 for symbol, security in securities.items()
             },
         }
+        if derivatives.research_window:
+            payload["readiness_gaps"] = sorted(gaps)
         manifest = {
             "schema_version": SCHEMA_VERSION,
             "source_kind": SOURCE_KIND,
@@ -804,7 +873,7 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
         "system_version": SYSTEM_VERSION,
         "purpose": "candidate_snapshot_series",
         "synthetic": False,
-        "historical_data_admitted": admission["status"] == "admitted",
+        "historical_data_admitted": admission["status"] == "admitted" and not derivatives.research_window,
         "registry_admission_at_build": admission,
         "window": {"start": _iso(request.start), "end": _iso(request.end)},
         "decision_time": request.decision_time.isoformat(),
@@ -839,23 +908,37 @@ def build_series(project_root: Path, request: SeriesRequest, output_root: Path,
             "Factors carry original_version_verified=false until original announcement vintages exist, so stock selection stays empty by design.",
         ],
     }
+    if derivatives.research_window:
+        index["sources"]["research_window"] = derivatives.research_window
     index["self_check"] = _verify_series(series_dir, index)
     _write_once(series_dir / "series.json", _json_bytes(index))
     return index
+
+
+def verified_bundle_payload(series_dir: Path, entry: Mapping, gaps: list[str]) -> dict:
+    """Check the exact bytes being consumed, both at build time and at replay."""
+    manifest_path = _inside(series_dir, Path(entry["manifest"]))
+    raw = manifest_path.read_bytes()
+    day = entry["trade_date"]
+    if hashlib.sha256(raw).hexdigest() != entry.get("manifest_sha256"):
+        raise SeriesError(f"Manifest hash mismatch: {day}")
+    manifest = json.loads(raw)
+    if manifest.get("trade_date") != day or manifest.get("payload") != "payload.json":
+        raise SeriesError(f"Unexpected session manifest: {day}")
+    raw = _inside(series_dir, manifest_path.with_name("payload.json")).read_bytes()
+    if not hashlib.sha256(raw).hexdigest() == manifest.get("payload_sha256") == entry.get("payload_sha256"):
+        raise SeriesError(f"Payload hash mismatch: {day}")
+    payload = json.loads(raw)
+    if WINDOW_GAP in gaps and (manifest.get("readiness_gaps") != gaps or payload.get("readiness_gaps") != gaps):
+        raise SeriesError(f"Inconsistent research window in payload or manifest for {day}")
+    return payload
 
 
 def _verify_series(series_dir: Path, index: Mapping) -> dict:
     """Re-read every bundle from disk and reconstruct the engine snapshot."""
     reconstructed = 0
     for entry in index["sessions"]:
-        manifest_path = series_dir / entry["manifest"]
-        payload_path = manifest_path.parent / "payload.json"
-        if hashlib.sha256(manifest_path.read_bytes()).hexdigest() != entry["manifest_sha256"]:
-            raise SeriesError(f"Manifest hash mismatch: {entry['trade_date']}")
-        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        if hashlib.sha256(payload_path.read_bytes()).hexdigest() != manifest["payload_sha256"]:
-            raise SeriesError(f"Payload hash mismatch: {entry['trade_date']}")
-        payload = json.loads(payload_path.read_text(encoding="utf-8"))
+        payload = verified_bundle_payload(series_dir, entry, index["readiness_gaps"])
         securities = {}
         for record in payload["securities"]:
             security = Security(**{**record, "asset_type": AssetType(record["asset_type"]),

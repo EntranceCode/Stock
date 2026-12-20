@@ -1,0 +1,88 @@
+{
+  "evidence_dir": "data/external/window_factors/20261220T110919Z",
+  "anchor": "2022-12-07",
+  "history_start": "2022-12-08",
+  "start": "2024-01-02",
+  "end": "2024-01-31",
+  "trailing_window": 260,
+  "symbols": [
+    "000012",
+    "000028",
+    "000514",
+    "001872",
+    "600618",
+    "600619",
+    "600620",
+    "600744"
+  ],
+  "history_sha256": "0d6de9b58d6d4910d82d0ed10fd80fe1764de9d925d407dec5c325a70b4127e0",
+  "adjusted_responses": {
+    "sz.001872": "1a531f5b09b27b0704516d7df93cf3ba8da01f6e8379cda9009e45bc40971f7d",
+    "sh.600620": "e69ce9b13905b4d8077d5560d80de75797fb93492fc5fcf42bba8018948d18c4",
+    "sh.600744": "dc490fed8301eb0bdc9500a14d5c206b0af740fc2316bfe220e50bc0f27dbe7b"
+  },
+  "notices": {
+    "001872_cn": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-06-20/1217099885.PDF",
+      "retrieved_at": "2026-12-20T11:11:00.373394+00:00",
+      "sha256": "e90aa169fc47b9bb5ceba283751ce6c33bb8da62030fd0e254aa6506060eeeaf"
+    },
+    "600620": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-08-10/1217499438.PDF",
+      "retrieved_at": "2026-12-20T11:11:00.116157+00:00",
+      "sha256": "22ef4609cdd374756aa53e4c722304f398cc3fcb6d290ba3835aca4a269d71db"
+    },
+    "600744_2022": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216705860.PDF",
+      "retrieved_at": "2026-12-20T11:10:08.677669+00:00",
+      "sha256": "87c767cafe67a5b67963513f04f2890416a388e8715c2ba646d876d2a051b858"
+    },
+    "600744_2023H1": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-08-31/1217713821.PDF",
+      "retrieved_at": "2026-12-20T11:11:00.735620+00:00",
+      "sha256": "8218fde00e61b6925ff1ac65d9aa1b53e07ef2d27c3b213edd6ad679a145b01d"
+    },
+    "600744_agm": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-06-30/1217167306.PDF",
+      "retrieved_at": "2026-12-20T11:12:59.869451+00:00",
+      "sha256": "1852491dc897530ffe6e86bcad0aca24c86f7d1ab25f0f9cbe6763621ead3933"
+    },
+    "600744_agenda": {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-06-21/1217106087.PDF",
+      "retrieved_at": "2026-12-20T11:14:07.471807+00:00",
+      "sha256": "4fa2ab3c71232034d6bda5da7b7f4d7f1dafc8a5542d5a6ed214fa38b3088ac8"
+    }
+  },
+  "inputs": {
+    "stock_daily": {
+      "000012": "a19981116154fc74485d68d245d6a16ae52567bf3669e9ce68032db533f9ebf2",
+      "000028": "e61b27e768e7f22f047c0f28231d9d233f8ecb319533c97a8f7c94c99503ff1c",
+      "000514": "c18126b980989ca286f619c5e1991b0b12b881f737da2478c4bba007c2ac3d7a",
+      "001872": "0698828e4ddd3569f26dd40a6b9631b8c3ae355a1f2cf766b311d43a57466a67",
+      "600618": "f84370aa07e1e89abef5615fed62b04e7a92c5e25f860d1c1a30bd2ff6cecd35",
+      "600619": "afddace67534e225ce73becf0ecd0f32b4076f854a750b1c7a8751597bccb9ce",
+      "600620": "50a804d64eabcc0f78b6a92855b32ca1a27389f41dd29d01df59c714740417df",
+      "600744": "a11a1d64f55325bcbcdec3cb10e7c41e9e4c0fa28a48367b513865662e92b655"
+    },
+    "adjusted_prices": {
+      "000012": "5f5e13dd92d69a71b7f3f064c0aed54d3bc7ed5c0bfaac3f7c8a73b7f968980b",
+      "000028": "92b1d1fbe887b313921b37f164948f390bf271800ebebb0ff4a54b93385dcde9",
+      "000514": "a40bd867b5f6206ce192c04d45988386f34ff9d438aed8a9f788c8d1d3536cff",
+      "001872": "5a821f87055b85d2f5062debdec9a3999b4064f3dd03b8477baf4f5f61981c67",
+      "600618": "25c4586d140618b8f279e1608df50a8cc08d1b581cf590d902325154c97e700c",
+      "600619": "f4dc49fc842bcba8d56f118d9032f3ca609bd7bb4fc58e7d9db0fd49f6e10605",
+      "600620": "7b63b35cb596fa3a32bc82c46fe9d44cc5e18c917fd8b52183f96d59e871dd50"
+    },
+    "daily_bar_enriched": {
+      "000012": "bb722c77b7cc819e7c1e2ab78bda3f11ba346009fae7a4ea09188d6057920cb7",
+      "000028": "5d61b6a5c7431c43fcf44cba5229a84f31ce302bdade8516ae504897db6ebaad",
+      "000514": "d5ffe92a97b4829d89eaa71fff3caa9e538cf0d7f2b5cb53ee0edb5b0b10fd22",
+      "600618": "6ce36e137ea8558d9c3b3a9f01d0ae0d29aad12a549a4d1eab05f99552951f1b",
+      "600619": "45f19167b57fd59cf0d571fd11c8063b8268f34df543da62b300f983d54b5c43"
+    },
+    "sse_calendar": "e802e6a075a4a6d3ef9fb4567b0a57febbc267b283613c8506a71f80e0fe073d",
+    "szse_calendar": "ff519077bbe4f524e561f4952a596e5566f3169523953237a043cde23da93a3d",
+    "action_samples": "433ccdaac9ea438aab2c04698cf13bbb5a43130a731f84ec36b6f04d90ecf1df",
+    "security_metadata": "354940a65314eaf547ad3e9877b3eb334d975c0f379dc7e2b5558bf1f170bd3e"
+  }
+}

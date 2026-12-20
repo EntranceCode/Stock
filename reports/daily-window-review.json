@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "research_window": {
+    "history_start": "2022-12-08",
+    "start": "2024-01-02",
+    "end": "2024-01-31",
+    "scope": "first_bar_review_202401",
+    "evidence_sha256": "692a1c1d671e49d1714fba72f5e8b6b251d9d6145981e930d89127fd9f20b3ec"
+  },
+  "anchor": "2022-12-07",
+  "backtest_ready": false,
+  "sessions": 22,
+  "trailing_window": 260,
+  "before": {
+    "requested": [
+      "000012",
+      "000028",
+      "000514",
+      "001872",
+      "600618",
+      "600619",
+      "600620",
+      "600744"
+    ],
+    "included": [
+      "000012",
+      "000028",
+      "000514",
+      "600618",
+      "600619"
+    ],
+    "excluded_count": 3,
+    "excluded_reasons": {
+      "enriched_coverage_missing": 3
+    },
+    "exclusions": [
+      {
+        "symbol": "001872",
+        "reason": "enriched_coverage_missing"
+      },
+      {
+        "symbol": "600620",
+        "reason": "enriched_coverage_missing"
+      },
+      {
+        "symbol": "600744",
+        "reason": "enriched_coverage_missing"
+      }
+    ]
+  },
+  "after": {
+    "requested": [
+      "000012",
+      "000028",
+      "000514",
+      "001872",
+      "600618",
+      "600619",
+      "600620",
+      "600744"
+    ],
+    "included": [
+      "000012",
+      "000028",
+      "000514",
+      "001872",
+      "600618",
+      "600619",
+      "600620",
+      "600744"
+    ],
+    "excluded_count": 0,
+    "excluded_reasons": {},
+    "exclusions": []
+  },
+  "unchanged_bar_references": 28600,
+  "total_bar_references": 45760,
+  "assumptions": [
+    "buy_sell_equal_to_tradable",
+    "lot_size_conventional_default",
+    "session_close_availability",
+    "settlement_conventional_default",
+    "turnover_provider_reported"
+  ],
+  "gaps": [
+    "bar_available_at_assumed_session_close",
+    "buy_lot_size_assumed_100",
+    "buy_sell_eligibility_assumed_equal_to_tradable",
+    "calendar_exchange_unverified:SZSE",
+    "daily_bar_volume_pending_decision_D3",
+    "factor_observations_not_yet_constructed",
+    "first_bar_quarantine_research_only",
+    "listing_date_from_candidate_unverified",
+    "registry_admission_not_granted",
+    "settlement_assumed_t_plus_1",
+    "turnover_provider_reported_unverified",
+    "window_limited_evidence_research_only"
+  ],
+  "evidence": {
+    "001872": {
+      "wire_rows": 282,
+      "enriched_rows": 281,
+      "verified_preclose_transitions": 281,
+      "cash_ex_dates": [
+        "2023-06-28"
+      ],
+      "adjustment": "registered"
+    },
+    "600620": {
+      "wire_rows": 282,
+      "enriched_rows": 281,
+      "verified_preclose_transitions": 281,
+      "cash_ex_dates": [
+        "2023-08-16"
+      ],
+      "adjustment": "registered"
+    },
+    "600744": {
+      "wire_rows": 282,
+      "enriched_rows": 281,
+      "verified_preclose_transitions": 281,
+      "cash_ex_dates": [],
+      "adjustment": "anchor_relative"
+    }
+  }
+}
