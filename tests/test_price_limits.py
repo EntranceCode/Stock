@@ -52,6 +52,17 @@ class PriceLimitTests(unittest.TestCase):
         self.assertEqual(limits.limit_ratio("600000", date(2026, 7, 3), True), 0.05)
         self.assertEqual(limits.limit_ratio("600000", date(2026, 7, 6), True), 0.10)
 
+    def test_round_before_converting_to_binary_prices(self):
+        # The real 600620 2024-01-05 lower band falls exactly on a half-cent.
+        self.assertEqual(limits.limit_prices(9.35, 0.10), (10.29, 8.42))
+        self.assertEqual(limits.limit_prices(34.05, 0.10), (37.46, 30.65))
+        self.assertEqual(limits.limit_prices(3.75, 0.10), (4.13, 3.38))
+
+    def test_rounded_limit_matches_a_quote_on_the_tick(self):
+        # A float slightly above 3.82 used to miss the 600744 2024-01-12 touch.
+        self.assertEqual(limits.limit_prices(3.47, 0.10)[0], 3.82)
+        self.assertEqual(limits.round_tick(0.125, 0.05), 0.15)
+
     def test_limit_prices_round_half_up_to_one_cent(self):
         self.assertEqual(limits.round_cent(10.825), 10.83)
         self.assertEqual(limits.round_cent(10.815), 10.82)

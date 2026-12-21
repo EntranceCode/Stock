@@ -1,0 +1,139 @@
+{
+  "directory": "data/external/trade_constraints/20261221T111614Z",
+  "feeds": {
+    "000012": {
+      "tencent": {
+        "file": "000012_tencent.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000012%2Cday%2C2023-12-29%2C2024-01-31%2C200%2C",
+        "sha256": "34bfa3cf402571f712f4f88bac311adaeef78a8d8fff9997c846aecda7525caf",
+        "retrieved_at": "2026-12-21T11:16:15.294817+00:00"
+      },
+      "sohu": {
+        "file": "000012_sohu.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000012&start=20231229&end=20240131&stat=0&order=A&period=d&rt=json",
+        "sha256": "c122fbbd77ab5f9b6362fdd5cb884ed90337649c9a45c0cb7532eeefb369dbe4",
+        "retrieved_at": "2026-12-21T11:16:15.564215+00:00"
+      }
+    },
+    "000028": {
+      "tencent": {
+        "file": "000028_tencent.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000028%2Cday%2C2023-12-29%2C2024-01-31%2C200%2C",
+        "sha256": "0804f362ff19343109a52ece8e1c6d9b55be32bc3f302fe8b13e0e26f7d43be0",
+        "retrieved_at": "2026-12-21T11:16:16.316439+00:00"
+      },
+      "sohu": {
+        "file": "000028_sohu.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000028&start=20231229&end=20240131&stat=0&order=A&period=d&rt=json",
+        "sha256": "72a067615a518822d738cdc32530cccb59e3c83faeb35509918759e4ec09278e",
+        "retrieved_at": "2026-12-21T11:16:16.589438+00:00"
+      }
+    },
+    "000514": {
+      "tencent": {
+        "file": "000514_tencent.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000514%2Cday%2C2023-08-25%2C2024-01-31%2C200%2C",
+        "sha256": "1fcc7291e8f77dade1282ea754eab7b6310b71cb832f7365404671681f035619",
+        "retrieved_at": "2026-12-21T11:16:17.319035+00:00"
+      },
+      "sohu": {
+        "file": "000514_sohu.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_000514&start=20230825&end=20240131&stat=0&order=A&period=d&rt=json",
+        "sha256": "d3ad0c4d97d592f713afb93a1a94a43b1660d1276cbcea90cbdff9257724457b",
+        "retrieved_at": "2026-12-21T11:16:17.598058+00:00"
+      }
+    },
+    "001872": {
+      "tencent": {
+        "file": "001872_tencent.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz001872%2Cday%2C2023-12-29%2C2024-01-31%2C200%2C",
+        "sha256": "0810c7040ecb8d10861d4b67c10215f9c46b44d145667cda273743691f75bf77",
+        "retrieved_at": "2026-12-21T11:16:18.337169+00:00"
+      },
+      "sohu": {
+        "file": "001872_sohu.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_001872&start=20231229&end=20240131&stat=0&order=A&period=d&rt=json",
+        "sha256": "425b687c572acf250583ee326a64010aa1c5f4133e15e5e76f40d4540a058ff6",
+        "retrieved_at": "2026-12-21T11:16:18.513283+00:00"
+      }
+    },
+    "600618": {
+      "tencent": {
+        "file": "600618_tencent.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600618%2Cday%2C2023-12-29%2C2024-01-31%2C200%2C",
+        "sha256": "80023086a316690a901ea03c7cc72210329f478a9a3ba47c3f69c86fc7d7968c",
+        "retrieved_at": "2026-12-21T11:16:19.221480+00:00"
+      },
+      "sohu": {
+        "file": "600618_sohu.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_600618&start=20231229&end=20240131&stat=0&order=A&period=d&rt=json",
+        "sha256": "1b94526be8ea518fe84cc175d77d2ba66913579e26382c146488ec71bba3812a",
+        "retrieved_at": "2026-12-21T11:16:19.414417+00:00"
+      }
+    },
+    "600619": {
+      "tencent": {
+        "file": "600619_tencent.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600619%2Cday%2C2023-12-29%2C2024-01-31%2C200%2C",
+        "sha256": "133c70ac0f51ee45d5ba18ffc3dd029a993dbb31d9f44a981ed897a513fc8de8",
+        "retrieved_at": "2026-12-21T11:16:20.142687+00:00"
+      },
+      "sohu": {
+        "file": "600619_sohu.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_600619&start=20231229&end=20240131&stat=0&order=A&period=d&rt=json",
+        "sha256": "58d09b7dacab8c1176cfe944bdf14be8881e310922aa800118d2a89b746d8009",
+        "retrieved_at": "2026-12-21T11:16:20.322099+00:00"
+      }
+    },
+    "600620": {
+      "tencent": {
+        "file": "600620_tencent.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600620%2Cday%2C2023-12-29%2C2024-01-31%2C200%2C",
+        "sha256": "712de8763e99c6d727a2781e106a6b38a0e370decf4007301959ff728fd5664e",
+        "retrieved_at": "2026-12-21T11:16:21.072817+00:00"
+      },
+      "sohu": {
+        "file": "600620_sohu.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_600620&start=20231229&end=20240131&stat=0&order=A&period=d&rt=json",
+        "sha256": "22240c026f74a1abbe3a3b16c0cf855b97ca21042ef0c8b8927d9a9f4042e179",
+        "retrieved_at": "2026-12-21T11:16:21.340260+00:00"
+      }
+    },
+    "600744": {
+      "tencent": {
+        "file": "600744_tencent.json",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600744%2Cday%2C2023-12-29%2C2024-01-31%2C200%2C",
+        "sha256": "1f2a082d9c8e00312a4498940fe8241ed45f15e3f9cc162e913d7f0fa57f0ddf",
+        "retrieved_at": "2026-12-21T11:16:22.059046+00:00"
+      },
+      "sohu": {
+        "file": "600744_sohu.json",
+        "url": "https://q.stock.sohu.com/hisHq?code=cn_600744&start=20231229&end=20240131&stat=0&order=A&period=d&rt=json",
+        "sha256": "136306e6568f3e1e875ce974e56b5e09b0df750af79f8047557959fcbc8e2561",
+        "retrieved_at": "2026-12-21T11:16:22.352664+00:00"
+      }
+    }
+  },
+  "rules": {
+    "sse2023": {
+      "file": "sse2023.docx.body",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/repeal/rules/c/10824490/files/dcbe58edb194451d93f19b1f7dd8fb4c.docx",
+      "sha256": "7aa2319f6dcf597be1e86b3b69d7c2ad0e6acb2a5d0cc6be48a01af602fded40",
+      "retrieved_at": "2026-12-21T11:16:14.723457+00:00"
+    },
+    "szse2023": {
+      "file": "szse2023.pdf",
+      "url": "https://docs.static.szse.cn/www/lawrules/rule/repeal/rules/W020230217564423808793.pdf",
+      "sha256": "7018114a6e11deb239c2a72e71e49defc6e8841b3e2c093b3bbf809282c67222",
+      "retrieved_at": "2026-12-21T11:16:14.974588+00:00"
+    }
+  },
+  "window_sha256": "692a1c1d671e49d1714fba72f5e8b6b251d9d6145981e930d89127fd9f20b3ec",
+  "partitions": {
+    "data/raw/year=2023/part-00011.parquet": "baecb02f0225a0a165f15d9866af0abd775af7e88d0f1573410612c109787d86",
+    "data/raw/year=2024/part-00000.parquet": "c4995512013cd23b220d25c9914c0a83a1dfecf99b60551cd29d66253f196ba6",
+    "data/raw/year=2024/part-00001.parquet": "3e4c4a868577e638349d4d43a3443dda4243c4d93cb38778c18da0900ef12db6",
+    "data/raw/year=2024/part-00007.parquet": "8d5f28e4fd653cea3db674c3c6b2563cca67f62f4753a5fb00668ec55e00d910",
+    "data/raw/year=2024/part-00011.parquet": "7a1d8ad7a5ecb0a66d2cecb98e98a5631ec845e0b622df13f3ddab66c475970f"
+  }
+}

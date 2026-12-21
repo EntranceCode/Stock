@@ -1,0 +1,22 @@
+{
+  "sources_sha256": "8b78ce992a63c90e6e6121075747956ea79d5731550e49532a8ba525863f575c",
+  "backtest_ready": false,
+  "actual_fills": "unknown",
+  "simulated_fills": 258,
+  "distinct_security_days": 77,
+  "stocks": 168,
+  "etfs": 90,
+  "sides": {
+    "buy": 223,
+    "sell": 35
+  },
+  "additional_512100_fills": 35,
+  "additional_512100_days": 18,
+  "pending": [
+    {
+      "decision_date": "2024-12-31",
+      "code": "sh.512100",
+      "side": "sell"
+    }
+  ]
+}

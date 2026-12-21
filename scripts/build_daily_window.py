@@ -153,7 +153,7 @@ def reconcile(ticker, days, rows, quotes, adjusted, reference, cash):
     return enriched, prices
 
 
-def inputs(registry, pins):
+def inputs(registry, pins, *, include_controls=False):
     """Match registered file contents, including in an independently restored tree."""
     tables, originals, folders = {}, {}, {}
     for key, expected in pins["inputs"].items():
@@ -172,7 +172,7 @@ def inputs(registry, pins):
             require((f.get("output_sha256") or f["sha256"]) == digest, f"Stale input: {key} {code}")
             body = checked(registry.project_root, path, digest)
             originals[key][code] = dict(symbol=code, path=path, rows=f["rows"], sha256=digest)
-            if code in CASH:
+            if include_controls or code in CASH:
                 tables[key][code] = [r for r in parquet(body)
                                      if pins["anchor"] <= r["trade_date"].isoformat() <= pins["end"]]
     return tables, originals, folders

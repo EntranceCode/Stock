@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "backtest_ready": false,
+  "purpose": "retrospective_model_check",
+  "sources_sha256": "35b2c43864741561841893a1688c25f4a095d7928c6b92a32eebfd9751c4c5bc",
+  "matrix_sha256": "40f0949180ae37688193364d722a3993d2278c5a7e3808b544f8bf13550fbfbd",
+  "symbols": [
+    "000012",
+    "000028",
+    "000514",
+    "001872",
+    "600618",
+    "600619",
+    "600620",
+    "600744"
+  ],
+  "sessions": 22,
+  "security_days": 176,
+  "lookback_band_pairs_checked": 2248,
+  "positive_control": {
+    "symbol": "000514",
+    "trade_date": "2023-08-28",
+    "provider_status": 1,
+    "provider_st": 0,
+    "preclose_check": "matched",
+    "buy_open": "at_upper_limit",
+    "sell_open": "no_model_block",
+    "buy_fill": "unknown",
+    "sell_fill": "unknown",
+    "upper": "intraday",
+    "lower": "not_touched",
+    "legacy_band": "matched",
+    "legacy_open_changed": "no",
+    "legacy_outside": "no",
+    "volume_display": "matched"
+  },
+  "counts": {
+    "provider_status": {
+      "1": 176
+    },
+    "provider_st": {
+      "0": 176
+    },
+    "preclose_check": {
+      "matched": 176
+    },
+    "buy_open": {
+      "no_model_block": 176
+    },
+    "sell_open": {
+      "no_model_block": 176
+    },
+    "buy_fill": {
+      "unknown": 176
+    },
+    "sell_fill": {
+      "unknown": 176
+    },
+    "upper": {
+      "close": 2,
+      "intraday": 3,
+      "not_touched": 171
+    },
+    "lower": {
+      "intraday": 1,
+      "not_touched": 175
+    },
+    "legacy_band": {
+      "lower": 8,
+      "matched": 97,
+      "not_available": 66,
+      "upper": 5
+    },
+    "legacy_open_changed": {
+      "no": 110,
+      "not_available": 66
+    },
+    "legacy_outside": {
+      "no": 109,
+      "not_available": 66,
+      "yes": 1
+    },
+    "volume_display": {
+      "different": 2,
+      "matched": 174
+    }
+  }
+}

@@ -15,7 +15,7 @@ import argparse
 from datetime import date, datetime, timezone
 import hashlib
 import json
-import math
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 import sys
 from uuid import uuid4
@@ -87,18 +87,20 @@ def limit_ratio(symbol: str, day: date, is_st: bool, kind: str | None = None) ->
 
 
 def round_cent(value: float) -> float:
-    """A-share limit prices round half up to one cent, not to even."""
-    return math.floor(value * 100 + 0.5) / 100
+    return round_tick(value, STOCK_TICK)
 
 
-def round_tick(value: float, tick: float) -> float:
-    """Round half up to the instrument's minimum price increment."""
-    return math.floor(value / tick + 0.5) * tick
+def round_tick(value: float | Decimal, tick: float) -> float:
+    """Round in decimal ticks and convert only the final quoted price to float."""
+    unit = Decimal(str(tick))
+    ticks = (Decimal(str(value)) / unit).to_integral_value(rounding=ROUND_HALF_UP)
+    return float(ticks * unit)
 
 
 def limit_prices(previous_close: float, ratio: float, tick: float = STOCK_TICK):
-    """The upper and lower limit prices for a previous close and ratio."""
-    return round_tick(previous_close * (1 + ratio), tick), round_tick(previous_close * (1 - ratio), tick)
+    """Multiply in decimal, too. A binary half-tick can already be below the tie."""
+    previous, rate = Decimal(str(previous_close)), Decimal(str(ratio))
+    return round_tick(previous * (1 + rate), tick), round_tick(previous * (1 - rate), tick)
 
 
 def main():
