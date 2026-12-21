@@ -1,0 +1,35 @@
+{
+  "symbol": "000545",
+  "period": "2023-03-31",
+  "field": "PARENTNETPROFIT",
+  "unit": "CNY",
+  "sources": "config/pilot-vintages.json",
+  "publication_precision": "date_only",
+  "known_from_next_calendar_day": {
+    "2023-04-29": null,
+    "2023-04-30": "-61820026.26",
+    "2023-07-14": "-61820026.26",
+    "2023-07-15": "-71719158.73"
+  },
+  "revision_delta": "-9899132.47",
+  "snapshot": {
+    "notice_date": "2023-04-29",
+    "update_date": "2024-04-29",
+    "observed_update": "next_year_comparable",
+    "classification": "snapshot_unverified",
+    "matches_original": false,
+    "matches_revision": true,
+    "classification_counts": {
+      "snapshot_unverified": 137712
+    },
+    "observed_update_counts": {
+      "next_year_comparable": 109419,
+      "unexplained": 12281,
+      "unrevised": 16012
+    }
+  },
+  "complete_revision_history_verified": false,
+  "professional_api": "not_tested",
+  "registered_changes": 0,
+  "backtest_ready": false
+}

@@ -1,0 +1,39 @@
+{
+  "first": {
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216687658.PDF",
+    "pages": [
+      2
+    ],
+    "sha256": "618eaaa883f7308f14bad3fab2215413b20cbf8036e6fd8c48f873cb09649be9",
+    "announcement_time_ms": 1682697600000,
+    "title": "2023年一季度报告"
+  },
+  "change": {
+    "url": "https://static.cninfo.com.cn/finalpage/2023-07-14/1217293468.PDF",
+    "pages": [
+      3,
+      5
+    ],
+    "sha256": "e68a8d7ff137adf5d89e016e5f8c17f8909781c850fd89c8ff46cb45a9f1979f",
+    "announcement_time_ms": 1689264000000,
+    "title": "关于2023年一季度报告的更正公告"
+  },
+  "revised": {
+    "url": "https://static.cninfo.com.cn/finalpage/2023-07-14/1217293464.PDF",
+    "pages": [
+      2
+    ],
+    "sha256": "6848a0b6246ea037cbd855be9f0fe74aba1650bae7af8f9f77e0d52e8e4926cd",
+    "announcement_time_ms": 1689264000000,
+    "title": "金浦钛业股份有限公司2023年第一季度报告（更正后）"
+  },
+  "year": {
+    "url": "https://static.cninfo.com.cn/finalpage/2024-04-29/1219869691.PDF",
+    "pages": [
+      3
+    ],
+    "sha256": "57151f826c64e0718fc24bda15acde801f8e4b30f32b426c7b4d94f78d18d213",
+    "announcement_time_ms": 1714320000000,
+    "title": "2023年年度报告摘要"
+  }
+}

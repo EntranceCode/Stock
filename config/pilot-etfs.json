@@ -1,0 +1,87 @@
+{
+  "start": "2023-12-29",
+  "end": "2024-12-31",
+  "selection": "10 earliest provider listings per exchange outside the 6 registered ETF series. Ties by provider code. Current snapshot, survivor bias possible.",
+  "codes": [
+    "sh.510180",
+    "sh.510060",
+    "sh.510010",
+    "sh.510020",
+    "sh.510030",
+    "sh.510130",
+    "sh.510090",
+    "sh.510160",
+    "sh.510190",
+    "sh.510170",
+    "sz.159901",
+    "sz.159902",
+    "sz.159903",
+    "sz.159905",
+    "sz.159906",
+    "sz.159908",
+    "sz.159907",
+    "sz.159909",
+    "sz.159910",
+    "sz.159916"
+  ],
+  "cache": "data/external/pilot_etfs/2024",
+  "http": {
+    "qq": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={ticker},day,2024-01-01,2024-12-31,320,",
+    "html": "https://fundf10.eastmoney.com/fhsp_{symbol}.html"
+  },
+  "history": "BaoStock 0.9.4 query_history_k_data_plus unadjusted, 2023-12-29 as preceding close only",
+  "split": {
+    "symbol": "159907",
+    "announcement_date": "2024-03-26",
+    "effective_date": "2024-03-29",
+    "effective_phase": "end_of_day",
+    "first_adjusted_session": "2024-04-01",
+    "shares_multiplier": 2,
+    "plan": "https://www.gffunds.com.cn/jjgg/zdsj/202403/t20240326_390960.shtml",
+    "result": "https://www.gffunds.com.cn/jjgg/zdsj/202404/t20240401_391428.shtml"
+  },
+  "dividend_510180": "https://huaan.com.cn/upload2010/2024/11/11/002745851_0_8b988803-d783-3bf0-a22b-15e6c5ced05c.pdf",
+  "limits": [
+    "Provider flags only. Zero trading with no second quote remains unresolved.",
+    "Tencent quotes check prices and dates, not turnover. Eastmoney daily API failed on repeated requests. Range checks cannot certify units or exact amounts.",
+    "Issuer split terms manually reviewed online. Issuer notices not archived due to HTTP 403/405. Action tables and preclose agreement alone cannot certify historical event completeness."
+  ],
+  "sha256": "f00c982fdbf3ed92d0099d14c04adba8457e5ef7f3c0e693cf98f4f43bc6c98f",
+  "supplement": {
+    "coverage": "SSE 10 Shanghai ETFs at reported whole-yuan amounts. The 3 exceptions also checked against Sina volume and Sohu amount (assumed 0.001 ten-thousand CNY steps, 5 CNY half-step). Missing bars do not distinguish zero trades from suspension. No corresponding SZSE comparison. A separate 159901 probe checks the reported window and Sohu amount differences only.",
+    "media": [
+      "510010",
+      "510090",
+      "510130"
+    ],
+    "urls": {
+      "sse.body": "https://yunhq.sse.com.cn:32042/v1/sh1/dayk/{symbol}?select=date,open,high,low,close,volume,amount&begin=-900&end=-1",
+      "sina": "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh{symbol}&scale=240&ma=no&datalen=1023",
+      "sohu.body": "https://q.stock.sohu.com/hisHq?code=cn_{symbol}&start=20240101&end=20241231&stat=1&order=D&period=d&callback=historySearchHandler&rt=jsonp",
+      "szse": "https://www.szse.cn/api/market/ssjjhq/getHistoryData?marketId=1&code=159901&cycleType=32"
+    },
+    "sha256": {
+      "510010.sina": "387b150193f2b6f8c55e985d38a97116716c6799793eda02251f32e46036b283",
+      "510010.sohu.body": "cc856b65c51f5a81e3493745ebe613a81b9ce9292c1af1d0cba692de47db8ca4",
+      "510010.sse.body": "70850cd6ae81b0fdd2fafe43b6879b7ad6679f3bf9dbd90ab043146f002b4bc7",
+      "510020.sse.body": "1f9a27838de8b374da20bd0f4a798828bfab99d6206a5ec54a6b367e714071c5",
+      "510030.sse.body": "5053605008b51dbb896581da32f15bbd04b5911088a03af2aa78cf06e0fab813",
+      "510060.sse.body": "8aa43d707affdda446c73cec68f16255ad51d1fd9e265553fa2ab16c94e699a4",
+      "510090.sina": "39b741206fcc08902aff09fcb8ab451479eb62b1e7f68cba63f0b289ddcf3188",
+      "510090.sohu.body": "7625865624bcefbfea1b99b21a75e598221778332e969d0a5c387f2ae9735c02",
+      "510090.sse.body": "27815a93a653d07487e0dedc5836d5d110b9ff7f046f5163bffed8ddfa551b4c",
+      "510130.sina": "796d6dc18050effa9515f3dc903b6656a5884ee51a7c8a71a1a7a2373acb1984",
+      "510130.sohu.body": "beb1a24302d67d9f53b04a2ea8400f175dc212df8c0c8c3ff709c895625833a1",
+      "510130.sse.body": "289e49881180837d41481dcc33464d323329ee33ad71f1126213fabb38f034f9",
+      "510160.sse.body": "f24380729c53bdc3ece834df874ee8089bad3ab1eac38b9081f8e3031de02062",
+      "510170.sse.body": "3f4eae2223e36f0052ff70a92701bc8add8a6b753c1a900d2f2dc5113c4e2aae",
+      "510180.sse.body": "5c1e34cebb6d36a040b2b7c508c9da12338ddc0170b0805e3efb4a007fbc61ff",
+      "510190.sse.body": "80f5e6c8b08277c4057adaba76744f34479a74e9223ed8e983c7b7d4a0dac42c",
+      "159901.szse.body": "3a5da2195aa9182f36cf32f4bca7d209818fdb97e8f03fbebafd781eb0f35ca2",
+      "159901.dates.body": "3a5da2195aa9182f36cf32f4bca7d209818fdb97e8f03fbebafd781eb0f35ca2",
+      "159901.length.body": "3a5da2195aa9182f36cf32f4bca7d209818fdb97e8f03fbebafd781eb0f35ca2",
+      "159901.count.body": "3a5da2195aa9182f36cf32f4bca7d209818fdb97e8f03fbebafd781eb0f35ca2",
+      "159901.sohu.body": "7866ea46f3815f487795e55d593e508947084577ac011206ec47ffc41af46197"
+    }
+  }
+}

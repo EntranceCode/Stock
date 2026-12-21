@@ -1,0 +1,153 @@
+{
+  "scope": "Selected cases with local observations only. Retrospective, no admission or trading signals.",
+  "sample": 10,
+  "evidence_counts": {
+    "explicit_last_day": 7,
+    "halt_without_consolidation": 1,
+    "consolidation_end_with_halt": 2
+  },
+  "registered_changes": 0,
+  "cases": [
+    {
+      "symbol": "000584",
+      "evidence": "explicit_last_day",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2025-07-11/1224131634.PDF"
+      },
+      "exchange": "SZSE",
+      "observed_last": "2025-07-10",
+      "registered_termination": "2025-07-11",
+      "candidate_last_day": "2025-07-10",
+      "halt_start": null,
+      "notice_delisting": "2025-07-11",
+      "intervening_inactive_sessions": 0
+    },
+    {
+      "symbol": "000606",
+      "evidence": "explicit_last_day",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2023-07-06/1217217338.PDF"
+      },
+      "exchange": "SZSE",
+      "observed_last": "2023-07-05",
+      "registered_termination": "2023-07-06",
+      "candidate_last_day": "2023-07-05",
+      "halt_start": null,
+      "notice_delisting": "2023-07-06",
+      "intervening_inactive_sessions": 0
+    },
+    {
+      "symbol": "000961",
+      "evidence": "halt_without_consolidation",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2024-07-10/1220587654.PDF",
+        "suspension": "https://static.cninfo.com.cn/finalpage/2024-05-09/1220011453.PDF"
+      },
+      "exchange": "SZSE",
+      "observed_last": "2024-05-08",
+      "registered_termination": "2024-07-11",
+      "candidate_last_day": "2024-05-08",
+      "halt_start": "2024-05-09",
+      "notice_delisting": "2024-07-11",
+      "intervening_inactive_sessions": 44
+    },
+    {
+      "symbol": "002089",
+      "evidence": "explicit_last_day",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2024-04-18/1219646250.PDF"
+      },
+      "exchange": "SZSE",
+      "observed_last": "2024-04-17",
+      "registered_termination": "2024-04-18",
+      "candidate_last_day": "2024-04-17",
+      "halt_start": null,
+      "notice_delisting": "2024-04-18",
+      "intervening_inactive_sessions": 0
+    },
+    {
+      "symbol": "002417",
+      "evidence": "explicit_last_day",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2023-07-10/1217237146.PDF"
+      },
+      "exchange": "SZSE",
+      "observed_last": "2023-07-07",
+      "registered_termination": "2023-07-10",
+      "candidate_last_day": "2023-07-07",
+      "halt_start": null,
+      "notice_delisting": "2023-07-10",
+      "intervening_inactive_sessions": 0
+    },
+    {
+      "symbol": "002751",
+      "evidence": "explicit_last_day",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2023-07-13/1217283819.PDF"
+      },
+      "exchange": "SZSE",
+      "observed_last": "2023-07-12",
+      "registered_termination": "2023-07-13",
+      "candidate_last_day": "2023-07-12",
+      "halt_start": null,
+      "notice_delisting": "2023-07-13",
+      "intervening_inactive_sessions": 0
+    },
+    {
+      "symbol": "300208",
+      "evidence": "explicit_last_day",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2025-07-21/1224215557.PDF"
+      },
+      "exchange": "SZSE",
+      "observed_last": "2025-07-18",
+      "registered_termination": "2025-07-21",
+      "candidate_last_day": "2025-07-18",
+      "halt_start": null,
+      "notice_delisting": "2025-07-21",
+      "intervening_inactive_sessions": 0
+    },
+    {
+      "symbol": "300273",
+      "evidence": "explicit_last_day",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2023-07-06/1217217808.PDF"
+      },
+      "exchange": "SZSE",
+      "observed_last": "2023-07-05",
+      "registered_termination": "2023-07-06",
+      "candidate_last_day": "2023-07-05",
+      "halt_start": null,
+      "notice_delisting": "2023-07-06",
+      "intervening_inactive_sessions": 0
+    },
+    {
+      "symbol": "600766",
+      "evidence": "consolidation_end_with_halt",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2024-06-27/1220467284.PDF"
+      },
+      "exchange": "SSE",
+      "observed_last": "2024-06-26",
+      "registered_termination": "2024-07-03",
+      "candidate_last_day": "2024-06-26",
+      "halt_start": "2024-06-27",
+      "notice_delisting": "2024-07-03",
+      "intervening_inactive_sessions": 4
+    },
+    {
+      "symbol": "600804",
+      "evidence": "consolidation_end_with_halt",
+      "sources": {
+        "notice": "https://static.cninfo.com.cn/finalpage/2025-07-01/1224042045.PDF"
+      },
+      "exchange": "SSE",
+      "observed_last": "2025-06-30",
+      "registered_termination": "2025-07-03",
+      "candidate_last_day": "2025-06-30",
+      "halt_start": "2025-07-01",
+      "notice_delisting": "2025-07-03",
+      "intervening_inactive_sessions": 2
+    }
+  ]
+}

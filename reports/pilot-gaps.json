@@ -1,0 +1,114 @@
+{
+  "scope": "Retrospective candidates only. Top ten by unresolved count, ties by code. No inference outside sample.",
+  "sources": "config/pilot-gaps.json",
+  "documents": 47,
+  "registered_changes": 0,
+  "unresolved_total": 29170,
+  "outside_sample": {
+    "symbols": 1172,
+    "intervals": 2559,
+    "days": 26260,
+    "by_consecutive_sessions": {
+      "one": {
+        "intervals": 1044,
+        "days": 1044
+      },
+      "two_to_nine": {
+        "intervals": 802,
+        "days": 3796
+      },
+      "ten_to_forty_nine": {
+        "intervals": 554,
+        "days": 8194
+      },
+      "fifty_or_more": {
+        "intervals": 159,
+        "days": 13226
+      }
+    }
+  },
+  "sample_days": 2910,
+  "candidate_days": 2910,
+  "results": [
+    {
+      "symbol": "000029",
+      "calendar": "SZSE",
+      "missing": 691,
+      "candidate_halts": 691,
+      "matched_intervals": 1,
+      "failed": []
+    },
+    {
+      "symbol": "600610",
+      "calendar": "SSE",
+      "missing": 368,
+      "candidate_halts": 368,
+      "matched_intervals": 3,
+      "failed": []
+    },
+    {
+      "symbol": "000792",
+      "calendar": "SZSE",
+      "missing": 314,
+      "candidate_halts": 314,
+      "matched_intervals": 4,
+      "failed": []
+    },
+    {
+      "symbol": "600226",
+      "calendar": "SSE",
+      "missing": 245,
+      "candidate_halts": 245,
+      "matched_intervals": 6,
+      "failed": []
+    },
+    {
+      "symbol": "002656",
+      "calendar": "SZSE",
+      "missing": 234,
+      "candidate_halts": 234,
+      "matched_intervals": 8,
+      "failed": []
+    },
+    {
+      "symbol": "000912",
+      "calendar": "SZSE",
+      "missing": 228,
+      "candidate_halts": 228,
+      "matched_intervals": 2,
+      "failed": []
+    },
+    {
+      "symbol": "002075",
+      "calendar": "SZSE",
+      "missing": 217,
+      "candidate_halts": 217,
+      "matched_intervals": 3,
+      "failed": []
+    },
+    {
+      "symbol": "002252",
+      "calendar": "SZSE",
+      "missing": 209,
+      "candidate_halts": 209,
+      "matched_intervals": 4,
+      "failed": []
+    },
+    {
+      "symbol": "600399",
+      "calendar": "SSE",
+      "missing": 204,
+      "candidate_halts": 204,
+      "matched_intervals": 5,
+      "failed": []
+    },
+    {
+      "symbol": "600423",
+      "calendar": "identical SSE and SZSE calendars",
+      "missing": 200,
+      "candidate_halts": 200,
+      "matched_intervals": 4,
+      "failed": []
+    }
+  ]
+}

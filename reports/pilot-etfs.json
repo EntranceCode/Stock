@@ -1,0 +1,323 @@
+{
+  "period": "2024",
+  "anchor": "2023-12-29",
+  "selection": "10 earliest provider listings per exchange outside the 6 registered ETF series. Ties by provider code. Current snapshot, survivor bias possible.",
+  "sha256": "f00c982fdbf3ed92d0099d14c04adba8457e5ef7f3c0e693cf98f4f43bc6c98f",
+  "backtest_ready": false,
+  "registered_changes": 0,
+  "limits": [
+    "Provider flags only. Zero trading with no second quote remains unresolved.",
+    "Tencent quotes check prices and dates, not turnover. Eastmoney daily API failed on repeated requests. Range checks cannot certify units or exact amounts.",
+    "Issuer split terms manually reviewed online. Issuer notices not archived due to HTTP 403/405. Action tables and preclose agreement alone cannot certify historical event completeness."
+  ],
+  "totals": {
+    "sessions": 4840,
+    "active": 4840,
+    "quotes": 4818,
+    "events": 6,
+    "preclose_conflicts": 0,
+    "zero_active": 22,
+    "halted": 0,
+    "missing_quote": 22,
+    "price_conflict": 0,
+    "turnover_outside_range": 23,
+    "difference_above_half_yuan": 0,
+    "no_observed_conflicts": 17
+  },
+  "funds": [
+    {
+      "code": "sh.510180",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [
+        "2024-11-15"
+      ],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510060",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510010",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 237,
+      "issues": {
+        "zero_active": [
+          "2024-04-22",
+          "2024-08-02",
+          "2024-08-14",
+          "2024-08-20",
+          "2024-08-29"
+        ],
+        "missing_quote": [
+          "2024-04-22",
+          "2024-08-02",
+          "2024-08-14",
+          "2024-08-20",
+          "2024-08-29"
+        ],
+        "turnover_outside_range": [
+          "2024-04-02",
+          "2024-04-03",
+          "2024-08-27",
+          "2024-09-11"
+        ]
+      },
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510020",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510030",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510130",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 239,
+      "issues": {
+        "zero_active": [
+          "2024-08-14",
+          "2024-08-16",
+          "2024-08-27"
+        ],
+        "missing_quote": [
+          "2024-08-14",
+          "2024-08-16",
+          "2024-08-27"
+        ],
+        "turnover_outside_range": [
+          "2024-03-26",
+          "2024-05-28",
+          "2024-08-07",
+          "2024-08-26",
+          "2024-08-29",
+          "2024-09-03"
+        ]
+      },
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510090",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 228,
+      "issues": {
+        "zero_active": [
+          "2024-01-03",
+          "2024-01-05",
+          "2024-03-06",
+          "2024-03-20",
+          "2024-03-29",
+          "2024-05-21",
+          "2024-07-01",
+          "2024-07-04",
+          "2024-07-10",
+          "2024-07-17",
+          "2024-08-14",
+          "2024-08-27",
+          "2024-09-05",
+          "2024-09-12"
+        ],
+        "missing_quote": [
+          "2024-01-03",
+          "2024-01-05",
+          "2024-03-06",
+          "2024-03-20",
+          "2024-03-29",
+          "2024-05-21",
+          "2024-07-01",
+          "2024-07-04",
+          "2024-07-10",
+          "2024-07-17",
+          "2024-08-14",
+          "2024-08-27",
+          "2024-09-05",
+          "2024-09-12"
+        ],
+        "turnover_outside_range": [
+          "2024-01-12",
+          "2024-01-15",
+          "2024-01-16",
+          "2024-02-20",
+          "2024-04-15",
+          "2024-04-26",
+          "2024-07-08",
+          "2024-07-30",
+          "2024-08-09",
+          "2024-08-26",
+          "2024-09-13",
+          "2024-09-20",
+          "2024-09-23"
+        ]
+      },
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510160",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510190",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sh.510170",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159901",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159902",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159903",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159905",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [
+        "2024-09-27",
+        "2024-10-30",
+        "2024-11-29",
+        "2024-12-23"
+      ],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159906",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159908",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159907",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [
+        "2024-04-01"
+      ],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159909",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159910",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    },
+    {
+      "code": "sz.159916",
+      "sessions": 242,
+      "active": 242,
+      "quotes": 242,
+      "issues": {},
+      "events": [],
+      "preclose_conflicts": []
+    }
+  ],
+  "supplement": {
+    "counts": {
+      "sse_ohlcv_amount_equal": 2398,
+      "sse_no_bar": 22,
+      "sina_ohlcv_equal": 704,
+      "sh_sohu_ohlc_equal": 704,
+      "sh_sohu_exact": 67,
+      "sh_sohu_above_5_cny": 0,
+      "szse_probe_sessions": 201,
+      "szse_probe_2024": 0,
+      "sz_probe_sohu_ohlc_equal": 242,
+      "sz_probe_sohu_exact": 16,
+      "sz_probe_sohu_above_5_cny": 86
+    },
+    "coverage": "SSE 10 Shanghai ETFs at reported whole-yuan amounts. The 3 exceptions also checked against Sina volume and Sohu amount (assumed 0.001 ten-thousand CNY steps, 5 CNY half-step). Missing bars do not distinguish zero trades from suspension. No corresponding SZSE comparison. A separate 159901 probe checks the reported window and Sohu amount differences only.",
+    "inventory_sha256": "2665d8ecc47cda4ceb1e5116b827fd0d6b4d108e00b64ea5cd2023653e203704"
+  }
+}

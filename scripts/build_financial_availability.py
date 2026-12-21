@@ -107,11 +107,9 @@ def main():
             following = periods.get(str(plus_year(date(year, month, day))))
             next_notice = following[0] if following else None
             observed_update = classify_update(notice, update, next_notice)
-            # A current performance table has no verified first-disclosure values
-            # or historical share counts. A matching date cannot supply either.
-            unverified = (manifest.get("original_vintage_verified") is False
-                          or manifest.get("report_name") == "RPT_LICO_FN_CPD")
-            state = "snapshot_unverified" if unverified else observed_update
+            # Date patterns are diagnostic only, including for older manifests
+            # with no explicit original_vintage_verified flag.
+            state = "snapshot_unverified"
             counts[state] = counts.get(state, 0) + 1
             if notice and update and update > notice:
                 lag_days.append((date.fromisoformat(update) - date.fromisoformat(notice)).days)

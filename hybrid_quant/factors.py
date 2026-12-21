@@ -17,12 +17,9 @@ preparation documents already committed to:
 * **No zero-fill, no fake positives.** A missing ROE or equity gives ``None``
   quality. Non-positive TTM earnings give ``None`` value, because a negative
   earner must not be ranked as if it had a positive earnings yield.
-* **Versions decided per row (design D2-b).** The snapshot keeps one row per
-  report period (the provider's latest), so a first-disclosure vintage cannot be
-  proven. What the availability layer can say is whether the provider's update
-  date is explained by a next-year comparison or by the row never being revised;
-  those two classes are marked verified and every other class stays unverified,
-  which keeps the engine excluding it rather than assuming no restatement.
+* **Snapshot version limits.** Update dates alone cannot distinguish a
+  restated amount from its first disclosure. No current snapshot classification
+  verifies the underlying values. See the 000545 Q1 2023 correction pilot.
 * **Conservative availability.** An announcement states a date, not a time;
   an evening disclosure cannot be used for the same day's decision. The
   observation's ``available_at`` is therefore the day after the announcement
@@ -34,7 +31,7 @@ Scores:
   ``BPS x TOTAL_SHARE`` at the report date. Point-in-time rather than average
   equity is an approximation and is recorded as a readiness gap.
 * ``value`` = TTM net profit / market capitalisation, where the market price is
-  the last close known on or before the availability date. That price may
+  the last close known on or before the announcement date. That price may
   predate the earnings release; using a later close would leak the announcement.
 
 Financial-sector specific fields are not separately reviewed yet, so the
@@ -58,13 +55,10 @@ CHINA_TIME = timezone(timedelta(hours=8))
 # An announcement states a date, not a time; the data becomes usable for
 # decisions from the next day's open at the earliest.
 AVAILABILITY_LAG = timedelta(days=1)
-# Design decision D2-b: the provider keeps one row per report period, so a
-# first-disclosure vintage cannot be proven. What can be checked is whether the
-# provider's update date is explained by a next-year comparison or by the row
-# never having been revised. Those two classes are treated as usable and every
-# other class stays unverified, which keeps the engine excluding it rather than
-# quietly assuming the number was never restated.
-VERIFIED_CLASSIFICATIONS = ("unrevised", "next_year_comparable")
+# Shared with the readiness gate. No current availability file authenticates
+# first-disclosure amounts. A future evidence-backed reader must also validate
+# all TTM components before it can introduce an eligible classification.
+VERIFIED_CLASSIFICATIONS: tuple[str, ...] = ()
 FACTOR_COLUMNS = ("symbol", "report_date", "available_at", "quality", "value",
                   "original_version_verified", "ttm_net_profit", "ttm_equity",
                   "price_basis", "currency", "reasons")
@@ -232,7 +226,8 @@ def _symbol_factors(financial_rows: Sequence[Mapping], price_rows: Sequence[dict
             reasons.append("nonpositive_equity")
             equity = None
         quality = (ttm / equity) if ttm is not None and equity else None
-        price = _price_lookup(price_rows, (announcement + AVAILABILITY_LAG))
+        # At midnight the next session's closing price is still in the future.
+        price = _price_lookup(price_rows, announcement)
         value = None
         if ttm is None:
             reasons.append("ttm_net_profit_unavailable")
@@ -369,7 +364,7 @@ def build_factors(project_root: Path, request: FactorRequest, output_root: Path,
         "availability_convention": "factor available_at is the day after the announcement date at 00:00+08:00",
         "formulas": {
             "quality": "ttm_net_profit / (BPS x TOTAL_SHARE at the report date)",
-            "value": "ttm_net_profit / (last close on or before the availability date x TOTAL_SHARE)",
+            "value": "ttm_net_profit / (last close on or before the announcement date x TOTAL_SHARE)",
             "ttm_net_profit": "prior fiscal year cumulative + current cumulative - same period prior year cumulative",
         },
         "readiness_gaps": [
@@ -441,5 +436,8 @@ def load_factor_index(factors_dir: Path) -> dict[str, dict[str, dict]]:
             report_date = _as_date(row.get("report_date"))
             available_at = row.get("available_at")
             if report_date is not None and isinstance(available_at, datetime):
+                # Old snapshot products could claim verification from dates alone.
+                if row.get("original_version_verified"):
+                    raise FactorError("Rebuild the snapshot factors. Date-only version claims are unsafe.")
                 index.setdefault(symbol, {})[report_date.isoformat()] = row
     return index
