@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from hashlib import sha256
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
@@ -9,6 +10,9 @@ import re
 import threading
 import time
 from urllib.parse import parse_qs, urlsplit
+
+# Only the reviewed summary is served. Never run markup or scripts from a report.
+SENSITIVITY_SHA = "6dd80f1d4008100e94de7dc140720a57bc6341e84d20ebc037cb1122a73d88fd"
 
 
 @dataclass(frozen=True)
@@ -122,7 +126,17 @@ class DashboardApplication:
                 return json_response(200, self._market_data().catalog(params.get("dataset", "stock_daily"), q=params.get("q", ""), limit=int(params.get("limit", "50"))))
             if path == "/api/data/bars":
                 return json_response(200, self._market_data().preview_bars(params.get("dataset", "stock_daily"), params.get("symbol", ""), limit=int(params.get("limit", "200"))))
+            if path == "/sensitivity" and not params:
+                report = self.project_root / "reports/execution-sensitivity.html"
+                if not report.resolve().is_relative_to(self.project_root):
+                    return self._error(404, "缺少成交情景报告")
+                payload = report.read_bytes().partition(b'id="data">')[2].partition(b"</script>")[0]
+                if sha256(payload).hexdigest() != SENSITIVITY_SHA:
+                    return self._error(409, "成交情景与已核验结果不一致")
+                template = (self.web_root / "sensitivity.html").read_bytes()
+                return Response(200, template.replace(b"__REPORT_JSON__", payload), "text/html; charset=utf-8")
             assets = {"/": ("index.html", "text/html; charset=utf-8"),
+                      "/sensitivity.js": ("sensitivity.js", "text/javascript; charset=utf-8"),
                       "/app.css": ("app.css", "text/css; charset=utf-8"),
                       "/app.js": ("app.js", "text/javascript; charset=utf-8"),
                       "/assets/app.css": ("app.css", "text/css; charset=utf-8"),

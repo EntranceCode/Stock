@@ -13,6 +13,8 @@
 #annual-panel .segmented button{min-height:30px;color:#596a84}
 #annual-panel .segmented button.selected{color:#3256a1;font-weight:600}
 #research-source{white-space:nowrap}
+#sensitivity-link{font-size:12px;background:#edf5ff;color:#22528d;text-decoration:none}
+#sensitivity-link:hover,#sensitivity-link:focus-visible{text-decoration:underline}
 @media(max-width:540px){
   :is(#research-comparison,#annual-comparison) :is(th,td){padding:12px 6px}
   :is(#research-comparison,#annual-comparison) :is(th,td):first-child{padding-left:12px;white-space:normal}

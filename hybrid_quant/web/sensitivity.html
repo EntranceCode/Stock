@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成交假设与组合排名 · Stock 年度研究</title>
+<style>
+:root{--ink:#182d3d;--quiet:#526778;--edge:#dce4e6;--teal:#00695f;--blue:#2958a0;--rust:#a94a25;--soft:#e6f3f0}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f7;color:var(--ink);font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1140px;margin:auto;padding:32px 28px}
+header,.line,nav,.controls,.stats{display:flex;align-items:center;gap:12px}
+header,.line,.controls{justify-content:space-between;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:30px;letter-spacing:.03em;margin:4px 0}h2{font-size:18px}
+small,p,footer,.key{font-size:13px;color:var(--quiet)}
+small{display:block;font-weight:400}
+.brand{color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.12em}
+.brand:before{content:"";background:var(--teal);display:inline-block;width:17px;height:4px;margin:0 9px 3px 0}
+section{margin-top:18px;background:white;border-radius:14px;border:1px solid var(--edge);padding:20px}
+button,select{font:inherit;color:inherit;cursor:pointer;border-radius:7px;background:white;border:1px solid var(--edge);padding:8px 13px}
+button:focus-visible,select:focus-visible{outline:3px solid #2e74b8;outline-offset:2px}
+select{max-width:100%;text-overflow:ellipsis}
+nav{gap:3px;flex-wrap:wrap}nav button{border-color:transparent;color:var(--quiet);font-weight:600}
+button:hover{background:#f3f7f8;color:var(--ink)}
+button[aria-pressed=true]{color:white;background:var(--teal)}
+#years{background:white;padding:4px;border-radius:10px;border:1px solid var(--edge)}
+#years button{padding:6px 16px}
+#years [aria-pressed=true]{background:var(--ink)}
+#assumptions{padding:10px 0 17px;text-wrap:balance}
+.stats{align-items:stretch;border-top:1px solid var(--edge);padding-top:16px}
+.stats button{flex:1;min-width:0;text-align:left;padding:12px 16px}
+.stats button[aria-pressed=true]{color:var(--teal);background:var(--soft);border-color:#609b91}
+.stats strong{font-size:24px;display:block;letter-spacing:-.02em;line-height:1.4}
+.note{margin-top:10px}
+table{width:100%;border-collapse:collapse;text-align:right;margin-top:16px}
+thead{background:#f5f8f9;color:var(--quiet)}
+td,th{padding:9px 10px;white-space:nowrap;border-bottom:1px solid var(--edge);font-weight:500}
+tbody tr:last-child>*{border:none}
+th:first-child{text-align:left}
+tbody th{font-weight:600}
+tbody tr:hover{background:#f6faf9}
+.pos{color:var(--blue)}.neg{color:var(--rust)}.mark{color:var(--teal);font-weight:700}
+.chart{margin-top:14px;display:grid;gap:3px}
+.bar{display:grid;width:100%;align-items:center;grid-template-columns:29% 1fr 100px;gap:12px;text-align:left;border-color:transparent;padding:7px 10px;font-size:13px}
+.bar[aria-pressed=true]{background:var(--soft);color:var(--ink);border-color:#91bcb5}
+.bar b{text-align:right}
+.track{height:16px;position:relative;background:linear-gradient(to right,transparent calc(50% - .5px),#94a7b3 calc(50% - .5px),#94a7b3 calc(50% + .5px),transparent calc(50% + .5px))}
+.track i{display:block;position:absolute;height:10px;top:3px;border-radius:2px;background:currentColor}
+footer{padding:16px 2px}footer p+p{margin-top:6px}
+@media(max-width:900px){
+main{padding:18px 12px}section{padding:14px}.stats{gap:6px}.stats button{padding:9px}.stats strong{font-size:20px}
+td,th{padding:8px 4px;font-size:13px}
+}
+@media(max-width:730px){
+h1{font-size:24px}section{margin-top:12px}#types{display:grid;width:100%;grid-template-columns:1fr 1fr}
+.controls select{width:100%}nav button{padding:7px 4px}
+.stats{display:grid;grid-template-columns:1fr}.stats button{display:grid;grid-template-columns:1fr auto;align-items:center}
+.stats strong{font-size:18px;grid-row:span 2}.stats small{font-size:12px}
+table,tbody{display:block}thead{display:none}tbody tr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 4px;margin-top:10px}
+tbody th{grid-column:1/-1;background:#f3f7f8;padding:5px 8px;border:none}tbody th small{display:inline;margin-left:8px}
+td{border:none;text-align:left;white-space:normal;padding:0}td:before{display:block;content:attr(data-field);color:var(--quiet);font-size:12px}
+td small{font-size:11px}.bar{grid-template-columns:43% 1fr 76px;font-size:12px;gap:7px;padding:6px}
+}
+@media print{body{background:white}main{padding:0}section,tr,.bar{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<main>
+  <header>
+    <div>
+      <div class="brand">STOCK　/　年度研究</div>
+      <h1>成交假设会改变组合排名吗？</h1>
+    <p>七组共用个股名单，每年独立重置至 20,000 元。金额单位为元。</p>
+    </div>
+    <nav id="years" aria-label="研究年度"></nav>
+  </header>
+  <section aria-label="成交情景">
+    <div class="controls">
+      <nav id="types" aria-label="情景类型"></nav>
+      <select id="cases" aria-label="选择单个情景"></select>
+    </div>
+    <p id="assumptions" aria-live="polite"></p>
+    <div id="pairs" class="stats" aria-label="选择下方图表比较的组合"></div>
+    <p class="note">上方是所选情景下两组期末资产的差额。点选一项可切换下方对比图。</p>
+  </section>
+  <section>
+    <div class="line"><h2>七组账户对照</h2><span id="rank" class="key"></span></div>
+    <table aria-label="按期末资产从高到低排列">
+      <thead><tr><th>组合</th><th>期末资产</th><th>较本组基线</th><th>最大回撤</th><th>费用含滑点</th><th>成交 / 待成交</th><th>模拟错过</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="note">名次按期末资产排列。回撤显示年内最大跌幅，数值越大跌幅越深。待成交为年末挂单数。</p>
+  </section>
+  <section>
+    <div class="line"><h2 id="chart-title"></h2><select id="comparison" aria-label="选择图表比较对象"></select></div>
+    <div class="line note"><p id="range"></p><span class="key">期末差额　<span class="neg">左侧为负</span>　<span class="pos">右侧为正</span></span></div>
+    <div id="chart" class="chart"></div>
+    <p class="note">中线代表两组相同。点选任一行可查看上方账本比较。图表随年度和情景类别重新缩放。</p>
+  </section>
+  <footer>
+    <p>同年基线使用冻结的费用设定，无附加滑点。滑点按每笔成交金额计入成本，1 个基点等于 0.01%。</p>
+    <p>每个错过情景仅限制指定日期、一只证券、一个交易方向。买单未成交即失效，卖单保留待后续处理。年初未买入可能让持有组全年缺少该 ETF。情景数量不代表发生概率。</p>
+    <p>所有年度均为已使用的研究样本，年度账户独立重置。正式历史回测尚未准入，结果仅供检验假设。</p>
+  </footer>
+</main>
+<script type="application/json" id="data">__REPORT_JSON__</script>
+<script src="/sensitivity.js"></script>
+</html>

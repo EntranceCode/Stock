@@ -153,10 +153,11 @@ def run_study(args) -> int:
     """Use this checkout and interpreter for both research and verification."""
     import subprocess
 
-    script = PROJECT / "scripts/run_study.py"
+    script = PROJECT / "scripts" / ("run_sensitivity.py" if args.command == "sensitivity" else "run_study.py")
     if not script.is_file():
         raise ValueError("请在 Stock 源码目录使用可编辑安装运行年度研究")
-    return subprocess.call([sys.executable, "-B", "-X", "utf8", str(script)], cwd=PROJECT)
+    flags = ["--check"] if getattr(args, "check", False) else []
+    return subprocess.call([sys.executable, "-B", "-X", "utf8", str(script), *flags], cwd=PROJECT)
 
 
 def serve_dashboard(args) -> int:
@@ -181,6 +182,9 @@ def main(argv=None) -> int:
     sub.add_argument("--output-root", type=Path, default=PROJECT / "reports/demo")
     sub.set_defaults(handler=run_demo)
     sub = subparsers.add_parser("study", help="在本地重选个股、重放年度实验、独立审计并核对冻结结果")
+    sub.set_defaults(handler=run_study)
+    sub = subparsers.add_parser("sensitivity", help="核对冻结基线并重放成交费用、滑点和未成交情景")
+    sub.add_argument("--check", action="store_true", help="仅对比已发布的交互报告")
     sub.set_defaults(handler=run_study)
     sub = subparsers.add_parser("serve", help="启动本地量化研究工作台")
     sub.add_argument("--port", type=int, default=8765)

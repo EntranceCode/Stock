@@ -29,6 +29,8 @@ python -m venv .venv
 
 **[2023–2025 年度七组对照](docs/annual-study.md)** 在相同个股持仓下比较留现金、固定轮动、按回撤调仓和四种单只 ETF 持有方案。三个开发年度分别重置本金，均未观察到轮动组期末资产超过任一单只持有组。工作台支持按年切换。正式历史回测仍未准入。
 
+**[成交敏感性研究](docs/execution-sensitivity.md)** 2024 年两种轮动的排名会因最低收费改变。一笔未成交也可能改变轮动与留现金的排名。[离线交互报告](reports/execution-sensitivity.html)可对照 101 个情景和七组账户。有本地年度证据时运行 `python -B -m hybrid_quant sensitivity --check` 复核。
+
 **[共享研究账户与 2024 年四组对照](docs/shared-research.md)** 包含快照构建、独立重放和对账命令。Stock 统一维护交易与账户实现，选股在 `eval/`，独立核对在 `verify/`。工作台会分别显示研究结果、合成演示和正式数据准入。
 
 正式接入仍按[实施设计](docs/implementation-design.md)逐项核验。下文的历史覆盖率和验收项对应各自版本，当前本地状态以 `check-data` 重新检查为准。
