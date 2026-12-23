@@ -18,11 +18,12 @@ from hybrid_quant import annual
 from hybrid_quant.accounting import Account, money
 from hybrid_quant.market_inputs import safe
 from hybrid_quant.replay import D, Fees, Ledger
-from hybrid_quant.server import SENSITIVITY_SHA
+from hybrid_quant.server import EQUAL_SHA, SENSITIVITY_SHA
 from scripts.run_study import check_run, read, reference
 from verify.audit_sensitivity import audit_book, require
 
 REPORT = ROOT / "reports/execution-sensitivity.html"
+EQUAL_REPORT = ROOT / "reports/equal-weight.html"
 JOURNALS = ("orders", "decisions", "fills", "equity", "pending", "events")
 
 
@@ -148,7 +149,7 @@ def baseline_check(run, year, data, books, risk):
 
 
 def shocks(books):
-    """One common date/security/direction per counterfactual across all seven books."""
+    """One common date/security/direction per counterfactual across all books."""
     hits = {}
     for group, book in books.items():
         for fill in book.fills:
@@ -198,7 +199,32 @@ def evaluate(case, books, data, baseline, affected):
     return {**asdict(case), "missed": missed, "groups": groups}
 
 
-def experiment():
+def equal_book(case, sessions, actions, targets):
+    """Split only the ETF sleeve once, leaving rounding residuals in cash."""
+    first = min(sessions)
+    require(set(targets) == {first} and len(annual.FUND) == 4, "Expected one annual basket and four ETFs")
+    weights = {c: D(w) * D(".5") for c, w in targets[first].items()}
+    weights.update({c: D(".5") / len(annual.FUND) for c in sorted(annual.FUND)})
+    book = ScenarioLedger(D(annual.CAPITAL), fee_overrides={c: annual.ETF_FEES for c in annual.FUND}, case=case)
+    for day, bars in sorted(sessions.items()):
+        book.start_session(day, bars, actions)
+        book.execute_open(day, bars)
+        book.mark_close(day, bars)
+        if day == first:
+            book.plan_close(day, bars, weights)
+    return book
+
+
+def allocation(books):
+    book = books["equal"]
+    trades = [f for f in book.fills if f["code"] in annual.FUND]
+    return dict(shares={c: sum(f["shares"] for f in trades if f["code"] == c) for c in sorted(annual.FUND)},
+                notional=money(sum((D(f["notional"]) for f in trades), D(0))),
+                dividends=money(sum(leg["dividends"] for leg in annual.etf_pnl(book).values())),
+                weights={k: annual.summarize(books[k])["mean_etf_weight"] for k in ("equal", "mixed", "dynamic")})
+
+
+def experiment(*, equal=False):
     baseline, receipt = reference()
     if not (ROOT / "data/research/annual/calendar.json").is_file():
         raise ValueError("缺少年度原始数据，请先按 docs/evidence-archive.md 恢复")
@@ -218,22 +244,31 @@ def experiment():
             books, risk = scenario_books(COSTS[0], *data[:4])
             baseline_check(run, year, data, books, risk)
             prepared[year] = data, books
-            years[str(year)] = [evaluate(COSTS[0], books, data, books, set())]
+
     require(set(prepared) == set(annual.WINDOWS), "Incomplete annual baseline")
     print(f"Verified {len(baseline['outputs'])} frozen outputs and all baseline journals", flush=True)
     for year, (data, original) in prepared.items():
+        years[str(year)] = []
+        if equal:
+            original["equal"] = equal_book(COSTS[0], *data[:3])
         hits = shocks(original)
         require(sum(map(len, hits.values())) == sum(len(b.fills) for b in original.values()),
                 "Incomplete fill coverage")
-        cases = [*COSTS[1:], *(Scenario("_".join(k), "错过一次开盘", missed=k) for k in sorted(hits))]
+        cases = [*COSTS, *(Scenario("_".join(k), "错过一次开盘", missed=k) for k in sorted(hits))]
         for case in cases:
-            books, _ = scenario_books(case, *data[:4])
+            books = original
+            if case is not COSTS[0]:
+                books, _ = scenario_books(case, *data[:4])
+                if equal:
+                    books["equal"] = equal_book(case, *data[:3])
             result = evaluate(case, books, data, original, hits.get(case.missed, set()))
+            if equal:
+                result["allocation"] = allocation(books)
             years[str(year)].append(result)
         print(year, len(COSTS), "cost settings including baseline,", len(hits), "missed opens", flush=True)
-    return safe(dict(schema="stock.sensitivity.v1", backtest_ready=False, years=years,
+    return safe(dict(schema="stock.equal.v1" if equal else "stock.sensitivity.v1", backtest_ready=False, years=years,
                      initial_cash=annual.CAPITAL, frozen_outputs=len(baseline["outputs"]),
-                     account_days=sum(annual.COUNTS[y] * len(annual.GROUPS) * len(years[str(y)]) for y in prepared)))
+                     account_days=sum(annual.COUNTS[y] * (len(annual.GROUPS) + int(equal)) * len(years[str(y)]) for y in prepared)))
 
 
 def render(result):
@@ -243,26 +278,29 @@ def render(result):
     template = template.replace('<script src="/sensitivity.js">', "<script>\n" + script)
     require(template.count("__REPORT_JSON__") == 1, "Missing report slot")
     payload = json.dumps(result, ensure_ascii=False, allow_nan=False, separators=(",", ":")).replace("<", r"\u003c")
-    require(sha256(payload.encode()).hexdigest() == SENSITIVITY_SHA, "Replayed scenarios differ from reviewed results")
+    expected = EQUAL_SHA if result["schema"] == "stock.equal.v1" else SENSITIVITY_SHA
+    require(sha256(payload.encode()).hexdigest() == expected, "Replayed scenarios differ from reviewed results")
     return template.replace("__REPORT_JSON__", payload)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Check the published HTML without replacing it")
+    parser.add_argument("--equal-weight", action="store_true", help="Include a buy-and-hold ETF basket")
     args = parser.parse_args()
+    output = EQUAL_REPORT if args.equal_weight else REPORT
     try:
-        report = render(experiment())
+        report = render(experiment(equal=args.equal_weight))
         if args.check:
-            require(REPORT.read_text(encoding="utf-8") == report, "Published sensitivity report differs")
+            require(output.read_text(encoding="utf-8") == report, "Published sensitivity report differs")
         else:
-            require(REPORT.resolve().is_relative_to(ROOT), "Output must remain inside Stock")
-            REPORT.parent.mkdir(exist_ok=True)
-            with tempfile.TemporaryDirectory(dir=REPORT.parent) as temp:
-                path = Path(temp) / REPORT.name
+            require(output.resolve().is_relative_to(ROOT), "Output must remain inside Stock")
+            output.parent.mkdir(exist_ok=True)
+            with tempfile.TemporaryDirectory(dir=output.parent) as temp:
+                path = Path(temp) / output.name
                 path.write_text(report, encoding="utf-8", newline="\n")
-                path.replace(REPORT)
-        print(REPORT)
+                path.replace(output)
+        print(output)
     except (ValueError, OSError, ImportError, KeyError, ArithmeticError, subprocess.CalledProcessError) as exc:
         sys.exit(f"敏感性核验未通过，未发布结果。{exc}")
 

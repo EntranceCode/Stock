@@ -157,6 +157,8 @@ def run_study(args) -> int:
     if not script.is_file():
         raise ValueError("请在 Stock 源码目录使用可编辑安装运行年度研究")
     flags = ["--check"] if getattr(args, "check", False) else []
+    if getattr(args, "equal_weight", False):
+        flags.append("--equal-weight")
     return subprocess.call([sys.executable, "-B", "-X", "utf8", str(script), *flags], cwd=PROJECT)
 
 
@@ -184,6 +186,7 @@ def main(argv=None) -> int:
     sub = subparsers.add_parser("study", help="在本地重选个股、重放年度实验、独立审计并核对冻结结果")
     sub.set_defaults(handler=run_study)
     sub = subparsers.add_parser("sensitivity", help="核对冻结基线并重放成交费用、滑点和未成交情景")
+    sub.add_argument("--equal-weight", action="store_true", help="增加四只 ETF 年初等权持有对照，单独出报告")
     sub.add_argument("--check", action="store_true", help="仅对比已发布的交互报告")
     sub.set_defaults(handler=run_study)
     sub = subparsers.add_parser("serve", help="启动本地量化研究工作台")

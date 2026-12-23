@@ -316,6 +316,7 @@ function renderAnnual(report, year = $('[data-annual-year][aria-pressed="true"]'
   $("#annual-scope").textContent = `${year} 年 · ${data.sessions} 个交易日 · 每年独立重置为 ${number(report.capital)} 元`;
   $("#annual-scope").title = report.run_id;
   $("#sensitivity-link").hash = year;
+  $("#equal-link").hash = year;
   const reference = data.groups.dynamic.closing_nav;
   table($("#annual-comparison"), [
     { label: "剩余预算", key: "name", className: "table-primary" },

@@ -1,10 +1,20 @@
 "use strict";
 const $ = id => document.getElementById(id);
-const {years} = JSON.parse($("data").textContent);
+const {years, schema} = JSON.parse($("data").textContent);
+const equal = schema === "stock.equal.v1";
 const names = {stocks_cash:"留现金", mixed:"固定轮动", dynamic:"动态轮动",
   hold_510050:"持有 510050", hold_510300:"持有 510300", hold_510500:"持有 510500", hold_512100:"持有 512100"};
 const types = ["费用与滑点","ETF 年初买入","ETF 年内交易","个股交易"];
 const pairs = [["dynamic","mixed"], ["mixed","stocks_cash"], ["dynamic","stocks_cash"]];
+if (equal) {
+  names.equal = "四只等权";
+  pairs.unshift(["mixed","equal"], ["dynamic","equal"], ["equal","stocks_cash"]);
+  document.title = "轮动与等权持有 · Stock 年度研究";
+  document.querySelector("h1").textContent = "轮动能胜过四只 ETF 等权持有吗？";
+  $("intro").textContent = "每年以 20,000 元重新开始，个股持仓相同。等权组年初每只 ETF 预算 2,500 元，整手买入后持有，余款留现金。";
+  $("groups-title").textContent = "八组账户对照";
+  $("allocation").hidden = false;
+}
 for (const k of Object.keys(names).filter(k => k.startsWith("hold_"))) pairs.push(["mixed", k], ["dynamic", k]);
 const selectedYear = location.hash.slice(1);
 let year = Object.hasOwn(years, selectedYear) ? selectedYear : "2024", type = 0, index = 0, pair = 0;
@@ -60,6 +70,13 @@ function render(list, selected) {
     Number((Number(scenario.commission)*10000).toFixed(6)) + "　·　每笔最低 " + scenario.minimum + " 元" +
     (type ? "　·　仅错过指定开盘委托" : "");
   $("rank").textContent = year + " 年　·　较同年基线有 " + changed + " 组名次变化";
+  if (equal) {
+    const {notional, shares, dividends, weights} = scenario.allocation;
+    const lots = Object.entries(shares).map(([code, n]) => code.slice(3) + " × " + n + " 份");
+    const exposure = Object.entries(weights).map(([k, w]) => names[k] + " " + pct(w));
+    $("allocation").textContent = "等权组买入 " + amount(cents(notional)) + " 元，ETF 应计分红 " +
+      amount(cents(dividends)) + " 元。" + lots.join("，") + "。日均 ETF 仓位为 " + exposure.join("，") + "。";
+  }
   $("pairs").replaceChildren();
   pairs.slice(0,3).forEach((p,i) => {
     const node = button($("pairs"), title(p), i === pair, () => {
@@ -70,6 +87,11 @@ function render(list, selected) {
     const strong = document.createElement("strong"), small = document.createElement("small");
     strong.textContent = delta(gap(scenario,p));
     small.textContent = "基线差额 " + delta(gap(base,p));
+    if (equal) {
+      const dd = scenario.groups[p[0]].drawdown - scenario.groups[p[1]].drawdown;
+      small.textContent += dd === 0 ? " · 回撤相同" :
+        " · 回撤" + (dd > 0 ? "加深 " : "减轻 ") + (Math.abs(dd) * 100).toFixed(2) + " 个百分点";
+    }
     node.append(strong, small);
   });
   $("rows").replaceChildren();

@@ -67,7 +67,7 @@ td small{font-size:11px}.bar{grid-template-columns:43% 1fr 76px;font-size:12px;g
     <div>
       <div class="brand">STOCK　/　年度研究</div>
       <h1>成交假设会改变组合排名吗？</h1>
-    <p>七组共用个股名单，每年独立重置至 20,000 元。金额单位为元。</p>
+      <p id="intro">七组共用个股名单，每年独立重置至 20,000 元。金额单位为元。</p>
     </div>
     <nav id="years" aria-label="研究年度"></nav>
   </header>
@@ -79,9 +79,10 @@ td small{font-size:11px}.bar{grid-template-columns:43% 1fr 76px;font-size:12px;g
     <p id="assumptions" aria-live="polite"></p>
     <div id="pairs" class="stats" aria-label="选择下方图表比较的组合"></div>
     <p class="note">上方是所选情景下两组期末资产的差额。点选一项可切换下方对比图。</p>
+    <p id="allocation" class="note" hidden></p>
   </section>
   <section>
-    <div class="line"><h2>七组账户对照</h2><span id="rank" class="key"></span></div>
+    <div class="line"><h2 id="groups-title">七组账户对照</h2><span id="rank" class="key"></span></div>
     <table aria-label="按期末资产从高到低排列">
       <thead><tr><th>组合</th><th>期末资产</th><th>较本组基线</th><th>最大回撤</th><th>费用含滑点</th><th>成交 / 待成交</th><th>模拟错过</th></tr></thead>
       <tbody id="rows"></tbody>

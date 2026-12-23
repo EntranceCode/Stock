@@ -4,6 +4,8 @@
 
 **唯一开发仓库为 Stock。** 本轮目标、可复核结果和下一轮优先事项见[迭代记录](docs/iterations.md)。后续工作先定义一个可检验的研究问题，保留失败结果和数据限制。
 
+**[轮动与四只 ETF 等权持有对照](docs/equal-weight.md)** 2023 至 2025 年，固定和动态轮动的基线期末资产均低于等权组。暂停在这三年调参。[离线报告](reports/equal-weight.html)可查实际仓位、费用和唯一一次固定组领先的未成交情景。用 `python -B -m hybrid_quant sensitivity --equal-weight --check` 复核。
+
 **[公开数据试点报告](reports/data-pilot.md)** 查看 10 只缺日股票、10 只退市股票、20 只 ETF 和一份更正财报的复核结果、剩余缺口及离线复查命令。正式历史回测仍关闭。
 
 ## 从这里开始
